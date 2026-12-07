@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ port [label="Portfolio\nwhat to invest in"];
+ prog [class="focal", label="Programme (MSP)\ncapabilities and outcomes\nacross projects"];
+ proj [label="Projects (PMBOK, PRINCE2)\noutputs within tolerances"];
+ ea [label="Enterprise architecture\ntarget and transition states"];
+ sa [label="Solution architecture\nper project"];
+ port->prog->proj; ea->port [style=dashed, label="roadmap"]; ea->prog [style=dashed, label="transition\narchitectures"]; proj->sa [style=dashed]; sa->ea [style=dashed, label="compliance,\nfeedback"];
+}

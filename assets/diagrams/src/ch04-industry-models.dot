@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ apqc [label="APQC PCF\ncross-industry processes"];
+ arts [label="ARTS (OMG)\nretail data model\nand standards"];
+ bian [label="BIAN\nbanking service domains"];
+ tmf [label="TM Forum ODA\neTOM, SID, Open APIs"];
+ seed [class="focal", label="Enterprise models\ncapability map, process map,\ninformation model"];
+ apqc->seed; arts->seed; bian->seed [style=dashed]; tmf->seed [style=dashed];
+}

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ biz [label="BIZBOK Guide\ncapabilities, value streams,\ninformation, organization"];
+ babok [label="BABOK Guide\nrequirements and\nchange analysis"];
+ dmbok [label="DAMA-DMBOK\ndata governance and\nknowledge areas"];
+ ea [class="focal", label="Enterprise\narchitecture\npractice"];
+ biz->ea [label="business\narchitecture"]; babok->ea [label="analysis\ntechniques"]; dmbok->ea [label="data\nmanagement"];
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ opp [label="Opportunity\nand demand"];
+ svs [class="focal", label="Service value system\nprinciples, governance,\nvalue chain, practices,\ncontinual improvement"];
+ val [label="Value co-created\nwith consumers"];
+ arch [label="Architecture\nmanagement practice"];
+ smss [label="ISO/IEC 20000-1\nservice management\nsystem requirements"];
+ opp->svs->val; arch->svs [style=dashed, label="practice\nwithin"]; smss->svs [style=dashed, label="certifiable\nrequirements"];
+}
