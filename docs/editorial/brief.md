@@ -2,8 +2,8 @@
 
 | Field | Value |
 | --- | --- |
-| Status | **Proposed** — Gate 1 pending owner approval |
-| Approval evidence | Owner merge of the pull request that adds this file |
+| Status | **Approved** — Gate 1, 2026-12-07 |
+| Approval evidence | Owner approval of the merge of [PR #1](https://github.com/cesarcastrocuba/handbook-enterprise-architecture/pull/1) |
 | Version | 0.1 |
 | Date | 2026-12-07 |
 | Repository | `handbook-enterprise-architecture` |
@@ -13,10 +13,10 @@
 
 ## 1. Approval status
 
-Proposed for Gate 1. On 2026-12-07 the owner agreed the chapter structure (23 chapters in five
-parts, including a chapter on frameworks adjacent to enterprise architecture), the reference
-scenario and the use of external sources beyond the owner's library. Approval of this brief is
-recorded by the owner's merge. It does not cover the pilot (Gate 3) or any chapter text.
+Approved at Gate 1 on 2026-12-07, when the owner approved the merge of PR #1. The owner also agreed
+the chapter structure (23 chapters in five parts, including a chapter on frameworks adjacent to
+enterprise architecture), the reference scenario and the use of external sources beyond the owner's
+library. This approval does not cover the pilot (Gate 3) or any chapter text.
 
 ## 2. Purpose
 
