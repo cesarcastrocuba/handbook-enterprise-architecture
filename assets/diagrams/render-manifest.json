@@ -1,9 +1,29 @@
 {
   "diagrams": {
+    "ch08-capabilities-domains": {
+      "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
+      "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",
+      "styled_source_sha256": "9b07aba2feac865b8ca2e92d5f4f1de52c06bbf4fe20d2e5403e6d0cdc7bc648"
+    },
+    "ch08-capability-concepts": {
+      "png_sha256": "9357ba03157cf60a176e1f3a80958b74f4fd40591c81ec3653e645053794ab46",
+      "source_sha256": "bb9b0c6bed7abe7fbfbbc1ab258c301886f8207516f4458bb230148326ed98a1",
+      "styled_source_sha256": "af42c3d25c01a6e4e3a84c5aedc4fdf4c8a5262cc965789180ee29f4b6340c2c"
+    },
     "ch08-capability-levels": {
       "png_sha256": "5c37a4a73ac940db483e5ea0d517b41c348cac5d2a991ae7c7b51c764dfeef77",
       "source_sha256": "f898fbf7c40551279f2f4c05f55aeaee02975d181511c9b464a20e4c52ecb493",
       "styled_source_sha256": "ae811627aa263850c78f6127b93c0afc69c7b488100cdbc24e139882f19c28eb"
+    },
+    "ch08-capability-planning": {
+      "png_sha256": "15671b1c9099f89f9029ad09c6e4289b40bae0149b3ba393aae8b83665d77102",
+      "source_sha256": "d20fa2b1908df74f1f376228856128c088a44aab8bc6856644be0c9038cd04cc",
+      "styled_source_sha256": "51b3a0f17c05ba2252be72bfe8a1613d898d1a3417dd48a9c63a75f6bfe886d1"
+    },
+    "ch08-heat-map": {
+      "png_sha256": "8ce9c071b3150634b0c73731cfc7ffc9dfb982d0de6f1215a0f84251cfc22eae",
+      "source_sha256": "38db825b4f6a19e69e80f23b491258fc3ea498baea53b17c23a1ebc09dae7718",
+      "styled_source_sha256": "1b30269dab0513cea0f43161309cae16cd0c4b0918c4f84f866b08930a145cb9"
     },
     "ch08-retail-capability-map": {
       "png_sha256": "61ddd97f8e7566cd7d01a5054f2f907b3a76e047fc846cf8104d7b6b351bb063",

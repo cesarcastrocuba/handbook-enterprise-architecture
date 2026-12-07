@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ goal [label="Strategic goal\ndouble online sales"];
+ cap [label="Target capability\nincrements"];
+ gap [class="focal", label="Capability gaps\nimportance minus\nmaturity"];
+ inc [label="Increments across\npeople, process,\ninformation, technology"];
+ pkg [label="Work packages\nand transition\narchitectures"];
+ meas [label="Capability\nmeasures"];
+ goal->cap; cap->gap; gap->inc; inc->pkg; pkg->meas; meas->gap [style=dashed, label="reassess"];
+}

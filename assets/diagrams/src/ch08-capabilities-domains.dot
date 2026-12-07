@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ cap [label="Capability map\nenterprise view,\nyears"];
+ dom [class="focal", label="Business domain\ngroup of related\ncapabilities"];
+ sub [label="Subdomain\ncore, supporting,\ngeneric"];
+ bc [label="Bounded context\nmodel and language\ninside software"];
+ team [label="Owning team or\nproduct"];
+ cap->dom [label="groups into"];
+ dom->sub [label="classified as"];
+ sub->bc [label="implemented in"];
+ dom->team [label="owned by"];
+}

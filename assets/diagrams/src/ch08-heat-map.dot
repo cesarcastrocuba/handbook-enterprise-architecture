@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_l1 { label="Order Management (level 1)"; labeljust="l";
+  a [label="Order Capture\nimportance: high\nmaturity: 2 of 5\n4 applications"];
+  b [class="focal", label="Order Orchestration\nimportance: high\nmaturity: 1 of 5\nlocked in the ERP"];
+  c [label="Returns Management\nimportance: medium\nmaturity: 3 of 5"];
+  d [label="Customer Order Service\nimportance: high\nmaturity: 3 of 5"];
+  e [label="Order Payment Handling\nimportance: high\nmaturity: 4 of 5"]; }
+ legend [shape=note, label="Gap = importance\nminus maturity;\nlargest gaps first"];
+ a->b [style=invis]; c->d [style=invis];
+}

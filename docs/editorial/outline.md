@@ -8,7 +8,7 @@
 | Date | 2026-12-07 |
 | Depends on | [Editorial brief](brief.md) approval (Gate 1) |
 | Profile | `standard` `1.1.0` |
-| Pilot | Section 8.2 Building a Capability Map — Gate 3 pending owner review |
+| Pilot | Section 8.2 Building a Capability Map — Gate 3 approved 2026-12-07 ([PR #2](https://github.com/cesarcastrocuba/handbook-enterprise-architecture/pull/2)) |
 
 Every chapter opens with *When to Use This Chapter* and *Key Takeaway* and ends with a *Worked
 Example* (with its *Review Checklist*) and *Further Reading*; those elements are not repeated below.

@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=LR;
+ cap [class="focal", label="Capability\nWHAT the enterprise\nis able to do"];
+ proc [label="Process\nHOW work flows\nstep by step"];
+ vs [label="Value stream\nstages that deliver\nvalue to a stakeholder"];
+ org [label="Organization unit\nWHO performs\nthe work"];
+ app [label="Application\nWITH WHICH\nsystem support"];
+ info [label="Information concept\nWHAT IT KNOWS"];
+ vs->cap [label="stages enabled by"];
+ proc->cap [label="exercises"];
+ org->cap [label="performs"];
+ app->cap [label="realizes"];
+ cap->info [label="uses"];
+}
