@@ -20,6 +20,7 @@ manuscript:
   reading_order: manuscript/book.yml
 
 publication:
+  cross_reference_links: true
   formats:
     - html
     - pdf
