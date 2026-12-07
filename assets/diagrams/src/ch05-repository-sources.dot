@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ cmdb [label="Configuration\ndatabase"];
+ gw [label="API gateway and\nintegration catalogue"];
+ fin [label="Finance and\ncontracts"];
+ port [label="Portfolio\ntool"];
+ arch [label="Architects'\nmodelling"];
+ repo [class="focal", label="Architecture\nrepository"];
+ cons [label="Views, reports,\nanalyses"];
+ cmdb->repo; gw->repo; fin->repo; port->repo; arch->repo; repo->cons;
+}

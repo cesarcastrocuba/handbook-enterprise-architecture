@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ goal [label="Goal and\nobjective"];
+ cap [class="focal", label="Business\ncapability"];
+ vs [label="Value stream\nstage"];
+ org [label="Organization\nunit"];
+ app [label="Application"];
+ data [label="Information\nconcept"];
+ tech [label="Technology\ncomponent"];
+ init [label="Initiative"];
+ goal->cap [label="realized by"]; vs->cap [label="enabled by"]; org->cap [label="owns"];
+ app->cap [label="supports"]; app->data [label="uses"]; tech->app [label="hosts"]; init->app [label="changes"];
+}

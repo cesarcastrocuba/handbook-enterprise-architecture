@@ -125,6 +125,36 @@
       "source_sha256": "7b4c90a2fc4742e3bc58d905ba0eceeac4ea1617ef62ece5d03d0ffa3668d918",
       "styled_source_sha256": "e9212cd3e86e6c88e51261e3b699abced3b5ca91249fc9e994877b469a5ab2b0"
     },
+    "ch05-archimate": {
+      "png_sha256": "b669969d4c08da9ae3feb66fb646a27f612759bbe57b2b38fdeb33b324dd8210",
+      "source_sha256": "62a5a24069c5db07975c5566295909b4e3d7d27a15139ecb9987ecf1254878d5",
+      "styled_source_sha256": "1810cea9f49a06ab1746bae51fb0ab7e02fcc999cd77adb8d03d3ce3d8d5ae4b"
+    },
+    "ch05-data-quality": {
+      "png_sha256": "98339e8b235b3669f897ea9742d5a726df512c0df098600a6eb3b6b36254a475",
+      "source_sha256": "e6d75d1a4d02fa7303496d91c70bc3fb29b260ee56f9367587e76d004862f69d",
+      "styled_source_sha256": "d05caccbfbe6dfebea200536c61c69b29819c9e14f12cea630af1b0bda5bc339"
+    },
+    "ch05-metamodel": {
+      "png_sha256": "15bf9e2eff09d008a161484cf75798cf76e970c3098c70a49db7c75dc05f3b13",
+      "source_sha256": "77926a3e9c18997037696ff76e785a3e3fc32d9f9f926adab600d4365380f470",
+      "styled_source_sha256": "2d9ed0961dae01cd8734cb7d3771f258903c039fafe21144b3c9360bc62749f0"
+    },
+    "ch05-models-as-code": {
+      "png_sha256": "534d9c61337761c4c7b47352a6a3d38619d456006271215fab26550f747e6287",
+      "source_sha256": "b80f64d1362cf582c8a8fe2a1ec41976b31aa78e6777e2a7bc6bb254740045ae",
+      "styled_source_sha256": "cab3b2135272b3215f85db1e1fb152179d8991af33f5d829b311941b0793c2ee"
+    },
+    "ch05-repository-sources": {
+      "png_sha256": "810074411ecc92e7906f3182a9b2842641d78b1fa5bbc7c8ada7c1e08fa8efea",
+      "source_sha256": "c8367171be45a29160914d8901d0d891753fbc1b1a79b565de63932b20efc515",
+      "styled_source_sha256": "f5e5775c4b5eeb8cebb8dfff4ee87095a93f3a45a4186ba71e7a0b0a51f1ac06"
+    },
+    "ch05-viewpoints": {
+      "png_sha256": "ade06a9ac6fd1f7cb11b6c68417d2c333954131808d7d8dbf5b06b2514ee5e45",
+      "source_sha256": "cf74be1e67ba12bc375dde2a967b45c2dec82fd2f508c425d91e2bed279d9a09",
+      "styled_source_sha256": "15256a365ecde55234dfb4f6047e4998a4a1e10c96dd57a6bcdb683cc9b501f7"
+    },
     "ch08-capabilities-domains": {
       "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
       "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",
