@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ ent [class="focal", label="Enterprise principles\n(about 10)"];
+ bus [label="Business and\ndomain principles"];
+ dat [label="Data\nprinciples"];
+ app [label="Application and\nintegration principles"];
+ tec [label="Technology and\nsecurity principles"];
+ sol [label="Solution and\nsoftware principles"];
+ ent->bus; ent->dat; ent->app; ent->tec; bus->sol [style=dashed]; app->sol [style=dashed]; tec->sol [style=dashed]; dat->sol [style=dashed];
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ prop [label="Proposed"];
+ trial [label="Trial"];
+ act [class="focal", label="Active\n(adopt)"];
+ cont [label="Contained\nno new use"];
+ ret [label="Retired"];
+ prop->trial->act->cont->ret; prop->act [style=dashed, label="low risk"];
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ std [label="Standard"];
+ pr [class="focal", label="Paved road\npre-built, supported,\ncompliant by default"];
+ gr [label="Guardrail\nautomated check\nor control"];
+ rev [label="Review\nonly for\ndeviations"];
+ team [label="Delivery\nteam"];
+ std->pr; std->gr; team->pr [label="chooses"]; team->gr [label="checked by"]; gr->rev [style=dashed, label="deviation"];
+}
