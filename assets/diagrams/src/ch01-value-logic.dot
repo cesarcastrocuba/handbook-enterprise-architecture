@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ act [label="EA activities\nmodelling, analysis,\nfacilitation, review"];
+ out [label="EA outputs\nmaps, principles,\nroadmaps, decisions"];
+ dec [class="focal", label="Better decisions\ninvestment, sourcing,\ndesign, retirement"];
+ res [label="Business outcomes\nlower cost, faster change,\nlower risk, growth"];
+ act->out [label="produce"]; out->dec [label="inform"]; dec->res [label="lead to"];
+}

@@ -1,5 +1,30 @@
 {
   "diagrams": {
+    "ch01-ea-purpose": {
+      "png_sha256": "34e8182554fa1acc6d89f8f0dfe349080c71f92341ccf4681bc7a242543347d0",
+      "source_sha256": "1363e003f2aaae0fcd9b7b25595e2b6947c65fb9ba756841c49fd92200c160ef",
+      "styled_source_sha256": "87ef7f19da70fe70086e8b7b9d8a78fdbdf0c25d1c806f3bd9efa01760ee01b7"
+    },
+    "ch01-four-domains": {
+      "png_sha256": "ef09eea3498830d7d5e9efb2dd713de13f5728fead6230d02b55f1f60179145a",
+      "source_sha256": "d37a2097c6594092bbe1e5564425961ca3a445e2e568b65aedd4279157101d72",
+      "styled_source_sha256": "356ad79a23d343bb2386cf7c3be85229035b8015442b18ea992f3bab6fac4dad"
+    },
+    "ch01-schools": {
+      "png_sha256": "7b1a80746853903f39dd0cca2b6362056fe494d9da28630159218782fef1eac0",
+      "source_sha256": "d4e5e330ce09f443a8a2051fe426deac93bb0fa223b6f451401393580da662bf",
+      "styled_source_sha256": "74d43e56e66a7cc3e56036d8a7592434960f4d26f9c9e45dab3fbacdddc17bd1"
+    },
+    "ch01-trilogy": {
+      "png_sha256": "3069ff667fdd17a5e7bd442105d272ddfa49b6a4d76dd99996fff07696e2e827",
+      "source_sha256": "f945ace0535d116d99015df134b7e85bacd60bab3dc49c9aa55bdc2cbed13dde",
+      "styled_source_sha256": "0665005d5c130ec7e0eac085406f4f2ff3fb208334a329bdbba58570c4739e49"
+    },
+    "ch01-value-logic": {
+      "png_sha256": "073cef3ae28a6c67d597b52a29c1087a6054cbbfeb98ce65a7bda18eb0f97a26",
+      "source_sha256": "34000dec6f000955b4e3aa740316fdf69cd5fd3260f5d2d585dd530968cb40ab",
+      "styled_source_sha256": "38726b938795f9997e67d7fce666530186e3be3eeed8086c9da32e2bc009fbc8"
+    },
     "ch08-capabilities-domains": {
       "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
       "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",

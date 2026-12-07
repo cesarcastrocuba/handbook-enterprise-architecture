@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ b [label="Business architecture\nstrategy, capabilities, value streams,\nprocesses, organization"];
+ d [label="Data architecture\ninformation concepts, data domains,\nownership, governance"];
+ a [label="Application architecture\napplication portfolio, integration,\nAPIs and events"];
+ t [label="Technology architecture\nplatforms, hosting, cloud,\nnetworks, standards"];
+ x [shape=note, label="Cross-cutting\nsecurity, risk, resilience,\nsustainability, governance"];
+ b->d [label="information needs"]; d->a [label="data served by"]; a->t [label="runs on"];
+ x->b [style=dashed]; x->t [style=dashed];
+}
