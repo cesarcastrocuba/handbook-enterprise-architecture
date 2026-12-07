@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ ev [class="focal", label="Evaluate\nportfolio and\narchitecture roadmap"];
+ ex [label="Explore\nproduct backlog\nand roadmap"];
+ in [label="Integrate\nbuild and test\nrelease"];
+ de [label="Deploy\ninstall in\nproduction"];
+ re [label="Release\npublish\nservice offers"];
+ co [label="Consume\nsubscribe and\nget support"];
+ op [label="Operate\nmonitor and\nmaintain"];
+ ev->ex->in->de->re->co->op;
+ op->ev [style=dashed, label="performance\nand cost"];
+}

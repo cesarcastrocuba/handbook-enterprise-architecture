@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-enterprise-architecture-foundations.qmd
   - chapters/ch02-enterprise-architecture-practice.qmd
   - chapters/ch03-enterprise-architecture-frameworks.qmd
+  - chapters/ch04-adjacent-frameworks-and-bodies-of-knowledge.qmd
   - chapters/ch08-business-capability-modelling.qmd
 back: []
 appendices: []

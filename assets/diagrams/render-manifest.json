@@ -85,6 +85,46 @@
       "source_sha256": "ad0b71f87df02db0f763c08fc26b1b5f0601ea2c855f86a4dc61d48786ab5ba5",
       "styled_source_sha256": "02a414720926622560594dad80a6c8258d039221fe060d29760a7a657e9835ea"
     },
+    "ch04-boks": {
+      "png_sha256": "1b694287652bf1d647a75cc1d84c4172449d226c582ab348f02de89a0f4d5633",
+      "source_sha256": "213348ba13ceea2f0785566150d5e2a18a8fdf21de67f1699fdaa63c1f7e6fbd",
+      "styled_source_sha256": "91eeb832fd11f3d0bbac1d6878ec86eca12cf89610d27037189bc12e5bcdb524"
+    },
+    "ch04-edm-cobit": {
+      "png_sha256": "0857ba676d120e7362d0a35ee105c1948aca0890c68723c429a6cffd37467160",
+      "source_sha256": "9aad4339151caa86bd2eb2dd478013591dcdaca9ac448a528eb18196dee6de7e",
+      "styled_source_sha256": "d6166178f800f041a31c7b2a317e5c4ab05d8fc4a65acb0e0d18c38ea4c22d73"
+    },
+    "ch04-industry-models": {
+      "png_sha256": "189c1feda0d1b6a28c69db418548eb15a22016b79a471fd863bf88bbf655ce15",
+      "source_sha256": "90544d574ffd06057ecc4aa19fdffb18470368130b3d2ea50610e84c96d5053c",
+      "styled_source_sha256": "eafabd5e3b5a31f96d944c8108b46c5970a28d98ba7a6808016de00f0c046e0b"
+    },
+    "ch04-it4it": {
+      "png_sha256": "0f673c1567e4518fb00e82077230efe8c59a84eb1b627107bcad8b20dcac864b",
+      "source_sha256": "3c31fb492f288ff064859bd4ce0b0623fd1f40f93ce1861aa3491083a1ebdbbd",
+      "styled_source_sha256": "7e4de74aa50dfd08bd7dea902544ae237b7c3b6464159d4b4319ff471e5f6eb9"
+    },
+    "ch04-itil-svs": {
+      "png_sha256": "1229502daaa5f91c1cb89e6bd2fdc0f26663fa54690dd342986d0dff25690be1",
+      "source_sha256": "6f2fb5452c176942a4cf3eb6ad00531539686db321f61f7aeff8ce8457b1c911",
+      "styled_source_sha256": "342431a070252446f6c2a3b1ab7225f219b590d5856eee50445d585ce7a58480"
+    },
+    "ch04-lpm": {
+      "png_sha256": "4091cb023058032736c7e32d79b1f5405f6e40e0350dffee0e1f3df699f4a73c",
+      "source_sha256": "9254d90937bf725b5b3684138714f4df91e326540a5907f675ea3c1b7d40f224",
+      "styled_source_sha256": "d1d9d40448ab10ef2719d80899303b6399d254cfba87641d284cabd1ae791e61"
+    },
+    "ch04-mapping": {
+      "png_sha256": "e264b1b359d78e39c158ff9142c43b74429f69325cbacec08695aa8a5819fd6a",
+      "source_sha256": "baae935a35cbbc4504fc0caf0571e42786e7e65d6284e7f04eec912a749c2dfa",
+      "styled_source_sha256": "b854bcf1ea63c300fe3c64d5f2b3e32a375ca240bd85bb22ea96d5e06e9dfbb5"
+    },
+    "ch04-pm-layers": {
+      "png_sha256": "018ee035cf05609d5181854d0a606d89c7fb3910901529f461cee2a6407a2145",
+      "source_sha256": "7b4c90a2fc4742e3bc58d905ba0eceeac4ea1617ef62ece5d03d0ffa3668d918",
+      "styled_source_sha256": "e9212cd3e86e6c88e51261e3b699abced3b5ca91249fc9e994877b469a5ab2b0"
+    },
     "ch08-capabilities-domains": {
       "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
       "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",

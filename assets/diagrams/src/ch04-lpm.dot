@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ strat [label="Strategic themes\nand objectives"];
+ lpm [class="focal", label="Lean portfolio management\nstrategy and investment funding,\nportfolio operations, lean governance"];
+ kan [label="Portfolio kanban\nepics, lean business cases"];
+ vs [label="Value streams\nand teams of teams"];
+ run [label="Architectural runway\nand enablers"];
+ ea [label="Enterprise architecture\ntarget state, roadmap,\nguardrails"];
+ strat->lpm->kan->vs; ea->lpm [style=dashed, label="guardrails,\nroadmap"]; ea->run [style=dashed]; run->vs;
+}

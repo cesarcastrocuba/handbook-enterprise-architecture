@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ gov [label="Governance\nISO/IEC 38500, COBIT"];
+ ea [class="focal", label="Enterprise architecture\npractice and its tailored\nframework (Chapter 3)"];
+ svc [label="Service management\nITIL, ISO/IEC 20000, IT4IT"];
+ del [label="Portfolio and delivery\nSAFe/LPM, MSP, PMBOK, PRINCE2"];
+ know [label="Bodies of knowledge and\nreference models\nBIZBOK, BABOK, DMBOK, APQC, ARTS"];
+ gov->ea [label="mandate,\nobjectives"]; ea->svc [label="standards,\nlifecycle"]; ea->del [label="roadmap,\nguardrails"]; know->ea [label="content,\nvocabulary"];
+}

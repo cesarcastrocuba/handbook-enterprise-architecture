@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ board [label="Governing body\nboard and executive"];
+ edm [class="focal", label="Governance\nEvaluate - Direct - Monitor\n(ISO/IEC 38500, COBIT EDM)"];
+ mgmt [label="Management objectives\nAPO - BAI - DSS - MEA"];
+ apo3 [label="APO03\nManaged enterprise\narchitecture"];
+ ops [label="Plans, projects and\noperations"];
+ board->edm; edm->mgmt [label="direction,\npolicies"]; mgmt->edm [label="proposals,\nperformance"];
+ mgmt->apo3; mgmt->ops; apo3->ops [style=dashed, label="principles,\nroadmaps"];
+}
