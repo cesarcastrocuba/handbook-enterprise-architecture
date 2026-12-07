@@ -50,6 +50,41 @@
       "source_sha256": "424a2ab77f2abe53b8e8e7e0b1967e85f4db56aa5aa678a793ad1e05ca3bf217",
       "styled_source_sha256": "16cd90adca358d19ce2854836e56fc278e1174a41fee6501c5f473642af88fc0"
     },
+    "ch03-42010": {
+      "png_sha256": "3dffe7d89e5e70aafb33661825a01b69ec365ca145a51de8492d973c4c456757",
+      "source_sha256": "5f5027022ae573f99b541d249ab99a484bc60dcbfa9bc445364e2389689626b1",
+      "styled_source_sha256": "32184b1010eba8deaad243d987a56dbd998862a4e442de6f225f824b93fb842f"
+    },
+    "ch03-adm": {
+      "png_sha256": "88a5035bf2b3b5cd14487052cf7deca616bfb42ea08b5fe4f2190cd76878f365",
+      "source_sha256": "b4798a922e64ab04f2a1af105f9c758028968c1fc59a8bf86772728e657ad78b",
+      "styled_source_sha256": "2cf03cba696287ac50559735cd1f86f0465faf2e768902c06458275aa8bb58d1"
+    },
+    "ch03-csvlod": {
+      "png_sha256": "ccf61068dfb2fdfae4adc30dd351c93e8252cfdd56600df42cbc5de86652a0f8",
+      "source_sha256": "048e8b603dd03e36b4101d2e7ccf6009fd2bf687df365bc705797c8c8c17ac04",
+      "styled_source_sha256": "74af68265fc4f646f4ca04ef67e49ee872d5dffc3d5e308a6903bd7ac6a63de4"
+    },
+    "ch03-gov-frameworks": {
+      "png_sha256": "dce85076d9e4aa4d024efef530b4a7cf99385cb152bef54354eb418eac9bdd73",
+      "source_sha256": "004d9e39e9bfcc8616e225a1e25606fef327d85cb1c433d8d2f8bdeae11ebbb5",
+      "styled_source_sha256": "d8a1d6013e7b14cf3864aa0191ef0f19f8fd4ba435418dea458235e5e6d283db"
+    },
+    "ch03-iterations": {
+      "png_sha256": "d712e9673bffd35d461968438ec5ab976e3e669cd28ed307d5226f5ceda84be5",
+      "source_sha256": "24b2aeff81e86067bd7e76282a334eb21a1baf8ff1b7ec5535f2db259ab17454",
+      "styled_source_sha256": "37d851bae9b81fd44656fd559801c47ab2a1da4d9cc1b7044f5179c579a333ee"
+    },
+    "ch03-selection": {
+      "png_sha256": "7d2686ffb1e478dc16d5ffc312cf523667a3d7b6442b2b9d06884fda9d0bbc56",
+      "source_sha256": "e1aabfcad2a16660d84ea5796389a9f563bc56013a353ab7134e60ad1fe059f3",
+      "styled_source_sha256": "67c9a90b382814fe987d5eac205189c12f556fdb31f4b7fd4584f6dba9938512"
+    },
+    "ch03-zachman": {
+      "png_sha256": "ab580fd1522ddee492b990df9758b5ee1b44650592992f47cd2b5f8da85481fe",
+      "source_sha256": "ad0b71f87df02db0f763c08fc26b1b5f0601ea2c855f86a4dc61d48786ab5ba5",
+      "styled_source_sha256": "02a414720926622560594dad80a6c8258d039221fe060d29760a7a657e9835ea"
+    },
     "ch08-capabilities-domains": {
       "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
       "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ need [label="Enterprise needs\nmandates, sector,\nmaturity, tools"];
+ meth [label="Method\nTOGAF ADM,\nlightweight cycle"];
+ lang [label="Description and language\nISO 42010, ArchiMate,\nZachman as checklist"];
+ dom [label="Domain frameworks\nFEAF, DoDAF, NAF, UAF,\nindustry models"];
+ tail [class="focal", label="Tailored EA\nframework\nof the enterprise"];
+ need->meth; need->lang; need->dom; meth->tail; lang->tail; dom->tail;
+}

@@ -1,0 +1,15 @@
+digraph G {
+ rankdir=LR;
+ pre [label="Preliminary\narchitecture capability"];
+ a [label="A\nArchitecture Vision"];
+ b [label="B\nBusiness\nArchitecture"];
+ c [label="C\nInformation Systems\nArchitectures"];
+ d [label="D\nTechnology\nArchitecture"];
+ e [label="E\nOpportunities\nand Solutions"];
+ f [label="F\nMigration\nPlanning"];
+ g [label="G\nImplementation\nGovernance"];
+ h [label="H\nArchitecture Change\nManagement"];
+ rm [class="focal", label="Requirements\nManagement"];
+ pre->a; a->b; b->c; c->d; d->e; e->f; f->g; g->h; h->a [style=dashed, label="next cycle"];
+ rm->b [style=dotted, dir=both]; rm->e [style=dotted, dir=both]; rm->h [style=dotted, dir=both];
+}

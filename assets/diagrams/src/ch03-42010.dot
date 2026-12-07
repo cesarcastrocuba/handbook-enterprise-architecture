@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ ent [label="Entity of interest\nenterprise, system,\nsoftware"];
+ sh [label="Stakeholders"];
+ con [label="Concerns"];
+ vp [class="focal", label="Viewpoint\nconventions for\naddressing concerns"];
+ v [label="View"];
+ ad [label="Architecture\ndescription"];
+ ent->sh [label="has"]; sh->con [label="have"]; con->vp [label="framed by"]; vp->v [label="governs"]; v->ad [label="part of"];
+}
