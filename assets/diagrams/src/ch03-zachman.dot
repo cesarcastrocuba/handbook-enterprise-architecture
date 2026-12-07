@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ node [shape=box];
+ h [shape=note, label="Columns in every row: What, How,\nWhere, Who, When, Why"];
+ r1 [label="Executive perspective\nscope contexts"];
+ r2 [label="Business management perspective\nbusiness concepts"];
+ r3 [class="focal", label="Architect perspective\nsystem logic"];
+ r4 [label="Engineer perspective\ntechnology physics"];
+ r5 [label="Technician perspective\ncomponent assemblies"];
+ r6 [label="Enterprise perspective\noperations instances"];
+ h->r1 [style=invis]; r1->r2; r2->r3; r3->r4; r4->r5; r5->r6;
+}

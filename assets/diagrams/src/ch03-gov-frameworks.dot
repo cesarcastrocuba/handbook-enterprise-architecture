@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_civ { label="Civil government"; labeljust="l";
+  feaf [label="FEAF v2\nsix reference models,\ncollaborative planning"]; }
+ subgraph cluster_def { label="Defence and systems of systems"; labeljust="l";
+  dodaf [label="DoDAF 2.02\neight viewpoints,\nDM2 metamodel"];
+  naf [label="NAF v4\ngrid of viewpoints,\nmetamodel choice"];
+  uaf [class="focal", label="UAF\nunified domain grid,\nmodelling language"]; }
+ dodaf->uaf [label="input to"]; naf->uaf [label="aligned with"];
+}

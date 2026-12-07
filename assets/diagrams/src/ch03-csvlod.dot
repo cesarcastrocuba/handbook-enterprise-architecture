@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_r { label="Rules"; labeljust="l"; c [label="Considerations\nprinciples, policies"]; s [label="Standards\ntechnology, patterns"]; }
+ subgraph cluster_s { label="Structures"; labeljust="l"; v [class="focal", label="Visions\ncapability maps,\nroadmaps"]; l [label="Landscapes\ninventories,\nlandscape diagrams"]; }
+ subgraph cluster_c { label="Changes"; labeljust="l"; o [label="Outlines\nsolution overviews,\noptions"]; d [label="Designs\nsolution designs"]; }
+ c->v [style=invis]; s->l [style=invis]; v->o [style=invis]; l->d [style=invis];
+}

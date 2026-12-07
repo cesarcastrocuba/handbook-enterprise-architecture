@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cap [label="Architecture capability\niteration\nPreliminary, A"];
+ dev [class="focal", label="Architecture development\niteration\nB, C, D"];
+ tp [label="Transition planning\niteration\nE, F"];
+ gov [label="Architecture governance\niteration\nG, H"];
+ cap->dev; dev->tp; tp->gov; gov->dev [style=dashed, label="revisit"];
+ lv [shape=note, label="Levels: strategic,\nsegment, capability"];
+}
