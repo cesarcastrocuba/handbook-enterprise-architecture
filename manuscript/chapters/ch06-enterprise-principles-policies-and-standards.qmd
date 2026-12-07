@@ -251,7 +251,7 @@ people who take architecture decisions, through formats and channels that suit e
 however well it is written.
 
 **What it includes.** A one-page summary with each principle's name, statement and a one-line rationale.
-Worked examples of decisions where each principle applied, drawn from the decision log. Inclusion in
+Short case stories of decisions where each principle applied, drawn from the decision log. Inclusion in
 onboarding for architects, product managers and team leads. References to principles in review
 templates, brief templates and paved road documentation, so that people meet them in their daily work.
 
