@@ -2,12 +2,13 @@
 
 | Field | Value |
 | --- | --- |
-| Status | **Proposed** — Gate 2 pending owner approval |
+| Status | **Approved** — Gate 2, 2026-12-07 |
+| Approval evidence | Owner approval of the merge of [PR #1](https://github.com/cesarcastrocuba/handbook-enterprise-architecture/pull/1) |
 | Version | 0.1 |
 | Date | 2026-12-07 |
 | Depends on | [Editorial brief](brief.md) approval (Gate 1) |
 | Profile | `standard` `1.1.0` |
-| Pilot candidate | Section 8.2 Building a Capability Map |
+| Pilot | Section 8.2 Building a Capability Map — Gate 3 pending owner review |
 
 Every chapter opens with *When to Use This Chapter* and *Key Takeaway* and ends with a *Worked
 Example* (with its *Review Checklist*) and *Further Reading*; those elements are not repeated below.

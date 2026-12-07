@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_str { label="Strategic capabilities"; labeljust="l";
+  s1 [label="Strategy\nManagement"]; s2 [label="Brand and\nMarketing"]; s3 [label="Enterprise Risk\nand Compliance"]; }
+ subgraph cluster_core { label="Customer-facing and core capabilities"; labeljust="l";
+  c1 [label="Customer\nManagement"]; c2 [label="Product and\nAssortment"]; c3 [label="Pricing and\nPromotion"]; c4 [class="focal", label="Order\nManagement"]; c5 [label="Inventory\nManagement"]; c6 [label="Fulfilment and\nLogistics"]; }
+ subgraph cluster_sup { label="Supporting capabilities"; labeljust="l";
+  p1 [label="Finance and\nAccounting"]; p2 [label="Workforce\nManagement"]; p3 [label="Supplier and\nPartner Management"]; p4 [label="Information and\nTechnology Management"]; }
+ s1->c1 [style=invis]; c1->c2 [style=invis]; c2->c3 [style=invis]; c4->c5 [style=invis]; c5->c6 [style=invis]; c3->p1 [style=invis];
+}

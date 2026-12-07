@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=TB; ordering=out;
+ l1 [label="Level 1: Order Management\nwhat the enterprise must be able to do"];
+ l2a [label="Level 2\nOrder Capture"]; l2b [class="focal", label="Level 2\nOrder Orchestration"]; l2c [label="Level 2\nReturns Management"];
+ l3a [label="Level 3\nOrder Validation"]; l3b [label="Level 3\nSourcing Decision"]; l3c [label="Level 3\nOrder Status Tracking"];
+ vs [shape=note, label="Value stage\n\"Fulfil order\""];
+ app [shape=note, label="Applications\ncheckout, store system, ERP"];
+ info [shape=note, label="Information concept\nOrder"];
+ l1->l2a; l1->l2b; l1->l2c;
+ l2b->l3a; l2b->l3b; l2b->l3c;
+ vs->l2b [style=dashed, label="enabled by"];
+ l2b->app [style=dashed, label="realized by"];
+ l2b->info [style=dashed, label="uses"];
+}

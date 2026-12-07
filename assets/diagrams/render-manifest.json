@@ -1,0 +1,36 @@
+{
+  "diagrams": {
+    "ch08-capability-levels": {
+      "png_sha256": "5c37a4a73ac940db483e5ea0d517b41c348cac5d2a991ae7c7b51c764dfeef77",
+      "source_sha256": "f898fbf7c40551279f2f4c05f55aeaee02975d181511c9b464a20e4c52ecb493",
+      "styled_source_sha256": "ae811627aa263850c78f6127b93c0afc69c7b488100cdbc24e139882f19c28eb"
+    },
+    "ch08-retail-capability-map": {
+      "png_sha256": "61ddd97f8e7566cd7d01a5054f2f907b3a76e047fc846cf8104d7b6b351bb063",
+      "source_sha256": "8772347959abec791982090383554ce5a885114e6631b44c086131020d754b69",
+      "styled_source_sha256": "03fb218163b074912cbcea63e7ac7613ef43f9dd1e8593e3e100276cbc0f2468"
+    }
+  },
+  "style": {
+    "accent": "#0065b3",
+    "arrowsize": 0.7,
+    "cluster_border": "#9a9a9a",
+    "diamond_fill": "#e6e6e6",
+    "dpi": 200,
+    "edge": "#333333",
+    "focal_penwidth": 1.8,
+    "font": "Liberation Sans",
+    "fontsize": 11,
+    "margin": "0.14,0.07",
+    "max_width_px": 2000,
+    "node_border": "#444444",
+    "node_fill": "#f2f2f2",
+    "nodesep": 0.3,
+    "pad": 0.15,
+    "penwidth": 1.0,
+    "ranksep": 0.4,
+    "target_width_px": 1700,
+    "text": "#000000"
+  },
+  "version": 2
+}
