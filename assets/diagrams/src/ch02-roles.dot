@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ cea [class="focal", label="Chief architect"];
+ ba [label="Business\narchitect"]; da [label="Domain\narchitects"]; dat [label="Data\narchitect"]; ta [label="Technology and\nplatform architect"]; sec [label="Security\narchitect"];
+ sa [label="Solutions architects\n(delivery side)"];
+ cea->ba; cea->da; cea->dat; cea->ta; cea->sec;
+ da->sa [style=dashed, label="briefs,\nguidance"];
+}

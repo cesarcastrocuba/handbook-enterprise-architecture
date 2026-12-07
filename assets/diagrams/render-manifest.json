@@ -25,6 +25,31 @@
       "source_sha256": "34000dec6f000955b4e3aa740316fdf69cd5fd3260f5d2d585dd530968cb40ab",
       "styled_source_sha256": "38726b938795f9997e67d7fce666530186e3be3eeed8086c9da32e2bc009fbc8"
     },
+    "ch02-agile-ea": {
+      "png_sha256": "680565f5d11cd38283cdcb477d9c53eccd81319bad4e7a0cdbf9f44033a2c82e",
+      "source_sha256": "a11e8d3e0c92b2bd1ec66b7f213c0f15c1b4a027fcfb9f8ec737c5aa5cc687d0",
+      "styled_source_sha256": "da33ed3508e8ac62d6fd1f1bf43339d396344861ac7b8f3bf9740471d9260d43"
+    },
+    "ch02-charter": {
+      "png_sha256": "4d07201963d153181798c54107bc62c1de70cffa70c34900400dd57caf05a291",
+      "source_sha256": "5cdc164b956ad09ba73f941e254f99d7b5032b0a9755c448d52b03dbca1088ad",
+      "styled_source_sha256": "ba2f7234b35f040447b5deb2750cdeae65a553bfe0f76552d176a7d42e452149"
+    },
+    "ch02-engagement": {
+      "png_sha256": "b24d73723239922f48832cc211c1f846ad0cf0cb15c12a25f8794edd2c85df20",
+      "source_sha256": "309b613577ac53aa970ce67cd647de09ef4852ce33b082b2c882c2f918169426",
+      "styled_source_sha256": "b0c87ef48754b8e8400875173c5cd221479ddf3f021c8b1b0db043e517f2fee4"
+    },
+    "ch02-operating-models": {
+      "png_sha256": "bed65a381173fa155cd57e491a311cecfbf1a5c00aa33ce4e774a6ddacb30fec",
+      "source_sha256": "83494c0ce120e3569f5dd9769073e283e270387147a6a6e9fc8458af98a50b7e",
+      "styled_source_sha256": "e5df6837cd06440d07a1706824b39036cf448d0867bfbf6982bfe9c1a17e3bcb"
+    },
+    "ch02-roles": {
+      "png_sha256": "57ed60c54cc9d9981c08dbda85981ef6fed565b9d57e64c64fbc6d5b2e6d0dcf",
+      "source_sha256": "424a2ab77f2abe53b8e8e7e0b1967e85f4db56aa5aa678a793ad1e05ca3bf217",
+      "styled_source_sha256": "16cd90adca358d19ce2854836e56fc278e1174a41fee6501c5f473642af88fc0"
+    },
     "ch08-capabilities-domains": {
       "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
       "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",
