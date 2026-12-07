@@ -2,6 +2,7 @@
 front: []
 chapters:
   - chapters/ch01-enterprise-architecture-foundations.qmd
+  - chapters/ch02-enterprise-architecture-practice.qmd
   - chapters/ch08-business-capability-modelling.qmd
 back: []
 appendices: []

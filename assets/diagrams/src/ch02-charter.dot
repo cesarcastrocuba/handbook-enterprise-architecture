@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ spon [label="Executive sponsor\nCEO, COO or CIO"];
+ ch [class="focal", label="EA charter\npurpose, scope, mandate,\ndecision rights, services,\nmeasures"];
+ own [label="Owns\ncore models, principles,\nstandards, roadmap"];
+ inf [label="Informs\nportfolio, sourcing,\ndesign decisions"];
+ not [label="Does not own\nstrategy, budgets,\nsolution designs"];
+ spon->ch [label="approves"]; ch->own; ch->inf; ch->not;
+}

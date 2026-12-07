@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ intent [class="focal", label="Architectural intent\nprinciples, target state,\nguardrails"];
+ runway [label="Architectural runway\nplatforms, shared\nservices, standards"];
+ teams [label="Product teams\ndecide within\nguardrails"];
+ fb [label="Feedback\nmetrics, ADRs,\nexceptions"];
+ intent->runway; runway->teams; teams->fb; fb->intent [style=dashed];
+}
