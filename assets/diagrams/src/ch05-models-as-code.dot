@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ src [label="Model sources\ntext files in\nversion control"];
+ rev [label="Review\npull request"];
+ chk [class="focal", label="Automated checks\nmetamodel rules,\nreferences, policies"];
+ gen [label="Generated views,\ncatalogues and\nreports"];
+ tool [label="Repository tool\n(import or sync)"];
+ src->rev->chk->gen; chk->tool [style=dashed];
+}

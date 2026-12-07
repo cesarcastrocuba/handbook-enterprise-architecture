@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ mot [label="Motivation\nstakeholders, drivers,\ngoals, principles"];
+ str [label="Strategy\ncapabilities, value streams,\nresources, courses of action"];
+ bus [class="focal", label="Business\nactors, processes,\nservices, objects"];
+ app [label="Application\ncomponents, services,\ninterfaces, data objects"];
+ tec [label="Technology and physical\nnodes, system software,\nnetworks, equipment"];
+ imp [label="Implementation and migration\nwork packages, deliverables,\nplateaus"];
+ mot->str->bus->app->tec; imp->bus [style=dashed, label="changes"];
+}

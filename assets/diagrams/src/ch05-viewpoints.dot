@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rep [label="Repository\none model"];
+ vp [class="focal", label="Viewpoints\nstakeholders, concerns,\nconventions"];
+ exec [label="Executive\nheat map"];
+ port [label="Portfolio\nlandscape"];
+ dom [label="Domain\nlayered view"];
+ proj [label="Initiative\nimpact view"];
+ rep->vp; vp->exec; vp->port; vp->dom; vp->proj;
+}
