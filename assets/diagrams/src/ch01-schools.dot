@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ it [label="Enterprise IT architecting\nalign IT with business;\nIT planning and portfolio"];
+ int [class="focal", label="Enterprise integrating\ncoherence of the whole\nenterprise, business and IT"];
+ eco [label="Enterprise ecological\nadaptation\nenterprise and environment\nevolve together"];
+ it->int [label="broader scope"]; int->eco [label="broader scope"];
+}

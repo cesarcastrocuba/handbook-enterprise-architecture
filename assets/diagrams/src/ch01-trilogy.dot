@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ ea [class="focal", label="Enterprise architecture\nscope: whole organization\nhorizon: 3-5 years\nunit: capability, portfolio"];
+ sa [label="Solutions architecture\nscope: one solution across systems\nhorizon: months to 2 years\nunit: solution, interface"];
+ swa [label="Software architecture\nscope: one system\nhorizon: releases\nunit: module, component, code"];
+ ea->sa [label="principles,\nstandards,\nroadmap"];
+ sa->swa [label="quality\nattributes,\ninterfaces"];
+ swa->sa [style=dashed, xlabel="feasibility,\ndebt"];
+ sa->ea [style=dashed, xlabel="exceptions,\nlessons"];
+}
