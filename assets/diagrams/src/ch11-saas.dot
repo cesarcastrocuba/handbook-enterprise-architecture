@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ sso [label="Single sign-on\nlogs"];
+ exp [label="Expense and\npurchasing data"];
+ net [label="Network and\nendpoint data"];
+ disc [class="focal", label="Discovery and\nclassification"];
+ reg [label="Registered\nand governed"];
+ ret [label="Retired or\nreplaced"];
+ sso->disc; exp->disc; net->disc; disc->reg; disc->ret;
+}

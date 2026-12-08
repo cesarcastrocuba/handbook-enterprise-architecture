@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ass [label="Assess\nfit, cost, risk,\nredundancy"];
+ opt [label="Options\nretain, replace,\nconsolidate, retire"];
+ case [class="focal", label="Business case\nand dependencies"];
+ plan [label="Roadmap\nwaves"];
+ exec [label="Execute and\ndecommission"];
+ ass->opt->case->plan->exec; exec->ass [style=dashed, label="reassess"];
+}

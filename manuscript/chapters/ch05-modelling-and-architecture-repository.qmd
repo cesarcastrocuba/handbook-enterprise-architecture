@@ -790,7 +790,7 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 - The Open Group, *The TOGAF Standard, 10th Edition* (2025): the Architecture Content Framework,
   metamodel and architecture repository.
 - ISO/IEC/IEEE 42010:2022: viewpoints, views and architecture descriptions.
-- Paul Clements et al., *Documenting Software Architectures: Views and Beyond*, 2nd edition (2010):
+- Paul Clements et al., *Documenting Software Architectures: Views and Beyond* (2002):
   views and their documentation.
 - Cyrille Martraire, *Living Documentation* (2019): documentation generated from and kept with the
   system it describes.

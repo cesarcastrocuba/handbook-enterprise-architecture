@@ -11,6 +11,7 @@ chapters:
   - chapters/ch08-business-capability-modelling.qmd
   - chapters/ch09-value-streams-processes-and-organization.qmd
   - chapters/ch10-enterprise-information-and-data-architecture.qmd
+  - chapters/ch11-application-portfolio-management.qmd
 back: []
 appendices: []
 references: []
