@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ aw [label="Awareness"];
+ de [label="Desire"];
+ kn [label="Knowledge"];
+ ab [class="focal", label="Ability"];
+ re [label="Reinforcement"];
+ aw->de->kn->ab->re;
+}

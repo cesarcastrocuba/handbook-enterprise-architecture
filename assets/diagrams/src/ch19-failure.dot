@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ fail [class="focal", label="Transformation\nfailure"];
+ a [label="Unclear\noutcomes"];
+ b [label="Too much\nat once"];
+ c [label="Underestimated\ndata and\ndependencies"];
+ d [label="Neglected\npeople and\nadoption"];
+ e [label="No legacy\nswitch-off"];
+ a->fail; b->fail; c->fail; d->fail; e->fail;
+}

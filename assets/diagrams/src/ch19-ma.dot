@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ dd [label="Due diligence\narchitecture\nassessment"];
+ d1 [label="Day 1\nstability"];
+ integ [class="focal", label="Integration\nor separation\nstrategy"];
+ tsa [label="Transition\nservice\nagreements"];
+ end [label="End state\nand synergies"];
+ dd->d1->integ->end; integ->tsa->end;
+}
