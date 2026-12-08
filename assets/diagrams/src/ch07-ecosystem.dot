@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ sup [label="Suppliers and\nbrands"];
+ mkt [label="Marketplaces"];
+ ret [class="focal", label="Reference retailer\nstores, web, app,\ncall centre"];
+ cust [label="Customers"];
+ log [label="Carriers and\nlast-mile partners"];
+ pay [label="Payment and\nfinancing providers"];
+ sup->ret [label="products,\ndata"]; ret->cust [label="orders,\nservice"]; mkt->cust; ret->mkt [label="listings"]; log->cust [label="delivery"]; ret->log; pay->ret [style=dashed];
+}

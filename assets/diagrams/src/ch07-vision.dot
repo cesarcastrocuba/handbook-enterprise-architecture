@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ st [label="Stakeholder map\ninterests, influence"];
+ sc [label="Business scenarios\nand drivers"];
+ vis [class="focal", label="Architecture vision\ntarget sketch, value,\nscope, risks"];
+ br [label="Architecture brief\nscope, plan,\ngovernance"];
+ ap [label="Sponsor approval"];
+ st->vis; sc->vis; vis->br->ap;
+}

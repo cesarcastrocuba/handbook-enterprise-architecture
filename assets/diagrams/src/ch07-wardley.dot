@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ user [label="Customer need\nreliable delivery\nof the order"];
+ oo [class="focal", label="Order orchestration\ncustom-built,\ndifferentiating"];
+ stock [label="Stock visibility\ncustom-built\nto product"];
+ ckt [label="Checkout\ncustom-built,\nevolving to product"];
+ pay [label="Payments\ncommodity\n(provider)"];
+ tax [label="Tax calculation\ncommodity\n(service)"];
+ inf [label="Compute and storage\nutility"];
+ user->oo; user->ckt; oo->stock; ckt->pay; ckt->tax; oo->inf; stock->inf;
+}
