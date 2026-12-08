@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cat [label="Catalogue with\nsupport dates"];
+ inst [label="Instances from\nconfiguration data"];
+ fw [class="focal", label="Forward view\nwhat expires,\nwhere, when"];
+ plan [label="Upgrade, migrate\nor retire plans"];
+ fund [label="Roadmap and\nfunding"];
+ cat->fw; inst->fw; fw->plan->fund;
+}

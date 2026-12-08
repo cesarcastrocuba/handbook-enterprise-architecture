@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ app [label="Application platforms\nruntimes, frameworks,\nintegration, data"];
+ dev [label="Engineering\ntoolchain\nsource, build, test"];
+ ops [label="Operations\nobservability,\nautomation"];
+ sec [label="Security\nidentity, keys,\nprotection"];
+ inf [class="focal", label="Infrastructure\ncompute, storage,\nnetwork, end-user,\nstore and edge"];
+ app->inf; dev->inf [style=dashed]; ops->inf [style=dashed]; sec->inf [style=dashed];
+}

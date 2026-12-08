@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ ident [label="Identify\nteams, reviews,\nscans, incidents"];
+ reg [class="focal", label="Debt register\nimpact, cost,\nowner"];
+ prio [label="Prioritize\nby capability\nand risk"];
+ cap [label="Capacity\nallocation and\nroadmap items"];
+ ident->reg->prio->cap; cap->reg [style=dashed, label="paid down"];
+}
