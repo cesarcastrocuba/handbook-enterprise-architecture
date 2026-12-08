@@ -27,6 +27,8 @@ chapters:
   - chapters/ch21-measuring-enterprise-architecture.qmd
   - chapters/ch22-enterprise-ai-strategy-and-governance.qmd
   - chapters/ch23-sustainable-and-responsible-enterprise-architecture.qmd
-back: []
+back:
+  - back-matter/conclusions.qmd
 appendices: []
-references: []
+references:
+  - back-matter/references.qmd
