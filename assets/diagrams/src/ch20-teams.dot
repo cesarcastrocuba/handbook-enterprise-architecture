@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ sa [class="focal", label="Stream-aligned teams\n(per domain and\nvalue stream)"];
+ plat [label="Platform teams\ndeveloper, data,\nintegration, store edge"];
+ en [label="Enabling teams\nsecurity, reliability,\ndata enablement"];
+ cs [label="Complicated-subsystem\nteams\npricing, forecasting"];
+ plat->sa [label="X-as-a-service"]; en->sa [label="facilitating"]; cs->sa [label="X-as-a-service"];
+}

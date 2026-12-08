@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ cap [label="Capability\nclassification"];
+ diff [class="focal", label="Differentiating\ninsource core\nskills"];
+ par [label="Parity\nbuy products\nand services"];
+ eco [label="Ecosystem\npartners and\nmarketplaces"];
+ cap->diff; cap->par; cap->eco;
+}

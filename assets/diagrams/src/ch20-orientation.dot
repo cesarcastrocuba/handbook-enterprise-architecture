@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ proj [label="Project\norientation\ntemporary teams,\nfixed scope"];
+ hyb [label="Hybrid\nprojects for\nbounded change"];
+ prod [class="focal", label="Product\norientation\npersistent teams,\noutcomes"];
+ proj->hyb->prod;
+}

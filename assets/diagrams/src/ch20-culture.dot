@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ path [label="Pathological\npower-oriented"];
+ bur [label="Bureaucratic\nrule-oriented"];
+ gen [class="focal", label="Generative\nperformance-oriented"];
+ path->bur->gen;
+}
