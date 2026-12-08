@@ -16,6 +16,7 @@ chapters:
   - chapters/ch13-technology-architecture-and-standards.qmd
   - chapters/ch14-cloud-and-platform-strategy.qmd
   - chapters/ch15-enterprise-security-architecture-and-risk.qmd
+  - chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.qmd
 back: []
 appendices: []
 references: []

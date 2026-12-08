@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ base [label="Baseline\nbuilding blocks"];
+ target [label="Target\nbuilding blocks"];
+ matrix [class="focal", label="Gap matrix\nkeep / add /\nchange / remove"];
+ gaps [label="Gaps by layer\nbusiness, data,\napplication, technology"];
+ cons [label="Consolidated\ngap list"];
+ base->matrix; target->matrix; matrix->gaps->cons;
+}

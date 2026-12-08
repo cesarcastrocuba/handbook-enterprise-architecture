@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ b [label="Baseline"];
+ t1 [label="Transition 1\nstable Day 1"];
+ t2 [class="focal", label="Transition 2\nshared commerce"];
+ t3 [label="Transition 3\nconsolidated\noperations"];
+ tg [label="Target"];
+ b->t1->t2->t3->tg;
+}

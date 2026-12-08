@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ base [label="Baseline\narchitecture\n(as is, from the\nrepository)"];
+ drivers [label="Strategy,\ngoals and\nprinciples"];
+ target [class="focal", label="Target\narchitecture\n(3-year horizon)"];
+ vision [label="Long-range\nvision\n(direction only)"];
+ base->target [label="gaps"]; drivers->target; target->vision [style=dashed];
+}

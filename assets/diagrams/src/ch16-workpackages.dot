@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ cons [label="Consolidated\ngaps"];
+ wp [class="focal", label="Work packages\n(coherent units\nof change)"];
+ dep [label="Dependency\nanalysis"];
+ seq [label="Sequenced\nand costed\npackages"];
+ cons->wp->dep->seq;
+}
