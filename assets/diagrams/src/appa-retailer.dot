@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ ch [label="Channels\nweb, app, 180 stores,\ncall centre, marketplace"];
+ com [label="Commerce domain\ncheckout, order\norchestration, CRM"];
+ mer [label="Merchandising domain\nPIM, pricing,\nplanning"];
+ sc [label="Supply chain domain\nstock data product,\nwarehouse, carriers"];
+ fin [label="Finance domain\nSaaS ERP"];
+ plat [class="focal", label="Shared platforms\ndeveloper, data, integration,\nstore edge, AI"];
+ ch->com; com->sc; com->fin; mer->com; sc->fin;
+ plat->com [style=dashed]; plat->mer [style=dashed]; plat->sc [style=dashed]; plat->fin [style=dashed];
+}

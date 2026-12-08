@@ -1,0 +1,171 @@
+# Appendix A — Worked Enterprise Cases on the Reference Scenario
+
+The chapters develop the reference retailer one concern at a time, in the examples of each section and the worked example at the end of each chapter. This appendix assembles those steps into cases that cross chapters. A.1 describes the reference enterprise as it stands at the end of the book; A.2 follows one decision from strategy to code across the three handbooks; A.3 to A.6 show the practice at work in a yearly planning cycle, an acquisition, a resilience finding and an investment review; and A.7 collects the canonical facts that the chapters share, with an index of the cases. Figures, measures and dates are illustrative: they come from the narrative of the chapters and are not benchmarks.
+
+## A.1 The Reference Enterprise
+
+**Context.** The reference retailer is a fictitious, mid-size omnichannel retailer. It sells through about 180 own stores, a web shop, a mobile app, a call centre and a marketplace channel. At the start of its three-year strategy it ran about 150 applications, a legacy ERP reaching end of support, an owned primary data centre with a colocated secondary site and a growing cloud estate. It operates the online checkout that the *Solutions Architecture Handbook* designs and the *Software Architecture Handbook* builds. Figure A.1 shows its main domains and shared platforms at the end of the book.
+
+![Figure A.1 — Domains and shared platforms of the reference retailer](../../assets/diagrams/rendered/appa-retailer.png){#fig-a-1 width="100%"}
+
+**Strategy.** The retailer chose to compete on delivery reliability and stock availability and to build only where it differentiates (Section 7.6). Its three goals were to double online sales, to promise 80 percent of online orders from a single view of stock and to reduce technology cost per order by 20 percent. Its operating model is coordination: shared customer, product, order and stock data across channels, with channel-specific processes (Section 20.1).
+
+**Practice.** The architecture practice is federated: a core team of three and domain architects for commerce, merchandising and supply chain, with finance covered by the chief architect (Section 2.6). It grew to eight architects in eighteen months and nine after the scorecard review (Section 21.6). It uses a tailored TOGAF ADM at three levels, ArchiMate in a shared repository, ten principles (eleven after the acquisition) and a design authority with domain councils (Chapters 3, 5, 6 and 18).
+
+**Landscape.** Twelve level-1 and 64 level-2 capabilities describe the business; five are differentiating: Assortment Planning, Pricing and Promotion, Order Orchestration, Customer Insight and Last-Mile Fulfilment (Section 8.6). Information is organized in four data domains, and the stock data product, owned by supply chain, provides stock with 60-second freshness (Section 10.8). Integration runs through API management, event streaming and an iPaaS for SaaS (Section 12.7). Five shared platforms — developer, data, integration, store edge and AI — reduce the load on 26 stream-aligned teams in four technology domains (Sections 14.6, 20.6 and 22.4).
+
+**Events of the strategy.** During the three years, the retailer acquired a regional competitor and integrated it in three tranches (Sections 16.7 and 19.3), became subject to operational resilience regulation for six important business services (Section 15.7), retired its legacy ERP in three slices (Section 19.6), exited its primary data centre (Section 14.6) and introduced generative AI in customer service (Section 22.6).
+
+## A.2 Following One Decision from Strategy to Code
+
+This case follows one decision — exposing orders and stock as API products — from the enterprise's strategy to the code of the Order service, across the three handbooks. It shows what each level decides and what it hands to the next. Figure A.2 shows the trace.
+
+![Figure A.2 — Trace of one decision from goal to code](../../assets/diagrams/rendered/appa-decision-trace.png){#fig-a-2 width="100%"}
+
+| Level | What is decided | Artifact | Where described |
+| :--- | :--- | :--- | :--- |
+| Strategy | Compete on delivery reliability and stock availability; promise 80% of online orders from one stock view | Motivation model, architecture vision | Section 7.6 |
+| Capability | Order Orchestration and stock visibility are differentiating; maturity from 1 to 3 | Capability map and heat map | Section 8.6 |
+| Principle | One system of record per business object; build for differentiation | Principles catalogue | Section 6.6 |
+| Information | Order owned by Commerce, inventory by Supply Chain; stock data product with 60-second freshness | Information model, data domains | Section 10.8 |
+| Integration | Orders and Stock Availability exposed as API products in front of the ERP | API portfolio, integration target | Section 12.3 |
+| Roadmap | APIs on the critical path of the order management segment, funded first | Work packages, dependency map | Section 16.3 |
+| Investment | Stock visibility funded as an epic with an MVP region before full rollout | Lean business case, benefits map | Section 17.6 |
+| Governance | Tier 1 review; architecture brief accepted by the checkout teams | Brief, conformance record | Section 18.2 |
+| Solution | Checkout calls Inventory and Payments; Order service owns orders | High-level design | *Solutions Architecture Handbook*, [Appendix A.1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-a-worked-architecture-cases.html) |
+| System | Order aggregate, ports and adapters, outbox, idempotent API | Component design, decision records | *Software Architecture Handbook*, [Appendix A](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/appendices/appendix-a-worked-cases.html) |
+
+: One decision traced across levels
+
+**What flows down.** Each level gives the next a context that narrows its choices: the strategy makes stock visibility worth investing in; the capability classification makes it a build decision; the principle fixes ownership; the API portfolio fixes the interface; the roadmap fixes the order; and the solution and system designs implement it within those constraints.
+
+**What flows up.** Evidence returns the other way. The Order service's load tests and incident data show the cost of meeting the 60-second freshness target; the solution design reveals that store systems need offline replenishment; and the stock data product's measures show 84 percent of online orders promised from one view after six months. That evidence updated the roadmap, the business case's realized benefits and the resilience map.
+
+**Lesson.** No level can make the decision alone. The enterprise level cannot design the Order service, and the Order service team cannot decide that stock visibility is a differentiating capability. The trace works because each level records its decision where the next level can find it.
+
+## A.3 A Year in the Architecture Cycle
+
+This case shows how the practice's activities fit into the retailer's yearly management cycle, using the second year of the strategy.
+
+| Quarter | Enterprise event | Architecture contribution | Chapters |
+| :--- | :--- | :--- | :--- |
+| Q1 | Strategy review and budget preparation | Capability heat map refresh; outcome progress; strategic target revision | 7, 8, 16 |
+| Q1 | Portfolio cycle | Architecture criteria scored for 64 proposals; dependency map; architecture sections of business cases | 17 |
+| Q2 | Funded initiatives start | Architecture briefs; tier triage; architecture contracts for strategic initiatives | 2, 18 |
+| Q2 | Resilience self-assessment | Dependency maps for six important services; scenario tests | 15 |
+| Q3 | Mid-year roadmap update | Plateau progress; revised dependencies; confidence levels | 16 |
+| Q3 | Technology radar and lifecycle review | Radar update; end-of-support list; debt register review | 13 |
+| Q4 | Peak trading freeze | No cutovers; portfolio review of applications and TIME dispositions | 11 |
+| Q4 | Practice review | Scorecard to the board; governance review; maturity reassessment | 18, 21 |
+
+: Architecture contributions across one year
+
+**Observation.** Most of the practice's influence came through events it did not own: the strategy review, the portfolio cycle and the resilience self-assessment. The practice planned its own work, such as repository reviews and radar updates, around those events, so that current information was ready when decisions were made.
+
+**Effect.** In the second year, every funded initiative above the tier 3 threshold had an architecture brief before it started, the roadmap was updated twice with recorded revisions, and the board received four scorecards. Approval-to-start lead time fell from nine to six weeks.
+
+## A.4 Integrating an Acquisition End to End
+
+This case assembles the acquisition from due diligence to the end state, drawing on several chapters.
+
+**Due diligence (Section 19.3).** Architects assessed the target's applications, licences, security posture and dependence on the seller's services. They found an unsupported ERP, a webshop on an end-of-life platform and a supplier collaboration portal that was better than the retailer's own. These findings informed the integration budget agreed with the deal.
+
+**Day 1 (Sections 15.7 and 19.3).** Network connectivity with security controls, identity federation, consolidated financial reporting and mapping of the acquired business's important services were in place on Day 1. Nothing else changed.
+
+**Integration strategy and target (Sections 16.7 and 19.3).** A best-of-breed strategy was chosen: absorb commerce, finance and stores; keep the supplier portal. The operating model of the acquired business moved from diversification to coordination (Section 20.1).
+
+**Plan (Section 16.7).** Gap analysis produced 74 gaps grouped into 19 work packages and three transition architectures mapped to MSP tranches over 24 months. Identity and finance consolidation were on the critical path.
+
+**Documentation and exceptions (Sections 3.8 and 6.6).** The acquired business's 412 legacy documents were triaged into 96 converted, 140 referenced and 176 archived within ten weeks; 41 architecture exceptions were tied to tranches.
+
+**Data (Section 10.8).** About 38,000 acquired product items, with roughly 11,000 duplicates, were consolidated into the PIM before the commerce migration. Customer accounts that shared an email address with an existing account required a matching and consent process.
+
+**People (Sections 19.3 and 20.6).** The acquired business's technology staff joined their target domains in the second wave of the reorganization; its architects joined the domain councils.
+
+**Outcome.** All tranches completed in 24 months, the acquired webshop and ERP were decommissioned, 37 of 41 exceptions were closed and temporary bridges fell from nine to one. A year later, the acquired wholesale unit was divested under a nine-month transition service agreement.
+
+## A.5 Responding to a Resilience Finding
+
+This case shows how one finding from a scenario test moved through risk, architecture, investment and governance.
+
+**Finding.** The ransomware tabletop exercise found that backup administration used the same directory as store systems, so that an attacker who compromised the directory could delete backups (Section 15.7).
+
+**Risk.** The finding was recorded as a vulnerability of three important business services and linked in the repository to the directory, the backup service and the store systems. It exceeded the cyber risk tolerance approved by the board.
+
+**Architecture.** The design authority decided to move backup administration to a separate identity domain with immutable storage, and recorded the decision. The change became a standard for all important services: "recovery administration is isolated from production identity".
+
+**Investment.** Because it was a remediation of a regulatory vulnerability, the work was a mandatory item outside the portfolio ranking (Section 17.2) and was funded from the resilience budget.
+
+**Governance.** The new standard was added to the combined architecture and security checklist and, where possible, to policies in the landing zone (Section 18.4).
+
+**Outcome.** The change was in place before the technical restore test, which then succeeded within tolerance. The resilience self-assessment recorded the vulnerability as remediated with evidence.
+
+## A.6 Reviewing an Investment Proposal: Marketplace Expansion
+
+This case applies the handbook's checklists to a new proposal: opening the retailer's web shop to third-party sellers.
+
+**Proposal.** The commerce division proposed a marketplace that would let selected third-party sellers list products on the retailer's web shop, with the retailer handling checkout and customer service.
+
+**Strategy fit (Chapter 7).** The proposal supported the goal of doubling online sales and the guiding choice of stock availability, by widening the assortment without holding stock. It also created new risks for delivery reliability, because sellers would fulfil their own orders.
+
+**Capabilities (Chapter 8).** It required a new capability, Seller Management, and changes to Order Orchestration (orders split between retailer and sellers), Customer Order Service and Returns Management.
+
+**Information (Chapter 10).** Sellers would become a new party type; product data from sellers would need quality rules in the PIM; order and payment data would need clear ownership between retailer and seller.
+
+**Applications and integration (Chapters 11 and 12).** Options were a marketplace SaaS product integrated through the Orders and Products APIs, or building seller functions into the existing order orchestration. The principle "buy for parity, build for differentiation" pointed to buying seller onboarding and payouts, while keeping order orchestration in-house.
+
+**Security and compliance (Chapter 15).** Seller payouts required changes to payment flows and PCI DSS scope; seller access required partner identity.
+
+**Investment (Chapter 17).** A lean business case was prepared with an MVP of twenty sellers in one category, cost including the SaaS subscription per transaction, and benefit measures for assortment, conversion and delivery reliability.
+
+**Governance (Chapter 18).** The proposal was triaged as tier 1, because it touched an important business service (online ordering) and added a new party type.
+
+**Decision.** The portfolio board approved the MVP, with the condition that seller orders would be promised only when the seller provided stock data meeting the stock data product's freshness standard. The decision and its condition were recorded in the repository.
+
+## A.7 Canonical Facts and Case Index
+
+The chapters share the facts in Table A.1. New examples that use the reference retailer should remain consistent with them.
+
+| Area | Fact | Value | Section |
+| :--- | :--- | :--- | :--- |
+| Enterprise | Stores | ~180 own stores | 9.6 |
+| Enterprise | Applications | 150 at start; 131 after 2 years; target ~118 in 3 years | 11.7, 21.6 |
+| Enterprise | Technology staff | ~380 internal | 20.6 |
+| Strategy | Goals | Online sales 2× baseline; 80% of online orders from one stock view; technology cost per order −20% | 7.6 |
+| Strategy | Operating model | Coordination; acquired business from diversification to coordination | 20.1 |
+| Practice | Architects | Core 3 + domain architects; 8 after 18 months; 9 after year 2 | 2.6, 21.6 |
+| Practice | Principles | 10; 11 after the acquisition | 6.6 |
+| Practice | Architecture brief | Lead time 10 → 8 days; 92% of initiatives; satisfaction 4.2/5 | 2.6 |
+| Practice | Repository | Completeness 61 → 93%; ~140 readers per month | 5.7 |
+| Capabilities | Map | 12 level-1, 64 level-2; 5 differentiating | 8.6 |
+| Value streams | Ship from store | Lead time ~52 h → 24 h; stock cancellations 6.5% → 2.1% | 9.6 |
+| Data | Stock data product | 60-second freshness; ≥99.5% completeness; 84% of online orders from one view | 10.8 |
+| Applications | TIME dispositions | 31 invest, 64 tolerate, 27 migrate, 28 eliminate | 11.7 |
+| Applications | Order capture | 4 → 2 applications | 11.7 |
+| Integration | Interfaces | 469 (412 + 57 file transfers); ERP 96 interfaces | 12.7 |
+| Integration | API products and streams | 12 API products in year 1; 23 event streams | 12.7 |
+| Technology | Databases | 9 products / 23 versions → 6 / 11 | 13.7 |
+| Cloud | Workloads in cloud | 35% → 48% after wave 1 → 75% target | 14.6 |
+| Security | Important business services | 6; tolerances online ordering 4 h, store sales 2 h | 15.7 |
+| Security | Controls | 142 controls; 61% automated evidence | 15.5 |
+| Roadmap | Acquisition | 24 months, 3 tranches, 74 gaps, 19 work packages | 16.7 |
+| Investment | Portfolio | 64 proposals, 28 funded; mix 62/25/13 → 55/28/17 | 17.2 |
+| Governance | Review tiers | 11% / 31% / 58%; lead time 4 weeks → 6 days | 18.7 |
+| Transformation | ERP retirement | 3 slices; interfaces 96 → 11 → 0; switch-off month 34 | 19.6 |
+| Organization | Teams | 26 stream-aligned, 4 platform, 3 enabling, 2 complicated-subsystem | 20.6 |
+| Measurement | Scorecard | 4 perspectives, 16 paired measures | 21.6 |
+| AI | Inventory | 47 AI systems; 2 high-risk as deployer | 22.6 |
+| Sustainability | Technology emissions per order | ~−30% after data centre exit | 23.5 |
+
+: Canonical facts of the reference retailer
+
+| Case | Main question | Chapters |
+| :--- | :--- | :--- |
+| A.1 The reference enterprise | What does the retailer look like at the end of the book? | 2, 7, 8, 10, 12, 14, 20 |
+| A.2 One decision from strategy to code | How do the three levels of architecture hand decisions to each other? | 6–8, 10, 12, 16–18; companion books |
+| A.3 A year in the architecture cycle | Where does architecture influence the enterprise's management cycle? | 7, 11, 13, 15–18, 21 |
+| A.4 Integrating an acquisition | How do the chapters combine in a merger? | 3, 6, 10, 15, 16, 19, 20 |
+| A.5 Responding to a resilience finding | How does one risk finding move through architecture, investment and governance? | 15, 17, 18 |
+| A.6 Reviewing an investment proposal | How are the handbook's checklists applied to a new proposal? | 7, 8, 10–12, 15, 17, 18 |
+
+: Case index
