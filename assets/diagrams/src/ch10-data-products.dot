@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ src [label="Source systems\nERP, POS,\nwarehouse"];
+ dp [class="focal", label="Data product\nowner, contract,\nquality objectives,\ndiscoverable"];
+ c1 [label="Order\norchestration"];
+ c2 [label="Storefront\nand app"];
+ c3 [label="Analytics and\nforecasting"];
+ src->dp; dp->c1; dp->c2; dp->c3;
+}

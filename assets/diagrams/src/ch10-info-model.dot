@@ -1,0 +1,5 @@
+digraph G {
+ rankdir=LR;
+ cust [label="Customer"]; ord [class="focal", label="Order"]; prod [label="Product"]; inv [label="Inventory"]; loc [label="Location"]; sup [label="Supplier"]; pay [label="Payment"]; ship [label="Shipment"];
+ cust->ord [label="places"]; ord->prod [label="contains"]; prod->inv [label="held as"]; inv->loc [label="at"]; sup->prod [label="supplies"]; ord->pay [label="settled by"]; ord->ship [label="fulfilled by"]; ship->loc [label="from"];
+}
