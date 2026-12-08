@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ std [label="Integration standards\nand patterns"];
+ en [class="focal", label="Enablement team\nplatforms, templates,\ncoaching"];
+ cat [label="API and event\ncatalogue"];
+ teams [label="Domain teams\nbuild and own\nintegrations"];
+ std->en; en->teams [label="paved roads"]; teams->cat [label="publish"]; cat->teams [label="discover"];
+}

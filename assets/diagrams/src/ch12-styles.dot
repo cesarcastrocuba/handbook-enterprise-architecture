@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ need [label="Integration need"];
+ api [label="Synchronous API\nquery or command,\nimmediate answer"];
+ evt [class="focal", label="Event\nstate change shared\nwith many consumers"];
+ msg [label="Messaging\nreliable asynchronous\ncommand"];
+ batch [label="Batch or file\nbulk, periodic,\nlegacy or partner"];
+ need->api; need->evt; need->msg; need->batch;
+}

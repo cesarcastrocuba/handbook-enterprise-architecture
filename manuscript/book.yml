@@ -12,6 +12,7 @@ chapters:
   - chapters/ch09-value-streams-processes-and-organization.qmd
   - chapters/ch10-enterprise-information-and-data-architecture.qmd
   - chapters/ch11-application-portfolio-management.qmd
+  - chapters/ch12-enterprise-integration-and-api-strategy.qmd
 back: []
 appendices: []
 references: []
