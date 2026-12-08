@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ src [label="Work packages,\ntransitions and\nmilestones"];
+ rm [class="focal", label="Enterprise\nroadmap"];
+ exec [label="Executive view\noutcomes by quarter"];
+ port [label="Portfolio view\ninitiatives and funding"];
+ team [label="Delivery view\nreleases and\ndependencies"];
+ src->rm; rm->exec; rm->port; rm->team;
+}

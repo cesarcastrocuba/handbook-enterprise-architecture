@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ plan [label="Migration\nplan"];
+ strat [class="focal", label="Migration\nstrategy\n(cutover pattern)"];
+ coex [label="Coexistence\nand data\nmigration"];
+ cut [label="Cutover and\nrollback"];
+ decom [label="Decommissioning\nand benefits"];
+ plan->strat->coex->cut->decom;
+}
