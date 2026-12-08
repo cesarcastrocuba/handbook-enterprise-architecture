@@ -473,7 +473,7 @@ Choose how to enforce a standard.
 :::
 
 The *Software Architecture Handbook* describes architecture fitness functions inside a single system in
-[Section 23.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec_23_1).
+[Section 23.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-evolutionary-architecture).
 
 ## 18.5 Integrating EA with IT Governance, Service Management and Portfolio Processes {#sec-governance-integration}
 

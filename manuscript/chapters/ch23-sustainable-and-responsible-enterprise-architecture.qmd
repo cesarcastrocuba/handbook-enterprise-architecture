@@ -517,6 +517,8 @@ of inclusion and market reach. At enterprise level, it must be built into standa
 
 ![Figure 23.4 — Accessibility built into standards, platforms and procurement](../../assets/diagrams/rendered/ch23-accessibility.png){#fig-23-4 width="100%"}
 
+An accessibility standard set by the enterprise is met in each client application, through its components, design system and tests. The *Software Architecture Handbook* covers front-end performance and accessibility in [Section 13.7](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch13-front-end-architecture.html#sec-front-end-performance).
+
 ### 23.4.1 Accessibility Standards
 
 **Definition.** Accessibility standards define how digital content and services must be designed so that

@@ -263,6 +263,8 @@ largest savings, and where it meets the most resistance.
 
 ![Figure 11.3 — The rationalization cycle](../../assets/diagrams/rendered/ch11-rationalization.png){#fig-11-3 width="100%"}
 
+Each rationalization decision, whether to tolerate, invest, migrate or eliminate an application, becomes a modernization or migration project for a solution team. The *Solutions Architecture Handbook* covers modernization and migration for one solution in [Section 18.1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_1).
+
 ### 11.3.1 Finding Rationalization Opportunities
 
 **Definition.** Rationalization opportunities are applications or groups of applications whose function,

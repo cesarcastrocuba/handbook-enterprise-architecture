@@ -136,6 +136,8 @@ provides the evidence that turns a capability gap into a measurable improvement 
 
 ![Figure 9.2 — Current-state value stream map of a ship-from-store online order](../../assets/diagrams/rendered/ch09-vsm.png){#fig-9-2 width="100%"}
 
+Flow measured along a value stream depends partly on how the systems that support it are built: tightly coupled systems force coordinated releases and slow every step. The *Software Architecture Handbook* relates architecture to delivery performance in [Section 24.4](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-delivery-performance).
+
 ### 9.2.1 The Value Stream Mapping Technique
 
 **Definition.** Value stream mapping, as described by Karen Martin and Mike Osterling in *Value Stream
@@ -500,6 +502,8 @@ boundaries of channels, divisions and systems, which makes them a powerful test 
 architecture serves the customer.
 
 ![Figure 9.5 — An omnichannel journey and its links to value stream stages](../../assets/diagrams/rendered/ch09-journey.png){#fig-9-5 width="100%"}
+
+An omnichannel journey is delivered through several client channels that share the same back-end capabilities. The *Solutions Architecture Handbook* covers how a solution supports those channels in [Section 11.6](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch11-application-architecture.html#sec_11_6), and the *Software Architecture Handbook* shows how a back end for each front end composes them in [Section 13.3](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch13-front-end-architecture.html#sec-bff).
 
 ### 9.5.1 Journey Maps
 

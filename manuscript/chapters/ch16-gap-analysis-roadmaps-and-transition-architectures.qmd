@@ -503,7 +503,7 @@ Choose how many transition architectures to plan.
 
 The *Software Architecture Handbook* describes how a single system evolves through incremental change and
 fitness functions in
-[Section 23.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec_23_1).
+[Section 23.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-evolutionary-architecture).
 
 ## 16.5 Roadmap Formats and Communication {#sec-roadmap-formats}
 

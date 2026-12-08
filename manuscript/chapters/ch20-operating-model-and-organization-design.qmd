@@ -415,7 +415,7 @@ Choose a scaling structure for a domain.
 
 The *Software Architecture Handbook* applies Conway's law and Team Topologies to the teams of a single
 system in
-[Section 24.2](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec_24_2).
+[Section 24.2](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-team-topologies).
 
 ## 20.4 Sourcing, Suppliers and Ecosystems {#sec-sourcing-ecosystems}
 
@@ -675,7 +675,7 @@ Choose how architects engage with teams.
 :::
 
 The *Software Architecture Handbook* describes how architects facilitate decisions within teams in
-[Section 24.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec_24_5).
+[Section 24.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-facilitating-decisions).
 
 ## 20.6 Worked Example — Organizing Technology Around Value Streams {#sec-organization-worked-example}
 

@@ -507,6 +507,8 @@ but it works through different mechanisms. This section describes those mechanis
 
 ![Figure 2.5 — Architectural intent, runway and team decisions in a product organization](../../assets/diagrams/rendered/ch02-agile-ea.png){#fig-2-5 width="100%"}
 
+In a product organization, most architecture decisions are taken inside teams, and the enterprise architect's influence depends on how well those teams decide. Enterprise guardrails and principles set the frame; the decisions themselves are facilitated in the team. The *Software Architecture Handbook* describes how teams facilitate architecture decisions in [Section 24.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-facilitating-decisions).
+
 ### 2.5.1 Intent, Guardrails and Autonomy
 
 **Definition.** Architectural intent is the set of principles, target-state direction and guardrails

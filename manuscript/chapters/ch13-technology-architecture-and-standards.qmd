@@ -697,7 +697,7 @@ Technical debt from the solution perspective, and its identification and refacto
 are covered in the
 [*Solutions Architecture Handbook*, Section 18.2](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_2)
 and the
-[*Software Architecture Handbook*, Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html).
+[*Software Architecture Handbook*, Section 23.2](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-technical-debt).
 
 ## 13.7 Worked Example — Consolidating the Database Estate {#sec-technology-worked-example}
 

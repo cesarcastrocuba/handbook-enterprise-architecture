@@ -404,6 +404,8 @@ pipelines.
 
 ![Figure 6.4 — Standards implemented as paved roads and guardrails](../../assets/diagrams/rendered/ch06-guardrails.png){#fig-6-4 width="100%"}
 
+A paved road becomes real when a platform enforces it and a pipeline checks it. At solution level, guardrails are built into the platform so that compliance is the default, as the *Solutions Architecture Handbook* explains in [Section 17.7](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_7). Inside each system, the same standards become static analysis rules and quality gates in the build, covered in the *Software Architecture Handbook* in [Section 17.4](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch17-code-quality.html#sec-static-analysis).
+
 ### 6.4.1 Guardrails
 
 **Definition.** A guardrail is an automated control that prevents, detects or reports deviation from a

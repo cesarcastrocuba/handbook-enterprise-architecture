@@ -213,7 +213,7 @@ language and find what the documents missed. Normalization: the architect merges
 mixed concepts, removes organizational and technical names and writes definitions. The *Software
 Architecture Handbook* uses collaborative modelling techniques such as event storming to discover a
 domain inside one system
-([Software Architecture Handbook, Section 8.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec_8_5));
+([Software Architecture Handbook, Section 8.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec-collaborative-modeling));
 at enterprise level the same facilitation skills serve a broader and slower-changing model.
 
 **Why it is needed.** Business leaders recognize their own vocabulary and reject a map that sounds
@@ -561,7 +561,7 @@ context can realize parts of several capabilities, and one capability can need s
 so record it as relationships in the repository rather than forcing one-to-one boundaries. How a
 software team finds and shapes bounded contexts is covered in depth in the *Software Architecture
 Handbook*
-([Software Architecture Handbook, Section 8.3](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec_8_3)).
+([Software Architecture Handbook, Section 8.3](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec-bounded-contexts)).
 
 **Why it is needed.** Enterprise architects and software architects use different vocabularies for
 overlapping ideas. A recorded mapping between capabilities and bounded contexts lets a capability
@@ -584,7 +584,7 @@ model is genuinely shared, such as a pricing engine that serves Pricing and Prom
 Capture. The capability map guides priorities and ownership; the internal decomposition of a system
 remains a software architecture decision informed by the domain model, as described in the *Software
 Architecture Handbook*
-([Software Architecture Handbook, Section 8.6](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec_8_6)).
+([Software Architecture Handbook, Section 8.6](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec-contexts-to-architecture)).
 
 **Why it is needed.** Mandating one service per capability is a recurring enterprise anti-pattern.
 It creates distributed systems shaped by a planning artifact rather than by the model, with the
