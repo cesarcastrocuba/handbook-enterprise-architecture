@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ scan [label="Scan\nmarket and\nteam ideas"];
+ select [label="Select\nby strategic fit"];
+ exp [class="focal", label="Experiment\ntime-boxed,\nwith hypotheses"];
+ dec [label="Decide\nadopt, extend\nor stop"];
+ cat [label="Catalogue\nand radar"];
+ scan->select->exp->dec->cat;
+}

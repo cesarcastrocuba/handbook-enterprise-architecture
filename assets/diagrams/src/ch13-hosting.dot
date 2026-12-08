@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ dc1 [label="Primary data centre\n(owned)"];
+ dc2 [label="Secondary data centre\n(colocation)"];
+ cloud [class="focal", label="Public cloud\nlanding zones"];
+ saas [label="SaaS providers"];
+ sedge [label="Store and\ndistribution centre edge"];
+ dc1->cloud [label="migration"]; dc2->cloud [style=dashed];
+ cloud->sedge [style=dashed, label="managed\nfrom"];
+}

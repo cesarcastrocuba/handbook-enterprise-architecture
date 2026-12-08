@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ assess [label="Assess\nworth exploring"];
+ trial [label="Trial\nnamed pilots"];
+ adopt [class="focal", label="Adopt\ndefault choice"];
+ hold [label="Hold\nno new use"];
+ assess->trial->adopt->hold;
+}
