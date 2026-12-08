@@ -32,5 +32,8 @@ back:
 appendices:
   - appendices/appendix-a-worked-cases.qmd
   - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-governance-and-assurance-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
 references:
   - back-matter/references.qmd

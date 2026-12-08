@@ -1,0 +1,214 @@
+# Appendix D — EA Governance and Assurance Checklist
+
+This appendix turns the governance guidance of the book into checklists that a design authority, a domain council or an assurance reviewer can apply. It has two kinds of checklist. The initiative checklists (D.2 to D.8) are applied to a proposal, a brief or a design before and during delivery. The practice checklists (D.9 and D.10) are applied to the enterprise architecture function itself, once a year or when the governance model changes. Each item names the evidence a reviewer should see and the section where the topic is explained.
+
+**How to use the checklists.** Select the items by review tier, not by habit. A tier 3 initiative, which stays on the paved roads and inside existing standards, is checked automatically or by self-assessment against the items marked as guardrails; a tier 2 initiative is reviewed by the domain council against the items that apply to its scope; a tier 1 initiative is reviewed by the design authority against every applicable section (Section 18.2). Record the result of each item as met, not met with a remediation, accepted as an exception with a dispensation reference, or not applicable with the reason. An item answered "met" without evidence is not met.
+
+**Combined reviews.** The reference retailer combined its architecture and security checklists into one review so that a team answers each question once (Section 18.7). The checklists below are written to support that: items owned by security, privacy, resilience or finance are marked with the function that signs them off, and a review that has already been carried out by that function is cited rather than repeated.
+
+## D.1 Review Tiers and Triage
+
+Triage decides how much governance an initiative receives. It should take minutes, use published criteria and be repeatable by any architect (Sections 18.1 and 18.4).
+
+| Triage question | Tier 1 if | Tier 2 if | Tier 3 if |
+| :--- | :--- | :--- | :--- |
+| Does it change an important business service or its tolerance? | Yes | Indirectly, through a dependency | No |
+| Does it introduce a technology, platform or supplier not on the standards catalogue? | Yes, strategic or hard to reverse | Yes, contained in one domain | No |
+| Does it cross domain boundaries or change a shared data product, API product or event stream? | Across three or more domains | Across two domains | Within one domain |
+| Does it process personal, payment or regulated data in a new way? | New category or new regulated processing | New use of an existing category | No change |
+| Does it require an exception to a principle or a mandatory standard? | Principle or more than one standard | One standard | None |
+| What is the investment or contract value? | Above the board threshold | Above the domain threshold | Below both |
+| Does it use or deploy an AI system above minimal risk? | High-risk or elevated with customer impact | Elevated, internal | Minimal or none |
+
+: Triage criteria for architecture review tiers
+
+The highest tier triggered by any question applies. The thresholds are set by the enterprise architecture board and published with the decision rights matrix; at the reference retailer about 11% of initiatives were tier 1, 31% tier 2 and 58% tier 3 (Section 18.7).
+
+## D.2 Strategy and Motivation
+
+These items check that an initiative is anchored in the strategy and that its outcomes can be measured (Chapters 7 and 17).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| The initiative traces to at least one goal and outcome in the motivation model | Repository links from the brief to goals and outcomes | Section 7.2 |
+| Measurable outcomes have a baseline, a target and an owner | Benefits profile or outcome register entry | Section 17.3 |
+| The initiative is consistent with the guiding choices, including what the enterprise decided not to do | Statement in the brief; design authority confirmation | Section 7.1 |
+| Stakeholders and their concerns are identified, and conflicting concerns are resolved or escalated | Stakeholder map; record of resolution | Section 7.5 |
+| The business case includes the architecture section: options, target fit, dependencies, TCO and exit | Business case architecture content | Sections 17.1 and 17.4 |
+| Alternatives were considered, including doing nothing and reusing an existing capability | Options appraisal | Section 17.1 |
+
+: Strategy and motivation checklist
+
+## D.3 Business Architecture
+
+These items check that the change is expressed in the language of capabilities and value, so that it can be compared with other investments (Chapters 8 and 9).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| The capabilities affected are identified on the enterprise capability map at level 2 or below | Capability references in the brief | Section 8.2 |
+| The target maturity of each affected capability is stated and consistent with the capability plan | Heat map or capability assessment extract | Sections 8.3 and 8.4 |
+| Differentiating capabilities are built or tailored; commodity capabilities use standard products | Sourcing rationale | Sections 8.4 and 20.4 |
+| The value streams and stages affected are identified, with expected flow improvements | Value stream map; flow measures | Sections 9.1 and 9.2 |
+| Organizational impact is mapped: units, roles and process owners affected | Organization map; change impact assessment | Sections 9.4 and 19.4 |
+| Customer journey and channel impact is assessed for omnichannel consistency | Journey map | Section 9.5 |
+| Capability boundaries align with the domain and bounded-context boundaries used by delivery teams | Domain map; context map from the solution design | Section 8.5 |
+
+: Business architecture checklist
+
+## D.4 Information and Data
+
+These items check ownership, quality and lawful use of data before integration and analytics are designed (Chapter 10).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| Every business concept used is defined in the enterprise information model, or a new definition is proposed | Information model references | Section 10.1 |
+| Each data set has an owning data domain and a named data owner | Domain assignment in the repository | Section 10.2 |
+| Shared data is published as a data product with an owner, a contract and service levels for freshness and completeness | Data product descriptor | Section 10.3 |
+| Master and reference data are consumed from the authoritative source; no new copies are mastered | Master data source declaration | Section 10.4 |
+| Critical data elements affected have quality rules and monitoring | Data quality rules; dashboard | Section 10.5 |
+| Personal data processing has a lawful basis, a privacy impact assessment where required and retention rules. *Privacy sign-off.* | Privacy assessment reference | Section 10.6 |
+| Data ethics questions, such as profiling or differential treatment, were reviewed | Ethics panel record or statement that none apply | Sections 10.6 and 23.3 |
+| Analytics and reporting use the approved data platform rather than a new store | Platform selection | Section 10.7 |
+
+: Information and data checklist
+
+## D.5 Applications and Integration
+
+These items prevent the portfolio from growing by accident and keep integration on governed paths (Chapters 11 and 12).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| New applications are registered in the inventory with the mandatory attributes and a shared application identifier | Repository entry | Sections 5.4 and 11.1 |
+| The initiative reuses an existing application where one already supports the capability, or explains why not | Overlap analysis | Sections 11.2 and 11.3 |
+| Applications replaced or reduced are named, with a decommissioning date and budget | Decommissioning plan | Sections 11.3 and 16.6 |
+| SaaS products pass the SaaS onboarding checks: identity, data location, exit, contract | SaaS assessment | Section 11.5 |
+| Integration uses the approved styles and platforms; no new point-to-point interfaces to systems of record | Interface list with style and platform | Section 12.2 |
+| New APIs are designed as API products with owners, versioning and consumers registered | API product record | Section 12.3 |
+| Events published to the backbone follow the event naming, schema and retention standards | Event stream registration | Section 12.4 |
+| Partner and ecosystem integrations use the partner onboarding pattern and security controls | Partner integration design | Section 12.6 |
+
+: Applications and integration checklist
+
+## D.6 Technology, Cloud and Platforms
+
+These items keep technology choices within the reference model and the lifecycle policy (Chapters 13 and 14).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| Every technology used is on the standards catalogue at an adopt or trial status, or an exception is requested | Bill of technologies | Sections 13.1 and 13.2 |
+| No technology is used beyond its lifecycle end date within the initiative's horizon | Lifecycle check | Section 13.3 |
+| Hosting follows the hosting strategy and placement criteria | Placement decision | Sections 13.5 and 14.1 |
+| Cloud workloads are deployed into an approved landing zone with mandatory tags | Account and tagging evidence | Sections 14.2 and 14.5 |
+| Exit and portability are assessed for strategic cloud services; an exit plan exists for important services | Exit assessment | Section 14.3 |
+| Platform capabilities are consumed from the platform portfolio rather than rebuilt | Platform usage statement | Section 14.4 |
+| Technical debt created or retired is recorded at portfolio level | Debt register entries | Section 13.6 |
+| Cost per unit of business volume is estimated and a cost owner is named | Cost model; FinOps owner | Sections 14.5 and 17.4 |
+
+: Technology, cloud and platforms checklist
+
+## D.7 Security, Risk and Resilience
+
+These items are owned jointly with security, risk and resilience functions. The architecture review checks that they were addressed; the owning function signs them off (Chapter 15).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| Security requirements are derived from business attributes and risk, not only from a control list. *Security sign-off.* | Security requirements and traceability | Section 15.1 |
+| Technology risks are recorded in the enterprise risk repository with owners and treatments | Risk entries | Section 15.2 |
+| Access follows zero-trust principles: strong identity, least privilege, segmented access | Access design | Section 15.3 |
+| Workforce and customer identities use the enterprise identity services; no new directories | Identity integration | Section 15.4 |
+| Applicable controls are mapped and evidence is automated where possible | Control mapping; evidence sources | Section 15.5 |
+| Impact on important business services is assessed, including tolerances and severe-but-plausible scenarios. *Resilience sign-off.* | Service mapping; scenario test plan | Section 15.6 |
+| Third-party and supplier dependencies are mapped for important services | Supplier map | Sections 15.6 and 20.4 |
+| Payment scope impact is assessed and minimized | Scope statement | Section 15.5 |
+
+: Security, risk and resilience checklist
+
+## D.8 Roadmap, Transition and Investment
+
+These items check that the change fits the roadmap and can be delivered and absorbed (Chapters 16, 17 and 19).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| The initiative maps to work packages on the enterprise roadmap and to the transition architecture it contributes to | Roadmap reference | Sections 16.3 and 16.4 |
+| Dependencies on other initiatives and platforms are on the dependency map, with critical-path items flagged | Dependency map | Section 16.3 |
+| Temporary bridges and coexistence arrangements have an owner and a removal date | Bridge register | Section 16.6 |
+| Migration approach, cutover, rollback and freeze periods are planned | Migration plan | Section 16.6 |
+| Funding model fits the work: product funding for persistent capability, project funding for bounded change | Funding decision | Section 17.5 |
+| Benefits tracking is set up and the first review date is scheduled | Benefits tracking plan | Section 17.3 |
+| Change load on affected roles is assessed against other changes landing in the same period | Change calendar | Section 19.4 |
+| Team ownership after delivery is clear and within the team's cognitive load | Ownership record | Sections 20.2 and 20.3 |
+
+: Roadmap, transition and investment checklist
+
+## D.9 AI, Sustainability and Accessibility
+
+These items apply to initiatives that use AI, change the technology footprint or deliver customer or workforce interfaces (Chapters 22 and 23).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| AI systems are registered in the AI inventory and classified by risk tier. *AI governance sign-off above minimal risk.* | AI inventory entry | Section 22.3 |
+| Prohibited practices are excluded; high-risk obligations as provider or deployer are identified | Classification rationale | Section 22.3 |
+| AI use cases are on the AI portfolio with value, feasibility and risk assessed | Use-case record | Section 22.2 |
+| Models are accessed through the shared AI platform, with evaluation and monitoring | Platform usage; evaluation results | Section 22.4 |
+| Human oversight, transparency to users and fallback paths are designed | Oversight design | Sections 22.3 and 22.6 |
+| Sustainability impact is estimated: energy, hardware lifecycle and a carbon intensity measure where material | Footprint estimate | Sections 23.1 and 23.2 |
+| Data needed for sustainability reporting is produced through the sustainability data product | Data lineage | Section 23.1 |
+| Interfaces meet the accessibility standard, and accessibility testing is in the plan | Accessibility test plan | Section 23.4 |
+| Ethical risks of automated decisions affecting customers or staff were reviewed | Ethics panel record | Section 23.3 |
+
+: AI, sustainability and accessibility checklist
+
+## D.10 Architecture Contract and Compliance Follow-Up
+
+A review that ends at approval leaves no assurance that the design was built. These items check the follow-up (Sections 18.2 and 18.3).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| Conditions of approval are recorded with owners and due dates | Review record | Section 18.2 |
+| A formal architecture contract exists for tier 1 initiatives and strategic suppliers | Signed contract | Section 18.3 |
+| Conformance checkpoints are scheduled at design, before go-live and after go-live | Checkpoint plan | Section 18.2 |
+| Guardrails enforced as policy as code are active in the delivery pipeline | Pipeline evidence | Sections 6.4 and 18.4 |
+| Exceptions granted have an expiry date, a remediation plan and a review date | Dispensation record | Section 6.5 |
+| Repository entries are updated after go-live to reflect the as-built state | Repository change log | Section 5.5 |
+| Lessons from the review are fed back into standards, patterns or paved roads | Change request to the standard or pattern | Section 6.3 |
+
+: Architecture contract and compliance follow-up checklist
+
+## D.11 Practice Health Review
+
+The checks below assess the enterprise architecture practice rather than an initiative. They are used in the yearly practice review and when the governance model is redesigned (Chapters 2, 18 and 21).
+
+| Check | Evidence | See |
+| :--- | :--- | :--- |
+| The mandate and charter are approved, current and known to stakeholders | Charter; stakeholder survey | Section 2.1 |
+| The operating model of the function matches the enterprise's operating model and degree of federation | Operating model description | Sections 2.2 and 20.1 |
+| Architecture services are published with lead times, and lead times are measured | Service catalogue; lead-time data | Section 2.4 |
+| Decision rights are documented in a matrix and used in practice | Decision rights matrix; decision log | Section 18.1 |
+| Review effort is proportionate: tier distribution and review lead times are tracked | Triage statistics | Sections 18.4 and 18.6 |
+| Principles, standards and paved roads are reviewed on schedule and retired when obsolete | Standard lifecycle records | Section 6.3 |
+| Exceptions are analysed for patterns that indicate a standard is wrong | Exception analysis | Section 6.5 |
+| The repository meets its completeness and accuracy targets for mandatory attributes | Data quality measures | Section 5.5 |
+| Architecture measures are reported on a scorecard and include outcome measures, not only activity counts | Scorecard | Sections 21.2 and 21.6 |
+| Measures are paired so that gaming one shows in another | Measure definitions | Section 21.5 |
+| A maturity assessment has been carried out and its improvement actions are tracked | Maturity assessment | Section 21.1 |
+| Governance satisfaction is surveyed and acted on | Survey results | Section 18.6 |
+
+: Practice health review checklist
+
+## D.12 Assurance Evidence and Records
+
+Assurance depends on records that survive the people who made the decisions. The following minimum set should be retained in the repository or linked from it, with retention periods set by the records policy.
+
+| Record | Content | Retained until |
+| :--- | :--- | :--- |
+| Triage record | Initiative identifier, triage answers, tier and triaging architect | End of the initiative plus one year |
+| Review record | Checklist results, conditions, decisions and reviewers | End of the initiative plus the audit retention period |
+| Decision record | Context, options, decision, consequences and approver | While the decision is in force, then archived |
+| Dispensation record | Rule, reason, risk, compensating controls, expiry and owner | Closure plus the audit retention period |
+| Architecture contract | Parties, scope, conformance requirements and checkpoints | Contract end plus the audit retention period |
+| Compliance checkpoint record | Checkpoint, findings and remediation status | End of the initiative plus one year |
+| Sign-off references | Security, privacy, resilience and AI governance approvals | As set by the owning function |
+
+: Minimum assurance records
+
+Solution-level review checklists, which go deeper into one system's quality attributes, are in the *Solutions Architecture Handbook*, [Appendix D](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-d-architecture-assurance-checklist.html).
