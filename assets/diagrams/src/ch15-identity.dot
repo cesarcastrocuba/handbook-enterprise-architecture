@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ wf [label="Workforce\nidentity"];
+ ci [label="Customer\nidentity"];
+ pi [label="Partner\nidentity"];
+ mi [label="Machine and\nworkload identity"];
+ iam [class="focal", label="Identity capability\nlifecycle, authentication,\nauthorization, governance"];
+ wf->iam; ci->iam; pi->iam; mi->iam;
+}

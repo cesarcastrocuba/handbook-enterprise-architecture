@@ -1,0 +1,817 @@
+---
+title: "15. Enterprise Security Architecture and Risk"
+profile: standard
+---
+
+# 15. Enterprise Security Architecture and Risk {#sec-enterprise-security-risk}
+
+Security at enterprise level is not the sum of secure solutions. It is a set of enterprise decisions:
+which risks the enterprise accepts, which security services it provides to every solution, how it
+controls access across thousands of identities, how it shows compliance with many overlapping obligations
+and how it keeps important business services running through disruption. Enterprise architecture
+contributes the structure — the models, mappings and roadmaps — that connects these decisions to the
+business and to the technology estate. This chapter explains security architecture frameworks, the link
+between enterprise risk management and architecture, zero trust as an enterprise strategy, identity as an
+enterprise capability, control frameworks and compliance mapping, and operational resilience. It closes
+Part III. The security of individual solutions and of code is covered in the companion books.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- Security investment is driven by the latest incident or audit finding rather than by risk.
+- The enterprise must comply with several overlapping standards and regulations.
+- Remote work, cloud and partners have made the network perimeter meaningless.
+- Identities for employees, customers, partners and machines are managed in separate silos.
+- A regulator asks how important business services would continue through severe disruption.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Derive security from business risk, provide it as shared enterprise services and platforms, control
+access by identity and context rather than by network location, map every obligation to one common
+set of controls with automated evidence, and design important business services to stay within their
+impact tolerances.
+:::
+
+## 15.1 Security Architecture Frameworks: SABSA {#sec-sabsa}
+
+Security architecture frameworks give structure to the design of enterprise security, connecting
+business requirements to the security services and mechanisms that meet them. SABSA is the most widely
+used framework built specifically for this purpose.
+
+![Figure 15.1 — The layers of the SABSA architecture](../../assets/diagrams/rendered/ch15-sabsa.png){#fig-15-1 width="100%"}
+
+### 15.1.1 The SABSA Framework
+
+**Definition.** SABSA (Sherwood Applied Business Security Architecture), described by John Sherwood,
+Andrew Clark and David Lynas in *Enterprise Security Architecture: A Business-Driven Approach*, is a
+framework and method for developing risk-driven security architectures that trace every security
+mechanism to a business requirement.
+
+**Purpose.** SABSA ensures that security investment serves the business and that each control can be
+justified by the risk it treats.
+
+**What it includes.** A matrix of six layers — contextual, conceptual, logical, physical, component and
+service management — against six questions: what, why, how, who, where and when. A lifecycle of strategy
+and planning, design, implementation, and management and measurement. Traceability from business
+drivers through to components and back.
+
+**Why it is needed.** Security architectures built from product catalogues or control lists can be
+complete and still miss what the business needs to protect. SABSA starts from the business.
+
+### 15.1.2 Business Attributes Profiling
+
+**Definition.** Business attributes profiling, a core SABSA technique, describes what the business needs
+from its systems as a set of attributes — such as available, confidential, accurate, auditable or
+compliant — each with a definition and a measurable target.
+
+**Purpose.** It gives security architects a business-language specification of requirements that can be
+traced to controls and measured.
+
+**What it includes.** A taxonomy of attributes grouped into categories such as user, management,
+operational, risk management, legal and regulatory, technical strategy and business strategy attributes.
+A profile per business service or domain that selects and prioritizes attributes. Metrics and targets
+for each selected attribute.
+
+**Why it is needed.** "Make it secure" cannot be designed or tested. A profile that says the order
+service must be available 99.9% of the time, protect cardholder data and keep auditable records of
+price changes can.
+
+### 15.1.3 Integrating Security with the Enterprise Architecture Framework
+
+**Definition.** Integration means using one repository, one metamodel and one set of viewpoints for
+security and enterprise architecture, with security concerns as a cross-cutting dimension rather than a
+separate architecture.
+
+**Purpose.** It avoids a parallel security architecture that describes the same applications and data in
+different terms.
+
+**What it includes.** Security attributes and classifications as attributes of repository elements
+(Chapter 5). Security viewpoints, such as trust boundaries and data flows of classified data. The
+TOGAF Series Guide on security architecture, which maps security concerns to the ADM phases (Chapter 3).
+Joint review of target states and roadmaps by enterprise and security architects.
+
+**Why it is needed.** When security architects maintain their own diagrams and inventories, the two
+architectures diverge, and security reviews start from information that is out of date.
+
+### 15.1.4 Security Services as Enterprise Capabilities
+
+**Definition.** Enterprise security services are the reusable security capabilities the enterprise
+provides to every solution: identity and access, key and secrets management, logging and detection,
+vulnerability management, data protection and secure connectivity.
+
+**Purpose.** Providing them centrally, through platforms and paved roads (Chapter 6), makes good security
+the default and frees solution teams from rebuilding it.
+
+**What it includes.** A catalogue of security services with owners, service levels and integration
+patterns. Logical services from the SABSA logical layer mapped to physical mechanisms and components.
+Inclusion in landing zones and developer platforms (Chapter 14). Measures of adoption.
+
+**Why it is needed.** Every team implementing its own logging, encryption and access control produces
+inconsistent and often weak results. Shared services raise the floor.
+
+### 15.1.5 Security Architecture Roles
+
+**Definition.** Security architecture roles divide responsibility between enterprise security architects,
+who set direction and shared services, and solution and software architects, who apply them in designs.
+
+**Purpose.** Clear roles let security expertise scale across many teams.
+
+**What it includes.** Enterprise security architects within or closely linked to the architecture practice
+(Chapter 2). Security champions in product teams. Security reviews proportionate to risk, integrated with
+architecture reviews (Chapter 18). Threat modelling as a shared practice, as described by Izar Tarandach
+and Matthew Coles in *Threat Modeling: A Practical Guide for Development Teams*.
+
+**Why it is needed.** A central security team that reviews every design becomes a bottleneck, and one that
+reviews none leaves teams without guidance. Distributed roles with central direction scale.
+
+**Example.** The reference retailer used SABSA's business attributes profiling for its six important
+business services. The profile for online ordering selected availability, integrity of orders and prices,
+confidentiality of customer and payment data, and auditability, each with a target. Its security
+services catalogue listed eight shared services, all provided through the landing zone and developer
+platform.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+A security architecture made of products. The architecture is a diagram of security tools — firewalls,
+endpoint protection, a security information and event management system — with no link to what the
+business needs to protect. Start from business attributes and risks, and place tools where they serve
+them.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to structure security architecture.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| SABSA integrated with the EA repository | Mature practice; regulated sector | Traceable, business-driven; requires trained architects |
+| Control-framework-driven (for example NIST CSF) | Compliance is the main driver | Recognized by auditors; may lack business traceability |
+| Threat-driven, solution by solution | Small enterprise; few shared services | Practical; inconsistent at enterprise level |
+:::
+
+## 15.2 Enterprise Risk Management and Architecture {#sec-enterprise-risk-management}
+
+Enterprise risk management (ERM) is how the enterprise identifies, assesses and treats the risks that
+could affect its objectives. Architecture contributes in two directions: it provides the structure that
+shows where risks sit, and it is itself a major means of treating them.
+
+![Figure 15.2 — From risk appetite to architecture treatment](../../assets/diagrams/rendered/ch15-risk.png){#fig-15-2 width="100%"}
+
+### 15.2.1 ISO 31000 and Risk Management Basics
+
+**Definition.** ISO 31000:2018 provides principles, a framework and a process for managing risk in any
+organization: establishing scope and context, identifying, analysing and evaluating risks, treating them,
+and monitoring, reviewing, communicating and recording.
+
+**Purpose.** It gives a common language and process for risk across the enterprise, including technology
+and information risks.
+
+**What it includes.** Principles such as integration, structure, customization and continual improvement.
+A framework of leadership and commitment, integration, design, implementation, evaluation and
+improvement. The risk process. Related standards such as ISO/IEC 27005 for information security risk.
+
+**Why it is needed.** Technology risks managed in a separate language from business risks do not reach
+the board in a form it can compare with other risks.
+
+### 15.2.2 Risk Appetite and Tolerances
+
+**Definition.** Risk appetite is the amount and type of risk the enterprise is willing to pursue or retain
+to achieve its objectives, and tolerances are the measurable limits that express it.
+
+**Purpose.** Appetite and tolerances let architects and risk owners decide which risks to treat, which to
+accept and how much to invest.
+
+**What it includes.** Board-approved appetite statements for categories such as cyber, technology
+resilience, data protection and third-party risk. Measurable tolerances, such as maximum acceptable
+downtime for important business services or maximum time to patch critical vulnerabilities. Escalation
+when a risk exceeds tolerance.
+
+**Why it is needed.** Without stated appetite, every security investment is debated from first
+principles, and decisions depend on who argues most forcefully.
+
+### 15.2.3 Architecture Views of Risk
+
+**Definition.** Architecture views of risk link risks in the enterprise risk register to the
+capabilities, business services, applications, data and suppliers in the repository.
+
+**Purpose.** They show where risks concentrate, which business services they threaten and how a change in
+the architecture alters the risk profile.
+
+**What it includes.** Risk attributes on repository elements: criticality, data classification,
+vulnerabilities, technology support status and supplier risk. Heat maps of risk by capability or
+business service. Aggregations, such as all important business services depending on an unsupported
+technology. Before-and-after risk views for roadmap options.
+
+**Why it is needed.** Risk registers list risks; they do not show how risks combine through dependencies.
+Architecture views reveal compound risks, such as several critical services relying on one supplier.
+
+### 15.2.4 Architecture as Risk Treatment
+
+**Definition.** Architecture as risk treatment uses architecture decisions — redundancy, segmentation,
+simplification, replacement, standardization — to reduce risks to within tolerance.
+
+**Purpose.** Many of the most effective risk treatments are architectural, and they are more durable than
+procedural controls.
+
+**What it includes.** Risk reduction as an explicit benefit in business cases (Chapter 17). Roadmap items
+whose main purpose is risk reduction, such as retiring unsupported technology or removing single points
+of failure. Recording of residual risk after treatment, accepted by the risk owner.
+
+**Why it is needed.** Procedural controls added to weak architectures are expensive and fragile. Changing
+the architecture often removes the risk instead of managing it.
+
+### 15.2.5 Third-Party and Supply Chain Risk
+
+**Definition.** Third-party risk is the exposure created by dependence on suppliers, service providers
+and their own suppliers, including cloud providers, SaaS vendors and software components.
+
+**Purpose.** Most enterprises now depend on hundreds of third parties for critical functions, and
+regulators expect this dependence to be managed.
+
+**What it includes.** A supplier inventory linked to applications and business services (Chapter 5).
+Tiering by criticality. Due diligence and contract requirements for security, resilience, audit and exit.
+Monitoring of supplier incidents and changes. Concentration analysis (Chapter 14). The software supply
+chain controls of Chapter 13.
+
+**Why it is needed.** A supplier's breach or outage is the enterprise's problem in the eyes of its
+customers and regulators. Architecture shows which suppliers matter most and why.
+
+**Example.** The reference retailer's board approved risk appetite statements for cyber, technology
+resilience and third-party risk. The architecture practice linked the 61 technology risks in the
+enterprise risk register to repository elements, which showed that three of the top ten risks concerned
+the ERP and its interfaces and that two critical suppliers supported four important business services
+each.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Technology risk registers disconnected from the enterprise model. Risks are described in prose — "legacy
+systems may fail" — and cannot be traced to the services they threaten or to the roadmap items that
+treat them. Link each risk to repository elements and to its treatment.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to treat a significant technology risk.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Architectural change | Risk is structural and long-lived | Durable reduction; investment and time |
+| Additional controls | Architecture change not feasible soon | Faster; ongoing cost and residual weakness |
+| Formal acceptance within appetite | Risk within tolerance or treatment cost disproportionate | No cost now; must be reviewed and reported |
+:::
+
+## 15.3 Zero Trust as an Enterprise Strategy {#sec-zero-trust}
+
+Zero trust replaces the assumption that anything inside the network is trustworthy with continuous
+verification of every access request based on identity, device and context. At enterprise level, it is a
+multi-year strategy that touches identity, networks, devices, applications and data.
+
+![Figure 15.3 — Zero trust pillars and the policy decision](../../assets/diagrams/rendered/ch15-zero-trust.png){#fig-15-3 width="100%"}
+
+### 15.3.1 Zero Trust Principles
+
+**Definition.** Zero trust, as defined in NIST Special Publication 800-207, is a set of principles in which
+no implicit trust is granted to assets or users based on their network location or ownership;
+authentication and authorization are performed for each session before access to a resource.
+
+**Purpose.** It addresses a world in which users, devices, applications and data are spread across
+offices, homes, stores, clouds and partners, and the network perimeter no longer marks the boundary of
+trust.
+
+**What it includes.** Per-request access decisions using identity, device health and context. Least
+privilege. Assuming breach and limiting the blast radius. Continuous monitoring. A policy decision point
+and enforcement points close to resources. Razi Rais and colleagues' *Zero Trust Networks* describes the
+architectural patterns in detail.
+
+**Why it is needed.** Most serious breaches involve attackers moving laterally after an initial
+compromise. Zero trust limits that movement.
+
+### 15.3.2 Maturity Models and Pillars
+
+**Definition.** Zero trust maturity models, such as the Cybersecurity and Infrastructure Security
+Agency's Zero Trust Maturity Model, describe progress across pillars — identity, devices, networks,
+applications and workloads, and data — and stages from traditional to optimal.
+
+**Purpose.** They help the enterprise assess its starting point and plan progress pillar by pillar.
+
+**What it includes.** An assessment of each pillar's current stage. Cross-cutting capabilities:
+visibility and analytics, automation and orchestration, and governance. Target stages by date. Links to
+the roadmap.
+
+**Why it is needed.** Zero trust is too broad to implement at once. A maturity model turns it into a
+sequence of achievable steps with visible progress.
+
+### 15.3.3 Planning the Zero Trust Journey
+
+**Definition.** A zero trust roadmap sequences changes across pillars, starting with those that reduce the
+most risk for the least disruption.
+
+**Purpose.** It makes zero trust a managed programme rather than a slogan.
+
+**What it includes.** Typical early steps: strong authentication for all users, especially privileged ones;
+device health checks for access to sensitive applications; replacing network-level remote access with
+application-level access. Later steps: segmentation of workloads, workload identity, data-centric
+protection. Prioritization by the important business services and sensitive data in the repository.
+
+**Why it is needed.** Zero trust initiatives that start with large network redesigns stall. Those that
+start with identity and remote access show value quickly.
+
+### 15.3.4 Zero Trust for Operational Sites
+
+**Definition.** Zero trust for operational sites applies the principles to stores, warehouses and other
+sites with shared devices, operational technology and intermittent connectivity.
+
+**Purpose.** Sites often have the weakest controls and the most devices, and they are frequent entry points
+for attackers.
+
+**What it includes.** Device identity and health for shared devices, such as point-of-sale terminals and
+handheld scanners. Segmentation of payment systems, operational technology and guest networks. Local
+enforcement that continues when connections to central services fail. Standard site profiles
+(Chapter 13).
+
+**Why it is needed.** Applying zero trust only to office users and cloud workloads leaves the largest
+attack surface untouched.
+
+### 15.3.5 Measuring Zero Trust Progress
+
+**Definition.** Zero trust measures track the adoption of controls across pillars and their effect on
+risk.
+
+**Purpose.** They show the board and regulators whether the strategy is reducing exposure.
+
+**What it includes.** Share of users with phishing-resistant authentication. Share of applications behind
+identity-aware access. Share of devices with health attestation. Number of flat network segments
+remaining. Mean time to detect and contain lateral movement in exercises.
+
+**Why it is needed.** Zero trust programmes run for years; without measures, they lose momentum and
+funding.
+
+**Example.** The reference retailer assessed its pillars against the maturity model and found identity and
+networks at the traditional stage. The first two years of its roadmap introduced phishing-resistant
+authentication for all employees, replaced the virtual private network with application-level access for
+office staff and segmented payment terminals in the 180 stores from all other store systems.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Buying zero trust as a product. A vendor's product is installed and declared to be zero trust, while
+identities, devices and data remain unmanaged. Treat zero trust as an architecture strategy across pillars,
+in which products are components.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose where to start the zero trust journey.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Identity and remote access first | Most enterprises | Fast risk reduction; network changes deferred |
+| Segmentation of critical systems first | High-value systems exposed on flat networks | Limits blast radius; complex network work |
+| Data-centric protection first | Data loss is the main risk | Protects data wherever it goes; classification effort |
+:::
+
+## 15.4 Identity as an Enterprise Capability {#sec-identity-capability}
+
+Identity is the foundation of zero trust, of access control and of customer experience. At enterprise
+level, it must be treated as one capability covering employees, customers, partners and machines, with
+shared services, governance and data.
+
+![Figure 15.4 — Identity populations and the enterprise identity capability](../../assets/diagrams/rendered/ch15-identity.png){#fig-15-4 width="100%"}
+
+### 15.4.1 Identity Populations
+
+**Definition.** Identity populations are the distinct groups whose identities the enterprise manages:
+workforce, customers, partners and machines, including services, workloads and software agents.
+
+**Purpose.** Each population has different requirements, volumes and risks, and the architecture must serve
+each while sharing what can be shared.
+
+**What it includes.** Workforce identity: lifecycle from hire to leave, roles and privileged access.
+Customer identity: registration, consent, social login, account recovery and fraud prevention at large
+scale. Partner identity: federation with partner organizations and delegated administration. Machine
+identity: credentials for services and workloads, certificates and keys, increasingly the largest
+population.
+
+**Why it is needed.** Enterprises that manage populations in separate, unconnected systems duplicate effort
+and leave gaps, such as former employees who keep partner portal access.
+
+### 15.4.2 Identity Lifecycle and Governance
+
+**Definition.** Identity governance manages the lifecycle of identities and their entitlements — joiners,
+movers and leavers — and periodically verifies that access remains appropriate.
+
+**Purpose.** It ensures that people and systems have the access they need and no more, which is the basis
+of least privilege.
+
+**What it includes.** Authoritative sources for identity data, such as the human resources system for
+employees. Automated provisioning and deprovisioning. Role models and access requests with approvals.
+Periodic access reviews. Privileged access management with just-in-time elevation. Separation of duties
+rules for sensitive processes, such as price changes and refunds.
+
+**Why it is needed.** Excess access accumulates silently as people change roles. Governance removes it
+before it is abused.
+
+### 15.4.3 Authentication and Authorization Services
+
+**Definition.** Enterprise authentication and authorization services verify identities and decide access
+for applications through shared, standards-based services.
+
+**Purpose.** Shared services give consistent security and user experience and let applications delegate
+these functions instead of building them.
+
+**What it includes.** Single sign-on using standard protocols such as OpenID Connect and SAML.
+Phishing-resistant multi-factor authentication. Centralized policy for coarse-grained authorization,
+with fine-grained decisions in applications or policy engines. Token and session standards. Integration
+patterns published as paved roads.
+
+**Why it is needed.** Applications with their own login and access logic are inconsistent, hard to audit
+and frequently vulnerable.
+
+### 15.4.4 Customer Identity
+
+**Definition.** Customer identity and access management (CIAM) provides registration, authentication,
+profile, consent and preference management for customers across channels.
+
+**Purpose.** It supports both security and the consistent customer experience of omnichannel strategies:
+one identity recognized in the app, the web, the store and the call centre.
+
+**What it includes.** One customer identity across channels, linked to the customer master data registry
+(Chapter 10). Consent and preference management as shared services. Account protection against takeover.
+Privacy controls and data subject rights. Scalability for peaks.
+
+**Why it is needed.** Separate customer accounts per channel frustrate customers and fragment data.
+Customer identity is a business capability, not only a security one.
+
+### 15.4.5 Machine and Workload Identity
+
+**Definition.** Machine and workload identity gives services, workloads, devices and software agents
+verifiable identities with short-lived credentials, instead of shared secrets embedded in code or
+configuration.
+
+**Purpose.** It extends zero trust to service-to-service communication and reduces the risk of leaked
+credentials.
+
+**What it includes.** Workload identity provided by platforms, such as cloud workload identities and
+service mesh certificates. Secrets management for remaining secrets, with rotation. Device identity for
+store and warehouse devices. Identity for AI agents acting on behalf of users, with scoped, auditable
+permissions (Chapter 22).
+
+**Why it is needed.** Long-lived credentials in code and configuration are among the most common causes of
+cloud breaches. Machine identities with short-lived credentials remove them.
+
+**Example.** The reference retailer consolidated three workforce directories into one after the
+acquisition, introduced quarterly access reviews for the 23 important-service applications and moved
+customers to a single identity across web, app and loyalty, linked to the customer registry of Chapter 10.
+Workload identities replaced shared database passwords in the paved roads of Chapter 6.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Treating identity as an infrastructure tool. The directory is owned by infrastructure, customer identity by
+marketing and machine identity by nobody, and no one sees the whole. Manage identity as one enterprise
+capability with an owner and a roadmap.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to organize identity services.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| One identity platform with separate tenants per population | Most enterprises | Shared governance and skills; isolation between populations |
+| Separate platforms per population, common governance | Very different scale or regulatory needs | Fit per population; integration effort |
+| Application-managed identities | Not recommended beyond legacy cases | No central effort; inconsistent and risky |
+:::
+
+Identity and authentication design for a solution, including protocols and token handling, is covered in
+the
+[*Solutions Architecture Handbook*, Section 13.2](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_2).
+
+## 15.5 Control Frameworks and Compliance Mapping {#sec-control-frameworks}
+
+Enterprises face many overlapping security and compliance obligations: international standards, national
+regulations, sector rules and customer contracts. Mapping them to one common set of controls, with
+automated evidence, is how architecture keeps compliance manageable.
+
+![Figure 15.5 — Obligations mapped to common controls and evidence](../../assets/diagrams/rendered/ch15-controls.png){#fig-15-5 width="100%"}
+
+### 15.5.1 Main Security Control Frameworks
+
+**Definition.** Security control frameworks are published sets of security outcomes or controls against
+which organizations design and assess their security programmes.
+
+**Purpose.** They provide recognized structures for security management and a shared language with
+auditors, customers and regulators.
+
+**What it includes.** The NIST Cybersecurity Framework 2.0 (2024), with six functions: govern, identify,
+protect, detect, respond and recover. ISO/IEC 27001:2022, which specifies an information security
+management system, and its Annex A of 93 controls in four themes: organizational, people, physical and
+technological. The CIS Critical Security Controls as a prioritized set of technical safeguards. Sector
+standards such as the Payment Card Industry Data Security Standard (PCI DSS) version 4.0 for card data.
+
+**Why it is needed.** Most enterprises must align with several of these at once. Knowing their structure
+lets architects design controls that satisfy many at the same time.
+
+### 15.5.2 The Common Control Framework
+
+**Definition.** A common control framework is the enterprise's own set of controls, each mapped to the
+requirements of every obligation it satisfies, so that one control implementation serves many standards.
+
+**Purpose.** It avoids implementing and evidencing the same control separately for each standard.
+
+**What it includes.** A control catalogue with owners and implementation descriptions. Mappings from each
+control to the clauses of every applicable framework, regulation and contract. Links from controls to the
+guardrails, platforms and processes that implement them, and to the repository elements in scope.
+Published mappings between frameworks as a starting point.
+
+**Why it is needed.** Without a common framework, each audit generates its own evidence requests, and teams
+answer the same questions many times.
+
+### 15.5.3 Scoping and Segmentation
+
+**Definition.** Scoping determines which systems, data and processes each obligation applies to;
+segmentation designs the architecture to keep that scope as small as possible.
+
+**Purpose.** Smaller scope means fewer systems that must meet the strictest controls, lower cost and lower
+risk.
+
+**What it includes.** Data classification and flows from the repository to identify where regulated data
+is stored, processed and transmitted. Architectural measures that reduce scope, such as tokenization of
+payment cards, isolation of regulated workloads and outsourcing to certified providers. Scope views
+maintained in the repository.
+
+**Why it is needed.** An unsegmented architecture puts the whole estate in scope of the strictest
+obligation. Good architecture is the cheapest compliance control.
+
+### 15.5.4 Continuous Compliance and Evidence
+
+**Definition.** Continuous compliance collects evidence of control operation automatically and
+continuously from platforms, guardrails and tools, rather than through periodic manual collection.
+
+**Purpose.** It reduces audit effort, finds control failures as they occur and gives management a
+current view of compliance.
+
+**What it includes.** Evidence sources: policy-as-code evaluations (Chapter 6), cloud configuration
+scans, identity governance reports, vulnerability management data and change records. Dashboards by
+control and obligation. Alerts when a control fails. Retention of evidence for audit.
+
+**Why it is needed.** Point-in-time audits show that controls worked on the day of the audit. Continuous
+evidence shows that they work every day.
+
+### 15.5.5 The Regulatory Landscape at Enterprise Level
+
+**Definition.** The regulatory landscape is the set of laws and regulations that impose security,
+resilience and data obligations on the enterprise, which vary by jurisdiction and sector.
+
+**Purpose.** Enterprise architecture maintains the view of which obligations apply to which parts of the
+estate and how they change over time.
+
+**What it includes.** A register of applicable regulations, such as data protection laws, network and
+information security rules, sector-specific resilience regulations and product security regulations,
+linked to controls and repository elements. A watch process with the legal and compliance functions
+(Chapter 6). Impact analyses for new regulations.
+
+**Why it is needed.** New regulations often have architectural consequences — for incident reporting,
+third-party management or resilience testing — that take years to implement. Early analysis provides the
+lead time.
+
+**Example.** The reference retailer's common control framework had 142 controls mapped to ISO/IEC 27001,
+PCI DSS and the applicable data protection and resilience regulations. Tokenization of card data at the
+payment provider kept the order services out of most PCI DSS scope, which was limited to the payment
+terminals in stores and the tokenization interface. Evidence for 61% of controls was collected
+automatically.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+One compliance programme per standard. Separate teams prepare for each audit with their own spreadsheets
+and evidence, and engineering teams answer the same questions repeatedly. Build one common control
+framework and map every standard to it.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the anchor for the common control framework.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| ISO/IEC 27001 Annex A | Certification is required or valued | Recognized internationally; management system overhead |
+| NIST CSF 2.0 | Outcome-oriented programme; board reporting | Clear structure for governance; less prescriptive |
+| Sector framework (for example PCI DSS) | One dominant sector obligation | Direct compliance; may not cover the wider estate |
+:::
+
+The regulatory and compliance landscape from the solution perspective is summarized in the
+[*Solutions Architecture Handbook*, Section 8.4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch08-architecture-frameworks-methods-and-standards.html#sec_8_4).
+
+## 15.6 Operational Resilience and Continuity {#sec-operational-resilience}
+
+Operational resilience is the ability of the enterprise to prevent, adapt to, respond to, recover from and
+learn from operational disruption, keeping important business services within tolerable limits. It
+combines business continuity, disaster recovery, cyber resilience and third-party management, and it is
+increasingly a regulatory obligation.
+
+![Figure 15.6 — The operational resilience cycle](../../assets/diagrams/rendered/ch15-resilience.png){#fig-15-6 width="100%"}
+
+### 15.6.1 Important Business Services and Impact Tolerances
+
+**Definition.** Important business services are the services the enterprise provides to customers or the
+market whose disruption would cause intolerable harm; impact tolerances are the maximum levels of
+disruption, such as duration or volume, that each service may suffer.
+
+**Purpose.** They shift resilience from systems to services: the question becomes whether customers can
+still be served, not whether a server is running.
+
+**What it includes.** A list of important business services agreed by the board. For each, an impact
+tolerance expressed as maximum disruption time or data loss, and the harm it prevents. Links to the value
+streams and capabilities that deliver the service (Chapters 8 and 9). Regular review.
+
+**Why it is needed.** Recovery targets set per system rarely add up to an acceptable outcome for the
+customer. Service-level tolerances provide the business target that system designs must meet.
+
+### 15.6.2 Mapping Service Dependencies
+
+**Definition.** Dependency mapping identifies the people, processes, information, technology, facilities
+and suppliers each important business service depends on.
+
+**Purpose.** It reveals single points of failure and concentration risks that threaten tolerances.
+
+**What it includes.** Mapping from each service to value stream stages, processes, applications,
+interfaces, infrastructure, locations and suppliers, generated from the repository (Chapter 5). Views of
+shared dependencies across services. Identification of dependencies with no alternative.
+
+**Why it is needed.** Resilience plans built without complete mapping fail on the dependency nobody knew
+about. The repository makes mapping repeatable and current.
+
+### 15.6.3 Business Continuity and Disaster Recovery
+
+**Definition.** Business continuity management, specified in ISO 22301:2019, plans how the enterprise
+continues critical activities during disruption; disaster recovery restores technology services after a
+failure.
+
+**Purpose.** Together they provide the response capability that keeps services within tolerance when
+prevention fails.
+
+**What it includes.** Business impact analysis with recovery time and recovery point objectives derived
+from impact tolerances. Continuity plans with manual workarounds, such as offline store sales. Disaster
+recovery designs using the resilience tiers of Chapter 13. Crisis management and communication. Regular
+exercises.
+
+**Why it is needed.** Disruptions will happen. The difference between an incident and a crisis is whether a
+tested response exists.
+
+### 15.6.4 Scenario Testing
+
+**Definition.** Scenario testing assesses whether important business services can remain within impact
+tolerances in severe but plausible scenarios, such as the loss of a data centre, a cloud region, a
+critical supplier or systems after a ransomware attack.
+
+**Purpose.** It provides evidence, to the board and regulators, of the enterprise's actual ability to stay
+within tolerance, and it identifies vulnerabilities to remediate.
+
+**What it includes.** A scenario library covering technology, cyber, supplier, people and facility
+disruptions. Tabletop exercises and technical tests, including failover and restoration from backups.
+Recording of results against tolerances. Remediation plans placed on the roadmap (Chapter 16).
+
+**Why it is needed.** Plans that have not been tested are assumptions. Scenario testing turns them into
+evidence and reveals the gaps that planning missed.
+
+### 15.6.5 Cyber Resilience and Recovery
+
+**Definition.** Cyber resilience is the ability to continue and recover operations after a cyber attack,
+including attacks designed to destroy data and backups.
+
+**Purpose.** Ransomware and destructive attacks can disable all systems at once, a scenario that
+traditional disaster recovery does not cover.
+
+**What it includes.** Immutable and isolated backups. Clean-room recovery environments. Recovery sequences
+that restore identity, network and core services first. Tested restoration times for important services.
+Response playbooks shared with crisis management.
+
+**Why it is needed.** Many enterprises discover during an attack that their backups are reachable by the
+attacker or take weeks to restore. Designing for cyber recovery addresses this before it is needed.
+
+### 15.6.6 Resilience Governance and Reporting
+
+**Definition.** Resilience governance is the set of roles, forums and reports through which the board and
+senior management own important business services, approve impact tolerances and track whether the
+enterprise can stay within them.
+
+**Purpose.** It turns resilience from a technical property of systems into an accountable business
+outcome, with a named owner for each important service and a regular, evidence-based view of the gaps.
+
+**What it includes.** A named accountable executive for each important business service. A self-assessment
+document, refreshed at least yearly, that records the service maps, tolerances, scenario results and open
+vulnerabilities. A resilience forum that brings together service owners, the chief architect, the head of
+security and the risk function. Reporting that links each open vulnerability to a remediation initiative on
+the roadmap, with a date and an owner. Escalation rules for when a change, an acquisition or a supplier
+event moves a service outside its tolerance.
+
+**Why it is needed.** Regulators increasingly expect boards to show that they understand and own
+resilience, not that IT has a disaster recovery plan. Without governance, scenario test findings sit in
+reports while investment goes elsewhere. The architecture practice contributes the service maps and the
+transition architectures that close the gaps; governance makes sure those gaps are funded and closed in
+order of risk rather than in order of convenience.
+
+**Example.** The reference retailer's board agreed six important business services: online ordering,
+store sales and payment, click and collect, customer refunds, store replenishment and supplier payment.
+Online ordering had an impact tolerance of four hours and store sales of two hours, supported by offline
+point-of-sale operation. The first scenario tests found nine vulnerabilities, including the seven
+important-service applications that ran only in one data centre (Chapter 14).
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Resilience as a disaster recovery document. Recovery plans exist per system, but nobody has tested whether
+the service as a whole recovers within tolerance. Map services end to end and test them against severe
+scenarios.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to meet an impact tolerance.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Technical redundancy (multi-zone, multi-region) | Short tolerance; technology is the main dependency | Fast recovery; ongoing cost |
+| Manual or degraded operation | Business can continue in reduced form | Lower cost; requires trained staff and procedures |
+| Alternative supplier or channel | Third-party dependency dominates | Reduces concentration; contract and integration cost |
+:::
+
+## 15.7 Worked Example — Operational Resilience for Important Business Services {#sec-security-worked-example}
+
+*In practice:* The operational-resilience regulation that applied to the reference retailer required it
+to identify important business services, set impact tolerances, map dependencies, test against severe but
+plausible scenarios and remediate vulnerabilities within two years. The chief architect, the chief
+information security officer and the head of risk were asked to lead the work jointly.
+
+**Context and constraints.** The repository held the 150 applications, the interfaces and the hosting
+portfolio. The data centre exit (Chapter 14) and the ERP replacement were planned. The board had approved
+risk appetite statements. The team had no dedicated budget in the first year beyond existing roadmaps.
+
+**Step 1 — Services and tolerances.** Workshops with business owners identified six important business
+services. Tolerances were set from customer harm: for example, four hours for online ordering and two
+hours for store sales.
+
+**Step 2 — Mapping.** The layered resilience view (Chapter 5) traced each service through 23 applications,
+interfaces, infrastructure, locations and 17 suppliers.
+
+**Step 3 — Scenarios.** Twelve severe but plausible scenarios were defined, including loss of the primary
+data centre, a cloud region outage, ransomware encrypting store systems, failure of the payment provider
+and loss of the main distribution centre.
+
+**Step 4 — Testing.** Tabletop exercises covered all twelve scenarios; technical tests covered failover of
+the order services and restoration of store systems from isolated backups.
+
+**Step 5 — Remediation.** Nine vulnerabilities were found and placed on the roadmap: the single data centre
+dependency of seven applications, the absence of a second payment provider, store systems without offline
+replenishment, and others.
+
+**Alternatives considered.** Treating each application's disaster recovery plan as sufficient was rejected,
+because the plans did not cover suppliers or manual workarounds. A full multi-region redesign of all 23
+applications was also rejected as disproportionate; resilience tiers were assigned by service tolerance.
+
+**Failure scenario.** In the ransomware tabletop, the team discovered that the backup system's
+administrator accounts used the same directory as the store systems, so an attacker who compromised the
+directory could delete the backups. Backup administration was moved to a separate identity domain with
+immutable storage before the technical test.
+
+**Outcome.** Within eighteen months, seven of the nine vulnerabilities were remediated, mainly through the
+first data centre exit wave and a second payment provider. A repeated test of online ordering recovered
+within the four-hour tolerance.
+
+| Fact | Value |
+| :--- | :--- |
+| Important business services | 6 (online ordering, store sales and payment, click and collect, customer refunds, store replenishment, supplier payment) |
+| Impact tolerances | Online ordering 4 hours; store sales 2 hours (with offline POS) |
+| Applications supporting important services | 23 |
+| Suppliers mapped | 17 |
+| Scenarios | 12 severe but plausible |
+| Vulnerabilities found / remediated in 18 months | 9 / 7 |
+| Technology risks linked to the repository | 61 |
+| Common control framework | 142 controls; 61% with automated evidence |
+| Shared security services | 8 |
+
+: Reference retailer security and resilience facts
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Enterprise Security Architecture and Risk"}
+- Security requirements are expressed as business attributes with measurable targets.
+- Security architecture uses the same repository and metamodel as enterprise architecture.
+- Shared security services are catalogued and provided through platforms and paved roads.
+- Risk appetite and tolerances are approved by the board and used in architecture decisions.
+- Technology risks are linked to repository elements and to their treatments.
+- Third-party dependencies are tiered and linked to business services.
+- A zero trust roadmap sequences changes across pillars with measured progress.
+- Operational sites are included in the zero trust strategy.
+- Workforce, customer, partner and machine identities are managed as one capability.
+- Access is governed through lifecycle automation, reviews and privileged access management.
+- A common control framework maps every obligation to shared controls.
+- Architecture minimizes compliance scope through segmentation and tokenization.
+- Evidence of control operation is collected automatically where possible.
+- Important business services have impact tolerances, dependency maps and scenario tests.
+- Backups and recovery are designed for destructive cyber attacks.
+:::
+
+## 15.8 Further Reading
+
+- John Sherwood, Andrew Clark and David Lynas, *Enterprise Security Architecture: A Business-Driven
+  Approach* (2005): the SABSA framework.
+- National Institute of Standards and Technology, *Cybersecurity Framework 2.0* (2024) and *Special
+  Publication 800-207, Zero Trust Architecture* (2020).
+- Cybersecurity and Infrastructure Security Agency, *Zero Trust Maturity Model*, version 2.0 (2023).
+- ISO/IEC 27001:2022, *Information security management systems — Requirements*.
+- ISO 31000:2018, *Risk management — Guidelines*.
+- ISO 22301:2019, *Business continuity management systems — Requirements*.
+- Regulation (EU) 2022/2554, *Digital Operational Resilience Act (DORA)*: an example of resilience
+  regulation for financial entities and their ICT providers.
+- Razi Rais, Christina Morillo, Evan Gilman and Doug Barth, *Zero Trust Networks*, 2nd edition (2024).
+- Izar Tarandach and Matthew J. Coles, *Threat Modeling: A Practical Guide for Development Teams* (2021).
+- The Open Group, *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
+  Architecture*.
+- *Solutions Architecture Handbook*,
+  [Chapter 13](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html):
+  security architecture for a solution.
+- *Software Architecture Handbook*,
+  [Chapter 18](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html):
+  secure software design inside a system.

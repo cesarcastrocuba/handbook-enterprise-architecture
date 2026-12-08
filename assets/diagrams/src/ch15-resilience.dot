@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ ibs [class="focal", label="Important business\nservices and\nimpact tolerances"];
+ map [label="Mapping\npeople, processes,\ntechnology, suppliers"];
+ test [label="Scenario testing\nsevere but\nplausible"];
+ fix [label="Remediation\nand investment"];
+ ibs->map->test->fix; fix->map [style=dashed];
+}
