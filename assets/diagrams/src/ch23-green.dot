@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ eff [label="Energy\nefficiency"];
+ hw [label="Hardware\nefficiency"];
+ aware [label="Carbon\nawareness"];
+ sci [class="focal", label="Software Carbon\nIntensity\n(per functional unit)"];
+ eff->sci; hw->sci; aware->sci;
+}
