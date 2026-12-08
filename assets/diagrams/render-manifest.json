@@ -384,6 +384,31 @@
       "png_sha256": "80397ea735223b73f9f1618c609564fad91a496f6d81942b3e44631a2b8a1125",
       "source_sha256": "40685d30bb14ef68cd41928bcd48b899abcf865411b9626b04b7a9ec80b1d9a5",
       "styled_source_sha256": "43b2b45aa8ee3ca9642eb3179d059d9c9c8c7dab564c011d6489b16ccdbceb05"
+    },
+    "ch14-cloud-strategy": {
+      "png_sha256": "cd6e79e5c853a09fba27857e6e3b5aa9fd1c67e22442a9b246cc82e81d70126c",
+      "source_sha256": "06aaf27667d29d9503be11f16b51b9162bda643da79f6e2c4675a91b0f53823e",
+      "styled_source_sha256": "76650df7bd71189b0840475886fe149c63e726c4f8db027ca742096d41dcee47"
+    },
+    "ch14-finops": {
+      "png_sha256": "ae9786069cf410c66a37b6d8c9b196d3b214dcf401af38f35807e3c689de04b8",
+      "source_sha256": "3336e1a95f4654b5a737436402b41aacd5c74fdbfb5b2e11e329b95b9dd15ce0",
+      "styled_source_sha256": "e61a38baa5448c56afdd80fdd67d44be312c219a37ce195b410f11377b6c2f37"
+    },
+    "ch14-landing-zone": {
+      "png_sha256": "16907ae13c841372ba80976d6abb70157e5adac0e23e05def9d86a3bb1a34fa3",
+      "source_sha256": "3d57581ecf4148183eae887b99e190bf639aa1abeee45682abb40ab3437e406f",
+      "styled_source_sha256": "a9e00152ab7d3afa668abb12285fa4fc9f383d82a7da2fe7628e0ac37168f336"
+    },
+    "ch14-multicloud": {
+      "png_sha256": "1b539090f6f7e8ba6052b87f5f50099260df2a2bf447633a8c0dfb0c1f0f000e",
+      "source_sha256": "edf1c40cda106e147014b0d0e2ad04ab54710b87b13e2be74d09621934c29f6e",
+      "styled_source_sha256": "60876706143fb0e089cb5395d9890776039fff50bafc58a6e3e238959347879f"
+    },
+    "ch14-platforms": {
+      "png_sha256": "3334871456c558ec2ae5c74ea6ee5e85c3861fa34d05c571de82ecb6d486cfc6",
+      "source_sha256": "13504c0d152fb7cc40e31b62fac4d2559db4baf7229d63f3100f4a323408f5f5",
+      "styled_source_sha256": "ee8ff20dfdcd205f339b5d42f32aa61b9c8be0e0265a0b1b7742ed5b39e42c48"
     }
   },
   "style": {

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ goals [label="Business goals\nspeed, resilience,\ncost, reach"];
+ strat [class="focal", label="Cloud strategy\nwhy, what, where,\nhow, who"];
+ place [label="Placement\nprinciples"];
+ op [label="Operating model\nand skills"];
+ road [label="Migration and\nmodernization\nroadmap"];
+ goals->strat; strat->place; strat->op; strat->road;
+}

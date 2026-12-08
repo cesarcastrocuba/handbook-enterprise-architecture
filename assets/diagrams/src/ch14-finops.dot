@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ inform [label="Inform\nallocation, tagging,\nshowback"];
+ optimize [class="focal", label="Optimize\nrightsizing,\ncommitments,\narchitecture"];
+ operate [label="Operate\nbudgets, policies,\nunit economics"];
+ inform->optimize->operate; operate->inform [style=dashed];
+}
