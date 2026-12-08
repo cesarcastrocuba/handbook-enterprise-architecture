@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ assess [label="Assess\nbusiness value,\ntechnical health,\nrisk"];
+ disp [label="Choose\ndisposition\nper slice"];
+ dec [class="focal", label="Decouple\nbehind stable\ninterfaces"];
+ move [label="Move slices\nincrementally"];
+ off [label="Switch off\nlegacy"];
+ assess->disp->dec->move->off;
+}

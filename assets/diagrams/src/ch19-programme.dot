@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ strat [label="Strategy and\ncase for change"];
+ vis [label="Transformation\nvision and\ntarget"];
+ prog [class="focal", label="Transformation\nprogramme\n(tranches and\nportfolio)"];
+ ben [label="Benefits and\nnew ways of\nworking"];
+ strat->vis->prog->ben;
+}
