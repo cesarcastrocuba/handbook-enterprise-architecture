@@ -234,6 +234,31 @@
       "png_sha256": "61ddd97f8e7566cd7d01a5054f2f907b3a76e047fc846cf8104d7b6b351bb063",
       "source_sha256": "8772347959abec791982090383554ce5a885114e6631b44c086131020d754b69",
       "styled_source_sha256": "03fb218163b074912cbcea63e7ac7613ef43f9dd1e8593e3e100276cbc0f2468"
+    },
+    "ch09-journey": {
+      "png_sha256": "83ed632458c275fd80ac18fbdea36b01dbfaed9ca742c67f26b5d578caeb9d7e",
+      "source_sha256": "3faae908564e13909b3915891d511e3699fd3f12e7e366546181086c42e29f1c",
+      "styled_source_sha256": "5a1cfee2d62d94971a16d54bed5fda5b4a5cbf02d5360f0acf0e65c328d22790"
+    },
+    "ch09-org-mapping": {
+      "png_sha256": "75dc0893ab16bfd7a75c914bd3f3def5bc52db570550e5e9555d2d3dafd435d8",
+      "source_sha256": "0fec3602dc6ba2ddb661f57d186c839af4bf16d399edebb7f51bc73bef30bf2e",
+      "styled_source_sha256": "ef07e5afdbf45f5ebea85d3b64d5349d59bb9fa0c2cf394b6b9987857de9dc1c"
+    },
+    "ch09-process-architecture": {
+      "png_sha256": "e87412ed6bcd37c21ab84d69732c93a796a7d0a65d7ba10b1c29b4d1d24fd5da",
+      "source_sha256": "c455757dfcf395c1d4302ac3150daedae93da55ce9258006c72c54144312252c",
+      "styled_source_sha256": "95ea34a7ba3d03b34d296f3b24fa7abe2753a2502cc166411aa569b31b3785d0"
+    },
+    "ch09-value-stream": {
+      "png_sha256": "f61bc58c839caed32dc3ca6288c9f7d2dae4f10814c4449d49e528aaf2cf1933",
+      "source_sha256": "58ff8d70846df967f188fab0b1be8f1d6fe4a875bcd17ccc6d611b95658ed9cc",
+      "styled_source_sha256": "eefc4c78c035bee17a99e25c668d54f56e9ca9890610c78817df266f51514d5b"
+    },
+    "ch09-vsm": {
+      "png_sha256": "a9868cba5d6814aa99b4925989825cd04486ffe43ff873c50623ec97451fa504",
+      "source_sha256": "1bfbaa661819abaad1b29a1b5652d9c0647733087a122094397d846c70587e81",
+      "styled_source_sha256": "d82163cdc55d5a37e817a72cf4286451d301f5a6318517d0253d3644508e1643"
     }
   },
   "style": {

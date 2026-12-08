@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ trig [label="Customer\nplaces order"];
+ s1 [label="Capture\norder"];
+ s2 [class="focal", label="Promise and\nsource"];
+ s3 [label="Pick and\npack"];
+ s4 [label="Deliver or\nhand over"];
+ s5 [label="Confirm and\nsettle"];
+ val [label="Customer has\nthe goods"];
+ trig->s1->s2->s3->s4->s5->val;
+}

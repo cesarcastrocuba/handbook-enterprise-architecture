@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ j1 [label="Discover\nweb, app,\nstore"];
+ j2 [label="Order\nweb, app,\nmarketplace"];
+ j3 [class="focal", label="Collect or\nreceive\nstore, carrier"];
+ j4 [label="Get help or\nreturn\nstore, call centre"];
+ vs [label="Value stream\nstages"];
+ j1->j2->j3->j4; j2->vs [style=dashed]; j3->vs [style=dashed]; j4->vs [style=dashed];
+}
