@@ -7,6 +7,7 @@ chapters:
   - chapters/ch04-adjacent-frameworks-and-bodies-of-knowledge.qmd
   - chapters/ch05-modelling-and-architecture-repository.qmd
   - chapters/ch06-enterprise-principles-policies-and-standards.qmd
+  - chapters/ch07-strategy-and-business-motivation.qmd
   - chapters/ch08-business-capability-modelling.qmd
 back: []
 appendices: []

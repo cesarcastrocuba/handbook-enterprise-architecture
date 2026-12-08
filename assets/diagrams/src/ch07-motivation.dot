@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ sh [label="Stakeholder"];
+ dr [label="Driver"];
+ as [label="Assessment"];
+ go [class="focal", label="Goal"];
+ out [label="Outcome"];
+ pr [label="Principle"];
+ req [label="Requirement\nor constraint"];
+ sh->dr [label="has"]; dr->as [label="assessed by"]; as->go [label="motivates"]; go->out [label="realized by"]; out->pr [style=dashed, label="guided by"]; out->req [label="realized by"];
+}

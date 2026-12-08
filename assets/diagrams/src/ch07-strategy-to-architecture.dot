@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ diag [label="Diagnosis\nchallenge and\ndrivers"];
+ pol [label="Guiding policy\nstrategic choices"];
+ obj [label="Objectives and\nmeasures"];
+ cap [class="focal", label="Capabilities and\ntarget state"];
+ road [label="Roadmap and\ninvestments"];
+ diag->pol->obj->cap->road; road->diag [style=dashed, label="results and\nnew facts"];
+}

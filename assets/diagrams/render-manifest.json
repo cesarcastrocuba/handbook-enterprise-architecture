@@ -180,6 +180,31 @@
       "source_sha256": "1dd6e64aec787f8dc550e0845e3580c7c158734bef2bf86568e83d9eaab778cc",
       "styled_source_sha256": "f7ce1c72fc74db92ddae208c9053ed4e796617267c0e3f7bc957ab0174de295f"
     },
+    "ch07-ecosystem": {
+      "png_sha256": "ccdd366755c654e287d512e8ad6c3f09ca6b0e1d94a3f6414e87fe835b197635",
+      "source_sha256": "e13d546064a43e3bd19c7f08838c8f22b033fceaf2273ea899d63951ed2f4205",
+      "styled_source_sha256": "5b272c17a06b4cb1614b4837afc42b2da481d1c7c1d7f0369a6e9deb03672500"
+    },
+    "ch07-motivation": {
+      "png_sha256": "8e2a640c2608e4bc99b6d47d46962686a2d88f0e28fbd2e342218e81b2d010aa",
+      "source_sha256": "1f473c93779f6d29e205754fb9609b831fcce5e4c10b7c8586737bf5f77b2373",
+      "styled_source_sha256": "feee202b0d5cf96c9d8ca9e24ac8cdbb8b3e75330db23f2cf261d22819eb2d4a"
+    },
+    "ch07-strategy-to-architecture": {
+      "png_sha256": "cf61cb8cf8c33d275ecf9ee7abed2f62ae8c5e05a7e449767a4c75728734b5e2",
+      "source_sha256": "d50410388038364bbaa6d0437f1b81ea784982675676dd9ec814a158e2ad006e",
+      "styled_source_sha256": "5292a52a8552f8e69f30b39515e1b4cc871d69063a67a458eaad4115b2eb499f"
+    },
+    "ch07-vision": {
+      "png_sha256": "78da56ce3ad6f1962d5ccdef73115d05f83778a98dc597f738664d363a8daacc",
+      "source_sha256": "c9a9f3598c0fba96bcc890d23d81bf7c20783fa1038f08da30f2b689291e229f",
+      "styled_source_sha256": "98972870e388ab222a5125bdd166e52c4872c9efa400e4b6aabaca52a9b49170"
+    },
+    "ch07-wardley": {
+      "png_sha256": "0d20837c93f59ab8ab0c300fdc5b8d8d44dcd25af7fcbed4e667ac1cb5cdb799",
+      "source_sha256": "114a5614c7c25ea10c48a6a158d259273056f07defcbca8f8d1540a33767b1f6",
+      "styled_source_sha256": "641bd2721e87605354c5cd89ac4c8ab2015ac317e158cb875e829c0ddb84eaea"
+    },
     "ch08-capabilities-domains": {
       "png_sha256": "e3c4ca8d99523ab7525a08098db0ec74f0605ff42d1d398d0102cf5c17c444b8",
       "source_sha256": "3b30424295498e39c45b56bece74207994d482e7efa3dce50d4add90177210dd",
