@@ -257,7 +257,8 @@ Responsible Software Engineering.
 - Appendix D — EA Governance and Assurance Checklist
 - Appendix E — Pattern and Anti-Pattern Catalog
 - Appendix F — Decision Catalog
-- Appendix G — Glossary of Terms and Acronyms
+- Appendix G — Standards, Frameworks and Good Practices
+- Appendix H — Glossary of Terms and Acronyms
 - References
 
 ## Source gaps

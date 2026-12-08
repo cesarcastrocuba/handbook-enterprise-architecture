@@ -1,6 +1,6 @@
-# Appendix G — Glossary of Terms and Acronyms
+# Appendix H — Glossary of Terms and Acronyms
 
-The glossary is **Table G.1**. Terms are listed alphabetically; the last column links to the section that defines or discusses each term. Terms that belong to the solution level, such as solution governance, cloud infrastructure design, platform engineering and AI solution architecture, are defined in the glossary of the *Solutions Architecture Handbook*, [Appendix K](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-k-glossary-of-terms-and-acronyms.html). Terms for the internal structure of one system are defined in the glossary of the *Software Architecture Handbook*, [Appendix G](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/appendices/appendix-g-glossary.html).
+The glossary is **Table H.1**. Terms are listed alphabetically; the last column links to the section that defines or discusses each term. Terms that belong to the solution level, such as solution governance, cloud infrastructure design, platform engineering and AI solution architecture, are defined in the glossary of the *Solutions Architecture Handbook*, [Appendix K](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-k-glossary-of-terms-and-acronyms.html). Terms for the internal structure of one system are defined in the glossary of the *Software Architecture Handbook*, [Appendix G](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/appendices/appendix-g-glossary.html).
 
 Where a framework or standard is named, the definition gives its role in this book, not a full summary; the edition used is listed in the References.
 

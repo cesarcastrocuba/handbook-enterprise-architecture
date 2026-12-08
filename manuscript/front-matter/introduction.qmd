@@ -60,7 +60,7 @@ The primary readers are enterprise architects, domain architects and chief archi
 
 : The handbook as a reference for each role and reader
 
-Readers are assumed to know the basics of software delivery and solution design. No specific framework, modelling tool, industry or cloud provider is assumed; where a framework or product is named, it is a labelled example. Specialized concepts are explained where they first appear and listed in the glossary (Appendix G).
+Readers are assumed to know the basics of software delivery and solution design. No specific framework, modelling tool, industry or cloud provider is assumed; where a framework or product is named, it is a labelled example. Specialized concepts are explained where they first appear and listed in the glossary (Appendix H).
 
 ## Structure of the Handbook
 

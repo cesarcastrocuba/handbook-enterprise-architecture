@@ -51,7 +51,7 @@ The handbook is most useful when its ideas become part of a practice's daily wor
 6. **Measure and report.** Start a small scorecard of use and outcome measures, and include one story each quarter of a decision that architecture changed (Chapter 21).
 7. **Assess and improve.** Use the governance and assurance checklist (Appendix D) and a maturity model to plan the next year of the practice.
 
-Each step produces value on its own, and none requires the others to be complete. The appendices support them with artifact schemas (Appendix B), reference models and viewpoints (Appendix C), patterns and anti-patterns (Appendix E), a decision catalog (Appendix F) and a glossary (Appendix G).
+Each step produces value on its own, and none requires the others to be complete. The appendices support them with artifact schemas (Appendix B), reference models and viewpoints (Appendix C), patterns and anti-patterns (Appendix E), a decision catalog (Appendix F), a catalogue of standards, frameworks and good practices (Appendix G) and a glossary (Appendix H).
 
 ## Looking Ahead
 

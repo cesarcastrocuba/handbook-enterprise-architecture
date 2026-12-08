@@ -1,0 +1,157 @@
+# Appendix G — Standards, Frameworks and Good Practices
+
+This appendix brings together, in one place, the frameworks, standards, bodies of knowledge, regulations and good practices used in the book. Each entry gives the issuer and the edition the book relies on, what the reference is for in enterprise architecture work, and the sections where it is discussed. The chapters explain how to apply each reference; this appendix is the index to them. Full bibliographic details are in the References.
+
+**How to read the catalogue.** The entries are grouped by type, not by importance. *Frameworks* give a method or a structure for organizing work; *standards* are formal documents from a standards body, usually with requirements an organization can conform to; *bodies of knowledge* describe a discipline without prescribing a method; *reference models* are reusable content to adapt; *regulations* are binding law in the jurisdictions they cover; *good practices* are widely used techniques without a formal owner. Products and vendor frameworks appear only as labelled examples.
+
+**Editions.** Editions are those current when this edition of the handbook was written. Frameworks and standards are revised regularly, and regulations are amended; check the current edition before relying on a specific clause, and record the edition used in the architecture repository, as the Document Control review cycle requires.
+
+## G.1 Enterprise Architecture Frameworks and Architecture Standards
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| TOGAF Standard | The Open Group, 10th Edition (Fundamental Content and Series Guides) | Method (ADM), content framework and guidance for building and running an EA capability | Sections 3.1 and 3.2 |
+| Zachman Framework | John A. Zachman, ontology published since 1987 | Classification of enterprise descriptions by perspective and interrogative; completeness check for the repository | Section 3.3 |
+| FEAF | US Office of Management and Budget, version 2 | Government EA framework with consolidated reference models | Section 3.4 |
+| DoDAF and NAF | US Department of Defense, DoDAF 2.02; NATO, NAF version 4 | Viewpoint-based frameworks for defence and complex capability programmes | Section 3.4 |
+| UAF | Object Management Group, Unified Architecture Framework | Model-based framework that unifies defence and industry viewpoints | Section 3.4 |
+| ISO/IEC/IEEE 42010 | ISO/IEC/IEEE, 2022 | Architecture description: stakeholders, concerns, viewpoints, views and correspondences | Sections 3.5 and 5.3 |
+| ISO/IEC/IEEE 42020 | ISO/IEC/IEEE, 2019 | Architecture processes: governance, management, conceptualization, evaluation and elaboration | Section 3.5 |
+| ISO/IEC/IEEE 42030 | ISO/IEC/IEEE, 2019 | Architecture evaluation framework | Section 3.5 |
+| ArchiMate | The Open Group, 3.2 and 4 | Modelling language for enterprise architecture across business, application and technology layers | Section 5.2 |
+| ACMM | US Department of Commerce, Architecture Capability Maturity Model | Maturity assessment of the EA practice | Section 21.1 |
+
+: Enterprise architecture frameworks and architecture standards
+
+## G.2 IT Governance, Service Management and IT Management
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 38500 | ISO/IEC, 2024 | Principles for the governance of IT by the governing body; frames the board's role in architecture decisions | Section 4.1 |
+| COBIT | ISACA, COBIT 2019 | Governance and management objectives; APO03 *Managed Enterprise Architecture* and capability levels | Sections 4.1 and 21.1 |
+| ITIL | AXELOS/PeopleCert, ITIL 4 and ITIL (Version 5) | Service value system and practices; architecture management practice; link to change and configuration | Sections 4.2 and 18.5 |
+| ISO/IEC 20000-1 | ISO/IEC, 2018 | Certifiable service management system requirements | Section 4.2 |
+| IT4IT | The Open Group, version 3.0.1 | Reference architecture for the IT value chain and its tools | Section 4.3 |
+| ISO 9001 | ISO, quality management systems | Quality management system that architecture processes may need to fit into | Section 4.2 |
+
+: IT governance, service management and IT management references
+
+## G.3 Portfolio, Programme and Agile Frameworks
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| SAFe | Scaled Agile, Inc., SAFe 6.0 | Scaled agile delivery; enterprise architect role, architectural runway and lean portfolio management | Sections 2.5, 4.4 and 17.5 |
+| PMBOK Guide | Project Management Institute, 7th and 8th editions | Project management principles and performance domains | Section 4.5 |
+| PRINCE2 | PeopleCert, 7th edition | Project management method with stages and tolerances | Section 4.5 |
+| MSP | AXELOS, *Managing Successful Programmes*, 5th edition | Programme management by tranches and benefits; aligns transition architectures with tranches | Sections 4.5 and 16.4 |
+| Lean portfolio management | Good practice, described in SAFe and elsewhere | Funding value streams, limiting work in progress and lean business cases | Sections 4.4 and 17.5 |
+
+: Portfolio, programme and agile frameworks
+
+## G.4 Bodies of Knowledge and Modelling Notations
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| BIZBOK Guide | Business Architecture Guild | Business architecture practice: capabilities, value streams, information and organization mapping | Sections 4.6 and 9.1 |
+| BABOK Guide | IIBA, version 3 | Business analysis practice and techniques | Section 4.6 |
+| DAMA-DMBOK | DAMA International, 2nd edition | Data management knowledge areas and data governance | Sections 4.6 and 10.5 |
+| BPMN and DMN | Object Management Group | Notations for business processes and decisions | Sections 5.2 and 9.3 |
+| BMM | Object Management Group, Business Motivation Model | Concepts for ends, means and influencers behind the motivation model | Section 7.2 |
+| C4 model | Simon Brown, good practice | Lightweight diagrams for systems and containers, used to connect enterprise and team descriptions | Section 5.6 |
+
+: Bodies of knowledge and modelling notations
+
+## G.5 Industry Reference Models
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| APQC Process Classification Framework | APQC, cross-industry and retail versions | Process taxonomy for process architecture and benchmarking | Sections 4.7 and 9.3 |
+| ARTS | Object Management Group, Association for Retail Technology Standards | Retail data and process models used as a starting point for the information model | Section 4.7 |
+| BIAN | Banking Industry Architecture Network, Service Landscape | Reference service domains for banking | Section 4.7 |
+| TM Forum Open Digital Architecture | TM Forum | Reference architecture and APIs for telecommunications | Section 4.7 |
+
+: Industry reference models
+
+## G.6 Security, Risk and Resilience
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| SABSA | The SABSA Institute | Business-driven security architecture and business attribute profiling | Section 15.1 |
+| ISO 31000 | ISO, 2018 | Risk management principles and process; link between architecture and enterprise risk | Section 15.2 |
+| ISO/IEC 27001 | ISO/IEC, 2022 | Information security management system; host for the common control framework | Sections 15.5 and 22.3 |
+| NIST Cybersecurity Framework | NIST, CSF 2.0, 2024 | Outcome-based cybersecurity framework used to structure capabilities and controls | Section 15.5 |
+| NIST SP 800-207 | NIST, 2020 | Zero trust architecture | Section 15.3 |
+| CISA Zero Trust Maturity Model | CISA, version 2.0, 2023 | Pillars and maturity stages for planning zero trust | Section 15.3 |
+| PCI DSS | PCI Security Standards Council | Payment card security requirements; drives scoping and segmentation decisions | Section 15.5 |
+| ISO 22301 | ISO, 2019 | Business continuity management system | Section 15.6 |
+
+: Security, risk and resilience references
+
+## G.7 Data, Privacy and Artificial Intelligence
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 27701 | ISO/IEC | Privacy information management extending the security management system | Section 10.6 |
+| ISO/IEC 42001 | ISO/IEC, 2023 | AI management system; the reference retailer aligned its AI management system to it | Section 22.3 |
+| ISO/IEC 23894 | ISO/IEC, 2023 | Guidance on AI risk management | Section 22.3 |
+| ISO/IEC 42005 | ISO/IEC, 2025 | AI system impact assessment | Section 22.3 |
+| NIST AI RMF | NIST, AI 100-1, 2023, with the Generative AI Profile, AI 600-1, 2024 | Functions and practices for managing AI risk | Section 22.3 |
+| Data mesh principles | Good practice | Domain ownership, data as a product, self-serve platform and federated governance | Section 10.3 |
+
+: Data, privacy and AI references
+
+## G.8 Cloud, Cost, Sustainability and Accessibility
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| Cloud adoption frameworks | Cloud providers, labelled examples | Structure for cloud strategy, landing zones and operating model | Section 14.2 |
+| FinOps Framework | FinOps Foundation | Principles, phases and capabilities of cloud financial management | Section 14.5 |
+| GHG Protocol | World Resources Institute and WBCSD | Corporate greenhouse gas accounting, scopes 1 to 3 | Section 23.1 |
+| ISO/IEC 21031 (SCI) | ISO/IEC, 2024; Green Software Foundation | Software carbon intensity per functional unit | Section 23.2 |
+| ESRS | European Commission, European Sustainability Reporting Standards | Content of sustainability statements under the CSRD | Section 23.1 |
+| WCAG | W3C, version 2.2, 2023 | Accessibility success criteria; the reference retailer adopted level AA as an enterprise standard | Section 23.4 |
+| EN 301 549 | ETSI/CEN/CENELEC | Harmonized European accessibility requirements for ICT products and services | Section 23.4 |
+
+: Cloud, cost, sustainability and accessibility references
+
+## G.9 Regulations
+
+Regulations are binding only where they apply. The book uses European Union law as its main example because the reference retailer operates in the EU; enterprises elsewhere should map the same architecture concerns to their own jurisdictions.
+
+| Reference | Issuer and edition | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| GDPR | Regulation (EU) 2016/679 | Lawful processing, data protection by design, personal data inventory | Sections 10.6 and 23.3 |
+| AI Act | Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 | Risk-based obligations for AI providers and deployers; drives the AI inventory and risk tiers | Section 22.3 |
+| DORA | Regulation (EU) 2022/2554 | Digital operational resilience for financial entities; reference for resilience practices and third-party risk | Sections 14.3 and 15.8 |
+| Data Act | Regulation (EU) 2023/2854 | Data access and cloud switching obligations; informs exit planning | Section 14.3 |
+| CSRD | Directive (EU) 2022/2464, as amended by Directive (EU) 2026/470 | Sustainability reporting scope and timing; drives the sustainability data product | Section 23.1 |
+| European Accessibility Act | Directive (EU) 2019/882 | Accessibility requirements for products and services, applicable since 28 June 2025 | Section 23.4 |
+
+: Regulations used as examples
+
+## G.10 Good Practices and Techniques
+
+These are widely used techniques without a single formal owner. They are listed because the book relies on them and readers often look for a canonical source.
+
+| Practice | Source | Use in enterprise architecture | See |
+| :--- | :--- | :--- | :--- |
+| Business Model Canvas | Osterwalder and Pigneur | One-page view of how the business creates and captures value | Section 7.3 |
+| Wardley mapping | Simon Wardley | Positioning components by evolution to inform build, buy and outsource choices | Section 7.4 |
+| Capability-based planning | Good practice, described in the TOGAF Series Guides and BIZBOK | Planning investment by capability gaps | Section 8.4 |
+| Value stream mapping | Lean practice | Finding delay and waste in end-to-end flow | Section 9.2 |
+| TIME portfolio classification | Good practice | Tolerate, invest, migrate and eliminate dispositions for applications | Section 11.2 |
+| Technology radar | Good practice | Adopt, trial, assess and hold rings for technology choices | Section 13.2 |
+| Architecture decision records | Good practice | Recording significant decisions with context and consequences | Section 18.4 |
+| Policy as code | Good practice | Expressing standards as automated checks | Section 6.4 |
+| Team Topologies | Skelton and Pais | Team types and interaction modes for aligning teams with architecture | Section 20.3 |
+| DORA software delivery measures | DORA research programme; *Accelerate* | Throughput and stability measures of delivery performance | Section 21.3 |
+| Flow metrics | Good practice, described in *Project to Product* | Flow time, load, efficiency and distribution of work | Section 21.3 |
+| ADKAR | Prosci | Individual change model used in adoption planning | Section 19.4 |
+
+: Good practices and techniques
+
+## G.11 Keeping the Catalogue Current
+
+An enterprise should maintain its own version of this catalogue in the architecture repository, with one entry per reference that the practice relies on. Record for each entry the edition adopted, the owner who watches for new editions, the principles, policies and standards that depend on it, and the date of the last review. When a new edition or an amendment is published, the owner assesses the impact and raises a change to the dependent standards through the standard lifecycle (Section 6.3); regulatory changes follow the route for responding to regulatory change (Section 6.3). Retire an entry when no standard or practice depends on it any longer.
+
+Solution-level standards, such as interface specifications and security requirement baselines for one solution, are listed in the *Solutions Architecture Handbook*, [Appendix F](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-f-security-requirements-baseline.html) and [Appendix G](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-g-security-reference.html). Software-level standards and guidelines are in the *Software Architecture Handbook*, [Appendix G](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/appendices/appendix-g-standards-guidelines.html).
