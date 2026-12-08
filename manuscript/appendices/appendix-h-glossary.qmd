@@ -37,6 +37,7 @@ Where a framework or standard is named, the definition gives its role in this bo
 | Business scenario | A description of a business problem and its context, used to derive and test architecture requirements. | 7.5.2 |
 | Capability map | A structured, hierarchical model of an enterprise's capabilities, usually two or three levels deep. | 8.2.3 |
 | Capability-based planning | Planning and prioritizing investment by the improvements needed in capabilities rather than by projects or departments. | 8.4.1 |
+| Carbon-aware computing | Running flexible workloads at times and in locations where electricity has a lower carbon intensity, within their deadlines and residency constraints. | 23.2.9 |
 | Carve-out | The separation of a business unit with its applications, data and people from the enterprise, often supported by transitional service agreements. | 19.3.4 |
 | CMDB | Configuration management database: the store of configuration items and their relationships used by service management. | 4.2.4, 5.4.2 |
 | COBIT | A framework of governance and management objectives for enterprise information and technology, published by ISACA. | 4.1.2 |
@@ -57,6 +58,7 @@ Where a framework or standard is named, the definition gives its role in this bo
 | Domain council | A forum that takes architecture decisions within one business domain under delegated authority. | 18.1.4 |
 | Driver | An internal or external condition that motivates an organization to define goals and make changes. | 7.2.3 |
 | EA function | The organizational unit and practice responsible for enterprise architecture. | 2.1.1 |
+| Early warning indicator | A measure with an agreed threshold that signals a transformation drifting towards failure while there is still time to act. | 19.5.7 |
 | Enabling team | A team that helps stream-aligned teams acquire missing capabilities, then steps back. | 20.3.2 |
 | Enterprise architecture | The discipline that describes and directs the structure of an enterprise, its business, information, applications and technology, so that change serves strategy. | 1.1.1 |
 | Enterprise information model | A conceptual model of the main business concepts of the enterprise, their definitions and relationships. | 10.1.1 |
@@ -72,6 +74,7 @@ Where a framework or standard is named, the definition gives its role in this bo
 | Heat map | A capability map coloured by an assessment dimension, such as maturity, importance or investment. | 8.3.3 |
 | Impact tolerance | The maximum level of disruption to an important business service that an organization will accept, expressed as time or volume. | 15.6.1 |
 | Important business service | A service provided to external users whose disruption could cause intolerable harm to customers, the market or the firm. | 15.6.1 |
+| Integration management office | The temporary team that plans, coordinates and tracks the integration of an acquired business across functions until the end state is reached. | 19.3.7 |
 | ISO/IEC 38500 | The international standard for the governance of IT for the organization. | 4.1.1 |
 | ISO/IEC/IEEE 42010 | The international standard for architecture description: stakeholders, concerns, viewpoints, views and correspondences. | 3.5.1 |
 | IT4IT | An Open Group reference architecture for managing the business of IT as a value chain. | 4.3.1 |
@@ -115,8 +118,8 @@ Where a framework or standard is named, the definition gives its role in this bo
 | TOGAF Standard | The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance. | 3.1.1 |
 | Transition architecture | A stable, valuable intermediate state between baseline and target architectures. | 16.4.1 |
 | TSA | Transitional service agreement: an agreement under which one party continues to provide services to another for a period after a divestiture. | 19.3.4 |
-| Value stream | An end-to-end set of value-adding stages that deliver a result to a customer or stakeholder. | 9.1.1 |
 | Value stream mapping | A lean technique for drawing the steps, delays and information flows of a value stream to find waste. | 9.2.1 |
+| Value stream | An end-to-end set of value-adding stages that deliver a result to a customer or stakeholder. | 9.1.1 |
 | Viewpoint | A specification of the conventions for constructing and using a view to address particular stakeholder concerns. | 5.3.1 |
 | Wardley map | A map of a value chain positioned by the evolution of each component, used to inform strategic choices. | 7.4.1 |
 | Work package | A set of related changes grouped for planning and delivery on a roadmap. | 16.3.1 |

@@ -388,6 +388,28 @@ conventions. Attention to differences in decision speed and risk appetite.
 knowledge that the integration plan depends on. Systems can be migrated on a schedule; trust and
 knowledge cannot. Architects who involve the acquired business's architects in decisions gain both.
 
+### 19.3.7 The Integration Management Office
+
+**Definition.** An integration management office is the temporary team that plans, coordinates and tracks
+the integration of an acquired business, from signing to the agreed end state.
+
+**Purpose.** It gives one place where integration decisions, dependencies, synergy targets and risks are
+managed across functions, so that finance, people, operations and technology integration move together.
+
+**What it includes.** An integration lead reporting to the deal sponsor. Functional workstreams for finance,
+people, commercial, operations and technology, each with leads from both organizations. An integration
+architecture lead who keeps the target state, the transition states and the exceptions consistent across
+workstreams. A synergy tracker that links each synergy to the work packages and switch-offs that deliver it.
+A decision log and a weekly cross-workstream dependency review. A closure plan that hands remaining work to
+normal governance when the end state is reached.
+
+**Why it is needed.** Integrations fail at the seams between functions: a finance consolidation that assumes
+a single chart of accounts before the ERP is merged, or a commercial plan that moves customers before
+identity is unified. An office that sees all workstreams can sequence them against the architecture's
+critical path. The enterprise architect's contribution is the integrated target and transition views, the
+dependency analysis of Chapter 16 and a view of which synergies depend on which technology changes, so that
+synergy forecasts are realistic.
+
 **Example.** The reference retailer integrated the acquired competitor using a best-of-breed strategy: it
 absorbed commerce, finance and stores into its own platforms, but kept the acquired supplier collaboration
 portal. A year later, it sold the acquired business's small wholesale unit, which it carved out under a
@@ -499,6 +521,25 @@ processes themselves. Consistent incentives and measures.
 **Why it is needed.** Research on change management consistently finds that active sponsorship is one of
 the strongest predictors of success. When sponsors delegate change to the programme team, the organization
 reads the change as optional.
+
+### 19.4.6 Communicating the Transformation
+
+**Definition.** Transformation communication is the planned flow of information about why the enterprise is
+changing, what will change for each group and how progress is going, delivered through channels and voices
+each group trusts.
+
+**Purpose.** It keeps the case for change alive over several years and lets people prepare for changes that
+affect them before they arrive.
+
+**What it includes.** A small number of stable messages derived from the case for change and the vision.
+Audience-specific views of the roadmap that show what changes for stores, warehouses, finance or customer
+service, and when. Architecture views simplified for non-specialists, such as a before-and-after capability
+or journey view. Regular progress stories tied to outcomes, including setbacks. Feedback channels, such as
+champion networks and short surveys, whose results reach the programme board.
+
+**Why it is needed.** People fill gaps in information with assumptions, usually pessimistic ones. Architects
+hold the clearest picture of what will change and in which order; turning that picture into views that each
+audience can understand is one of the most useful contributions the architecture function makes to adoption.
 
 **Example.** The reference retailer's change impact analysis showed that store managers would face five
 significant changes in the same half year: a new point-of-sale profile, ship-from-store picking, cycle
@@ -624,6 +665,28 @@ leaders who will sponsor the next transformation.
 with the same optimism and the same blind spots. A recorded, accessible history of what went wrong, and of
 what was changed as a result, is one of the most valuable assets an architecture practice can maintain.
 
+### 19.5.7 Early Warning Indicators and Recovery
+
+**Definition.** Early warning indicators are measures and signals that show a transformation drifting
+towards failure while there is still time to act; recovery is the structured response when they do.
+
+**Purpose.** It turns the failure patterns described in this section into something a programme board can
+monitor every month, rather than discover in a post-implementation review.
+
+**What it includes.** Leading indicators for each failure pattern: outcome measures that have not moved
+after two tranches; work in progress rising while completions fall; data migration rehearsals with rising
+rather than falling reconciliation breaks; bridges added faster than they are removed; adoption below plan
+after go-live; sponsor attendance falling at steering meetings. Thresholds agreed in advance, so that a
+breach triggers a review rather than a debate. A recovery playbook: an independent review within weeks, a
+deliberate reduction of scope to the outcomes that still matter, a reset of the plan around the critical
+path and, where needed, a change of leadership or delivery partner.
+
+**Why it is needed.** Troubled programmes rarely lack data; they lack agreement that the data means trouble.
+Indicators with pre-agreed thresholds remove the argument about whether the programme is in difficulty and
+move the discussion to what to do. Architects are well placed to own several of the indicators, such as
+bridge counts, interface counts and switch-off progress, because they come from the architecture repository
+rather than from status reports.
+
 **Example.** The reference retailer's post-implementation review of an earlier, failed loyalty programme
 replacement found four of these patterns: the goal was "replace the loyalty platform" rather than an
 outcome, the migration of points balances was not estimated, store staff were trained a week before launch
@@ -685,6 +748,30 @@ supported colleagues; adoption was measured by the share of journals posted with
 **Step 6 — Switch-off.** The ERP was switched off after the last slice, its data archived to a read-only
 store for legal retention, its licences ended and its servers removed in the data centre exit's final wave.
 
+**Data migration and reconciliation.** Each slice migrated only the data the new system needed to operate:
+open orders and current stock positions for the first slice, open balances, open purchase orders and two
+years of supplier history for finance and procurement, and the current and next season's plans for
+merchandise planning. Older history went to the read-only archive. Every migration was rehearsed at least
+three times against production-sized copies, and each rehearsal produced a reconciliation report of record
+counts, control totals and sampled records signed by the business data owner. The finance slice was not
+allowed to cut over until two consecutive rehearsals had no unexplained breaks.
+
+**Decision trace.** The programme design authority recorded 23 architecture decisions for the ERP
+retirement. Three needed escalation to the enterprise architecture board: building order and stock rather
+than buying them, accepting a temporary nightly batch between the new finance system and the remaining ERP
+slice for six months, and retiring custom reports without replacement when usage analysis showed that fewer
+than five people had opened them in a year. Each decision linked to the principles it applied and to the
+work packages it affected, so that when the tax location issue appeared the team could see which decisions
+and interfaces were involved.
+
+**Costs and benefits.** The business case counted the ERP's full cost, including the share outside the IT
+budget, such as finance staff time spent on manual reconciliations and the cost of custom report maintenance
+in business units. Benefits were tracked by the finance sponsor against the benefits map: licence and
+support savings started when each slice was switched off, data centre savings when the final wave completed,
+and the close-time reduction after the second quarter on the new finance system. The architecture team
+reported progress on the bridge register and the interface count every month, because those were the leading
+indicators that the switch-off, and the benefits that depended on it, would happen.
+
 **Alternatives considered.** A single replacement with a new, full-scope ERP was rejected because it would
 have placed differentiating order and stock functions in a product configured for parity, and because it
 concentrated all risk in one cutover. Retaining the ERP on extended support was rejected because it kept the
@@ -710,6 +797,8 @@ working days.
 | Month-end close | 8 → 5 working days |
 | Divested wholesale unit TSA | 9 months (order processing and finance) |
 | Store manager changes in one half year | 5, spread over 3 quarters |
+| Migration rehearsals | ≥3 per slice; finance needed 2 consecutive clean rehearsals |
+| Architecture decisions for ERP retirement | 23, of which 3 escalated to the EA board |
 
 : Reference retailer transformation and modernization facts
 
@@ -730,6 +819,9 @@ working days.
 - Adoption is designed into the architecture and measured after go-live.
 - Sponsors are active and visible throughout the transformation.
 - Switch-off of the old arrangement is part of the definition of success.
+- Data migrations are rehearsed and reconciled, with sign-off by the business data owner.
+- Early warning indicators with agreed thresholds are reviewed by the programme board.
+- Integrations have an office that links synergies to the technology changes that deliver them.
 :::
 
 ## 19.7 Further Reading
