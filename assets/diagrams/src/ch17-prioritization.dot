@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ dem [label="Demand\nproposals and\narchitecture gaps"];
+ score [label="Scoring\nvalue, risk,\nfit, urgency"];
+ bal [class="focal", label="Portfolio\nbalancing\nrun / grow / transform"];
+ cap [label="Capacity and\nfunding limits"];
+ fund [label="Funded\nportfolio"];
+ dem->score->bal->fund; cap->bal;
+}

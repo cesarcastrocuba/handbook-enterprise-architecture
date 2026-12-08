@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ proj [label="Project\nfunding\n(fixed scope)"];
+ prod [label="Product\nfunding\n(persistent teams)"];
+ lpm [class="focal", label="Lean portfolio\nfunding\n(value-stream budgets)"];
+ proj->prod->lpm;
+}
