@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ ea [class="focal", label="EA governance"];
+ itg [label="IT governance\n(COBIT, ISO/IEC 38500)"];
+ port [label="Portfolio and\ninvestment"];
+ sm [label="Service management\n(ITIL change and release)"];
+ risk [label="Risk, security\nand compliance"];
+ ea->itg; ea->port; ea->sm; ea->risk;
+}

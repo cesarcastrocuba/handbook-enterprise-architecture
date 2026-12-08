@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ triage [label="Triage by\nrisk and scope"];
+ t1 [class="focal", label="Tier 1\nfull review\n(design authority)"];
+ t2 [label="Tier 2\ndomain review"];
+ t3 [label="Tier 3\nself-assessment\nand automated checks"];
+ out [label="Conformance\nstatement and\ndecision log"];
+ triage->t1->out; triage->t2->out; triage->t3->out;
+}
