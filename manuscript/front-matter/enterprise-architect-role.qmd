@@ -1,0 +1,80 @@
+# The Enterprise Architect Role {.unnumbered}
+
+The enterprise architect is accountable for the coherence of the enterprise's landscape as it changes: that its capabilities, information, applications and technologies fit together, that change moves them towards an agreed target, and that the decisions which shape them are taken knowingly, by the right people, with the right information. The role works further from code and closer to strategy and investment than any other architecture role. It works mostly through other people's decisions: executives who set direction, portfolio boards that fund change, domain and solutions architects who design it and teams who build it. Its results are visible over years, in an estate that becomes simpler, safer and easier to change. The rest of this handbook describes the knowledge the role applies; this section describes how the role works.
+
+## Responsibilities
+
+::: {.rc2-list-group}
+1. **Direction.** Translate strategy into architecture direction: drivers, goals and outcomes, a target expressed in capabilities and platforms, and principles that guide decisions (Chapters 6 and 7).
+2. **Models of the enterprise.** Keep the shared models current and used: capabilities, value streams, information, applications, interfaces and technology, held in a repository that others trust (Chapters 5 and 8–13).
+3. **Portfolios.** Assess the application, integration, data and technology portfolios and recommend what to invest in, tolerate, migrate or retire (Chapters 11–14).
+4. **Roadmaps.** Turn the target into gaps, work packages, transition architectures and roadmaps that the enterprise can fund and deliver (Chapter 16).
+5. **Investment.** Bring architecture into business cases, prioritization and benefits tracking, so that money follows the target (Chapter 17).
+6. **Governance.** Design and run governance that is proportionate to risk, mostly automated and fast for routine change (Chapters 6, 15 and 18).
+7. **Change and people.** Support transformation, organization design and the adoption of new ways of working, and grow architectural thinking across the enterprise (Chapters 19 and 20).
+8. **Evidence.** Measure the practice and the health of the estate, and report honestly on what architecture has changed (Chapter 21).
+:::
+
+## Chief, Enterprise, Domain and Solutions Architects
+
+Enterprise architecture is a set of activities before it is a set of job titles. In a small enterprise, one person may hold the chief and enterprise architect roles and act as domain architect for several domains. In a large one, each role is held by several people. What matters is that the activities are performed and that everyone knows who performs them. The following table shows a typical allocation in a federated practice (R responsible, A accountable, C consulted, I informed).
+
+| Activity | Chief architect | Enterprise architect | Domain architect | Solutions architect | Business and portfolio owners |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Architecture principles and enterprise standards | A | R | C | C | C |
+| Strategic target and long-range vision | A | R | C | I | C |
+| Domain targets and roadmaps | C | C | A/R | C | C |
+| Capability map and enterprise information model | C | A/R | R | I | C |
+| Application dispositions within a domain | I | C | A/R | C | C |
+| Architecture section of business cases | I | C | R | R | A |
+| Cross-domain decisions and tier 1 reviews | A | R | R | C | I |
+| Solution designs and their conformance | I | I | C | A/R | I |
+| Exceptions with enterprise impact | A | R | C | R | C |
+| EA scorecard and practice improvement | A | R | C | I | I |
+
+: Typical allocation of enterprise architecture activities
+
+The chief architect owns the practice and the enterprise target, and represents architecture to the executive. Enterprise architects own cross-cutting models, principles and standards, and the coherence of the target. Domain architects own the target and roadmap of a business domain and take most of its architecture decisions. Solutions architects design solutions within that context and bring evidence back from delivery. Business and portfolio owners decide what is funded and own the benefits; architects inform those decisions but do not take them.
+
+## Architecture in the Enterprise's Decision Cycles
+
+The enterprise architect works mostly inside the enterprise's existing decision cycles rather than in separate architecture activities. Architecture has most influence in the following places:
+
+- **Strategy and planning.** Contributing the capability view, the state of the estate and the feasibility of strategic options when strategy is set or revised (Chapter 7).
+- **Portfolio and budget cycles.** Providing the architecture criteria, dependency map and architecture section of business cases when initiatives are selected and funded (Chapter 17).
+- **Initiative start.** Issuing an architecture brief that states the context, constraints and decisions for each significant initiative (Chapters 2 and 3).
+- **Design authority and domain councils.** Taking cross-domain and domain decisions and reviewing high-risk designs (Chapter 18).
+- **Procurement.** Ensuring that supplier contracts include architecture clauses on standards, data, exit and resilience (Chapters 18 and 20).
+- **Risk and resilience reviews.** Mapping important business services and their dependencies, and placing vulnerabilities on the roadmap (Chapter 15).
+- **Quarterly roadmap updates.** Revising transitions, dependencies and confidence as delivery and strategy change (Chapter 16).
+
+Outside these cycles, most of the architect's time goes into conversations: with executives about direction, with domain leaders about trade-offs, with teams about guardrails and with suppliers about roadmaps. Models and documents are the record of those conversations, not a substitute for them.
+
+## Working with Executives
+
+Executives fund architecture only if it helps them decide. The enterprise architect speaks their language: outcomes, risks, costs and options, expressed through capabilities and value streams rather than systems. The architect brings a small number of clear choices with their consequences, not a catalogue of models. The architect also says when a desired outcome is not feasible with the estate as it is, and what would make it feasible. A good test is whether an executive would notice if the architecture practice disappeared: if the answer is no, the practice is not yet in the decisions that matter.
+
+## Working with Solutions and Software Architects
+
+Enterprise architects depend on solutions and software architects to turn direction into working systems, and on their evidence to keep the target realistic. The relationship works when the enterprise level provides clear context — principles, standards, paved roads, target platforms and priorities — and does not design solutions itself. Solutions architects then make most decisions within that context and escalate only those with enterprise impact. Information flows upward as well: what was actually built, what it costs and where the estate constrains delivery. The companion books describe the same relationship from the other side: the *Solutions Architecture Handbook* in its chapter on governance and the *Software Architecture Handbook* in its section on the software architect role.
+
+## Competencies and Anti-Patterns
+
+The enterprise architect combines breadth across business and technology with depth in at least one area, such as business architecture, data, integration or security. Chapter 2 describes competencies and development paths in detail. In practice, the following distinguish effective enterprise architects:
+
+- **Business fluency.** Understanding how the enterprise makes money, serves customers and manages risk, well enough to speak with business leaders as a peer.
+- **Systems thinking.** Seeing how a change in one capability, application or platform affects the rest of the enterprise.
+- **Judgement about detail.** Knowing how much modelling a decision needs, and stopping there.
+- **Influence without authority.** Persuading through evidence, options and relationships rather than through approval rights.
+- **Honesty.** Reporting what is not working, including in the architecture practice itself.
+
+Common anti-patterns are equally recognizable:
+
+- **The ivory tower.** Producing models and standards in isolation and presenting them as finished.
+- **The gatekeeper.** Measuring the role by the number of approvals and rejections rather than by better decisions.
+- **The framework purist.** Applying every phase and artifact of a framework regardless of need.
+- **The solution designer.** Designing individual solutions instead of the context in which solutions are designed.
+- **The technology enthusiast.** Promoting new technologies without a business case or a plan for what they replace.
+- **The historian.** Documenting the current estate in great detail without ever changing it.
+
+The role is demanding because its results are indirect and slow. It is worthwhile because no other role is placed to keep an enterprise's landscape coherent as it changes.
