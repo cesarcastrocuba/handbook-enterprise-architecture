@@ -18,6 +18,7 @@ chapters:
   - chapters/ch15-enterprise-security-architecture-and-risk.qmd
   - chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.qmd
   - chapters/ch17-investment-portfolio-and-value-management.qmd
+  - chapters/ch18-enterprise-architecture-governance.qmd
 back: []
 appendices: []
 references: []

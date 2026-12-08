@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ board [label="Executive board and\ntechnology committee"];
+ arb [class="focal", label="Enterprise architecture\nboard (direction,\nprinciples, exceptions)"];
+ da [label="Design authority\n(cross-domain\ndecisions)"];
+ dc [label="Domain councils\nCommerce, Merchandising,\nSupply Chain, Finance"];
+ teams [label="Product and\nproject teams"];
+ board->arb->da->dc->teams;
+}

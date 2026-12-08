@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ central [label="Central\nprinciples and\nguardrails"];
+ auto [class="focal", label="Automated\npolicy as code\nin pipelines and\nlanding zone"];
+ domain [label="Domain\ndecisions and\ndecision records"];
+ teams [label="Team\nautonomy\nwithin guardrails"];
+ central->auto->teams; central->domain->teams;
+ teams->central [style=dashed, label="feedback"];
+}

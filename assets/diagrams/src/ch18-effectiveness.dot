@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ meas [label="Measures\nlead time, conformance,\nexceptions, satisfaction"];
+ rev [class="focal", label="Yearly\ngovernance\nreview"];
+ adj [label="Adjust\nforums, tiers,\nautomation"];
+ meas->rev->adj; adj->meas [style=dashed];
+}

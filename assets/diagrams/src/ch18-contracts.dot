@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ arch [label="Architecture\nfunction"];
+ con [class="focal", label="Architecture\ncontract"];
+ dev [label="Implementation\nteam or supplier"];
+ biz [label="Business\nsponsor"];
+ arch->con; dev->con; biz->con;
+}
