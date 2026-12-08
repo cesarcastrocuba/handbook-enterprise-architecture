@@ -1,0 +1,294 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring enterprise architecture decisions from the Decision & Trade-off callouts of each chapter, with the options the chapter compares. It is meant as a starting point for a decision record: find the decision, read the options and the conditions in the section listed, and record the choice with its context and consequences. The section each entry points to gives the conditions for choosing each option and its consequences.
+
+**Using the catalogue.** Most enterprise architecture decisions recur: how to organize the practice, how to fund platforms, how much to standardize, when to replace rather than wrap a system. Treating them as recurring decisions with known options shortens debates and makes the choice explicit. Where the enterprise has already decided, record the decision once, with its scope and review date, and cite it in briefs instead of reopening it (Section 18.4). Solution-level decisions are catalogued in the *Solutions Architecture Handbook*, [Appendix J](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-j-decision-catalog.html).
+
+## F.1 Chapter 1: Enterprise Architecture Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the primary focus of the enterprise architecture function. | Decision support for portfolio and strategy; Standards and technology governance; Transformation design for a major programme | 1.1 |
+| Choose where to start modelling the domains. | Business first; Applications first; Driven by one decision across all domains | 1.2 |
+| Choose how to demonstrate enterprise architecture value. | Decision log with follow-up; Outcome indicators; Case studies of selected initiatives | 1.3 |
+| Choose how enterprise architects engage with solutions. | Brief at start plus light review; Embedded domain architect in major programmes; Formal gate reviews only | 1.4 |
+| Choose the balance between planning and decision support. | Plan-driven with comprehensive target state; Decision-driven with core models; Hybrid with periodic target-state refresh | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: The Enterprise Architecture Practice
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the strength of the enterprise architecture mandate. | Advisory only; Decision rights on standards and core models, advisory elsewhere; Approval authority on investments and designs | 2.1 |
+| Choose the operating model of the enterprise architecture function. | Centralized; Federated; Embedded with enabling core | 2.2 |
+| Choose how to staff the practice. | Grow from internal solutions architects and analysts; Hire experienced enterprise architects; Mixed, with external support for a defined period | 2.3 |
+| Choose the default engagement point for initiatives. | Early brief for significant initiatives; Embedded architect for the duration; Review gate only | 2.4 |
+| Choose how cross-team architecture decisions are made. | Advice process with recorded decisions; Architecture council with domain architects; Central design authority | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Enterprise Architecture Frameworks
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how closely to follow the ADM. | Full ADM with standard deliverables; ADM phases as a checklist with tailored outputs; ADM vocabulary only, lightweight own process | 3.1 |
+| Choose the iteration approach for architecture development. | Baseline first; Target first; Decision-scoped iteration | 3.2 |
+| Choose the role of the Zachman Framework in the practice. | Completeness checklist; Repository classification scheme; Primary framework | 3.3 |
+| Choose how to use government and defence frameworks. | Mandated use; Borrow specific ideas; Not used | 3.4 |
+| Choose how to use the ISO/IEC/IEEE architecture standards. | Reference for designing the practice; Formal conformance; Background knowledge only | 3.5 |
+| Choose the style of the enterprise architecture approach. | Classic framework, tailored; Lightweight artifact-based practice; Agile architecture approach | 3.6 |
+| Choose how many frameworks to combine. | One primary framework, lightly tailored; Purpose-based combination with a mapping; Multiple frameworks per business unit | 3.7 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Adjacent Frameworks and Bodies of Knowledge
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to relate the architecture practice to the governance framework. | Map the practice to APO03 and related objectives; Adopt COBIT as the governance system, with architecture inside it; Reference ISO/IEC 38500 only, at board level | 4.1 |
+| Choose how architecture connects to change enablement. | Architecture review before normal changes above a risk threshold; Architecture representative on the change authority; No link; conformance checked only in projects | 4.2 |
+| Choose how to use IT4IT. | Reference for targeted integrations; Target architecture for a toolchain rationalization; Not used | 4.3 |
+| Choose how architecture enters the agile portfolio. | Guardrails and enabler epics inside LPM; Communities of practice and backlog items; Separate architecture approval of epics | 4.4 |
+| Choose where architecture assurance sits in projects. | Inside project assurance and stage boundaries; Architecture contract with design-authority review; Self-assessment against guardrails | 4.5 |
+| Choose where business architecture sits. | Inside the enterprise architecture practice; In the strategy or transformation office, linked to EA; Distributed among business analysts | 4.6 |
+| Choose how to use an industry reference model. | Seed and checklist, adapted and mapped; Adopt as enterprise standard; Build own models only | 4.7 |
+| Choose how to manage the relationships between frameworks. | Interface map owned by the architecture practice; Integrated management system owned by a governance office; Informal coordination | 4.8 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Modelling and the Architecture Repository
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the starting point for the metamodel. | ArchiMate core, tailored; TOGAF content metamodel, tailored; Own minimal metamodel | 5.1 |
+| Choose how formally to model. | ArchiMate in a repository tool, with conventions; ArchiMate notation in drawing tools; Informal diagrams with a legend | 5.2 |
+| Choose how views are produced. | Generated from the repository, published on a portal; Hand-drawn from the model for each audience; Exported diagrams from the modelling tool | 5.3 |
+| Choose how to populate the repository. | Integrated with authoritative sources; Manual entry with periodic attestation; Federated queries, no copy | 5.4 |
+| Choose who maintains repository data. | Element owners, with architects as stewards; Architects only; Central data team | 5.5 |
+| Choose where enterprise content is maintained. | Hybrid: tool for analysis, code for engineer-maintained content; Repository tool only; Models as code only | 5.6 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Enterprise Principles, Policies and Standards
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to structure normative content. | Full hierarchy: principles, policies, standards, guidelines; Principles and standards only; Guardrails and paved roads with minimal documents | 6.1 |
+| Choose who owns the enterprise principles. | Executive committee, drafted by architecture; Architecture board; Chief architect alone | 6.2 |
+| Choose how standards are approved. | Tiered: design authority for most, board for enterprise-wide; Architecture board for all; Communities of practice propose, authority ratifies | 6.3 |
+| Choose how strongly to enforce a standard. | Preventive guardrail; Paved road with detective guardrail; Review only | 6.4 |
+| Choose how exceptions are decided. | Risk-based tiers with service levels; Single board for all exceptions; Self-declared with detective review | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Strategy and Business Motivation
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how involved architecture is in strategy formation. | Architecture contributes to strategy formation; Architecture translates an approved strategy; Architecture informs only through portfolio reviews | 7.1 |
+| Choose how formally to model motivation. | Motivation elements in the repository, linked to capabilities and initiatives; Goal and outcome table in the strategy document; OKRs managed by the strategy office, referenced by architecture | 7.2 |
+| Choose the operating model the architecture supports. | Unification; Coordination; Replication or diversification | 7.3 |
+| Choose how to decide sourcing for a component. | Build; Buy and configure; Consume as a service | 7.4 |
+| Choose the depth of the architecture vision. | Short vision (a few pages) with sponsor approval; Detailed vision with business case; Vision embedded in the architecture brief | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Business Capability Modelling
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how much to classify capabilities. | Type only (strategic, core, supporting); Type plus differentiation; Full assessment per capability | 8.1 |
+| Choose how to start the capability map. | Tailor an industry reference model; Tailor a generic cross-industry model; Build from the enterprise's own sources | 8.2 |
+| Choose the depth of capability assessment. | Workshop rating by owners; Rating with evidence and calibration; Measured capability indicators | 8.3 |
+| Choose how strongly to tie the portfolio to capabilities. | Capabilities as a reporting view; Capability increments required in business cases; Funding allocated per capability or value stream | 8.4 |
+| Choose how to relate capabilities to software boundaries. | Capabilities as planning view only; Recorded many-to-many mapping; One service per capability | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Value Streams, Processes and Organization
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to use value streams. | Business architecture value streams cross-mapped to capabilities; Lean value stream maps for selected flows only; Both, with lean maps attached to stream stages | 9.1 |
+| Choose which value streams to map in detail. | Streams on the critical path of a strategic goal; Streams with known customer pain; All top-level streams in a cycle | 9.2 |
+| Choose how process architecture is maintained. | Upper levels by architecture, detail by process owners; Central process office for all levels; Detail only where automated or mined | 9.3 |
+| Choose the ownership of cross-unit capabilities. | Single cross-unit owner; Owner per unit with a coordinating council; No owner; projects decide | 9.4 |
+| Choose how to achieve cross-channel consistency. | Shared services for core information, channel-specific front ends; Single platform for all channels; Synchronization between channel systems | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Enterprise Information and Data Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the scope of the enterprise information model. | Conceptual model of shared concepts, plus logical models for shared data; Full canonical logical model for all integration; Glossary only | 10.1 |
+| Choose how to draw data domains. | Aligned with business domains and capabilities; Aligned with major systems; Single central domain | 10.2 |
+| Choose the data organization model. | Central data team and platform; Hybrid: data products in mature domains, central team for others; Full data mesh | 10.3 |
+| Choose the MDM style for a master data domain. | Registry; Consolidation; Coexistence or centralized | 10.4 |
+| Choose the governance model. | Federated with computational global rules; Central data office decides; Governance embedded in projects only | 10.5 |
+| Choose where privacy controls are implemented. | Shared platform services and standards; Per-solution controls with central review; Outsourced to SaaS providers' controls | 10.6 |
+| Choose the data platform direction. | Single enterprise platform with domain workspaces; Federated platforms with shared catalogue and standards; SaaS analytics per business application | 10.7 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Application Portfolio Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the granularity of the application inventory. | Products and suites as units, services grouped under them; Every deployable service as an application; Business-facing systems only | 11.1 |
+| Choose how dispositions are set. | Scored assessment calibrated by architects, approved by portfolio forum; Owner self-assessment; Architecture judgement only | 11.2 |
+| Choose how to fund retirement. | Dedicated rationalization budget; Retirement included in replacement projects; Savings-funded (run savings reinvested) | 11.3 |
+| Choose how to respond to an end-of-support date. | Upgrade in place; Migrate or replace; Extended support, time-bound | 11.4 |
+| Choose how to govern business-led technology. | Fast approval route with guardrails and discovery; Central approval for all purchases; Delegated to business units with periodic audit | 11.5 |
+| Choose the primary structure of landscape views. | Capability-based; Organization-based; Domain or technology-based | 11.6 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Enterprise Integration and API Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to maintain the interface inventory. | Automated harvesting from platforms, reconciled with the repository; Registration as part of delivery and change processes; Periodic manual survey | 12.1 |
+| Choose the integration topology. | Decentralized: smart endpoints, shared transport platforms; Federated: domain integration with central platforms and guidance; Central hub with integration team | 12.2 |
+| Choose the API audience strategy. | Internal APIs first, partners later; Partner APIs as a priority; Public APIs with a business model | 12.3 |
+| Choose how events are provided. | Enterprise event streaming backbone; Per-domain brokers with bridges; Cloud provider event services per application | 12.4 |
+| Choose the integration operating model. | Enablement team with domain ownership; Central integration competency centre; Fully autonomous domain teams | 12.5 |
+| Choose how partners connect. | Standard partner APIs and events, with gateway translation for others; Industry standard formats only; Bespoke integration per partner | 12.6 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Technology Architecture and Standards
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the source of the TRM. | Own TRM based on published references; Tool vendor's default taxonomy; Cloud provider's service categories | 13.1 |
+| Choose how many preferred choices to allow per category. | One preferred choice; Two or three choices by workload type; Open choice within guardrails | 13.2 |
+| Choose who performs upgrades of shared technology. | Platform teams through managed services; Application teams with central tracking; Vendor-managed (SaaS, managed services) | 13.3 |
+| Choose how to organize innovation. | Distributed experiments with central council; Dedicated innovation lab; Vendor-led innovation | 13.4 |
+| Choose the future of an owned data centre. | Exit to cloud and colocation; Consolidate and keep; Move to colocation | 13.5 |
+| Choose how to fund technical debt remediation. | Reserved capacity share per team; Funded remediation initiatives; Bundled with capability increments | 13.6 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Cloud and Platform Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the overall cloud posture. | Cloud-first for new and changing workloads; Cloud-only with data centre exit; Selective cloud for specific capabilities | 14.1 |
+| Choose how to build the landing zone. | Provider reference design, adapted; Partner-built with handover; Fully custom design | 14.2 |
+| Choose the multi-cloud posture. | Single provider, deep use; Primary provider with portability for critical services; Best of breed across providers | 14.3 |
+| Choose how to source an internal platform capability. | Compose managed cloud services with a thin internal layer; Build on open-source components; Buy a commercial platform product | 14.4 |
+| Choose how cloud costs reach teams. | Showback with unit measures; Chargeback to product budgets; Central budget only | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Enterprise Security Architecture and Risk
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to structure security architecture. | SABSA integrated with the EA repository; Control-framework-driven (for example NIST CSF); Threat-driven, solution by solution | 15.1 |
+| Choose how to treat a significant technology risk. | Architectural change; Additional controls; Formal acceptance within appetite | 15.2 |
+| Choose where to start the zero trust journey. | Identity and remote access first; Segmentation of critical systems first; Data-centric protection first | 15.3 |
+| Choose how to organize identity services. | One identity platform with separate tenants per population; Separate platforms per population, common governance; Application-managed identities | 15.4 |
+| Choose the anchor for the common control framework. | ISO/IEC 27001 Annex A; NIST CSF 2.0; Sector framework (for example PCI DSS) | 15.5 |
+| Choose how to meet an impact tolerance. | Technical redundancy (multi-zone, multi-region); Manual or degraded operation; Alternative supplier or channel | 15.6 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Gap Analysis, Roadmaps and Transition Architectures
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how much target architecture to design. | Detailed target at application and interface level; Strategic target with segment detail on demand; Outcome-led direction with guardrails | 16.1 |
+| Choose how to run gap analysis. | Formal gap matrices per layer; Capability-based gap analysis; Continuous gaps in the repository | 16.2 |
+| Choose how to group gaps into work packages. | By capability or value stream; By application or platform; By delivery team | 16.3 |
+| Choose how many transition architectures to plan. | Single cutover from baseline to target; Few planned plateaus (three to four); Continuous evolution with guardrails | 16.4 |
+| Choose the roadmap format for the main audience. | Date-based Gantt view; Now, next, later with confidence; Plateau and outcome view | 16.5 |
+| Choose a migration strategy. | Big bang; Phased by population; Incremental replacement behind an interface | 16.6 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Investment, Portfolio and Value Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the depth of business case for an investment. | Full business case with options and life-cycle costs; Lean business case with hypotheses and measures; Staged platform business case | 17.1 |
+| Choose a prioritization method. | Weighted scoring; Cost of delay and WSJF; Strategic themes with capacity allocation | 17.2 |
+| Choose how to track benefits. | Formal benefits profiles and reviews; Outcome measures in product teams; Sample-based post-investment reviews | 17.3 |
+| Choose how to allocate shared technology costs. | No allocation (central budget); Showback by usage; Chargeback with unit costs | 17.4 |
+| Choose a funding model for a kind of investment. | Project funding; Product funding; Lean portfolio management | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Enterprise Architecture Governance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose a governance structure. | Single central review board; Board, design authority and domain councils; Guardrails and decision records without standing forums | 18.1 |
+| Choose a review model. | Uniform gate review for all initiatives; Risk-tiered reviews; Continuous automated assurance with exception review | 18.2 |
+| Choose the form of architecture contract. | Formal contract per initiative; Accepted architecture brief; Standing guardrail agreement | 18.3 |
+| Choose how to enforce a standard. | Review-based enforcement; Policy as code in warn mode; Policy as code in enforce mode | 18.4 |
+| Choose how to integrate architecture and security reviews. | Separate reviews; Joint review with shared checklist; Embedded security architects in design authority | 18.5 |
+| Choose how to improve governance. | Yearly formal governance review; Continuous improvement from measures; Redesign after a trigger event | 18.6 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Enterprise Transformation and Modernization
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to organize transformation workstreams. | By capability or value stream; By system or platform; By organizational unit | 19.1 |
+| Choose how to modernize a core platform. | Single replacement programme; Decomposition behind stable interfaces; Retain and wrap | 19.2 |
+| Choose an integration strategy. | Preserve; Absorb; Best-of-breed per capability | 19.3 |
+| Choose a roll-out approach for a change affecting many sites. | Pilot then phased roll-out; Big-bang roll-out with heavy support; Opt-in adoption with incentives | 19.4 |
+| Choose how to respond when a transformation is off track. | Re-plan within the same scope; Reduce scope to the most valuable outcomes; Stop or redirect | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Operating Model and Organization Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose an operating model for a business area. | Coordination; Replication; Unification | 20.1 |
+| Choose how to define product boundaries. | By customer journey or channel; By business capability; By existing application | 20.2 |
+| Choose a scaling structure for a domain. | Lightweight domain groups; Scaled framework with release trains; Platform-centred structure | 20.3 |
+| Choose how to source a capability. | Insource; Buy product or managed service; Partner in an ecosystem | 20.4 |
+| Choose how architects engage with teams. | Architects decide and teams implement; Architects advise, teams decide; Architects coach and build communities | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Measuring Enterprise Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose a maturity assessment approach. | Public model (ACMM or COBIT); Tailored model; No maturity model; outcomes only | 21.1 |
+| Choose the focus of EA indicators. | Service measures; Use and influence measures; Outcome measures | 21.2 |
+| Choose the level at which to report delivery measures. | Team level, for teams only; Domain or value stream level; Enterprise level summary | 21.3 |
+| Choose the main portfolio health measure for executives. | Application and interface counts; Unit technology cost; Composite health index per capability | 21.4 |
+| Choose how measures are used. | Measures for learning only; Measures as targets with paired controls; Measures linked to rewards | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Enterprise AI Strategy and Governance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose an AI sourcing posture for a capability. | AI embedded in purchased products; Foundation models through a shared platform; Custom or fine-tuned models | 22.1 |
+| Choose how to manage AI use-case intake. | Central intake and review; Federated intake with central risk tiering; Self-service within guardrails for low-risk uses | 22.2 |
+| Choose where AI governance sits. | Within existing risk and architecture governance; Dedicated AI governance board; Certified AI management system | 22.3 |
+| Choose how teams access models. | Direct access per team; Shared model gateway; Single provider standard | 22.4 |
+| Choose how architects use AI. | No AI in the practice; AI drafts with human review; Grounded architecture assistant for teams | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Sustainable and Responsible Enterprise Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to build sustainability reporting. | Spreadsheet-based collection; Specialized sustainability reporting product; Sustainability data product on the enterprise data platform | 23.1 |
+| Choose where to focus technology emissions reduction first. | Devices and hardware lifecycle; Hosting and location; Software efficiency and carbon awareness | 23.2 |
+| Choose how to embed responsible technology. | Principles with guidance only; Triggered ethics reviews; Standards built into platforms and design system | 23.3 |
+| Choose how to achieve accessibility across products. | Product-by-product remediation; Accessible design system and paved roads; Accessibility requirements in procurement | 23.4 |
+
+: Decisions from Chapter 23

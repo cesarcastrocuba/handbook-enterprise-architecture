@@ -35,5 +35,7 @@ appendices:
   - appendices/appendix-c-reference-models-and-viewpoints.qmd
   - appendices/appendix-d-governance-and-assurance-checklist.qmd
   - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-glossary.qmd
 references:
   - back-matter/references.qmd

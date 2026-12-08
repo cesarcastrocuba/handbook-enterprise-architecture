@@ -1,0 +1,126 @@
+# Appendix G — Glossary of Terms and Acronyms
+
+The glossary is **Table G.1**. Terms are listed alphabetically; the last column links to the section that defines or discusses each term. Terms that belong to the solution level, such as solution governance, cloud infrastructure design, platform engineering and AI solution architecture, are defined in the glossary of the *Solutions Architecture Handbook*, [Appendix K](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-k-glossary-of-terms-and-acronyms.html). Terms for the internal structure of one system are defined in the glossary of the *Software Architecture Handbook*, [Appendix G](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/appendices/appendix-g-glossary.html).
+
+Where a framework or standard is named, the definition gives its role in this book, not a full summary; the edition used is listed in the References.
+
+| Term | Meaning | Defined in |
+| :--- | :--- | :--- |
+| ACMM | Architecture Capability Maturity Model: a model that rates the maturity of an architecture practice across several characteristics on a scale of levels. | 21.1.2 |
+| Acquisition integration | The planned combination of an acquired organization's capabilities, applications, data and people with the acquirer's, delivered in tranches towards an agreed end state. | 19.3.3, 16.7 |
+| ADM | Architecture Development Method: the iterative method at the core of the TOGAF Standard, organized as phases from preliminary to architecture change management. | 3.1.2 |
+| AI inventory | The register of every AI system used or deployed by the enterprise, including embedded features and tools, with owner, purpose and risk tier. | 22.2.1 |
+| AI management system (AIMS) | A management system for the responsible development and use of AI, as specified by ISO/IEC 42001. | 22.3.2 |
+| AI platform | A shared platform that provides model access through a gateway, approved models, evaluation, observability and retrieval services to teams building AI features. | 22.4.1 |
+| API product | An API managed as a product, with an owner, consumers, a roadmap, versioning and service levels. | 12.3.2 |
+| Application inventory | The authoritative list of applications with a defined set of mandatory attributes, used as the foundation of portfolio management. | 11.1.3 |
+| Application portfolio management | The continuous assessment of applications by business fit, technical fit, cost and risk to decide investment and retirement. | 11.2.3 |
+| APQC PCF | APQC Process Classification Framework: a cross-industry taxonomy of business processes used as a reference for process architecture and benchmarking. | 4.7.1 |
+| ArchiMate | An Open Group modelling language for enterprise architecture with business, application and technology layers and motivation and implementation extensions. | 5.2.1 |
+| Architecture board | The senior body that sets architecture direction, approves principles and enterprise standards and decides escalated questions. | 18.1.2 |
+| Architecture brief | A short document issued before design that gives an initiative its enterprise context, constraints, decisions already taken and escalation thresholds. | 2.4.2, 3.8 |
+| Architecture contract | An agreement between the architecture function and a delivery team or supplier on the conformance requirements, checkpoints and deviations of an initiative. | 18.3.1 |
+| Architecture repository | The managed store of architecture models, inventories, standards and decisions, with defined ownership and quality. | 5.4.1 |
+| Architecture vision | A high-level description of the target, the outcomes it serves and the case for change, used to secure stakeholder agreement. | 7.5.3 |
+| ARTS | Association for Retail Technology Standards: a set of retail data and process reference models. | 4.7.2 |
+| Authoritative source | The system designated as the source of truth for a type of data or attribute. | 5.4.2, 10.2.2 |
+| BABOK | Business Analysis Body of Knowledge: the IIBA guide to business analysis practice. | 4.6.2 |
+| Baseline architecture | A description of the existing architecture, used as the starting point for gap analysis. | 16.1.1 |
+| Benefits map | A diagram that links enablers and changes to the intermediate and end benefits they produce and to the objectives they serve. | 17.3.2 |
+| BIAN | Banking Industry Architecture Network: a reference model of service domains for banking. | 4.7.3 |
+| BIZBOK | Business Architecture Body of Knowledge: the Business Architecture Guild's guide to business architecture practice. | 4.6.1 |
+| Bridge | A temporary interface or component that lets old and new architectures coexist during a transition and is removed afterwards. | 16.4.3 |
+| Building block | A reusable package of capability that can be combined with others to deliver architectures and solutions. | 13.1.2 |
+| Business attribute profile | In SABSA, a set of business-defined qualities, with measures, from which security requirements are derived. | 15.1.2 |
+| Business capability | What an enterprise is able to do to achieve its purpose, independent of who does it, how or with which systems. | 8.1.1 |
+| Business Model Canvas | A one-page template that describes how an organization creates, delivers and captures value. | 7.3.1 |
+| Business scenario | A description of a business problem and its context, used to derive and test architecture requirements. | 7.5.2 |
+| Capability map | A structured, hierarchical model of an enterprise's capabilities, usually two or three levels deep. | 8.2.3 |
+| Capability-based planning | Planning and prioritizing investment by the improvements needed in capabilities rather than by projects or departments. | 8.4.1 |
+| Carve-out | The separation of a business unit with its applications, data and people from the enterprise, often supported by transitional service agreements. | 19.3.4 |
+| CMDB | Configuration management database: the store of configuration items and their relationships used by service management. | 4.2.4, 5.4.2 |
+| COBIT | A framework of governance and management objectives for enterprise information and technology, published by ISACA. | 4.1.2 |
+| Cognitive load | The amount of information and responsibility a team must hold to work effectively, used to size team scope. | 20.3.3 |
+| Common control framework | A single set of controls mapped to several regulations and standards, so that each control is implemented and evidenced once. | 15.5.2 |
+| Community of practice | A voluntary group of practitioners who share knowledge and develop common practices across teams. | 13.2.5, 20.5.2 |
+| Concentration risk | The risk that dependence on one provider of a critical service creates unacceptable exposure for the enterprise or the sector. | 14.3.2 |
+| Conway's law | The observation that the structure of a system tends to mirror the communication structure of the organization that builds it. | 20.3.1 |
+| Critical data element | A data element whose quality materially affects important decisions, services or regulatory obligations and is therefore governed with priority. | 10.5.2 |
+| CSRD | Corporate Sustainability Reporting Directive: the EU directive that requires in-scope companies to report on sustainability matters. | 23.1.3 |
+| DAMA-DMBOK | The Data Management Body of Knowledge published by DAMA International. | 4.6.3 |
+| Data domain | A grouping of related data with a single accountable owner, usually aligned with a business domain. | 10.2.1 |
+| Data mesh | An approach to analytical data based on domain ownership, data as a product, a self-serve platform and federated computational governance. | 10.3.2 |
+| Data product | A data set published by a domain for others to use, with an owner, a contract, documentation and service levels. | 10.3.3 |
+| Decision rights matrix | A table that states which body or role decides, is consulted on or is informed of each type of architecture decision. | 18.1.5 |
+| Design authority | A standing forum that takes architecture decisions on initiatives and cross-domain questions within delegated limits. | 18.1.3 |
+| Dispensation | A formally approved, time-limited exception to a principle, policy or standard, with risk and compensating controls recorded. | 6.5.1 |
+| Domain council | A forum that takes architecture decisions within one business domain under delegated authority. | 18.1.4 |
+| Driver | An internal or external condition that motivates an organization to define goals and make changes. | 7.2.3 |
+| EA function | The organizational unit and practice responsible for enterprise architecture. | 2.1.1 |
+| Enabling team | A team that helps stream-aligned teams acquire missing capabilities, then steps back. | 20.3.2 |
+| Enterprise architecture | The discipline that describes and directs the structure of an enterprise, its business, information, applications and technology, so that change serves strategy. | 1.1.1 |
+| Enterprise information model | A conceptual model of the main business concepts of the enterprise, their definitions and relationships. | 10.1.1 |
+| EU AI Act | Regulation (EU) 2024/1689, as amended, which sets risk-based obligations for AI systems placed on the EU market or used in the EU. | 22.3.3 |
+| Event backbone | A governed streaming platform on which domains publish business events for other domains to consume. | 12.4.1 |
+| Exit plan | A tested plan for moving a service away from a provider within an acceptable time and cost. | 14.3.4 |
+| FEAF | Federal Enterprise Architecture Framework: the United States federal government's enterprise architecture framework. | 3.4.1 |
+| Federated practice | An operating model of the EA function in which a small core team sets shared methods and standards and domain architects work within business domains. | 2.2.2 |
+| FinOps | A practice that brings financial accountability to variable cloud spend through collaboration between engineering, finance and business. | 14.5.1 |
+| Flow metrics | Measures of the movement of work through a value stream or delivery system, such as flow time, flow load and flow efficiency. | 9.2.2, 21.3.2 |
+| Gap analysis | A comparison of baseline and target architectures that identifies what must be added, changed or removed. | 16.2.1 |
+| Guardrail | A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review. | 6.4.1 |
+| Heat map | A capability map coloured by an assessment dimension, such as maturity, importance or investment. | 8.3.3 |
+| Impact tolerance | The maximum level of disruption to an important business service that an organization will accept, expressed as time or volume. | 15.6.1 |
+| Important business service | A service provided to external users whose disruption could cause intolerable harm to customers, the market or the firm. | 15.6.1 |
+| ISO/IEC 38500 | The international standard for the governance of IT for the organization. | 4.1.1 |
+| ISO/IEC/IEEE 42010 | The international standard for architecture description: stakeholders, concerns, viewpoints, views and correspondences. | 3.5.1 |
+| IT4IT | An Open Group reference architecture for managing the business of IT as a value chain. | 4.3.1 |
+| ITIL | A framework of service management practices organized around a service value system. | 4.2.1 |
+| Landing zone | A pre-configured cloud environment with identity, network, logging, security and tagging controls into which workloads are deployed. | 14.2.2 |
+| Lean portfolio management | A portfolio approach that funds value streams, limits work in progress and decides with lightweight business cases. | 4.4.2, 17.5.3 |
+| Master data management (MDM) | The disciplines and tools that keep shared business entities, such as product, customer and location, consistent across systems. | 10.4.2 |
+| Metamodel | A model of the types of elements and relationships that architecture models may contain, with their attributes. | 5.1.1 |
+| Motivation model | A model of drivers, assessments, goals, outcomes, principles and requirements that explains why the architecture changes. | 7.2.1 |
+| MSP | Managing Successful Programmes: a programme management framework organized around tranches and benefits. | 4.5.3 |
+| NAF | NATO Architecture Framework. | 3.4.2 |
+| Operating model | The way an enterprise organizes processes, data, technology and people to deliver value, including the degree of integration and standardization. | 7.3.3, 20.1.1 |
+| Operational resilience | The ability of an organization to prevent, adapt to, respond to, recover from and learn from operational disruption. | 15.6.1 |
+| Paved road | A supported, pre-approved way to build a common type of solution, with standards and controls built in. | 6.4.2 |
+| Platform as a product | The management of an internal platform with a product owner, a roadmap, service levels and internal customers. | 14.4.1 |
+| Platform team | A team that provides internal services that reduce the cognitive load of stream-aligned teams. | 20.3.2 |
+| Policy as code | The expression of policies and standards as machine-readable rules that are evaluated automatically in pipelines and platforms. | 6.4.5 |
+| Principle | A durable, enterprise-wide rule with a rationale and implications that guides decisions. | 6.1.1 |
+| Process mining | The analysis of event logs from information systems to discover and measure how processes actually run. | 9.3.4 |
+| Product orientation | Organizing and funding work around persistent products and teams rather than temporary projects. | 20.2.2 |
+| Rationalization | The reduction of overlap and cost in the application portfolio through retirement, consolidation and replacement. | 11.3.1 |
+| Reference model | A generic, reusable model of a domain, such as processes, data or technology, adapted by an enterprise as a starting point. | 4.7.4 |
+| Risk appetite | The amount and type of risk an organization is willing to pursue or retain to achieve its objectives. | 15.2.2 |
+| Roadmap | A time-based view of the changes that move the enterprise from baseline to target, with dependencies and confidence. | 16.5.1 |
+| SaaS management | The governance of software-as-a-service subscriptions, including onboarding, identity, data, cost and exit. | 11.5.1 |
+| SABSA | Sherwood Applied Business Security Architecture: a business-driven framework for security architecture. | 15.1.1 |
+| SAFe | Scaled Agile Framework: a framework for scaling agile delivery and portfolio management. | 4.4.1 |
+| Shadow IT | Technology acquired or built without the knowledge or approval of the IT function. | 11.5.2 |
+| Software carbon intensity (SCI) | A Green Software Foundation specification that expresses software emissions as a rate per functional unit. | 23.2.2 |
+| Standard | A mandatory specification that implements a policy or principle, such as a technology, format or practice to be used. | 6.1.3 |
+| Standards catalogue | The published list of technology and practice standards with their lifecycle status. | 13.2.1 |
+| Strangler approach | Replacing a system incrementally by routing functions to new components until the old system can be switched off. | 19.2.2 |
+| Stream-aligned team | A team aligned to a flow of work from a business domain or value stream, with end-to-end responsibility. | 20.3.2 |
+| Target architecture | A description of the future state of the architecture that the enterprise intends to reach. | 16.1.2 |
+| TCO | Total cost of ownership: all costs of acquiring, running, changing and retiring a capability or application over its life. | 17.4.1 |
+| Team Topologies | An approach to organization design based on four team types and three interaction modes. | 20.3.2 |
+| Technical debt | The future cost created by choices that speed delivery now but make later change harder. | 13.6.1 |
+| Technology radar | A visual catalogue of technologies classified in rings such as adopt, trial, assess and hold. | 13.2.2 |
+| Technology reference model (TRM) | A taxonomy of technology services and building blocks used to classify and govern technologies. | 13.1.1 |
+| TIME | A portfolio classification into tolerate, invest, migrate and eliminate, based on business and technical fit. | 11.2.3 |
+| TOGAF Standard | The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance. | 3.1.1 |
+| Transition architecture | A stable, valuable intermediate state between baseline and target architectures. | 16.4.1 |
+| TSA | Transitional service agreement: an agreement under which one party continues to provide services to another for a period after a divestiture. | 19.3.4 |
+| Value stream | An end-to-end set of value-adding stages that deliver a result to a customer or stakeholder. | 9.1.1 |
+| Value stream mapping | A lean technique for drawing the steps, delays and information flows of a value stream to find waste. | 9.2.1 |
+| Viewpoint | A specification of the conventions for constructing and using a view to address particular stakeholder concerns. | 5.3.1 |
+| Wardley map | A map of a value chain positioned by the evolution of each component, used to inform strategic choices. | 7.4.1 |
+| Work package | A set of related changes grouped for planning and delivery on a roadmap. | 16.3.1 |
+| Zachman Framework | An ontology that classifies enterprise descriptions by perspective and interrogative. | 3.3.1 |
+| Zero trust | A security model that grants no implicit trust based on network location and verifies every access request. | 15.3.1 |
+
+: Glossary of terms and acronyms
