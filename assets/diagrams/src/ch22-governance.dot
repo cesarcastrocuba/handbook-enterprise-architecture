@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ pol [label="AI policy and\nrisk appetite"];
+ board [class="focal", label="AI governance\nboard"];
+ tier [label="Risk tiering\nprohibited, high,\nlimited, minimal"];
+ ctrl [label="Controls\nimpact assessment,\nevaluation, oversight"];
+ mon [label="Monitoring\nand incidents"];
+ pol->board->tier->ctrl->mon;
+}

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ goals [label="Business goals\nand outcomes"];
+ caps [class="focal", label="AI-enabled\ncapabilities"];
+ found [label="Foundations\ndata, platforms,\nskills, governance"];
+ uc [label="Use-case\nportfolio"];
+ goals->caps->uc; found->caps;
+}

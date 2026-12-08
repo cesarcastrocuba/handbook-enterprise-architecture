@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ intake [label="Intake and\ninventory"];
+ assess [label="Value, feasibility\nand risk tier"];
+ port [class="focal", label="Prioritized\nAI portfolio"];
+ exp [label="Experiment\nand evaluate"];
+ scale [label="Scale or stop"];
+ intake->assess->port->exp->scale;
+}
