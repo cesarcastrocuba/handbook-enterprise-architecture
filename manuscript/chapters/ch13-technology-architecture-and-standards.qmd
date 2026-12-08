@@ -331,6 +331,23 @@ Sustainability considerations for refresh and disposal, developed in Chapter 23.
 programme as much as a software change. Planning both together avoids rollouts that stall for lack of
 devices.
 
+### 13.3.5 Strategic Technology Suppliers
+
+**Definition.** Strategic technology suppliers are the vendors and providers on which a large share of the
+estate depends — a cloud provider, a database vendor, an ERP vendor — and whose roadmaps, commercial terms
+and health shape the enterprise's technology options.
+
+**Purpose.** Managing these relationships at enterprise level aligns the enterprise's roadmap with the
+suppliers' and keeps dependence within acceptable limits.
+
+**What it includes.** A short list of strategic suppliers with the share of the estate and spend each
+represents. Regular roadmap briefings and influence through user groups. Contract strategies that
+preserve flexibility, such as avoiding long commitments on technologies in hold. Concentration and exit
+assessments, linked to the third-party risk requirements of Chapter 15.
+
+**Why it is needed.** A vendor's decision to end a product line, change its licensing or be acquired can
+force years of unplanned work. Watching strategic suppliers closely gives the enterprise time to respond.
+
 **Example.** The reference retailer's forward view showed that 41 database instances, supporting 12
 applications, ran on two versions that would lose support within 18 months. Thirty were moved to the
 managed database service, where the platform team handled future upgrades, and the remaining 11 were
