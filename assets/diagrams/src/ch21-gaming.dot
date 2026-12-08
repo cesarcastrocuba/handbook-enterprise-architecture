@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ m [label="Measure\nbecomes target"];
+ g [class="focal", label="Gaming\nbehaviour\nchanges, not\nreality"];
+ r [label="Responses\npaired measures,\nconversation,\nrotation"];
+ m->g->r; r->m [style=dashed];
+}

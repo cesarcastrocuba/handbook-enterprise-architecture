@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ ph [class="focal", label="Portfolio health"];
+ a [label="Simplicity\napps per capability,\ninterfaces"];
+ b [label="Currency\nend of support,\ndebt"];
+ c [label="Cost\nunit costs,\nrun vs change"];
+ d [label="Risk\nimportant services,\nexceptions"];
+ ph->a; ph->b; ph->c; ph->d;
+}

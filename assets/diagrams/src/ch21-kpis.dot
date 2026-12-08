@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ inp [label="Inputs\nfunding,\narchitects"];
+ act [label="Activities\nbriefs, reviews,\nmodels"];
+ outp [label="Outputs\ndecisions,\nroadmaps"];
+ use [class="focal", label="Use and\ninfluence\ndecisions followed"];
+ res [label="Outcomes\nenterprise\nresults"];
+ inp->act->outp->use->res;
+}

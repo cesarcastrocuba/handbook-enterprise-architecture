@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ idea [label="Idea\napproved"];
+ start [label="Work\nstarted"];
+ dep [class="focal", label="Deployed\nto production"];
+ val [label="Value\nrealized"];
+ idea->start [label="approval-to-start"]; start->dep [label="lead time"]; dep->val [label="adoption"];
+}

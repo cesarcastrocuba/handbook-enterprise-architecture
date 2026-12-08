@@ -21,6 +21,7 @@ chapters:
   - chapters/ch18-enterprise-architecture-governance.qmd
   - chapters/ch19-enterprise-transformation-and-modernization.qmd
   - chapters/ch20-operating-model-and-organization-design.qmd
+  - chapters/ch21-measuring-enterprise-architecture.qmd
 back: []
 appendices: []
 references: []
