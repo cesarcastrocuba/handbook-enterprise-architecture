@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ strat [label="Strategy and\nbusiness drivers"];
+ pr [label="Enterprise principles\nwhy and what in general"];
+ pol [class="focal", label="Policies\nmandatory intent\nwith an owner"];
+ std [label="Standards\nspecific, measurable\nrequirements"];
+ gd [label="Guidelines and\npatterns\nrecommended practice"];
+ gr [label="Guardrails and\npaved roads\nautomated or built in"];
+ strat->pr->pol->std->gd; std->gr;
+}

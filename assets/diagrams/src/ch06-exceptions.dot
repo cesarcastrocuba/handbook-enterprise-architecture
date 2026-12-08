@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ req [label="Request\nreason, risk,\nduration"];
+ ass [label="Assess\nrisk and cost\nof deviation"];
+ dec [class="focal", label="Decide\nby risk-based\nauthority"];
+ reg [label="Register\nconditions and\nexpiry date"];
+ rev [label="Review\nremediate, renew\nor change standard"];
+ req->ass->dec->reg->rev; rev->dec [style=dashed, label="renewal"];
+}
