@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ val [label="Values and\nprinciples"];
+ rev [class="focal", label="Ethics review\nand impact\nassessment"];
+ des [label="Design\nchoices and\nsafeguards"];
+ mon [label="Monitoring and\naccountability"];
+ val->rev->des->mon;
+}

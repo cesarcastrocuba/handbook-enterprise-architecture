@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ std [label="Accessibility\nstandard\n(WCAG 2.2 AA)"];
+ plat [class="focal", label="Design system\nand paved roads"];
+ test [label="Automated and\nmanual testing"];
+ proc [label="Procurement\nrequirements"];
+ std->plat->test; std->proc;
+}

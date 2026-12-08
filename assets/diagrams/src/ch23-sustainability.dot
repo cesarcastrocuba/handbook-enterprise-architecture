@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ goals [label="Enterprise\nsustainability\ngoals"];
+ scopes [label="Emissions\nscopes 1, 2, 3"];
+ data [class="focal", label="Sustainability\ndata architecture"];
+ rep [label="Reporting and\nassurance"];
+ goals->scopes->data->rep;
+}

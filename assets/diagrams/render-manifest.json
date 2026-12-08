@@ -624,6 +624,26 @@
       "png_sha256": "06744b61945d24cb7176dfea099bfba82a4c7dcae21d5330fbe7f571b6036bb8",
       "source_sha256": "7aec8d12c85444bcc8e13cc8ad0b7a2fd40763970ecf927420f3ffe101dd937a",
       "styled_source_sha256": "74f6ca0d0309886e419e6f57e8b49340953b3d14963c898fcd74522c517a4394"
+    },
+    "ch23-accessibility": {
+      "png_sha256": "2dd738ca9bab5c35d346246ffb59b882627797f8ab444db9f215a8b657098b89",
+      "source_sha256": "5079f71dc001491861b476ad7408a4b3ab959b984f38d951f30fc275c8f6a2fc",
+      "styled_source_sha256": "44892a6f040176fa295e3ca059add4557ec4bd90503a35c94c171021287e2748"
+    },
+    "ch23-ethics": {
+      "png_sha256": "52a58b17360e58bbf147b8cd9c903bc65ff2e9541feb931f2fb4954de47c9af3",
+      "source_sha256": "1e1e1b2fac8c8b4a7ba9a606e8dbf83f74c3353e8b7f14b0623ff32f366fa75a",
+      "styled_source_sha256": "fb80de75e5aa6c909c2143d29eaac0b4a1b0e390da9f1fb2b561db5e51deec65"
+    },
+    "ch23-green": {
+      "png_sha256": "40cc23e9f441709781de3565f91c82ebdb8a35c4658c143f03e8d019f7d830b0",
+      "source_sha256": "c773e0c3571b72132100a5b519f2042cf7102e9363454d388b9f0fab90f6e739",
+      "styled_source_sha256": "cff4f8da6b9953a166e4e446b06d6434d132dfb3d2058a7f086b69e4585ca26b"
+    },
+    "ch23-sustainability": {
+      "png_sha256": "6b004d46cdbdb892abfeebb56a72eb5470bab1563dd2ede3fbd50ee25ef6acec",
+      "source_sha256": "1a89385ddea07f901fc7dfd91dbfef23800c8c2052733030cdc3aa19bd82f1c3",
+      "styled_source_sha256": "b9c4a32f042da68febf07b3e570ef48277074ccbda08aa646795c564c69473b1"
     }
   },
   "style": {

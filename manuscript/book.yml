@@ -23,6 +23,7 @@ chapters:
   - chapters/ch20-operating-model-and-organization-design.qmd
   - chapters/ch21-measuring-enterprise-architecture.qmd
   - chapters/ch22-enterprise-ai-strategy-and-governance.qmd
+  - chapters/ch23-sustainable-and-responsible-enterprise-architecture.qmd
 back: []
 appendices: []
 references: []
