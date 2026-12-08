@@ -549,6 +549,31 @@
       "png_sha256": "3c71ac47371799c2704203794c638f1107be7e67486e3437c728d3c083e18fb8",
       "source_sha256": "e65d9a95e334ace18d32bd9542a99c40116c46d0b8314f7fa95e60640c160806",
       "styled_source_sha256": "04d8da12020ffef937a2e8665ee78b4ce4131e10d34d353af48e7a569d011476"
+    },
+    "ch20-culture": {
+      "png_sha256": "db5755dddcaf80bcac85bfaa36a08c7f3f96e911d83c4adef2ed4a4c3406b729",
+      "source_sha256": "fabb500469cd44993338183474c7ece6d0d00c7a5a8e71a1aa4a9a63f339233f",
+      "styled_source_sha256": "b5e84a3d6de78c224674b7251683c400280a2e28b4d7ea4bec731c353882e082"
+    },
+    "ch20-operating-models": {
+      "png_sha256": "83cda99b1d09d1ce879ec3f070ff269a2be1d143cca175fdcd1776bf5d93ec2f",
+      "source_sha256": "89cf9c6834ccb08a4e87b816e77e13cf0ddbe8e11a1a752618f8082cbf39d634",
+      "styled_source_sha256": "5208cc8c8328e58b329226a44fec12080913d01ba3f324ce35bf909d46334944"
+    },
+    "ch20-orientation": {
+      "png_sha256": "7aa70c48aa34684870b7546467cfda801c1ad9882b5e773e43f9d20fcf1ebce3",
+      "source_sha256": "9056e26b3524a054e63feb6c02fc7d6555b0b909ad978daba58701e2ed7029ea",
+      "styled_source_sha256": "f048e7e227f3bf3978a7688d758f52ddc4d16d873b606c59fcb0763916bf8cea"
+    },
+    "ch20-sourcing": {
+      "png_sha256": "8e299957b4acb3d13dec943043a4ca908c4114ef6b67ae79a2e2007fad1f1f22",
+      "source_sha256": "a18c04c65602cc0d02c74c2e491b83acd511c8e55f68d8089650c1e1cf7e7ebf",
+      "styled_source_sha256": "82a16fde965b1a772730bbe831ba57c911a4303c8828e556fa12e3680ea74cf2"
+    },
+    "ch20-teams": {
+      "png_sha256": "35f2ede3b26b458eb10e39eedd54d9c9ffdf10a48b03f45f591b4f8a7debfaa2",
+      "source_sha256": "c3c91445f2302a8a65be103d7539be0f88a48a5cd94f3a613187451cc2b250cf",
+      "styled_source_sha256": "e34fbd20be6e594e96e2ff802628586623fc75de959b6020e546eee031194642"
     }
   },
   "style": {

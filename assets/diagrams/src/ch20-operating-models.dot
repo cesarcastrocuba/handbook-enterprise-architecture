@@ -1,0 +1,6 @@
+digraph G {
+ rankdir=TB;
+ subgraph cluster_hi { label="High process integration"; style=dashed; coord [class="focal", label="Coordination\nshared data,\nlocal processes"]; uni [label="Unification\nshared data\nand processes"]; }
+ subgraph cluster_lo { label="Low process integration"; style=dashed; div [label="Diversification\nindependent\nunits"]; rep [label="Replication\nshared processes,\nlocal data"]; }
+ coord->uni [style=invis]; div->rep [style=invis]; coord->div [style=invis];
+}
