@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ org [label="Organization units\ndivisions, functions,\nlocations"];
+ role [label="Roles and\ndecision rights"];
+ cap [class="focal", label="Capabilities"];
+ vs [label="Value stream\nstages"];
+ app [label="Applications"];
+ org->cap [label="owns or\nperforms"]; role->cap [label="accountable\nfor"]; vs->cap [label="enabled by"]; org->app [style=dashed, label="uses"];
+}

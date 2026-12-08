@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cap [label="Capture\nPT 2 min\nLT 5 min"];
+ src [class="focal", label="Source\nPT 1 min\nLT 9 h\n%C&A 72%"];
+ pick [label="Pick in store\nPT 12 min\nLT 18 h"];
+ ship [label="Hand to carrier\nPT 5 min\nLT 20 h"];
+ conf [label="Confirm\nPT 1 min\nLT 5 h"];
+ cap->src->pick->ship->conf;
+}

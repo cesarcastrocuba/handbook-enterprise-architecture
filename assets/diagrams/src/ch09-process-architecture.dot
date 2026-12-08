@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ l1 [label="Level 1\nprocess categories"];
+ l2 [label="Level 2\nprocess groups"];
+ l3 [class="focal", label="Level 3\nprocesses\nwith owners"];
+ l4 [label="Level 4 and below\nactivities and tasks\n(BPMN, procedures)"];
+ cap [label="Capabilities"];
+ app [label="Applications"];
+ l1->l2->l3->l4; l3->cap [style=dashed, label="enabled by"]; l3->app [style=dashed, label="automated by"];
+}
