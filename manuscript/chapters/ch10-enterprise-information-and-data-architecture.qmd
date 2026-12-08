@@ -751,14 +751,14 @@ calculations were retired.
 
 - DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd edition (2017): data
   governance, architecture, master data and quality.
-- Piethein Strengholt, *Data Management at Scale*, 2nd edition (2023): data distribution, domains and
+- Piethein Strengholt, *Data Management at Scale* (2020): data distribution, domains and
   products in large enterprises.
 - Zhamak Dehghani, *Data Mesh: Delivering Data-Driven Value at Scale* (2022): the four principles of data
   mesh.
 - Adam Bellemare, *Building an Event-Driven Data Mesh* (2023): event streams as data products.
 - Joe Reis and Matt Housley, *Fundamentals of Data Engineering* (2022): the data engineering lifecycle.
 - Marco Tranquillin, Valliappa Lakshmanan and Firat Tekiner, *Architecting Data and Machine Learning
-  Platforms* (2023): platform patterns and trade-offs.
+  Platforms* (2024): platform patterns and trade-offs.
 - ISO/IEC 27701, *Privacy information management*: requirements and guidance for managing personal data.
 - *Solutions Architecture Handbook*,
   [Chapter 9](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html):
