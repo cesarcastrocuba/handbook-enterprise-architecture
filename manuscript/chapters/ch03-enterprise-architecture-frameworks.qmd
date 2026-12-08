@@ -425,6 +425,8 @@ explains what each standard contributes.
 
 ![Figure 3.5 — Core concepts of architecture description in ISO/IEC/IEEE 42010](../../assets/diagrams/rendered/ch03-42010.png){#fig-3-5 width="100%"}
 
+The ISO/IEC/IEEE 42010 concepts of stakeholders, concerns, viewpoints and views apply at every level of the trilogy. At solution level, they shape the view set of one architecture description, which the *Solutions Architecture Handbook* covers in [Section 5.1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html#sec_5_1).
+
 ### 3.5.1 ISO/IEC/IEEE 42010: Architecture Description
 
 **Definition.** ISO/IEC/IEEE 42010:2022 specifies requirements for architecture descriptions,

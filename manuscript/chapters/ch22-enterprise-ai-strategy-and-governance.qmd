@@ -550,7 +550,7 @@ Choose how teams access models.
 :::
 
 The *Software Architecture Handbook* describes model-backed components inside a system in
-[Section 25.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec_25_1).
+[Section 25.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-model-backed-components).
 
 ## 22.5 AI in the EA Practice {#sec-ai-in-ea-practice}
 
@@ -679,7 +679,7 @@ Choose how architects use AI.
 
 The *Software Architecture Handbook* describes AI-assisted development and spec-driven development inside a
 system in
-[Section 25.3](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec_25_3).
+[Section 25.3](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-ai-assisted-development).
 
 ## 22.6 Worked Example — Governing Generative AI in Customer Service {#sec-ai-worked-example}
 

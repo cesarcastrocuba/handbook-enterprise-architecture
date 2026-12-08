@@ -648,7 +648,7 @@ Choose how to respond when a transformation is off track.
 :::
 
 The *Software Architecture Handbook* describes large-scale change and deprecation inside a codebase in
-[Section 23.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec_23_5).
+[Section 23.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-large-scale-change).
 
 ## 19.6 Worked Example — Retiring the Legacy ERP {#sec-transformation-worked-example}
 

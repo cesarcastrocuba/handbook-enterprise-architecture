@@ -67,7 +67,7 @@ to one another.
 **What it includes.** Conceptual models maintained by enterprise and data architects. Logical models for
 shared data — integration contracts, master data, data products — maintained by data architects with
 domain teams. Physical models owned by the teams that build each system, as described in the
-[*Software Architecture Handbook*, Chapter 10](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html).
+[*Software Architecture Handbook*, Section 10.1](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html#sec-data-models).
 Traceability from conceptual concepts to the logical entities and to the systems of record.
 
 **Why it is needed.** Enterprise architects who model physical schemas centrally become a bottleneck; those

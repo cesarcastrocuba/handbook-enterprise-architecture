@@ -431,7 +431,7 @@ Choose the level at which to report delivery measures.
 :::
 
 The *Software Architecture Handbook* relates delivery performance to the architecture of a single system in
-[Section 24.4](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec_24_4).
+[Section 24.4](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-delivery-performance).
 
 ## 21.4 Portfolio Health Measures {#sec-portfolio-health}
 

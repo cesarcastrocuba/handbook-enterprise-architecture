@@ -392,6 +392,8 @@ analysis and the analysis of business goals as drivers of quality.
 
 ![Figure 7.4 — A simplified Wardley-style value chain for order fulfilment, labelled by evolution stage](../../assets/diagrams/rendered/ch07-wardley.png){#fig-7-4 width="100%"}
 
+A Wardley map shows which components are commodities and which differentiate the business. At solution level, the same distinction drives the choice to build, buy or compose a capability, which the *Solutions Architecture Handbook* treats in [Section 17.11](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_11).
+
 ### 7.4.1 Wardley Maps
 
 **Definition.** A Wardley map, developed by Simon Wardley, places the components needed to meet a user

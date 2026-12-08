@@ -161,6 +161,8 @@ section explains ITIL and ISO/IEC 20000 and the interfaces that matter.
 
 ![Figure 4.2 — The service value system and its links to architecture and certification](../../assets/diagrams/rendered/ch04-itil-svs.png){#fig-4-2 width="100%"}
 
+Service management practices reach each solution as production readiness criteria and as the incident, change and service-level processes it must join before go-live. The *Solutions Architecture Handbook* applies them to a single solution in [Section 15.3](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_3).
+
 ### 4.2.1 ITIL 4 and the Service Value System
 
 **Definition.** ITIL is a widely used body of guidance for service management, now published by
