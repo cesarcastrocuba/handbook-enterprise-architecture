@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ prob [label="Problem or\nopportunity\n(outcome gap)"];
+ opts [label="Options\nincluding\ndo minimum"];
+ bc [class="focal", label="Business case\ncosts, benefits,\nrisks, architecture fit"];
+ dec [label="Investment\ndecision"];
+ prob->opts->bc->dec;
+}

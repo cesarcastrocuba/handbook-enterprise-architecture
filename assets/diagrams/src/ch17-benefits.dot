@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ out [label="Outputs\n(capabilities,\nsystems)"];
+ chg [label="Business\nchange\n(adoption)"];
+ ben [class="focal", label="Benefits\nmeasured by\nbenefit owners"];
+ obj [label="Strategic\noutcomes"];
+ out->chg->ben->obj;
+ obj->out [style=dashed, label="feedback"];
+}

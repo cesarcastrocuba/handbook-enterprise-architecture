@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ tco [class="focal", label="Total cost\nof ownership"];
+ acq [label="Acquisition\nand build"];
+ run [label="Run and\noperate"];
+ chg [label="Change and\nupgrade"];
+ bus [label="Business-side\ncosts"];
+ exitc [label="Exit and\ndecommissioning"];
+ tco->acq; tco->run; tco->chg; tco->bus; tco->exitc;
+}
