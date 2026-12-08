@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ single [label="Single provider\nmaximum use of\nmanaged services"];
+ primary [class="focal", label="Primary provider\nplus portability\nfor critical services"];
+ best [label="Best of breed\nservices from\nseveral providers"];
+ active [label="Active-active\nacross providers"];
+ single->primary->best->active [label="more portability,\nmore cost"];
+}

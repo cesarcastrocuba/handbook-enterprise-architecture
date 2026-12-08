@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ idp [class="focal", label="Internal developer\nplatform"];
+ data [label="Data\nplatform"];
+ int [label="Integration\nplatforms"];
+ edgep [label="Store edge\nplatform"];
+ lz [label="Cloud landing zones\nand infrastructure"];
+ idp->lz; data->lz; int->lz; edgep->lz [style=dashed];
+}
