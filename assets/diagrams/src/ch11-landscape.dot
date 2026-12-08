@@ -1,0 +1,6 @@
+digraph G {
+ rankdir=TB;
+ subgraph cluster_om { label="Order Management"; cap1 [label="Order Capture\n4 applications"]; cap2 [class="focal", label="Order Orchestration\nERP, new service"]; cap3 [label="Returns Management\nPOS, call-centre tool"]; }
+ subgraph cluster_sc { label="Supply Chain"; cap4 [label="Inventory Visibility\nERP, stock data product"]; cap5 [label="Warehousing\nWMS"]; }
+ cap1->cap2; cap2->cap4; cap2->cap5;
+}

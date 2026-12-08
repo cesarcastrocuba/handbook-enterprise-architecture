@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ node [width=2.6];
+ inv [class="focal", label="Invest\nhigh business fit,\nhigh technical fit"];
+ mig [label="Migrate\nhigh business fit,\nlow technical fit"];
+ tol [label="Tolerate\nlow business fit,\nhigh technical fit"];
+ eli [label="Eliminate\nlow business fit,\nlow technical fit"];
+ {rank=same; mig; inv;}
+ {rank=same; eli; tol;}
+ mig->inv [style=invis]; eli->tol [style=invis]; mig->eli [style=invis]; inv->tol [style=invis];
+}

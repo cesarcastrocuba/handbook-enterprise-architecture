@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ app [class="focal", label="Application record\nidentifier, owners,\nlifecycle, criticality"];
+ cap [label="Capabilities\nsupported"];
+ tech [label="Technology\nand hosting"];
+ cost [label="Cost and\ncontracts"];
+ data [label="Data and\ninterfaces"];
+ risk [label="Risk, compliance,\nresilience"];
+ app->cap; app->tech; app->cost; app->data; app->risk;
+}

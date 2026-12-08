@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ plan [label="Planned"];
+ dev [label="In\ndevelopment"];
+ prod [class="focal", label="In production\nstrategic or\ntolerated"];
+ sun [label="Sunset\nno new use"];
+ ret [label="Retired and\ndecommissioned"];
+ plan->dev->prod->sun->ret;
+}

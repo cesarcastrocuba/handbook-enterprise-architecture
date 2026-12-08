@@ -703,7 +703,7 @@ year, the outcome measures were reported quarterly against the vision.
 - Object Management Group, *Business Motivation Model*: ends, means, influencers and assessments.
 - The Open Group, *The TOGAF Standard, 10th Edition* (2025): Phase A, stakeholder management and business
   scenarios.
-- Len Bass, Paul Clements and Rick Kazman, *Software Architecture in Practice*, 4th edition (2021):
+- Len Bass, Paul Clements and Rick Kazman, *Software Architecture in Practice*, 4th edition (2022):
   business goals and their influence on architecture.
 - *Solutions Architecture Handbook*,
   [Chapter 1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch01-architecture-requirements.html):
