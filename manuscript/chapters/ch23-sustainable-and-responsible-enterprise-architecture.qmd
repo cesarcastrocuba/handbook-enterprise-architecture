@@ -175,6 +175,27 @@ business services (Chapter 15).
 in resilience planning, and in sustainability disclosures about climate risk, uses the same architecture
 models for two purposes.
 
+### 23.1.9 Assurance of Sustainability Information
+
+**Definition.** Assurance of sustainability information is the independent examination of reported
+sustainability data and of the processes and controls that produce it, at a limited or reasonable level of
+assurance.
+
+**Purpose.** It gives investors, regulators and other readers confidence that sustainability statements are
+as reliable as financial statements, and it sets requirements for the data architecture behind them.
+
+**What it includes.** Documented reporting boundaries and calculation methods. Lineage from each reported
+figure back to its source systems. Controls over data collection, transformation and estimation, with
+evidence that they operate. Versioned emission factors and methods, so that a figure can be reproduced.
+Management review and sign-off before publication. Readiness reviews with the assurance provider before the
+first assured report.
+
+**Why it is needed.** Under the CSRD, sustainability statements are subject to limited assurance, and
+auditors test data in the same way they test financial data: by tracing figures to sources and checking
+controls. Data assembled in spreadsheets each year cannot be traced or reproduced. Designing the
+sustainability data product with lineage and controls from the start, as the finance function already does
+for financial reporting, avoids an expensive retrofit and makes the assurance cheaper each year.
+
 **Example.** The reference retailer fell within the amended CSRD thresholds and prepared for its first
 report covering financial year 2027. Its materiality assessment identified climate change, packaging waste
 and working conditions in the supply chain as material. Architects designed a sustainability data product
@@ -326,6 +347,27 @@ the enterprise's own reporting.
 **Why it is needed.** Most technology emissions are scope 3 and controlled by suppliers. The enterprise's
 main lever over them is what it asks for when it buys. Architecture clauses in procurement templates
 (Chapter 18) are the natural place to add these requirements.
+
+### 23.2.9 Carbon-Aware Workload Design
+
+**Definition.** Carbon-aware design shifts flexible computing work in time or location so that it runs when
+and where electricity has a lower carbon intensity, and shapes demand so that less work is done at
+high-intensity times.
+
+**Purpose.** It reduces the emissions of workloads that cannot be made smaller, without reducing the service
+users receive.
+
+**What it includes.** Identification of flexible workloads, such as batch analytics, model training, backups
+and report generation, with their deadlines. Carbon-intensity data for the regions in use, from the grid
+operator or a data provider. Schedulers and platform features that defer or move work within its deadline.
+Data residency and latency constraints that limit where work may move. Measurement of the effect using the
+same method as other technology emissions.
+
+**Why it is needed.** Grid carbon intensity varies widely by hour and by region. A workload that can wait a
+few hours or run in another permitted region can cut its emissions with no change to the code that does the
+work. The architecture decision is mostly about the platform: if the shared scheduler and data platform
+support deadline-based scheduling, every team can benefit; if they do not, each team must build its own.
+Carbon awareness complements, and does not replace, reducing the work itself.
 
 **Example.** The reference retailer's first technology footprint showed that store and office devices
 accounted for about half of technology emissions, data centres for about a third and cloud services for the
@@ -642,6 +684,27 @@ ship-from-store picking.
 exclude employees and limit hiring. Applying the same standard and design system internally costs little
 once it exists for customers, and it supports inclusion commitments.
 
+### 23.4.9 Accessibility Information and User Feedback
+
+**Definition.** Accessibility information is what an organization publishes about how accessible its
+products and services are, and user feedback is the channel through which people report barriers and receive
+a response.
+
+**Purpose.** It lets users with disabilities know what to expect and how to get help, and it gives the
+enterprise a steady source of evidence about barriers that testing missed.
+
+**What it includes.** Accessibility information for each customer-facing service, describing conformance,
+known limitations and alternatives, as accessibility regulation such as the European Accessibility Act
+requires for services in its scope. A feedback route reachable from every service, with a response time
+target. Triage of reports into the defect process of the owning product team, with accessibility defects
+classified by severity like any other defect. Periodic review of reports to find patterns that point to the
+design system, a paved road or a supplier rather than to one product.
+
+**Why it is needed.** Automated and expert testing find many barriers, but users find the ones that matter
+most to them. When feedback reaches the owning team and patterns reach the design system owner, one report
+can fix a component used across dozens of journeys. Publishing accurate information about limitations is
+also an obligation in its own right, and it builds trust that a claim of full conformance does not.
+
 **Example.** The reference retailer adopted WCAG 2.2 AA as an enterprise standard ahead of the European
 Accessibility Act deadline, rebuilt its design system components to meet it and audited the checkout, account
 and returns journeys on web and mobile. Self-checkout terminals in stores were added to the audit after an
@@ -701,6 +764,27 @@ and use.
 summarized for employees, together with guidance for teams on the green software practices built into the
 paved roads, so that product teams could see how their own decisions contributed.
 
+**Data, method and assurance.** The technology emissions calculation was documented as part of the
+sustainability data product: boundaries (owned and leased sites, devices, cloud services, and purchased
+goods for technology), emission factors with their versions, allocation rules for shared cloud costs by tag,
+and estimation rules for suppliers that provided no data. Lineage ran from each reported figure to
+procurement records, meter readings and provider reports. Finance added two controls, a monthly
+reconciliation of cloud emissions with cloud invoices and a quarterly review of estimated values, and the
+same evidence was used in the auditors' readiness review.
+
+**Carbon-aware batch processing.** After the order services moved to the cloud, the data platform team added
+deadline-based scheduling to the shared orchestration platform. Overnight stock reconciliation, the weekly
+demand-forecast retraining and report generation were given deadlines rather than fixed start times and ran
+in the lowest-intensity window before their deadline, within the European regions permitted by the data
+residency standard. The change took one platform release and was available to every team on the paved road;
+within six months, about a third of scheduled batch runs used it.
+
+**Decision trace.** The design authority recorded the sustainability criterion as an addition to the
+existing review checklist rather than a separate review, so that teams answered it once with the other
+architecture questions. The decisions to extend the handheld refresh cycle and to add carbon to the data
+centre exit case were recorded with their assumptions, including expected battery replacement rates and
+provider region data, and given review dates so that they could be revisited if the assumptions changed.
+
 **Alternatives considered.** Buying certificates to cover data centre electricity without changing the
 estate was rejected as a substitute for reduction, because it would not change the emissions profile of the
 technology itself. Measuring SCI for every product immediately was rejected; the team started with the
@@ -727,6 +811,7 @@ readiness review.
 | Accessibility standard | WCAG 2.2 AA; checkout, account and returns journeys audited; self-checkout added |
 | Ethics review panel | Monthly; reviewed workforce scheduling feature |
 | Sustainability data product owner | Finance |
+| Carbon-aware batch scheduling | On the shared orchestration platform; ~1/3 of scheduled batch runs after 6 months |
 
 : Reference retailer sustainability and responsibility facts
 
@@ -745,6 +830,9 @@ readiness review.
 - Privacy by design is provided through shared capabilities and standards.
 - Manipulative design patterns are prohibited in the design system.
 - WCAG 2.2 AA is an enterprise standard implemented in the design system.
+- Sustainability data has documented methods, lineage and controls ready for assurance.
+- Flexible workloads can be scheduled by carbon intensity on the shared platform.
+- Accessibility information is published and user feedback reaches the owning team.
 - Accessibility is tested automatically, manually and with disabled users, and required in procurement.
 - Sustainability, ethics and accessibility measures appear in the architecture scorecard.
 :::
