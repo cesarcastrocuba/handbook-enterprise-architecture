@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ app [label="Risk appetite\nboard"];
+ reg [label="Enterprise risk\nregister"];
+ arch [class="focal", label="Architecture\nrisk views\nservices, apps,\nsuppliers"];
+ treat [label="Treatment\ncontrols, design,\nroadmap"];
+ mon [label="Monitoring\nand reporting"];
+ app->reg->arch->treat->mon; mon->reg [style=dashed];
+}

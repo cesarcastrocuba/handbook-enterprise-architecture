@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ pol [class="focal", label="Policy decision\nidentity, device,\ncontext, risk"];
+ id [label="Identity"];
+ dev [label="Devices"];
+ net [label="Networks"];
+ app [label="Applications and\nworkloads"];
+ data [label="Data"];
+ id->pol; dev->pol; pol->net; pol->app; pol->data;
+}

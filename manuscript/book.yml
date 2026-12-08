@@ -15,6 +15,7 @@ chapters:
   - chapters/ch12-enterprise-integration-and-api-strategy.qmd
   - chapters/ch13-technology-architecture-and-standards.qmd
   - chapters/ch14-cloud-and-platform-strategy.qmd
+  - chapters/ch15-enterprise-security-architecture-and-risk.qmd
 back: []
 appendices: []
 references: []

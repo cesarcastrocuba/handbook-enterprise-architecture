@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ req [label="Obligations\nlaws, standards,\ncontracts"];
+ ctl [class="focal", label="Common control\nframework\none control, many\nrequirements"];
+ impl [label="Implementations\nguardrails, platforms,\nprocesses"];
+ ev [label="Evidence\ncontinuous,\nautomated"];
+ req->ctl->impl->ev;
+}
