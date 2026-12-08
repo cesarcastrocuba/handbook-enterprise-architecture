@@ -1,0 +1,64 @@
+# Conclusions {.unnumbered}
+
+Enterprise architecture is the discipline of keeping an enterprise's business and technology landscape coherent while it changes: deciding which capabilities, information, applications and technologies it needs, in which order to change them, and how those decisions are funded, governed and measured. The chapters of this handbook cover the practice, frameworks, models, strategy, portfolios, roadmaps, investment, governance, transformation and emerging concerns. They apply the same small set of ideas: start from strategy and outcomes, model only what decisions need, make the target and the path to it explicit, put architecture into the places where money and authority are exercised, govern in proportion to risk, and show with evidence what has changed. This section draws those ideas together, shows how the chapters build on one another, and suggests how to put the handbook to work in a practice.
+
+## Cross-Cutting Principles
+
+::: {.rc2-list-group}
+1. **Architecture serves decisions.** The value of enterprise architecture lies in better decisions about strategy, investment and change, not in the models it produces. Every model, principle and review is justified by the decision it informs (Chapters 1 and 2).
+2. **Start from strategy and outcomes.** Drivers, goals and measurable outcomes come before targets and technologies; the target is the architectural expression of strategy, not a technology wish list (Chapter 7).
+3. **Capabilities are the stable frame.** Capabilities and value streams outlast organization charts and applications, which makes them the common language for planning, investment and transformation (Chapters 8, 9 and 19).
+4. **Model only as deeply as decisions require.** Detail is proportional to the horizon and to the cost of being wrong; a current, trusted repository beats a complete, stale one (Chapters 3, 5 and 16).
+5. **Frameworks are tailored, not adopted whole.** TOGAF, Zachman and the ISO/IEC/IEEE standards are toolkits; adjacent frameworks such as COBIT, ITIL, SAFe and MSP are connected through shared identifiers and touchpoints rather than duplicated (Chapters 3 and 4).
+6. **Principles bite only when they shape choices.** A small set of principles, each with rationale and implications, turned into standards, paved roads and policy as code, guides thousands of decisions without a meeting (Chapters 6 and 18).
+7. **Information has owners, and each business object has one system of record.** Data domains, master data and data products make information trustworthy and reusable across the enterprise, including for AI (Chapters 10 and 22).
+8. **Portfolios are managed, not accumulated.** Applications, interfaces, technologies and platforms are assessed regularly and given dispositions; retiring is as important as introducing (Chapters 11–14).
+9. **Security and resilience derive from business risk.** Important business services, impact tolerances and risk appetite drive security services, controls and recovery design, and they are tested against severe but plausible scenarios (Chapter 15).
+10. **Every target needs a path.** Gaps, work packages, dependencies and a few stable transition architectures turn a target into something the enterprise can fund and deliver; temporary architecture has an owner and a removal date (Chapter 16).
+11. **Money is where architecture has leverage.** Architecture belongs in business cases, portfolio prioritization, total cost of ownership and benefits tracking, and the funding model shapes how architecture must work (Chapter 17).
+12. **Govern in proportion to risk, and automate the rest.** Clear decision rights, tiered reviews, architecture contracts and policy as code make governance fast for routine change and strong where risk is high (Chapter 18).
+13. **Change is incremental, reversible and adopted.** Large transformations are decomposed into slices behind stable interfaces, people are prepared for each change, and success includes switching off the old (Chapter 19).
+14. **Architecture and organization are designed together.** Operating models, product boundaries, team structures, sourcing and culture determine which architectures can be built and sustained (Chapter 20).
+15. **Measure use and outcomes, and guard against gaming.** The practice reports how architecture shapes decisions and how the estate's health changes, with paired measures and honest stories (Chapter 21).
+16. **New concerns become enterprise qualities.** AI, sustainability, ethics and accessibility are governed through the same mechanisms as other qualities: principles, standards, platforms, reviews and measures (Chapters 22 and 23).
+:::
+
+## How the Chapters Fit Together
+
+The chapters are ordered so that each one relies mainly on those before it.
+
+- **The practice and its foundations (Chapters 1–6).** The foundations chapter defines enterprise architecture, its domains and its value, and places it beside solutions and software architecture. The practice chapter sets up the mandate, operating model, roles and services through which architecture reaches decisions. The frameworks chapters provide the methods and vocabulary, from TOGAF and Zachman to COBIT, ITIL, SAFe and industry reference models, and show how to tailor and connect them. Modelling and the repository give the practice its shared memory, and principles, policies and standards turn direction into rules that teams can follow.
+- **Strategy and business architecture (Chapters 7–10).** Strategy and business motivation turn the enterprise's intentions into drivers, goals, outcomes and an architecture vision. Capability modelling provides the stable frame that the rest of the book uses. Value streams, processes and organization show how value flows and who performs the work. Enterprise information and data architecture defines the concepts, domains, master data and data products on which processes, analytics and AI depend.
+- **The application and technology landscape (Chapters 11–15).** Application portfolio management assesses and rationalizes what the enterprise runs. Integration and API strategy shapes how applications and partners connect. Technology architecture and standards manage the technology portfolio and its lifecycle. Cloud and platform strategy decides where workloads run and which internal platforms reduce the load on teams. Security, risk and resilience connect all of these to the enterprise's appetite for risk and to its important business services.
+- **Planning, investment and governance (Chapters 16–18).** Gap analysis, roadmaps and transition architectures turn targets into executable paths. Investment, portfolio and value management bring architecture into funding decisions and benefits tracking. Governance gives decisions clear owners, reviews in proportion to risk and automation for checkable rules.
+- **Change, organization and emerging topics (Chapters 19–23).** Transformation and modernization apply the earlier chapters to the largest changes an enterprise makes: core replacements, mergers, acquisitions and divestitures. Operating model and organization design align people and structures with architecture. Measuring EA closes the loop by showing what the practice has changed. Enterprise AI and sustainable and responsible architecture show how new concerns are absorbed into the same mechanisms.
+
+## The Reference Scenario as One Story
+
+The worked examples follow one fictitious omnichannel retailer through a three-year strategy, and together they form a single case. The retailer framed its practice as federated and decision-driven, tailored TOGAF into three levels of work and connected it to COBIT, ITIL and lean portfolio management. It built a capability map in which order orchestration, stock visibility and last-mile fulfilment were differentiating, analysed its fulfil-order value stream, and created a stock data product that let it promise most online orders from a single view of stock. It rationalized its application portfolio, wrapped its legacy ERP behind APIs, consolidated technologies and integration platforms, moved important services out of an ageing data centre and mapped the resilience of its important business services.
+
+It then turned that architecture into a roadmap and funded it through business cases with measured benefits. It integrated an acquired competitor in three tranches, retired its ERP slice by slice, redesigned governance from gates to guardrails, reorganized technology around value streams, adopted a board scorecard for architecture, governed generative AI in customer service and made its data centre exit count for sustainability. Appendix A brings these examples together with the canonical facts of the scenario. The companion books describe the same retailer's checkout at solution and system level, so that a reader can follow one decision, such as the Orders API, from enterprise direction to code.
+
+## Putting the Handbook to Work
+
+The handbook is most useful when its ideas become part of a practice's daily work rather than a one-time reading. The following sequence is a practical way to start, whatever the maturity of the practice:
+
+1. **Agree the mandate and the decisions architecture will inform.** Use Chapters 1 and 2 to write a short charter, name the sponsor and choose the operating model of the practice.
+2. **Build the minimum shared models.** A capability map, an application portfolio linked to it and a small set of principles are enough to start influencing decisions (Chapters 5, 6, 8 and 11).
+3. **Get into the money.** Add an architecture section to the business case template and architecture criteria to portfolio scoring (Chapter 17).
+4. **Make the target and the path visible.** Publish a strategic target and a roadmap with confidence levels, even if both are coarse at first (Chapter 16).
+5. **Make governance fast.** Introduce decision rights, risk-based tiers and the first policies as code before adding new review forums (Chapter 18).
+6. **Measure and report.** Start a small scorecard of use and outcome measures, and include one story each quarter of a decision that architecture changed (Chapter 21).
+7. **Assess and improve.** Use the governance and assurance checklist (Appendix D) and a maturity model to plan the next year of the practice.
+
+Each step produces value on its own, and none requires the others to be complete. The appendices support them with artifact schemas (Appendix B), reference models and viewpoints (Appendix C), patterns and anti-patterns (Appendix E), a decision catalog (Appendix F) and a glossary (Appendix G).
+
+## Looking Ahead
+
+Several developments will shape enterprise architecture in the coming years. Generative AI is changing both the enterprise's landscape and the architect's own work: it adds new kinds of systems to govern and new tools for harvesting, analysing and explaining architecture, with new risks of plausible but wrong output. Regulation is expanding into AI, operational resilience, sustainability and accessibility, and it changes frequently, so practices need ways to track obligations and map them to controls and architecture decisions. Modelling languages and frameworks are evolving, such as the simplification announced with ArchiMate 4 and the product lifecycle focus of ITIL Version 5, and practices will need to decide when and how to adopt them. Product and platform operating models continue to push architecture from approval towards guardrails, platforms and transparency.
+
+None of these developments changes the core of the discipline. Enterprises will still need to decide what capabilities they need, which investments to make and in which order, how to manage risk and how to know whether change is working. The tools, frameworks and regulations will change; the need for a coherent, decision-oriented view of the enterprise will not.
+
+## A Closing Note on the Trilogy
+
+This handbook completes an architecture trilogy. The *Enterprise Architecture Handbook* sets direction and context for the whole organization. The *Solutions Architecture Handbook* designs one solution across systems and teams within that context. The *Software Architecture Handbook* gives one system its internal structure. The three share one reference scenario and link to each other, so that a decision can be followed from the enterprise target to a solution design and into code, and evidence from code and solutions can be traced back to the enterprise's choices. Architecture at every level works best when the levels speak to each other: when enterprise architects understand what their principles cost to implement, and when software and solutions architects understand why the enterprise asks for them. The trilogy is intended to make that conversation easier.
