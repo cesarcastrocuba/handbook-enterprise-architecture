@@ -125,16 +125,28 @@ Reference models accelerate the first version of a model and support comparison 
 
 ## C.6 Framework Crosswalk
 
-The enterprise architecture practice interacts with several frameworks. Table C.7 shows, for the main EA activities, where each framework contributes. It is a summary of Chapters 3 and 4, intended for practices that must explain to auditors or partners how their methods relate.
+The enterprise architecture practice interacts with several frameworks. Table C.7 and Table C.8 show, for the main EA activities, where each framework contributes; the first covers the architecture, governance and IT management frameworks, the second the agile, programme and architecture standards. It is a summary of Chapters 3 and 4, intended for practices that must explain to auditors or partners how their methods relate.
 
-| EA activity | TOGAF ADM | COBIT 2019 | ITIL | IT4IT | SAFe | MSP / PMBOK | ISO/IEC/IEEE |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Practice and governance | Preliminary phase; architecture governance | APO03; EDM01 | — | Strategy to portfolio | Enterprise architect role | — | 42020 governance and management |
-| Strategy and vision | Phase A | APO02 | — | Strategy to portfolio | Strategic themes | Programme vision | 42010 concerns |
-| Business, data, application and technology architecture | Phases B–D | APO03, BAI02 | Service design inputs | — | Architectural runway | — | 42010 views |
-| Opportunities and roadmaps | Phases E–F | APO05 | — | Strategy to portfolio | Portfolio kanban | Tranches; schedule | 42020 |
-| Implementation governance | Phase G | BAI01, BAI06 | Change enablement | Requirement to deploy | Enablers, definition of done | Stage gates | 42030 evaluation |
-| Architecture change | Phase H | APO03 | Continual improvement | Detect to correct | Inspect and adapt | Lessons learned | 42020 |
-| Requirements management | Central to the ADM | BAI02 | — | Requirement to deploy | Backlogs | Requirements | — |
+| EA activity | TOGAF ADM | COBIT 2019 | ITIL | IT4IT |
+| :--- | :--- | :--- | :--- | :--- |
+| Practice and governance | Preliminary phase; architecture governance | APO03; EDM01 | — | Strategy to portfolio |
+| Strategy and vision | Phase A | APO02 | — | Strategy to portfolio |
+| Business, data, application and technology architecture | Phases B–D | APO03, BAI02 | Service design inputs | — |
+| Opportunities and roadmaps | Phases E–F | APO05 | — | Strategy to portfolio |
+| Implementation governance | Phase G | BAI01, BAI06 | Change enablement | Requirement to deploy |
+| Architecture change | Phase H | APO03 | Continual improvement | Detect to correct |
+| Requirements management | Central to the ADM | BAI02 | — | Requirement to deploy |
 
-: Crosswalk between EA activities and frameworks
+: Crosswalk between EA activities and architecture, governance and IT management frameworks
+
+| EA activity | SAFe | MSP / PMBOK | ISO/IEC/IEEE 42010, 42020, 42030 |
+| :--- | :--- | :--- | :--- |
+| Practice and governance | Enterprise architect role | — | 42020 governance and management |
+| Strategy and vision | Strategic themes | Programme vision | 42010 concerns |
+| Business, data, application and technology architecture | Architectural runway | — | 42010 views |
+| Opportunities and roadmaps | Portfolio kanban | Tranches; schedule | 42020 |
+| Implementation governance | Enablers, definition of done | Stage gates | 42030 evaluation |
+| Architecture change | Inspect and adapt | Lessons learned | 42020 |
+| Requirements management | Backlogs | Requirements | — |
+
+: Crosswalk between EA activities and agile, programme and architecture standards
