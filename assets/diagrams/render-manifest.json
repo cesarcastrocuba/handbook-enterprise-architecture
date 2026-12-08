@@ -599,6 +599,31 @@
       "png_sha256": "7e220559d8402adac4c38fca29672d6c8209dc032f30f1eeafac2adc6a7b8593",
       "source_sha256": "e118d5c2f387c1eb543229da30d4d7ac05a612946286de1b42b3cea1aa87578d",
       "styled_source_sha256": "fa12903586296d6ee5a66b11007bc6f5dadf7f09b6c8fc56814f4fc443731b8e"
+    },
+    "ch22-governance": {
+      "png_sha256": "dc97cae4103d64f626d77d2943a398f3fd3a92eefe085fd68d4f7135fb6a3fa4",
+      "source_sha256": "025b27b75908552514533784240618bbc99373194994f70aa04b1512a636809b",
+      "styled_source_sha256": "4da3353e9bf6d00fb41803bcff77c8e7a22f45ca2e1ed08bf7e691514a19452f"
+    },
+    "ch22-platform": {
+      "png_sha256": "3aa7df9387d01b0abc14da3516af04ac69b9d3a5462dd8307967d2f74e069625",
+      "source_sha256": "544d4cc0c9f2be20ebf1d3efe45ee0f3619b3cd48c05a19fa0ec4ec23876a3c3",
+      "styled_source_sha256": "5d5ffeec1eeed96ad8f9dbdd1979b008e2c59fc200dc448f2c658f84be9e08f3"
+    },
+    "ch22-portfolio": {
+      "png_sha256": "24acb6bd21735fceeaa8bad1b0c7707c99b25d95116c60451435b1354b83adbc",
+      "source_sha256": "660a708676e8aafeeb8ca8a304c9575acd8a2666d896b7c16f9821781cd3fcdb",
+      "styled_source_sha256": "b611580cf7c87dbc75e2da804a8374ce705b6f1230534aa361d3fc63c9b6cca0"
+    },
+    "ch22-practice": {
+      "png_sha256": "19ccc97764a222818c95cce35521846875809e3a9a83618953289847100eb3d0",
+      "source_sha256": "53acdcb197908752a283e5bd1144f6c8a68216187d3a6013327532a2f0cc5c3f",
+      "styled_source_sha256": "1893048ff8017bd8cef4998203d65d23ccb5766bdcefad23f3d460f7c737693b"
+    },
+    "ch22-strategy": {
+      "png_sha256": "06744b61945d24cb7176dfea099bfba82a4c7dcae21d5330fbe7f571b6036bb8",
+      "source_sha256": "7aec8d12c85444bcc8e13cc8ad0b7a2fd40763970ecf927420f3ffe101dd937a",
+      "styled_source_sha256": "74f6ca0d0309886e419e6f57e8b49340953b3d14963c898fcd74522c517a4394"
     }
   },
   "style": {

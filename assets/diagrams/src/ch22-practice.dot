@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ repo [label="Architecture\nrepository"];
+ ai [class="focal", label="AI assistance\nharvesting, analysis,\ndrafting"];
+ arch [label="Architect\nreview and\ndecision"];
+ repo->ai->arch; arch->repo [style=dashed];
+}

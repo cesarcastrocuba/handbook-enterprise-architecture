@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ apps [label="AI-enabled products\nand assistants"];
+ gw [class="focal", label="Model gateway\nrouting, policy,\nlogging, cost"];
+ eval [label="Evaluation\nservice"];
+ know [label="Retrieval over\ngoverned knowledge"];
+ data [label="Data products\nand lakehouse"];
+ models [label="Hosted and\nexternal models"];
+ apps->gw; gw->models; apps->know->data; apps->eval;
+}
