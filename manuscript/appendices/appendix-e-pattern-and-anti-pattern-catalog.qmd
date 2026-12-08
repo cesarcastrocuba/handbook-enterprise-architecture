@@ -1,0 +1,138 @@
+# Appendix E — Pattern and Anti-Pattern Catalog
+
+This appendix collects the recurring enterprise-level solutions described in the book as patterns, and the recurring failures as anti-patterns. A pattern here is a proven way to resolve a problem that recurs across enterprises, stated with the context in which it works and the price it carries. An anti-pattern is a response that looks reasonable, is common, and reliably produces worse results than the alternatives. Both are written at enterprise scale: they concern the practice, the portfolio, the operating model and the shared platforms, not the internal design of one system.
+
+**How to read an entry.** Each pattern names the problem it addresses, the solution in one or two sentences, the main trade-off and the section where it is explained with an example from the reference retailer. Each anti-pattern names the symptoms that reveal it, the usual cause and the remedy. Use the catalogue as a vocabulary in reviews: naming a pattern shortens a discussion, and naming an anti-pattern makes a concern easier to raise without blaming a person.
+
+**Relation to solution patterns.** Patterns for the structure of a single solution, such as integration, resilience and data patterns at system level, are catalogued in the *Solutions Architecture Handbook*, [Appendix H](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-h-pattern-catalog.html), and its anti-patterns in [Appendix I](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-i-anti-pattern-catalog.html). Patterns for the inside of one system are in the *Software Architecture Handbook*. The enterprise patterns below often decide which of those solution patterns are offered as paved roads.
+
+## E.1 Practice and Governance Patterns
+
+These patterns shape how the architecture function works with the rest of the enterprise (Chapters 2, 6 and 18).
+
+| Pattern | Problem | Solution | Trade-off | See |
+| :--- | :--- | :--- | :--- | :--- |
+| Federated practice | A central team cannot know every domain, and fully embedded architects drift apart | A small core team owns the metamodel, principles and cross-domain decisions; domain architects sit in the domains and form a community | Requires strong shared standards and regular calibration between architects | Sections 2.2 and 2.6 |
+| Architecture brief | Teams start design without enterprise context and rediscover constraints late | A short brief issued before design gives scope, constraints, decisions already taken and escalation thresholds | The brief must be fast to produce or it becomes another gate | Sections 2.4 and 3.8 |
+| Tiered review | Uniform reviews waste effort on low-risk work and give too little to high-risk work | Triage initiatives into tiers with published criteria and scale the review to the tier | Criteria need tuning; misclassification must be cheap to correct | Sections 18.2 and 18.7 |
+| Guardrails over gates | Approval gates slow delivery and are bypassed | Express mandatory standards as automated checks in the delivery pipeline and reserve human review for decisions | Only rules that can be checked automatically benefit; the rest still need review | Sections 6.4 and 18.4 |
+| Paved road | Standards that say "no" without offering a path are ignored | Provide supported, pre-approved ways to build common things, with the standards built in | Platform teams must fund and maintain the road; teams leaving it need a clear exception path | Section 6.4 |
+| Time-boxed dispensation | Exceptions become permanent and invisible | Grant exceptions with an owner, a reason, compensating controls and an expiry date, and analyse them for patterns | Needs a register and follow-up; repeated exceptions to one rule mean the rule should change | Section 6.5 |
+| Decision rights matrix | Nobody knows who decides, so decisions are escalated or never taken | Publish which body decides each type of architecture decision and who is consulted | Must be kept current as the organization changes | Section 18.1 |
+| Design authority with domain councils | One board becomes a bottleneck for every decision | A weekly design authority decides cross-domain questions; domain councils decide within domains; a quarterly board sets direction | More forums to coordinate; requires clear escalation | Sections 18.1 and 18.7 |
+
+: Practice and governance patterns
+
+## E.2 Modelling and Repository Patterns
+
+These patterns keep architecture knowledge accurate and useful (Chapters 3 and 5).
+
+| Pattern | Problem | Solution | Trade-off | See |
+| :--- | :--- | :--- | :--- | :--- |
+| Minimal metamodel | Rich metamodels are never populated | Start with the few element and relationship types needed for current decisions and extend only on demand | Some questions cannot be answered until the metamodel grows | Section 5.1 |
+| Shared identifier | The repository, the CMDB and the portfolio tool describe the same application differently | Assign one application identifier used by every system of record and reconcile on it | Requires agreement between tool owners and a migration of existing records | Sections 4.9 and 5.4 |
+| Harvest before model | Manual modelling is slow and goes stale | Import inventories, interfaces and infrastructure data from operational sources and model only what cannot be harvested | Harvested data is only as good as its source; reconciliation is needed | Sections 5.4 and 5.7 |
+| Viewpoint per concern | One diagram tries to satisfy every stakeholder | Define a small set of viewpoints, each tied to a stakeholder concern, and generate views from the repository | Viewpoints must be governed; ad hoc views still appear | Section 5.3 |
+| Models as code | Models in a tool are disconnected from delivery | Keep architecture descriptions as text in version control with review, validation and generation of views | Less accessible to business readers without a rendering layer | Section 5.6 |
+| Attribute ownership | Repository data decays because nobody is responsible for it | Assign every mandatory attribute to a role that maintains it as part of an existing process | Adds small duties to many roles | Section 5.5 |
+
+: Modelling and repository patterns
+
+## E.3 Business and Information Patterns
+
+These patterns connect strategy, capabilities, value and data (Chapters 7 to 10).
+
+| Pattern | Problem | Solution | Trade-off | See |
+| :--- | :--- | :--- | :--- | :--- |
+| Capability-based planning | Investments are planned by project or by department and overlap | Assess capabilities, mark differentiating ones and plan investment by capability gap | Capability maps need stability; frequent reorganization of the map undermines plans | Sections 8.3 and 8.4 |
+| Differentiate or standardize | Custom builds spread into commodity areas and drain budget | Build or tailor only where the capability differentiates; adopt standard products elsewhere | Requires discipline to accept standard processes in commodity areas | Sections 7.1 and 8.4 |
+| Value stream as planning unit | Improvement work optimizes departments rather than end-to-end flow | Map value streams, measure flow and fund improvements by value stream | Cuts across reporting lines; needs sponsorship at executive level | Sections 9.1 and 9.2 |
+| Data product | Shared data is copied and reinterpreted by every consumer | Publish shared data as a product with an owner, a contract and service levels | Domains must fund and operate products they do not consume | Section 10.3 |
+| Single authoritative source | Several systems master the same entity and disagree | Declare one authoritative source per master entity and distribute from it | Migration of existing masters is slow and political | Section 10.4 |
+| Critical data elements | Data quality effort is spread thinly over everything | Identify the data elements that drive important decisions and services and govern those first | Other data stays at a lower quality for longer | Section 10.5 |
+
+: Business and information patterns
+
+## E.4 Application, Integration and Technology Patterns
+
+These patterns shape the portfolio and the shared technical foundations (Chapters 11 to 14).
+
+| Pattern | Problem | Solution | Trade-off | See |
+| :--- | :--- | :--- | :--- | :--- |
+| TIME rationalization | Portfolio decisions are argued application by application | Classify applications by business and technical fit as tolerate, invest, migrate or eliminate and plan by class | Classification needs evidence; scores can be contested | Sections 11.2 and 11.3 |
+| Wrap the system of record | Direct interfaces to a legacy core block its replacement | Put APIs in front of the core and move consumers to the APIs before replacing it | Adds a layer and temporary cost | Sections 12.3 and 19.6 |
+| API product | APIs are built per project and duplicated | Manage reusable APIs as products with owners, roadmaps and consumer onboarding | Product ownership must be funded | Section 12.3 |
+| Event backbone | Systems poll each other or exchange files for state changes | Publish business events to a governed streaming backbone | Requires event governance, schemas and operational maturity | Section 12.4 |
+| Technology radar | Technology choices are made in isolation and diverge | Publish a radar with adopt, trial, assess and hold rings, reviewed regularly | Needs active curation to stay credible | Section 13.2 |
+| Lifecycle-driven refresh | Obsolescence is discovered at the end of support | Track end-of-support dates for every product and plan refresh in the roadmap | Refresh competes with feature work for capacity | Section 13.3 |
+| Debt capacity allocation | Technical debt is never prioritized against features | Reserve a fixed share of capacity for debt and enablers in every value-stream budget | Capacity is unavailable for features | Sections 13.6 and 17.6 |
+| Landing zone | Cloud accounts are created inconsistently and controls are missed | Provide pre-configured landing zones with identity, network, logging and tagging built in | Initial build cost; teams may find it restrictive | Section 14.2 |
+| Platform as product | Shared platforms are built as projects and decay after delivery | Fund platforms as products with roadmaps, service levels and internal customers | Requires persistent funding and product management skills | Sections 14.4 and 17.5 |
+| Exit plan by design | Concentration on one provider creates regulatory and commercial risk | Assess exit for strategic services, keep data portable and test the exit plan for important services | Some provider-specific advantages are forgone | Section 14.3 |
+
+: Application, integration and technology patterns
+
+## E.5 Change, Organization and Investment Patterns
+
+These patterns concern how the enterprise moves from baseline to target (Chapters 16, 17, 19 and 20).
+
+| Pattern | Problem | Solution | Trade-off | See |
+| :--- | :--- | :--- | :--- | :--- |
+| Transition architectures | A target that is years away gives no guidance for the next release | Define a small number of stable, valuable intermediate states with explicit bridges | Bridges cost money and must be removed | Section 16.4 |
+| Strangler at portfolio scale | Big-bang replacement of a core system is too risky | Replace the core slice by slice, moving functions and consumers in stages | Coexistence lasts longer and needs reconciliation | Sections 19.2 and 19.6 |
+| Bridge register | Temporary interfaces become permanent | Register every bridge with an owner and a removal date and report the count | Needs follow-through when budgets tighten | Section 16.6 |
+| Lean business case with MVP | Large business cases promise benefits that are never measured | Fund a minimum viable step, measure the outcome and fund further steps on evidence | Less certainty for long-range budgeting | Sections 17.1 and 17.6 |
+| Paired measures | Single measures are gamed | Pair each measure with one that reveals gaming, such as count with completeness | More measures to collect and explain | Section 21.5 |
+| Team topology alignment | Architecture boundaries and team boundaries conflict | Align stream-aligned teams with value streams and domains, and supply platform and enabling teams | Reorganization is disruptive; boundaries need periodic review | Sections 20.3 and 20.6 |
+| Phased reorganization | A single reorganization overloads people and stalls delivery | Reorganize in waves, starting where the target model is clearest | Two organizational models coexist for a time | Section 20.6 |
+| Change load spreading | Many changes land on the same roles at the same time | Plan changes per role on a shared change calendar and spread them | Some benefits arrive later | Section 19.4 |
+
+: Change, organization and investment patterns
+
+## E.6 Responsible Technology Patterns
+
+These patterns address AI, sustainability and accessibility at enterprise level (Chapters 22 and 23).
+
+| Pattern | Problem | Solution | Trade-off | See |
+| :--- | :--- | :--- | :--- | :--- |
+| AI inventory and risk tiers | AI use spreads through tools and embedded features without oversight | Register every AI system, classify it by risk and scale controls to the tier | Discovery effort; embedded AI in products is easy to miss | Section 22.3 |
+| Shared AI platform | Each team integrates models, evaluation and guardrails differently | Provide a model gateway, approved models, evaluation and curated retrieval as a platform | Platform constraints may slow experimentation | Section 22.4 |
+| Curated knowledge source | Generative assistants answer from inconsistent documents | Consolidate the source content into one owned, versioned set before connecting it to AI | Content consolidation is slow and requires business owners | Section 22.6 |
+| Sustainability data product | Reporting data is gathered by hand each year | Publish sustainability data as a governed data product owned by the reporting function | Requires lineage from many sources | Section 23.1 |
+| Lifecycle extension | Device and hardware refreshes dominate the technology footprint | Extend refresh cycles where risk allows and design for reuse | Older equipment may raise support costs | Section 23.2 |
+| Accessibility as a standard | Accessibility is fixed late and inconsistently | Make an accessibility level an enterprise standard with testing in the paved road | Additional testing and design effort | Section 23.4 |
+
+: Responsible technology patterns
+
+## E.7 Anti-Patterns
+
+The anti-patterns below are the failures that the book warns about most often. Each one has a symptom that makes it detectable before it does serious harm.
+
+| Anti-pattern | Symptoms | Usual cause | Remedy | See |
+| :--- | :--- | :--- | :--- | :--- |
+| Ivory tower | Architecture documents are approved but not used; teams do not know the architects | Practice measured by artefacts produced rather than decisions influenced | Engagement model, briefs and embedded domain architects | Sections 1.3 and 2.4 |
+| Framework worship | Months spent tailoring a framework before any decision is supported | Framework adopted as a goal rather than a toolbox | Tailor to the decisions at hand and iterate | Sections 3.2 and 3.7 |
+| Shelfware repository | Repository content is out of date and nobody trusts it | Manual modelling without ownership or harvesting | Harvest data, assign attribute owners and measure completeness | Section 5.5 |
+| Platitude principles | Principles that nobody could disagree with and that never change a decision | Principles written without implications | Write implications and test principles against real choices | Section 6.2 |
+| Standards without roads | Standards are published but teams build their own way | No supported path that meets the standard | Paved roads and guardrails | Section 6.4 |
+| Exception creep | The exception register grows and nothing expires | Dispensations without expiry or follow-up | Time-boxed dispensations and exception analysis | Section 6.5 |
+| Capability map as org chart | Capabilities named after departments; the map changes with every reorganization | Confusing who does the work with what the business does | Name capabilities as stable abilities, independent of structure | Sections 8.1 and 8.2 |
+| Target without transitions | A future-state picture with no intermediate states or dates | Target designed without migration planning | Transition architectures and work packages | Section 16.4 |
+| Big-bang replacement | A core system replaced in a single cutover after years of build | Underestimating coexistence and data migration | Slice-by-slice replacement with wrapping and parallel runs | Sections 19.2 and 19.5 |
+| Integration spaghetti | Hundreds of point-to-point interfaces; nobody can change the core | Project-by-project integration without standards | Integration styles, API products and a backbone | Sections 12.1 and 12.2 |
+| Lift and shift without exit | Workloads moved to the cloud with no cost or exit plan; costs rise | Migration measured by count of applications moved | Placement criteria, FinOps and exit assessment | Sections 14.1 and 14.3 |
+| Zombie applications | Applications reported as retired still run and cost money | Decommissioning declared before infrastructure is removed | Measure "switched off with infrastructure removed" | Sections 11.3 and 21.5 |
+| Vanity metrics | The scorecard reports activity counts that rise while outcomes do not | Measures chosen because they are easy to collect | Outcome measures, paired measures and case stories | Sections 21.2 and 21.5 |
+| Governance theatre | Reviews are held, but decisions are taken elsewhere | Decision rights unclear or forums without authority | Decision rights matrix and governance effectiveness review | Sections 18.1 and 18.6 |
+| Reorganization as strategy | Structure changes repeatedly without changes to funding or ownership | Treating org charts as the lever for every problem | Align funding, ownership and team boundaries together | Sections 20.2 and 20.3 |
+| AI pilot purgatory | Many AI pilots, none in production, and no shared platform | Use cases funded without a portfolio or production path | AI portfolio, shared platform and stop criteria | Sections 22.2 and 22.4 |
+| Shadow AI | Staff use unapproved AI tools with company data | No approved alternative and no inventory | Approved tools, AI inventory and clear usage policy | Sections 11.5 and 22.3 |
+| Green reporting without levers | Footprint is reported but no architecture decision changes it | Sustainability treated as reporting only | Link footprint measures to hosting, refresh and design decisions | Sections 23.1 and 23.2 |
+
+: Enterprise architecture anti-patterns
+
+## E.8 Using the Catalogue in Practice
+
+A catalogue is useful only if it is used. The reference retailer used it in three ways. In architecture briefs, the domain architect named the patterns that applied to an initiative, so that teams could find the example and the standards behind each one. In reviews, reviewers cited anti-patterns by name in findings, which made findings shorter and less personal. In the yearly practice review, the core team counted how often each anti-pattern had been found and turned the most frequent into a change to a standard or a paved road; zombie applications, for example, led to the change of the decommissioning measure described in Section 21.5.
+
+Treat the catalogue as living. Add a pattern when the same solution has worked in at least two initiatives and a reviewer can state its trade-off; add an anti-pattern when the same failure has been found more than once. Retire an entry when a paved road or guardrail has made it obsolete.
