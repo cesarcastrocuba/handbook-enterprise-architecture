@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ reg [label="Registry\nindex of\nsource records"];
+ cons [label="Consolidation\ngolden record\nfor analytics"];
+ coex [class="focal", label="Coexistence\ngolden record\nsynchronized back"];
+ cent [label="Centralized\nauthoring in\nthe hub"];
+ reg->cons->coex->cent [label="more control,\nmore change"];
+}

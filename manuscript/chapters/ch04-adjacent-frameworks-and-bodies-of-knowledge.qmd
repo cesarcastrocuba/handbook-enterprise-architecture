@@ -961,7 +961,7 @@ removed.
   data metamodel for digital management.
 - Scaled Agile, Inc., *SAFe 6.0 Framework*: lean portfolio management, architectural runway and
   architecture roles.
-- Mike Cohn, *Succeeding with Agile: Software Development Using Scrum* (2009): organizational patterns
+- Mike Cohn, *Succeeding with Agile: Software Development Using Scrum* (2010): organizational patterns
   for scaling agile.
 - Project Management Institute, *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
   seventh (2021) and eighth (2025) editions.

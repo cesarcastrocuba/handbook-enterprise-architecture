@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ exec [label="Executive sponsor\nand data council"];
+ cdo [class="focal", label="Data office\npolicies, standards,\nplatform direction"];
+ own [label="Data owners\nper domain"];
+ stew [label="Data stewards\ndefinitions, quality,\nissues"];
+ arch [label="Enterprise\narchitecture"];
+ exec->cdo->own->stew; arch->cdo [style=dashed, label="information model,\ndomain boundaries"];
+}

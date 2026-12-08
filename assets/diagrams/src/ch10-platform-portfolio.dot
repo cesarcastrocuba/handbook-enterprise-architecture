@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ing [label="Ingestion and\nstreaming"];
+ store [class="focal", label="Storage and\nprocessing\nlakehouse or warehouse"];
+ cat [label="Catalogue,\nlineage,\naccess"];
+ bi [label="Reporting and\nself-service BI"];
+ ml [label="Data science and\nmachine learning"];
+ ing->store; store->bi; store->ml; cat->store [style=dashed];
+}

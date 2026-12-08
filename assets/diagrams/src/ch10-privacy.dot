@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ inv [label="Inventory of\npersonal data\nand purposes"];
+ assess [label="Impact\nassessment"];
+ design [class="focal", label="Controls by design\nminimization, consent,\nretention, access"];
+ ethics [label="Ethics review\nfor sensitive uses"];
+ monitor [label="Monitoring\nand rights\nrequests"];
+ inv->assess->design->monitor; assess->ethics [style=dashed]; ethics->design [style=dashed];
+}

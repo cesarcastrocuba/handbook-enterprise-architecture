@@ -259,6 +259,41 @@
       "png_sha256": "a9868cba5d6814aa99b4925989825cd04486ffe43ff873c50623ec97451fa504",
       "source_sha256": "1bfbaa661819abaad1b29a1b5652d9c0647733087a122094397d846c70587e81",
       "styled_source_sha256": "d82163cdc55d5a37e817a72cf4286451d301f5a6318517d0253d3644508e1643"
+    },
+    "ch10-data-products": {
+      "png_sha256": "b8ebb2eed8e076a5a3908682fe3545961bc4f4caac3fa02f9379b71ab0fa2fb9",
+      "source_sha256": "b16e5a7f596c8db18e621a475b5f2f87ba46c64e0d8e5dc77f2edac8d12dd8f1",
+      "styled_source_sha256": "4fb6b7c75d92c33e5a5383974107d38e121cbfd9587c4c28cd318ff53c2f4d55"
+    },
+    "ch10-domains": {
+      "png_sha256": "963db1f8a1b982f456ff487b2b39ab41e21995f119d829552a860632411795b6",
+      "source_sha256": "81cf2762ac0a9870d89a34c1861ce67c27883643dfa0f2a9efc8f5c0a976458a",
+      "styled_source_sha256": "5212c331fc4aa1e460cc17d5fab36b3700937387e36173b41bf706533ff99e5c"
+    },
+    "ch10-governance": {
+      "png_sha256": "3344262d3f02b910b756a51c0580262b7573b651ffa3ec653d96592e22539be6",
+      "source_sha256": "2f12cc955621d6d3ce422de4ebbefa12ec307180ff52dcecd912e848f3d3acef",
+      "styled_source_sha256": "c90697a6718243951a3713c56706e490b4b08df5dfb07efdf4a244d14a7dcd3d"
+    },
+    "ch10-info-model": {
+      "png_sha256": "b4c443d1809c2f804f61eb8d61604821651b24a43dff299bcdc1cacd10584f05",
+      "source_sha256": "3d17d52bddda4a4a5d6a0836a385a188ee5f326e06203e955f6d8cb443fc22d5",
+      "styled_source_sha256": "3a942b0c3db4af269f7ec07dc641dca587b2439c6d53d8689e041ea9952064bc"
+    },
+    "ch10-mdm": {
+      "png_sha256": "b15ad4363b96756295ec804f0edbd64cacd457d135792a57008e3fcd64d4fe15",
+      "source_sha256": "166487efa7024685e0acd03a51f2f00e2971a4d50943533ca91d6e701d7da133",
+      "styled_source_sha256": "0a3c9005f6bf307b6e572c3967cca095f8825bb7ed731a5f941546e57c8dceed"
+    },
+    "ch10-platform-portfolio": {
+      "png_sha256": "606d9ca62d92c984758bce85ee7f4a14f7fd9eee931b030fc1a49a990433dbdd",
+      "source_sha256": "92a0db74390535db0157080cd6c7836822498e46106c601a3c9e335807562444",
+      "styled_source_sha256": "2b41231bb2b71d98ef1fab18ceaed96dace9add0fff2a7ba91f5708fc3ef4529"
+    },
+    "ch10-privacy": {
+      "png_sha256": "763af5d77558566fc8db22c0600f0afd8e40bc430f74cb308caa0aa6a6fd4c61",
+      "source_sha256": "497233fb8e8e9b1b2da565f0c0c47301b5dcdcc8d15713b48fe37e3a6405ba71",
+      "styled_source_sha256": "8125ce4f57329321033524fb81fe3a4e410a2be099ac6508020e9c00ba1416a8"
     }
   },
   "style": {

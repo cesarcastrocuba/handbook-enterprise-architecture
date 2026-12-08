@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ com [label="Commerce domain\ncustomer, order,\npayment"];
+ mer [label="Merchandising domain\nproduct, price,\npromotion"];
+ sc [class="focal", label="Supply Chain domain\ninventory, location,\nshipment"];
+ fin [label="Finance domain\ninvoice, ledger,\ncost"];
+ plat [label="Shared data platform\nstorage, catalogue,\naccess control"];
+ com->plat [style=dashed]; mer->plat [style=dashed]; sc->plat [style=dashed]; fin->plat [style=dashed];
+ mer->com [label="product\ndata"]; sc->com [label="stock\navailability"]; com->fin [label="orders,\npayments"];
+}
