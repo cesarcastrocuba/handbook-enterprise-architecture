@@ -37,9 +37,8 @@ The reference retailer's map has twelve level 1 and 64 level 2 capabilities, gro
 
 | Band | Level 1 capability | Examples of level 2 capabilities |
 | :--- | :--- | :--- |
-| Strategic | Strategy Management | Strategic Planning, Performance Management, Portfolio Management |
+| Strategic | Strategy, Risk and Compliance | Strategic Planning, Performance Management, Portfolio Management, Risk Management, Compliance Management, Resilience Management |
 | Strategic | Brand and Marketing | Brand Management, Campaign Management, Loyalty Management |
-| Strategic | Enterprise Risk and Compliance | Risk Management, Compliance Management, Resilience Management |
 | Customer-facing and core | Customer Management | Customer Profile Management, Customer Insight, Consent and Preference Management |
 | Customer-facing and core | Product and Assortment | Assortment Planning, Product Information Management, Range Management |
 | Customer-facing and core | Pricing and Promotion | Price Management, Promotion Management, Markdown Management |
