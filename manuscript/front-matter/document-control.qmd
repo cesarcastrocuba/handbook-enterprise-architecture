@@ -1,0 +1,43 @@
+# Document Control {.unnumbered .unlisted}
+
+| Field | Value |
+| :--- | :--- |
+| Title | Enterprise Architecture Handbook |
+| Author | Franz César Castro Cuba |
+| Approver and maintainer | Franz César Castro Cuba |
+| Version | 0.1.0-rc.1 |
+| Status | Draft |
+| Date | December 2026 |
+| Language | English |
+| License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
+| Scope | The Enterprise Architect Role, Chapters 1–23, Conclusions, Appendices A–G and References |
+| Companion works | *Solutions Architecture Handbook*, which designs one solution across several systems, and *Software Architecture Handbook*, which structures one system; both are cross-referenced rather than repeated |
+| Review cycle | At least annually, and whenever a referenced standard, framework or regulation publishes a new version |
+
+: Document control
+
+#### Version History
+
+| Version | Date | Summary of changes |
+| :--- | :--- | :--- |
+| 0.1.0-rc.1 | December 2026 | First complete draft, prepared as a pre-release for review: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–G and References, written to the standard handbook profile with the omnichannel retailer reference scenario that operates the checkout of the companion books |
+
+: Version history
+
+Section and chapter numbers in this history follow the current numbering, so each reference leads to the content it describes.
+
+#### Maintenance and Contributions
+
+The handbook follows a single-maintainer model: the maintainer is the author and final approver of all changes. Substantive changes, including the maintainer's own, also require an independent review record before approval; the reviewer must not be the author.
+
+- **Minor corrections** — typographical errors, broken references, formatting — are integrated directly.
+- **Substantive changes**, including the maintainer's own, are published as proposals open for comments and independently reviewed before approval.
+- **Contributions** from other architects and practitioners are welcome as proposals with a short rationale and supporting sources. Contributions are accepted under the same CC BY-SA 4.0 license.
+
+Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Regulations cited in this handbook, such as the EU AI Act and the Corporate Sustainability Reporting Directive, were amended during 2026; the text reflects the amendments in force in December 2026.
+
+#### License and Usage Notice
+
+© 2026 Franz César Castro Cuba. This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0): it may be shared and adapted, including commercially, provided that appropriate credit is given and adaptations are distributed under the same license. License text: creativecommons.org/licenses/by-sa/4.0. Code samples and build scripts in the repository are licensed under the MIT License.
+
+This handbook is a professional reference, not legal, regulatory, financial or contractual advice. Numeric targets and examples are illustrative. Standards, frameworks, bodies of knowledge and product names cited are the property of their respective owners and appear only as labelled examples. TOGAF and ArchiMate are registered trademarks of The Open Group; COBIT is a trademark of ISACA; ITIL is a registered trademark of PeopleCert; SAFe is a registered trademark of Scaled Agile, Inc.

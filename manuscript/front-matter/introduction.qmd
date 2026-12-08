@@ -1,0 +1,143 @@
+# Introduction {.unnumbered}
+
+## Purpose
+
+This handbook is a practitioner reference for turning an organization's strategy into a coherent, funded and governed change of its business and technology landscape, and for showing that the change is working. It explains what each enterprise architecture concept means, why it matters, which options and trade-offs exist, and how to recognize whether an enterprise architecture practice is creating value. It is written to be consulted while setting up a practice, preparing an investment decision, planning a transformation or reviewing the health of a portfolio, rather than read once from cover to cover.
+
+It is the third book of an architecture trilogy. The *Solutions Architecture Handbook* designs one solution across several systems and teams. The *Software Architecture Handbook* gives one system its internal structure. Both assume an enterprise context — principles, standards, a portfolio, a target and a roadmap — that neither explains. This handbook provides that context: how an enterprise decides which capabilities, information, applications and technologies it needs, in which order to change them, and how those decisions are governed, funded and measured.
+
+## Objectives
+
+The handbook aims to help an enterprise architect, domain architect or chief architect:
+
+::: {.rc2-list-group}
+1. Set up and run an enterprise architecture practice that fits the organization's operating model.
+2. Apply and tailor enterprise architecture frameworks, and relate them to adjacent governance, service management and delivery frameworks.
+3. Translate strategy into capabilities, value streams and information models.
+4. Assess and rationalize the application, integration, data and technology portfolios.
+5. Build roadmaps and transition architectures and connect them to investment decisions.
+6. Govern, measure and evolve the enterprise landscape, including AI adoption, sustainability and accessibility.
+:::
+
+## Scope
+
+**In scope.** The enterprise architecture practice: mandate, operating models, roles and engagement. Enterprise architecture frameworks, including TOGAF, Zachman, government and defence frameworks and the ISO/IEC/IEEE architecture standards, and the adjacent frameworks and bodies of knowledge that EA must work with: COBIT, ISO/IEC 38500, ITIL, IT4IT, SAFe, PMBOK, PRINCE2, MSP, BIZBOK, BABOK, DMBOK and industry reference models. Modelling and the repository, principles and standards. Strategy, business motivation, capabilities, value streams, processes and enterprise information. Application portfolio management, integration and API strategy, technology standards, cloud and platform strategy, and enterprise security, risk and resilience. Gap analysis, roadmaps, transition architectures, investment and value management, and EA governance. Transformation, mergers and acquisitions, operating model and organization design, measurement of EA, enterprise AI strategy and governance, and sustainable and responsible architecture.
+
+**Out of scope.** The design of individual solutions, such as requirements, high-level designs, interface contracts and solution reviews, which the *Solutions Architecture Handbook* covers. The internal structure of individual systems, such as modules, domain models, APIs and code-level quality, which the *Software Architecture Handbook* covers. Tutorials for specific modelling tools, cloud providers or products. Legal, regulatory, accounting or audit advice: regulations are described so that architects can recognize their consequences, not interpret them.
+
+## Enterprise, Solutions and Software Architecture
+
+Three architecture disciplines overlap but differ in scope, time horizon and audience. This handbook covers enterprise architecture and the interfaces with the other two. Chapter 1 discusses the boundaries in more depth.
+
+|  | Enterprise architecture | Solutions architecture | Software architecture |
+| :--- | :--- | :--- | :--- |
+| Scope | The whole organization or a major segment | One solution or programme, often spanning several systems and teams | The internal structure of one system |
+| Time horizon | Years | Months to a few years | Releases and iterations |
+| Typical concerns | Capabilities, information, portfolios, target state, roadmaps, investment, governance | Cross-system integration, quality attributes, delivery feasibility | Module structure, domain models, interfaces, code quality, evolution |
+| Typical artifacts | Capability maps, principles, standards, roadmaps, business cases, architecture contracts | Requirements, high-level designs, interface contracts, review records | Component designs, decision records, fitness functions, code |
+| Coverage here | Full coverage | Interfaces: links to the *Solutions Architecture Handbook* | Interfaces: links to the *Software Architecture Handbook* |
+
+: Architecture discipline comparison
+
+The levels exchange decisions in both directions. Enterprise architecture gives solutions and systems their context: principles, standards, paved roads, target platforms and priorities. Solutions and systems give enterprise architecture its evidence: what was actually built, what it costs, where it is constrained. Where a topic appears in more than one book, this handbook treats it at enterprise level first and then points to the companion book that covers the solution or system level, so that readers can move between levels without reading the same material twice.
+
+## Audience and Prerequisites
+
+The primary readers are enterprise architects, domain architects and chief architects, and solutions architects moving into enterprise or domain roles. IT strategy, portfolio and transformation leads use the handbook to work with architects, and business architects and analysts use it for capability and value stream models. Executives and governance professionals use its checklists to ask informed questions about the enterprise's landscape.
+
+| Profile | What they use the handbook for | Start with |
+| :--- | :--- | :--- |
+| Chief architect | Setting up, positioning and measuring the practice | The Enterprise Architect Role; Chapters 1, 2, 18 and 21 |
+| Enterprise architect | Frameworks, models, portfolios and roadmaps | Chapters 1–8, then Parts III and IV |
+| Domain architect | Targets and decisions within one domain | Chapters 6, 8, 10–13 and 16 |
+| Solutions architect moving into EA | The enterprise context of solution decisions | Chapters 1, 6, 11, 16 and 18 |
+| Business architect or analyst | Strategy, capabilities, value streams and processes | Chapters 7–9 |
+| Data and information architect | Enterprise information, data domains and AI foundations | Chapters 10 and 22 |
+| Security and risk architect | Security architecture, risk and resilience | Chapters 6 and 15 |
+| Portfolio and transformation lead | Roadmaps, investment, transformation and organization | Chapters 16, 17, 19 and 20 |
+| IT governance or audit professional | Frameworks, governance and controls | Chapters 3, 4, 15 and 18 |
+| Executive sponsor | Value, governance and measures of EA | Chapters 1, 7, 17 and 21 |
+
+: The handbook as a reference for each role and reader
+
+Readers are assumed to know the basics of software delivery and solution design. No specific framework, modelling tool, industry or cloud provider is assumed; where a framework or product is named, it is a labelled example. Specialized concepts are explained where they first appear and listed in the glossary (Appendix G).
+
+## Structure of the Handbook
+
+The chapters are grouped in five parts, each answering one question.
+
+| Part | Chapters | Question |
+| :--- | :--- | :--- |
+| I — The practice and its foundations | 1–6 | What is enterprise architecture, and how is it practised, framed, modelled and guided? |
+| II — Strategy and business architecture | 7–10 | How does strategy become capabilities, value streams, processes and information? |
+| III — The application and technology landscape | 11–15 | How are applications, integration, technology, cloud and security managed as portfolios? |
+| IV — Planning, investment and governance | 16–18 | How does the enterprise move from baseline to target, fund it and govern it? |
+| V — Change, organization and emerging topics | 19–23 | How does the enterprise transform, organize, measure itself and adopt new concerns? |
+
+: Parts of the handbook
+
+- **The Enterprise Architect Role** describes how the role works and how it relates to executives, domain architects, solutions architects and delivery teams.
+- **Part I (Chapters 1–6)** covers enterprise architecture foundations, the EA practice, EA frameworks, adjacent frameworks and bodies of knowledge, modelling and the architecture repository, and principles, policies and standards.
+- **Part II (Chapters 7–10)** covers strategy and business motivation, business capability modelling, value streams, processes and organization, and enterprise information and data architecture.
+- **Part III (Chapters 11–15)** covers application portfolio management, enterprise integration and API strategy, technology architecture and standards, cloud and platform strategy, and enterprise security architecture and risk.
+- **Part IV (Chapters 16–18)** covers gap analysis, roadmaps and transition architectures, investment, portfolio and value management, and EA governance.
+- **Part V (Chapters 19–23)** covers enterprise transformation and modernization, operating model and organization design, measuring EA, enterprise AI strategy and governance, and sustainable and responsible EA.
+- **Conclusions** draw the cross-cutting principles together. **Appendices** provide worked cases on the reference scenario, reusable artifact schemas, reference models and viewpoints, a governance and assurance checklist, a catalog of patterns and anti-patterns, a decision catalog and the glossary. **References** list the sources cited and recommended for further reading.
+
+Every chapter follows the same anatomy: when to use it, a key takeaway, sections made of units that answer what a concept is, what it is for, what it includes and why it is needed, an example from the reference scenario for each section, a common pitfall, a decision and trade-off table, a worked example, a review checklist and further reading. Each concept is explained in one primary location and referenced elsewhere.
+
+## How to Use This Handbook
+
+Rows are ordered by the handbook's reading sequence.
+
+| If you need to… | Start with |
+| :--- | :--- |
+| Explain what enterprise architecture is for | Chapter 1 |
+| Set up or reshape an architecture practice | Chapter 2 |
+| Choose and tailor a framework | Chapter 3 |
+| Connect EA to COBIT, ITIL, SAFe or programme management | Chapter 4 |
+| Build a repository that people actually use | Chapter 5 |
+| Write principles and standards that teams follow | Chapter 6 |
+| Turn strategy into architecture direction | Chapter 7 |
+| Build a capability map | Chapter 8 |
+| Analyse a value stream or a cross-unit process | Chapter 9 |
+| Define data domains, master data or data products | Chapter 10 |
+| Rationalize the application portfolio | Chapter 11 |
+| Set an integration and API strategy | Chapter 12 |
+| Manage technology standards, lifecycle and debt | Chapter 13 |
+| Set a cloud and platform strategy | Chapter 14 |
+| Connect security, risk and operational resilience to architecture | Chapter 15 |
+| Build a roadmap and transition architectures | Chapter 16 |
+| Prepare a business case or balance the portfolio | Chapter 17 |
+| Redesign architecture governance | Chapter 18 |
+| Plan a transformation, a core replacement or an acquisition | Chapter 19 |
+| Align the organization and teams with the architecture | Chapter 20 |
+| Measure the value of EA and the health of the estate | Chapter 21 |
+| Set an AI strategy and govern AI use | Chapter 22 |
+| Address sustainability, ethics and accessibility | Chapter 23 |
+| Assure an architecture or a practice | Appendix D |
+
+: Reading routes by need
+
+## Conventions
+
+**Normative language.** *Must* marks a condition without which the stated claim does not hold. *Should* marks a recommended default that may be overridden with a recorded reason. *May* marks an option.
+
+**Numbers, frameworks and products.** All numeric targets are illustrative and must be calibrated to each enterprise's size, sector and constraints. Frameworks, standards and products are named as labelled examples; the handbook does not endorse any vendor.
+
+**Regulation.** Regulations are cited to show their architectural consequences, with the version in force when the text was written. Readers should confirm current requirements with their legal and compliance functions.
+
+**Cross-references.** References such as "Section 8.2", "Figure 8.1" or "Table 8.1" point within this handbook and, in the digital editions, are links to that place. References to the companion books name them explicitly, as in "the *Solutions Architecture Handbook*, [Section 4.4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_4)"; in the digital editions they link to the published companion books. Each reference to a companion book follows the enterprise-level content it complements.
+
+**Sources.** Each chapter's further reading lists the sources it draws on, including standards and public frameworks beyond the author's own library.
+
+## Reference Scenario
+
+All three handbooks use the same organization, so that examples describe it at different levels. This handbook uses a fictitious, mid-size omnichannel retailer, which operates the online checkout that the companion books design and build. Its assumptions are fixed:
+
+- The retailer sells through about 180 own stores, a web shop and a mobile app, with a call centre and a marketplace channel. It has about 150 applications, a legacy ERP reaching end of support, an owned primary data centre and a growing cloud estate.
+- Its three-year strategy competes on delivery reliability and stock availability: online sales doubled, 80 percent of online orders promised from a single view of stock, and technology cost per order reduced by 20 percent.
+- During the strategy, it acquires a regional competitor, becomes subject to operational resilience regulation for its important business services, and introduces generative AI in customer service.
+- Its enterprise architecture practice is federated: a small core team with domain architects for commerce, merchandising and supply chain.
+
+The checkout of the companion books is one of the retailer's applications: its Order service, Inventory, Payments and Notification services realize the Order Capture and Order Payment Handling capabilities of Chapter 8. Numbers in examples, such as application counts, lead times and cost reductions, illustrate the reasoning and are not benchmarks. Appendix A assembles the worked examples into one consistent case and lists the canonical facts of the scenario.
