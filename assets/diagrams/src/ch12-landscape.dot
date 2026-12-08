@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ harvest [label="Harvest\ngateways, platforms,\nfile transfers, code"];
+ classify [class="focal", label="Classify\nstyle, owner,\ncriticality, health"];
+ analyse [label="Analyse\nhotspots, duplicates,\nrisk, cost"];
+ target [label="Target patterns\nand roadmap"];
+ harvest->classify->analyse->target;
+}

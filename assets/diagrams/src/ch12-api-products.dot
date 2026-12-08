@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ own [label="Domain team\nowner"];
+ prod [class="focal", label="API product\ncontract, docs,\nSLOs, lifecycle"];
+ gw [label="API management\ngateway, portal,\nkeys, analytics"];
+ int [label="Internal\nconsumers"];
+ par [label="Partners"];
+ own->prod->gw; gw->int; gw->par;
+}

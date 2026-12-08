@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ ord [label="Order\nservices"];
+ pos [label="Store\nsystems"];
+ erp [label="ERP\n(change data\ncapture)"];
+ bb [class="focal", label="Event backbone\ntopics, schemas,\nretention, access"];
+ orch [label="Orchestration"];
+ dp [label="Data products\nand analytics"];
+ cust [label="Customer\nnotifications"];
+ ord->bb; pos->bb; erp->bb; bb->orch; bb->dp; bb->cust;
+}

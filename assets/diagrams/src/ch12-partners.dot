@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ car [label="Carriers"];
+ mkt [label="Marketplaces"];
+ sup [label="Suppliers"];
+ pedge [class="focal", label="Partner edge\nAPIs, events,\nEDI and file gateway"];
+ core [label="Internal API and\nevent products"];
+ car->pedge; mkt->pedge; sup->pedge; pedge->core;
+}
