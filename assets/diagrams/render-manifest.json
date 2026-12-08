@@ -1,5 +1,15 @@
 {
   "diagrams": {
+    "appa-decision-trace": {
+      "png_sha256": "dbaa7e819dfffa1dbe89fe5f357bc196c8c7a22c5373f13ca83d509ad61d38b1",
+      "source_sha256": "e9cc3b4f4c53d32262913b42e05501ba976eaf350e032330d18ff2669eeaadc4",
+      "styled_source_sha256": "fe2a59b7c54c99a5cdae8e06b12dbc8ee97b507a7ed61c4098c682c72b6f69d5"
+    },
+    "appa-retailer": {
+      "png_sha256": "1d7dc668b3d0e6e2ae82394291815c1133274f966734b0da161ff9ac8ce0fd77",
+      "source_sha256": "131e106425ecd27ecc5edf8e103ab37b18fbd08679b2a56c7e80d592f49f1b92",
+      "styled_source_sha256": "e9c5f078de5651a3c238a22e76be1ad6bb7d6ab744ec09853956993ca98cda0a"
+    },
     "ch01-ea-purpose": {
       "png_sha256": "34e8182554fa1acc6d89f8f0dfe349080c71f92341ccf4681bc7a242543347d0",
       "source_sha256": "1363e003f2aaae0fcd9b7b25595e2b6947c65fb9ba756841c49fd92200c160ef",

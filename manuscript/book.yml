@@ -29,6 +29,8 @@ chapters:
   - chapters/ch23-sustainable-and-responsible-enterprise-architecture.qmd
 back:
   - back-matter/conclusions.qmd
-appendices: []
+appendices:
+  - appendices/appendix-a-worked-cases.qmd
+  - appendices/appendix-b-artifact-schemas.qmd
 references:
   - back-matter/references.qmd

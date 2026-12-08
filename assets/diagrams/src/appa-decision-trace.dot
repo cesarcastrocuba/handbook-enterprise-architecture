@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ goal [label="Goal\ncompete on stock\navailability"];
+ cap [label="Capability\nOrder Orchestration\n(differentiating)"];
+ princ [label="Principle\none system of record\nper business object"];
+ api [class="focal", label="API product\nOrders and\nStock Availability"];
+ sol [label="Solution\ncheckout and\nOrder service (SA)"];
+ code [label="Code\nOrder aggregate,\nports (SwA)"];
+ goal->cap->api; princ->api; api->sol->code;
+}
