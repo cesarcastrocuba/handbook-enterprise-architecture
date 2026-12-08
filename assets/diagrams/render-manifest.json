@@ -574,6 +574,31 @@
       "png_sha256": "35f2ede3b26b458eb10e39eedd54d9c9ffdf10a48b03f45f591b4f8a7debfaa2",
       "source_sha256": "c3c91445f2302a8a65be103d7539be0f88a48a5cd94f3a613187451cc2b250cf",
       "styled_source_sha256": "e34fbd20be6e594e96e2ff802628586623fc75de959b6020e546eee031194642"
+    },
+    "ch21-flow": {
+      "png_sha256": "c920974f3808108e04637eac581185b454f40c67716f1cb2d673c111f496317b",
+      "source_sha256": "719b249ec40fc0924316b589c4f4fd1eb06cf4b87d832cf4ec6ed4f2d694bf66",
+      "styled_source_sha256": "f7614fd36292c2c977dd48bb61f6ab1ca651977a0b2ad69abcfb18fb5cf7339a"
+    },
+    "ch21-gaming": {
+      "png_sha256": "f9fa2ddc85a70f3ff415fdb131fb6fc13b1838251d173199e12b8b3d1756f015",
+      "source_sha256": "fa55422fcbcbf66294c9b7090a4e161788175fea58715d6cf6a2957626975ffc",
+      "styled_source_sha256": "0425048facc451b3f8a38e8b75ddc94fb12fe4d25e382cf9a6483308eb99a71e"
+    },
+    "ch21-kpis": {
+      "png_sha256": "d2723f47cfadb94bf75605b6b2e5932a43ea8efd6ee3cd7b5e236a9c1058096a",
+      "source_sha256": "5b31bc224a8eddf726398523c35ba9ca9e754df6b2ba69dd77de7a7b0b38aeb7",
+      "styled_source_sha256": "ae4cec4d4ebb34f50af707cf2f9c5f351be3ece3e57a3eba76f72a6f23152020"
+    },
+    "ch21-maturity": {
+      "png_sha256": "24b27c68d5afdfae262c1674390731840a930a8bdcae9e9f47c3f44d8ccdf56c",
+      "source_sha256": "83ac1b584bdf138d43880c1ed38b0aa48c7ba0d6ee9381f523b20db74c202171",
+      "styled_source_sha256": "b22028c1bd9d5cc94c1dd390240d3755f60d42f6231344a2aa547d2c0512b9c6"
+    },
+    "ch21-portfolio": {
+      "png_sha256": "7e220559d8402adac4c38fca29672d6c8209dc032f30f1eeafac2adc6a7b8593",
+      "source_sha256": "e118d5c2f387c1eb543229da30d4d7ac05a612946286de1b42b3cea1aa87578d",
+      "styled_source_sha256": "fa12903586296d6ee5a66b11007bc6f5dadf7f09b6c8fc56814f4fc443731b8e"
     }
   },
   "style": {
