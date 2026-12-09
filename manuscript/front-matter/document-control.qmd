@@ -5,7 +5,7 @@
 | Title | Enterprise Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.2 |
+| Version | 1.0.3 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.0.2 | December 2026 | GitHub edition: each final release also publishes the book on the repository's `read` branch, one Markdown file per chapter with its figures, readable on github.com (toolkit 0.23.0) |
+| 1.0.3 | December 2026 | Contents of the GitHub edition as a bulleted list, since chapter titles carry their own numbers (toolkit 0.23.1) |
 | 1.0.1 | December 2026 | Correction: Figure 8.3 and Table C.2 showed 13 level 1 capabilities while the text gives 12; Strategy Management and Enterprise Risk and Compliance are shown as one level 1 capability, Strategy, Risk and Compliance |
 | 1.0.0 | December 2026 | First edition, approved by the author and maintainer after review of the pre-releases: the content of 0.1.0-rc.3 with Chapters 19 and 23 expanded |
 | 0.1.0-rc.3 | December 2026 | Pre-release for review: references to the *Software Architecture Handbook* point to its exact sections, the glossary link follows its Appendix I, and nine sections add references to the implementation in the *Solutions* and *Software Architecture Handbooks* |
