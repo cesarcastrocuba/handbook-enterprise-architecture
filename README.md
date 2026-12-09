@@ -2,6 +2,19 @@
 
 A vendor-neutral guide to enterprise architecture: strategy and business architecture, capabilities, application, data and technology portfolios, frameworks, roadmaps, investment, governance and transformation across the whole organization.
 
+## Read the book
+
+- Online: https://cesarcastrocuba.github.io/handbook-enterprise-architecture/
+- PDF, Word, HTML and Markdown editions: the [latest release](https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/latest).
+- Companion handbooks: the [*Solutions Architecture Handbook*](https://github.com/cesarcastrocuba/handbook-solutions-architecture) and the
+  [*Software Architecture Handbook*](https://github.com/cesarcastrocuba/handbook-software-architecture). The three books link to each other section by section.
+- Worked enterprise architecture cases built from this book: [docforge-enterprise-architecture](https://github.com/cesarcastrocuba/docforge-enterprise-architecture).
+- All handbooks: the [Handbook Hub](https://cesarcastrocuba.github.io/handbooks-hub/).
+
+The book is built with the [Handbook Hub](https://github.com/cesarcastrocuba/handbooks-hub) toolkit and the standard
+profile at the exact versions pinned in [`book.yaml`](book.yaml); the edition version is in
+[`publishing/metadata.yaml`](publishing/metadata.yaml).
+
 ## Overview
 
 - Contributor rules: [`AGENTS.md`](AGENTS.md).
