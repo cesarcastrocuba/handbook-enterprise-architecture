@@ -4,7 +4,7 @@ A vendor-neutral guide to enterprise architecture: strategy and business archite
 
 ## Read the book
 
-- Online: https://cesarcastrocuba.github.io/handbook-enterprise-architecture/
+- Online: <https://cesarcastrocuba.github.io/handbook-enterprise-architecture/>
 - On GitHub, as Markdown with its figures: the [`read` branch](https://github.com/cesarcastrocuba/handbook-enterprise-architecture/tree/read) (from edition 1.0.2).
 - PDF, Word, HTML and Markdown editions: the [latest release](https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/latest).
 - Companion handbooks: the [*Solutions Architecture Handbook*](https://github.com/cesarcastrocuba/handbook-solutions-architecture) and the

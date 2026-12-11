@@ -29,7 +29,7 @@ and how those decisions are governed, funded and measured.
 
 ## 3. Reader and reader promise
 
-**Primary readers**
+**Primary readers:**
 
 - enterprise architects, domain architects and chief architects;
 - solutions architects moving into enterprise or domain roles;
@@ -39,7 +39,7 @@ and how those decisions are governed, funded and measured.
 Readers know the basics of software delivery and solution design. No specific framework, tool,
 industry or cloud provider is assumed.
 
-**After reading, the reader can**
+**After reading, the reader can:**
 
 1. set up and run an enterprise architecture practice that fits the organization's operating model;
 2. apply and tailor enterprise architecture frameworks, and relate them to adjacent governance,
@@ -55,7 +55,7 @@ working.*
 
 ## 4. Scope
 
-**In scope**
+**In scope:**
 
 - the EA practice: mandate, operating models, roles, engagement and maturity;
 - enterprise architecture frameworks (TOGAF Standard and ADM, Zachman, FEAF, DoDAF, NAF, UAF,
