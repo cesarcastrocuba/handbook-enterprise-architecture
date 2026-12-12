@@ -1,0 +1,65 @@
+{
+  "books": {},
+  "companions": [
+    {
+      "cases": [
+        {
+          "sections": [
+            "A.4"
+          ],
+          "slug": "acquisition-integration",
+          "title": "Integrating an acquired retailer",
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/acquisition-integration/index.html"
+        },
+        {
+          "sections": [
+            "19.6"
+          ],
+          "slug": "erp-datacentre-exit",
+          "title": "Retiring the ERP and leaving the data centre",
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/erp-datacentre-exit/index.html"
+        },
+        {
+          "sections": [
+            "22.6"
+          ],
+          "slug": "generative-ai",
+          "title": "Governing generative AI in customer service",
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/generative-ai/index.html"
+        },
+        {
+          "sections": [
+            "A.5"
+          ],
+          "slug": "operational-resilience",
+          "title": "Keeping important business services within tolerance",
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/operational-resilience/index.html"
+        },
+        {
+          "sections": [
+            "11.7"
+          ],
+          "slug": "portfolio-rationalization",
+          "title": "Rationalizing the application and technology estate",
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/portfolio-rationalization/index.html"
+        },
+        {
+          "sections": [
+            "A.2"
+          ],
+          "slug": "stock-visibility",
+          "title": "One view of stock, from strategy to code",
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/stock-visibility/index.html"
+        }
+      ],
+      "index": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/latest/download/cases-index.json",
+      "index_sha256": "3ad16c476c7bc877b0c5419a39d51341a161cf330cfa08c2b8bd908fa8886ecc",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/download/v1.0.4/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture",
+      "site": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/",
+      "title": "DocForge enterprise architecture examples"
+    }
+  ],
+  "schema_version": "1.1",
+  "targets": {}
+}
