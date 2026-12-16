@@ -1,14 +1,15 @@
 ---
 book: enterprise-architecture-handbook
 book_commit: c4948fe818c89d501a069b50c3b69672043e6507
-kind: trailer
+subject:
+  kind: overview
 language: en
 target_seconds: 120
 voice: owner-clone
 status: approved
 ---
 
-# Enterprise Architecture Handbook: trailer
+# Enterprise Architecture Handbook: overview
 
 Each scene has a layout, what is shown, the book passage it is based on (`source`), and the spoken
 text. Only the spoken text is narrated and captioned.
