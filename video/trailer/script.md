@@ -5,7 +5,7 @@ kind: trailer
 language: en
 target_seconds: 120
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Enterprise Architecture Handbook: trailer
