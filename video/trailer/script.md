@@ -41,9 +41,9 @@ strategy into a coherent, funded and governed change of its business and technol
   highlighted, with arrows for context going down and evidence coming up
 - source: Introduction, Purpose; Enterprise, Solutions and Software Architecture
 - shape: columns
-- screen: *Enterprise: principles, standards, portfolio, target, roadmap @provides | Solutions:
-  assume the enterprise context @Solutions | Software: send back evidence of what was built
-  @evidence
+- screen: *Enterprise: principles, standards, portfolio, target, roadmap @enterprise context |
+  Solutions: assume the enterprise context @Solutions | Software: send back evidence of what was
+  built @evidence
 
 It completes an architecture trilogy. Solutions and software architecture both assume an
 enterprise context: principles, standards, a portfolio, a target and a roadmap. This book provides
