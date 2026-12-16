@@ -50,7 +50,7 @@ that context, and it listens to the evidence that comes back from what was actua
 
 It covers the practice and its frameworks; strategy, capabilities, value streams and information;
 the application and technology portfolios; roadmaps, investment and governance; and finally
-transformation, the operating model, measurement, AI and sustainability.
+transformation, the operating model, measurement, A.I. and sustainability.
 
 ## 5. One retailer, three levels
 
@@ -88,4 +88,4 @@ transformation leads who work with them, and for executives who want to ask info
 - source: `book.yaml` (licence, repository); Introduction (Purpose)
 
 The handbook is free to read online, together with the Solutions and the Software Architecture
-Handbooks. This voice was generated with AI from my own.
+Handbooks. This voice was generated with A.I. from my own.
