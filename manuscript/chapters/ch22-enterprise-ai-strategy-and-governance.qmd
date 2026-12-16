@@ -781,3 +781,4 @@ answers fell below the threshold agreed by the AI governance board.
 - *Software Architecture Handbook*,
   [Chapter 25](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html):
   model-backed components and AI-assisted development inside a system.
+- Section 22.3 in the security trilogy: *Security Architecture Handbook*, [Chapter 20, Security Architecture for AI Systems]({SEC:20}); *Detection and Incident Response Handbook*, [Chapter 21, Detection and Response in the Age of AI]({DIR:21}).

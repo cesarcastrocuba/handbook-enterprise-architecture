@@ -844,3 +844,4 @@ the end of tranche 3.
 - *Software Architecture Handbook*,
   [Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
   evolving a single system through incremental change.
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 19, Third-Party and Ecosystem Security]({SEC:19}).
