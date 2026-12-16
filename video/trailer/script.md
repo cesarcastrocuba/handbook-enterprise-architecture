@@ -27,6 +27,9 @@ systems, a roadmap and a budget, and then show that the change is working.
 - layout: statement
 - visual: a strategy statement becomes a funded, governed roadmap
 - source: Introduction, Purpose
+- shape: flow
+- screen: Strategy @strategy | *Coherent, funded, governed change @coherent | Business and
+  technology landscape @landscape
 
 The Enterprise Architecture Handbook is a practitioner reference for turning an organization's
 strategy into a coherent, funded and governed change of its business and technology landscape.
@@ -37,6 +40,10 @@ strategy into a coherent, funded and governed change of its business and technol
 - visual: three columns, enterprise, solutions and software architecture; the enterprise column is
   highlighted, with arrows for context going down and evidence coming up
 - source: Introduction, Purpose; Enterprise, Solutions and Software Architecture
+- shape: columns
+- screen: *Enterprise: principles, standards, portfolio, target, roadmap @provides | Solutions:
+  assume the enterprise context @Solutions | Software: send back evidence of what was built
+  @evidence
 
 It completes an architecture trilogy. Solutions and software architecture both assume an
 enterprise context: principles, standards, a portfolio, a target and a roadmap. This book provides
@@ -47,6 +54,9 @@ that context, and it listens to the evidence that comes back from what was actua
 - layout: list
 - visual: the five parts of the book, each with its question
 - source: Introduction, Structure of the Handbook (Parts of the handbook table)
+- screen: Practice and frameworks @practice | Strategy, capabilities, value streams, information
+  @strategy | Application and technology portfolios @portfolios | Roadmaps, investment, governance
+  @roadmaps | Transformation, operating model, measurement, AI, sustainability @transformation
 
 It covers the practice and its frameworks; strategy, capabilities, value streams and information;
 the application and technology portfolios; roadmaps, investment and governance; and finally
@@ -58,6 +68,9 @@ transformation, the operating model, measurement, artificial intelligence and su
 - visual: the retailer's channels and its checkout application, linked to the Order Capture and
   Order Payment Handling capabilities
 - source: Introduction, Reference Scenario
+- shape: boxes
+- screen: About 180 stores @stores | Web shop @web | Mobile app @mobile | *Online checkout @checkout
+- caption: One of roughly 150 applications, designed and built in the companion books.
 
 All three handbooks use the same fictitious retailer, with about a hundred and eighty stores, a web
 shop and a mobile app. Its online checkout, designed and built in the companion books, is one of
@@ -68,6 +81,9 @@ its roughly one hundred and fifty applications.
 - layout: list
 - visual: the chapter anatomy as a checklist that ticks itself
 - source: Introduction, Structure of the Handbook (chapter anatomy)
+- screen: When to use it @when | Key takeaway @takeaway | Example from the retailer @example |
+  Common pitfall @pitfall | Trade-off table @trade | Worked example @worked | Review checklist
+  @checklist
 
 Every chapter follows the same anatomy: when to use it, a key takeaway, an example from the
 retailer, a common pitfall, a trade-off table, a worked example and a review checklist.
@@ -77,6 +93,8 @@ retailer, a common pitfall, a trade-off table, a worked example and a review che
 - layout: list
 - visual: reader profiles appear as tags
 - source: Introduction, Audience and Prerequisites
+- screen: Enterprise, domain and chief architects @enterprise | Strategy, portfolio and
+  transformation leads @strategy | Executives who ask informed questions @executives
 
 It is written for enterprise, domain and chief architects, for the strategy, portfolio and
 transformation leads who work with them, and for executives who want to ask informed questions.
@@ -86,6 +104,7 @@ transformation leads who work with them, and for executives who want to ask info
 - layout: closing
 - visual: the handbook's web address and its two companion books
 - source: `book.yaml` (licence, repository); Introduction (Purpose)
+- screen: Solutions Architecture Handbook @Solutions | Software Architecture Handbook @Software
 
 The handbook is free to read online, together with the Solutions and the Software Architecture
 Handbooks. This voice was generated with artificial intelligence from my own.
