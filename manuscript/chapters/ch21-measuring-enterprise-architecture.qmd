@@ -778,3 +778,4 @@ dimensions, and the practice's budget was renewed with one additional architect 
 - *Software Architecture Handbook*,
   [Chapter 24](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html):
   delivery performance and socio-technical design of a single system.
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 23, Measuring and Evolving Security Architecture]({SEC:23}).

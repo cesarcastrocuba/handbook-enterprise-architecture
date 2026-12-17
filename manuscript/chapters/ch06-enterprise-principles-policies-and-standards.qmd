@@ -738,3 +738,5 @@ business had reached 55%.
   and
   [Chapter 4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html):
   principles, standards, guardrails and exceptions for a solution.
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 22, Security Governance, Compliance and Regulation]({SEC:22}).
+- Section 6.4 in the security trilogy: *Security Architecture Handbook*, [Section 2.3, Engagement Models with Delivery Teams]({SEC:2.3}); *Secure Software Delivery Handbook*, [Section 1.4, Secure by Design and by Default]({SSD:1.4}), [Section 2.4, Building the Programme Roadmap]({SSD:2.4}) and [Section 23.3, Paved Roads and the Platform Team]({SSD:23.3}).

@@ -792,3 +792,4 @@ unsupported version and database incidents had fallen by about 40%.
 - *Software Architecture Handbook*,
   [Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
   technical debt and large-scale change inside a system.
+- Section 13.1 in the security trilogy: *Detection and Incident Response Handbook*, [Section 5.4, SIEM, Data Lake and Federated Search]({DIR:5.4}) and [Section 11.2, Data and Tools for Hunting]({DIR:11.2}).

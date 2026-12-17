@@ -783,3 +783,6 @@ conformance and conditions, which closed the audit finding.
 - *Solutions Architecture Handbook*,
   [Chapter 4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html):
   governance, review and exceptions for solutions.
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 22, Security Governance, Compliance and Regulation]({SEC:22}).
+- Section 18.1 in the security trilogy: *Security Architecture Handbook*, [Section 2.4, Security Design Authority and Reviews]({SEC:2.4}).
+- Section 18.4 in the security trilogy: *Secure Software Delivery Handbook*, [Chapter 16, Infrastructure as Code Security]({SSD:16}) and [Chapter 17, Policy as Code and Guardrails]({SSD:17}).

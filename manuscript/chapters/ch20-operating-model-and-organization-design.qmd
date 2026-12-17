@@ -779,3 +779,4 @@ from 38 to 61 percent.
 - *Software Architecture Handbook*,
   [Chapter 24](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html):
   socio-technical architecture of a single system.
+- Section 20.3 in the security trilogy: *Detection and Incident Response Handbook*, [Section 2.3, From Tiers to Engineering-Led Teams]({DIR:2.3}) and [Chapter 23, Evolving the Detection and Response Capability]({DIR:23}).

@@ -753,3 +753,4 @@ workloads in cloud rose from 35% to 48%.
   and
   [Chapter 17](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html):
   cloud foundations and platform architecture for a solution.
+- Section 14.2 in the security trilogy: *Security Architecture Handbook*, [Chapter 12, Cloud Security Architecture]({SEC:12}).

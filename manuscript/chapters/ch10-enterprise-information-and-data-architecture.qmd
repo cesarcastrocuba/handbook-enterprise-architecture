@@ -766,3 +766,5 @@ calculations were retired.
 - *Software Architecture Handbook*,
   [Chapter 10](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html):
   data design inside a system.
+- Section 10.3 in the security trilogy: *Security Architecture Handbook*, [Section 14.5, Securing Analytics and Data Products]({SEC:14.5}).
+- Section 10.6 in the security trilogy: *Security Architecture Handbook*, [Chapter 14, Data Security Architecture]({SEC:14}) and [Chapter 16, Privacy Engineering Architecture]({SEC:16}).

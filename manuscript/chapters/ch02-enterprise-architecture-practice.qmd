@@ -713,3 +713,5 @@ joined the federated model as part of the integration described in Chapter 19.
 - *Solutions Architecture Handbook*,
   [The Solutions Architect Role](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/front-matter/solutions-architect-role.html):
   the engagement lifecycle and RACI from the solution perspective.
+- Section 2.2 in the security trilogy: *Security Architecture Handbook*, [Section 2.2, Roles and Federation]({SEC:2.2}).
+- Section 2.4 in the security trilogy: *Security Architecture Handbook*, [Section 2.1, Mandate, Charter and Services]({SEC:2.1}).
