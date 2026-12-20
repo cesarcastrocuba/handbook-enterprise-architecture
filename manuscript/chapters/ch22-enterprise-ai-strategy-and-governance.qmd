@@ -179,6 +179,12 @@ including AI features embedded in purchased products and AI tools used by employ
 used, users affected, risk tier, status and controls. Discovery through procurement, SaaS management
 (Chapter 11), network data and surveys. Links to applications in the architecture repository.
 
+AI agents need further attributes, because they act rather than answer. For each agent the inventory
+records its level of autonomy, the tools and systems it can call, the identity and authority under which
+it acts, the human who approves its consequential actions, and the limits on what it may spend or change.
+An agent whose tools reach payments or customer data is tiered on those actions, not on the model it uses
+(Section 22.3.4).
+
 **Why it is needed.** Enterprises cannot govern what they do not know. Regulation such as the EU AI Act
 assigns obligations according to the role and risk of each AI system, which requires knowing which systems
 exist. Embedded AI in purchased products is the category most often missed.
@@ -308,6 +314,14 @@ accountability, explainability, privacy and fairness (measure). Prioritized trea
 (manage). NIST's Generative AI Profile (NIST AI 600-1), which addresses risks specific to generative
 models.
 
+Security-focused frameworks complement them. The OWASP Top 10 for LLM Applications, in its 2026 edition,
+and the OWASP Top 10 for Agentic Applications (2026) catalogue the application and agent risks, such as
+prompt injection, excessive agency, tool misuse and identity and privilege abuse, that tier controls must
+address. ETSI EN 304 223 sets baseline cyber security requirements for AI models and systems across their
+life, from design to end of life, and can serve as the security baseline of the enterprise's AI standards.
+Enterprise-wide AI security is covered by the *Security Architecture Handbook*, [Section 20.4, AI Security
+Frameworks and Regulation]({SEC:20.4}).
+
 **Why it is needed.** AI risks are new enough that enterprises often invent ad hoc approaches. Adopting
 recognized frameworks saves effort, covers known risks systematically and supports compliance.
 
@@ -362,7 +376,8 @@ needs, combining regulatory categories with the enterprise's own risk criteria.
 
 **What it includes.** Tiers such as prohibited, high, elevated and minimal. Criteria such as effect on
 people's rights or access to services, autonomy of decisions, customer exposure, data sensitivity and
-regulatory category. Controls per tier, such as impact assessment, evaluation thresholds, human oversight,
+regulatory category. For agents, the actions they can take, with or without human approval, and the
+authority they act under. Controls per tier, such as impact assessment, evaluation thresholds, human oversight,
 logging, red-teaming and approval level. Reassessment when the system's use changes.
 
 **Why it is needed.** Applying the heaviest controls to every AI use stops beneficial low-risk uses;
@@ -620,6 +635,12 @@ assistants, such as standards, paved roads and decision records. Fitness functio
 pipelines (Chapter 18). Specifications and design records that guide generation. Measures of quality and
 rework.
 
+NIST SP 800-218A, the community profile of the Secure Software Development Framework for generative AI and
+dual-use foundation models, can serve as the reference for the secure development practices required of
+teams that train, fine-tune or adapt models. The *Software Architecture Handbook* covers the team-level
+practices in [Section
+25.5](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-guarding-architecture).
+
 **Why it is needed.** AI assistants generate code quickly, and they reproduce whatever patterns they see.
 Without architectural guardrails, they amplify inconsistency across the estate. With them, they can make the
 paved road even easier to follow.
@@ -769,6 +790,11 @@ answers fell below the threshold agreed by the AI governance board.
 - ISO/IEC 42005:2025, *Information technology — Artificial intelligence — AI system impact assessment*.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital
   Omnibus on AI).
+- OWASP GenAI Security Project, *OWASP Top 10 for LLM Applications* (2026 edition) and *OWASP Top 10 for
+  Agentic Applications* (2026).
+- ETSI EN 304 223 V2.1.1, *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for
+  AI Models and Systems* (2025), and NIST SP 800-218A, *Secure Software Development Practices for Generative
+  AI and Dual-Use Foundation Models* (2024).
 - Marco Tranquillin, Valliappa Lakshmanan and Firat Tekiner, *Architecting Data and Machine Learning
   Platforms* (2024).
 - Daniel J. Barrett, *Responsible Software Engineering* (2025): case studies of responsible engineering

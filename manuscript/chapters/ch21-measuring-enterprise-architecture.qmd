@@ -494,6 +494,9 @@ of failure, open exceptions and dependencies on concentrated suppliers.
 vulnerabilities in important services. Open architecture exceptions and their age (Chapter 6). Concentration
 of important services on single providers or locations. Share of controls with automated evidence.
 
+Coverage of the AI inventory: the share of AI systems with an owner, a risk tier and the controls their
+tier requires, reported with the number of unapproved tools found since the last review (Section 22.2.1).
+
 **Why it is needed.** Risk measures give the board a view of technology risk in architecture terms and show
 how architecture decisions reduce or increase it.
 
