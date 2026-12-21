@@ -424,6 +424,12 @@ supported and cost. An interface inventory, often harvested from integration pla
 inventory aligned with technology standards (Chapter 13). A supplier inventory linked to contracts and
 applications. Coverage targets for each.
 
+An AI inventory belongs among them. It records the AI systems the enterprise builds, buys and uses, AI
+features embedded in purchased products and AI agents included, and links each to the applications, data
+and suppliers already in the repository rather than keeping a separate list (Section 22.2.1). At the
+reference retailer, discovery found 47 AI systems, 19 of them embedded in purchased products and 9
+unapproved employee tools; most were features of applications the repository already held.
+
 **Why it is needed.** An analysis based on an incomplete inventory produces confident but wrong
 conclusions — for example, a resilience assessment that misses an application hosted in a forgotten
 data centre.

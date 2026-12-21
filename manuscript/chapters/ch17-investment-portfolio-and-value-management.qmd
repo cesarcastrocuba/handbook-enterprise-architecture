@@ -353,6 +353,11 @@ lagging indicators that show financial results. Comparison groups where possible
 versus stores not yet migrated. Explicit treatment of other factors, such as seasonality and market
 changes. Measures drawn from the same data products used for operations (Chapter 10).
 
+AI use cases need the same discipline, because their benefits are easy to claim and hard to attribute.
+Baselines are measured before launch, the experiment states its success threshold in advance, and the
+decision to scale or stop is taken on the measured result; at the reference retailer, 31 AI use cases were
+proposed, 12 funded and 6 stopped after their experiments (Sections 22.2.3 and 22.2.6).
+
 **Why it is needed.** Benefits claimed without baselines or comparisons convince no one. Phased migrations
 offer natural comparison groups, and architects who plan migrations can design them to produce evidence as
 well as change.

@@ -334,6 +334,13 @@ with a catalogue, documentation, test environments and self-service access. Cons
 and authorization (Chapter 15). Style guides and automated linting of API specifications. Measures such
 as time to first successful call for new consumers.
 
+AI agents are a new kind of API consumer. An agent that calls APIs as tools, directly or through a tool
+protocol such as the Model Context Protocol (a labelled example), needs its own registered identity,
+scopes and quotas at the gateway, and acts on behalf of a user or a business role whose authority it must
+not exceed. API products intended for agents publish precise descriptions of what each operation does and
+refuses, because the description becomes part of the model's instructions, while authorization stays in
+the owning service (Section 22.4.2 and Chapter 15).
+
 **Why it is needed.** Consumers who need days to obtain access and understand an API build their own
 integration instead. Developer experience is a decisive factor in whether an API strategy succeeds.
 

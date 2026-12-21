@@ -546,6 +546,13 @@ exceptions logged as risks in the enterprise risk register when they exceed tole
 framework (Chapter 15) referenced in architecture standards. Resilience requirements for important business
 services included in review criteria.
 
+AI governance is a further review that must join this integration rather than add a separate gate. The AI
+governance board owns AI policy, risk tiers and the AI management system (Section 22.3); architecture
+reviews of solutions that use AI apply its tier controls as review criteria, and the AI inventory, the
+risk register and the architecture repository share identifiers. At the reference retailer, the AI
+governance board is chaired by the chief risk officer, and the enterprise architecture board refers AI
+questions to it.
+
 **Why it is needed.** Teams that pass through separate architecture, security, risk and data reviews for the
 same change experience governance as four obstacles. Joint processes reduce burden and improve the quality
 of each review.

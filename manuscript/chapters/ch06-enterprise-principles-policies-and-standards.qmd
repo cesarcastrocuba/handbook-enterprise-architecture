@@ -370,6 +370,13 @@ process personal data or support important business services. Changes to the nor
 effective dates. Initiatives on the roadmap for changes the architecture needs. Evidence requirements
 agreed with compliance.
 
+The EU AI Act shows why the watch must continue after a regulation is adopted. Regulation (EU) 2024/1689
+applies in phases, and Regulation (EU) 2026/1744, the Digital Omnibus on AI, moved the main obligations
+for high-risk systems to December 2027 for the areas listed in Annex III and to August 2028 for AI in
+regulated products. Enterprises that had written the original dates into standards and roadmap initiatives
+had to change them; those that kept the dates in one place with an owner changed one record (Section
+22.3.3).
+
 **Why it is needed.** Regulations such as those on operational resilience, data protection or artificial
 intelligence have architectural consequences. When the response is left to compliance alone, it
 produces documents; when architecture is involved, it produces changes to systems and controls.

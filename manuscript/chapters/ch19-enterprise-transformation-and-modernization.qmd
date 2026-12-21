@@ -252,6 +252,12 @@ upgrading a framework, replacing a library or removing a deprecated pattern, acr
 clear scope, tools and deadlines, as described by Maude Lemaire in *Refactoring at Scale*. Automated
 refactoring where possible. Capacity reserved in team budgets. Tracking of progress across the portfolio.
 
+AI coding assistants and agents change the economics of these campaigns. They can carry out repetitive
+migrations across many repositories, explain unfamiliar legacy code and draft characterization tests, but
+they reproduce the patterns they find and need the same guardrails as any other contributor: approved
+tools, architecture context, fitness functions in the pipelines and review by accountable people (Section
+22.5.4).
+
 **Why it is needed.** Individual teams rarely prioritize shared technical upgrades. Without coordination,
 the estate ends up with many versions of the same technology and a growing security and support risk.
 Enterprise-level campaigns, funded from the debt capacity reserve, make these upgrades routine.
