@@ -407,6 +407,17 @@ API gateway for interfaces, finance for cost and contracts, the portfolio tool f
 human resources system for organization units. Architects remain the source for capabilities, target
 states and relationships that no operational system records.
 
+A source map for a typical enterprise looks like the table below: architects maintain only what no operational system records.
+
+| Element type | Authoritative source | Synchronization method |
+| :--- | :--- | :--- |
+| Deployed instances and technology | Configuration database | Scheduled synchronization |
+| Interfaces | Integration catalogue or API gateway | Import or scheduled synchronization |
+| Cost and contracts | Finance systems | Periodic import |
+| Initiatives | Portfolio tool | Scheduled synchronization |
+| Organization units | Human resources system | Periodic import |
+| Capabilities, target states, cross-layer relationships | Architects, in the repository | Maintained directly |
+
 **Why it is needed.** Repositories maintained by manual entry decay quickly. Chapter 4 describes how the
 reference retailer agreed that the repository is master for applications and their capabilities and the
 configuration database for deployed instances; that agreement is implemented here.

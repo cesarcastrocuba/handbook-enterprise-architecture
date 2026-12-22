@@ -69,6 +69,14 @@ data centres, offices and stores, with location-based and market-based methods. 
 and services, including cloud services, hardware manufacture and the use of sold products. Emission factors
 and data sources for each category.
 
+For a retailer, each scope draws on different data sources, which the sustainability data architecture must connect.
+
+| Scope | What it covers | Retail examples | Typical data sources |
+| :--- | :--- | :--- | :--- |
+| Scope 1 | Direct emissions | On-site generators, owned delivery vehicles | Fuel records, fleet systems |
+| Scope 2 | Purchased electricity and heat | Stores, offices, owned data centres | Energy meters, utility invoices |
+| Scope 3 | Value chain emissions | Purchased goods, cloud services, hardware, carriers, use of sold products | Procurement data, supplier and carrier data, cloud provider emissions reports |
+
 **Why it is needed.** Technology emissions fall across all three scopes, and the largest share is often in
 scope 3: hardware manufacture and purchased cloud services. Without the GHG Protocol's structure, the
 enterprise counts some technology emissions twice and others not at all.

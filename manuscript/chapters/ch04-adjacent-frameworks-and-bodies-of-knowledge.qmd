@@ -529,6 +529,14 @@ knowledge, assurance, decisions and benefits — and a transformational flow of 
 identification to closure. A programme design that describes the target operating model and the
 tranches through which it is reached.
 
+The three methods work at different levels and give architecture different entry points, as the table compares.
+
+| Method | Owner and edition | Level | Core structure | Where architecture enters |
+| :--- | :--- | :--- | :--- | :--- |
+| PMBOK Guide | Project Management Institute, eighth edition | Project | Principles, performance domains, tailoring, models and methods | Planning, delivery and uncertainty domains |
+| PRINCE2 | PeopleCert, seventh edition (2023) | Project | Seven principles, seven practices, seven processes | Project assurance at stage boundaries |
+| MSP | AXELOS, now PeopleCert, fifth edition (2020) | Programme | Principles, governance themes, transformational flow | Programme design and tranches as transition architectures |
+
 **Why it is needed.** MSP's programme design and tranches correspond closely to the target state and the
 transition architectures of enterprise architecture (Chapter 16). Programmes run without that
 correspondence often redesign the target state in parallel with the architecture team.

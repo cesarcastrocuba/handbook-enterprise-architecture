@@ -181,6 +181,15 @@ technologies with no new use. Quadrants such as techniques, tools, platforms and
 frameworks. Short explanations for each placement and for movements since the last edition. Proposals
 from engineering communities.
 
+Each radar ring corresponds to a lifecycle state of the standards catalogue (Chapter 6), so the radar and the catalogue never disagree.
+
+| Ring | Catalogue lifecycle state | Meaning for teams |
+| :--- | :--- | :--- |
+| Adopt | Active | Preferred choice; use by default |
+| Trial | Trial | Allowed for named pilots with learning goals |
+| Assess | Proposed | Worth exploring; not for production |
+| Hold | Contained | Existing use tolerated; no new use |
+
 **Why it is needed.** Catalogues tell teams what is allowed; radars tell them what is changing and why. A
 radar built with engineers is also one of the most effective ways for architects to stay connected with
 the people who use technology every day.

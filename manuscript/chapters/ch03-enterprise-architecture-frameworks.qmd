@@ -389,6 +389,15 @@ connect.
 resources, security, projects and standards — against model kinds; a metamodel; and the UAF modelling
 language for tools that support SysML. Figure 3.4 shows UAF's relation to DoDAF and NAF.
 
+The government and defence frameworks share an emphasis on common taxonomies and on capabilities before systems, but differ in structure, as the table compares.
+
+| Framework | Publisher | Organizing structure | Idea worth borrowing elsewhere |
+| :--- | :--- | :--- | :--- |
+| FEAF version 2 | United States Office of Management and Budget (2013) | Six reference models and the Collaborative Planning Methodology | A common taxonomy to tag investments and find duplication |
+| DoDAF 2.02 | United States Department of Defense | Eight viewpoints over the DM2 metamodel | Capabilities and operational needs described before systems |
+| NAF version 4 | NATO | A grid of concerns and aspects with a choice of metamodel | Viewpoints selected by concern |
+| UAF | Object Management Group | A grid of domains against model kinds, with a modelling language | One metamodel shared by tools that support SysML |
+
 **Why it is needed.** Enterprises with large engineering programmes increasingly connect enterprise
 architecture with model-based systems engineering. UAF provides the bridge when ArchiMate's level of
 abstraction is not enough for engineering analysis.

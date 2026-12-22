@@ -535,6 +535,14 @@ that must be shared across channels in real time — typically stock, orders, cu
 payments — and the operational changes in stores and distribution. Dependencies between patterns: most
 depend on a single view of stock and a single order orchestration.
 
+The three journeys the reference retailer mapped illustrate what each omnichannel pattern needs from the shared services.
+
+| Pattern | Information shared in real time | Operational change | Typical risk |
+| :--- | :--- | :--- | :--- |
+| Click and collect | Store stock, order status, customer identity | Store staff pick and hold orders | Orders not ready at the promised time |
+| Ship from store | Store stock, order allocation, delivery promise | Stores act as small fulfilment centres | Stock sold in store before picking |
+| Return in store | Online order, payment, customer identity | The point of sale handles online orders | Manual refunds without the online order |
+
 **Why it is needed.** Omnichannel patterns launched channel by channel, each with its own integration,
 multiply the problems they are meant to solve. Seen together, they reveal the shared foundations that
 should be built first.

@@ -102,6 +102,16 @@ solution and consequences; reference architectures that combine standards and pa
 solution, such as an event-driven integration or a customer-facing web application. A clear label on
 each document stating whether it is mandatory or advisory.
 
+The forms of normative content differ in generality, authority and how compliance is shown, as the table summarizes.
+
+| Form | Generality | Authority | How compliance is shown |
+| :--- | :--- | :--- | :--- |
+| Principle | General, long-lived rule | Approved by the architecture board or executive | Decisions trace their rationale to it |
+| Policy | Mandatory intent for a defined scope | Accountable authority, with effective and review dates | Through the standards and controls that implement it |
+| Standard | Specific and testable | Owner within the standards process | Tested directly, often in pipelines |
+| Guideline | Recommended practice | Advisory | Deviation explained, not approved |
+| Pattern or reference architecture | Proven solution for a type of problem | Labelled mandatory or advisory | Design reviews compare against it |
+
 **Why it is needed.** When guidance and obligation are mixed in one document, teams either treat
 everything as mandatory, which slows them down, or everything as optional, which removes control.
 Labelling the level of each statement avoids both.

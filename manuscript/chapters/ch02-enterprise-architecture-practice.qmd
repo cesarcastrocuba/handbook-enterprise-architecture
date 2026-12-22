@@ -293,6 +293,17 @@ strategy. The security architect owns the enterprise security architecture. Figu
 relationships, including the guidance domain architects give to solutions architects on the delivery
 side.
 
+The core roles divide ownership of the enterprise description between them, as the table shows.
+
+| Role | Owns | Main counterparts |
+| :--- | :--- | :--- |
+| Chief architect | Charter, enterprise-wide roadmap, practice leadership | Executive forums, sponsors |
+| Business architect | Methods for capabilities, value streams and organization mapping | Business owners |
+| Domain architect | Architecture of one business domain across all four layers | Domain leadership, solutions architects |
+| Data architect | Enterprise information model, data domains, links to data governance | Data owners, data governance bodies |
+| Technology and platform architect | Technology reference model, standards, platform strategy | Platform and infrastructure teams |
+| Security architect | Enterprise security architecture | Security and risk functions |
+
 **Why it is needed.** Practices that consist only of technology architects cannot do business
 architecture, and practices without a technology architect lose control of standards. A deliberate set
 of roles covers the four domains and the cross-cutting concerns.

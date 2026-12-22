@@ -358,6 +358,15 @@ Decisions to clone, transfer, rebuild or provide as a service. Data separation, 
 and legal holds. Transition service agreements (TSAs) under which the seller continues to provide services
 for a defined period. Exit plans for each TSA.
 
+Each separation option for an application or service trades speed against cost and dependence on the seller, as the table shows.
+
+| Option | What happens | Choose when | Main concern |
+| :--- | :--- | :--- | :--- |
+| Clone | A copy of the system and its relevant data goes to the divested unit | The unit needs the same system and licences allow copying | Separating data, including personal data |
+| Transfer | The system, its contracts and often its team move with the unit | The system serves mainly the divested unit | Contracts and staff that move with it |
+| Rebuild | The buyer or the unit implements a new system | Neither copy nor transfer is possible or desirable | Time and cost before separation |
+| Provide as a service | The seller runs the service under a transition service agreement | Separation cannot be ready on Day 1 | An exit plan before the agreement ends |
+
 **Why it is needed.** Carve-outs are often harder than integrations, because shared systems must be split
 and data entangled for years must be separated. Poorly planned TSAs extend for years and tie the remaining
 enterprise to the divested one.

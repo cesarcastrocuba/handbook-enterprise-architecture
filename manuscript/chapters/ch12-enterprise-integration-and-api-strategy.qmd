@@ -155,6 +155,16 @@ Batch and files for bulk, periodic exchanges and for legacy or partner systems w
 Shared databases, which couple applications at the deepest level and are generally avoided between
 domains.
 
+The styles differ in coupling, latency and typical use, which is why enterprise guidance assigns each to specific needs.
+
+| Style | Coupling | Latency | Typical use |
+| :--- | :--- | :--- | :--- |
+| Synchronous API | Temporal: caller waits for the provider | Immediate | Queries and commands that need an answer now |
+| Asynchronous messaging | Low temporal coupling; sender knows the receiver | Seconds | Reliable commands without waiting |
+| Events | Lowest; producer does not know consumers | Seconds | Sharing state changes with many consumers |
+| Batch and files | Schedule and format | Hours or a day | Bulk exchanges, legacy and partner systems |
+| Shared database | Deepest: shared schema | Immediate | Generally avoided between domains |
+
 **Why it is needed.** The style chosen for an interface determines how the connected applications can
 evolve and fail. Choosing deliberately, interface by interface, is the job of solution architects;
 setting the enterprise's preferred styles and their rules is the job of enterprise architecture.
