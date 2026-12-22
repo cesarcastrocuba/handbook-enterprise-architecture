@@ -830,7 +830,35 @@ working days.
 - Integrations have an office that links synergies to the technology changes that deliver them.
 :::
 
-## 19.7 Further Reading
+## 19.7 Chapter Review
+
+### 19.7.1 Key Takeaways
+
+- A transformation programme is organized by capability or value stream so that each workstream
+  delivers an outcome, not a system.
+- A core platform is modernized by decomposition behind stable interfaces or by retaining and
+  wrapping it; a single replacement programme concentrates all the risk.
+- Mergers, acquisitions and divestitures need an integration strategy per capability: preserve,
+  absorb or best of breed.
+- Change management decides adoption: a pilot followed by a phased roll-out lets the organization
+  learn before scaling.
+- Transformations fail in recognizable ways; when one is off track, re-plan, reduce scope to the
+  most valuable outcomes, or stop.
+
+### 19.7.2 Review Questions
+
+1. How should transformation workstreams be organized, and why by capability or value stream
+   (Section 19.1)?
+2. What are the options for modernizing a core platform, and why is a single replacement programme
+   the riskiest (Section 19.2)?
+3. How do the preserve, absorb and best-of-breed strategies differ for an acquisition
+   (Section 19.3)?
+4. What are the options when a transformation is off track, and how do you choose between them
+   (Section 19.5)?
+5. In the ERP retirement example, why was a full-scope ERP replacement rejected, and what did the
+   first parallel month-end close find (Section 19.6)?
+
+## 19.8 Further Reading
 
 - William Ulrich and Neal McWhorter, *Business Architecture: The Art and Practice of Business
   Transformation* (2010): capability-based transformation planning.
@@ -843,6 +871,8 @@ working days.
 - John P. Kotter, *Leading Change* (1996): the eight-step process for leading organizational change.
 - Jeffrey M. Hiatt, *ADKAR: A Model for Change in Business, Government and Our Community* (2006).
 - AXELOS, *Managing Successful Programmes*, 5th edition (2020): transformation programmes and tranches.
+- Nick Tune and Jean-Georges Perrin, *Architecture Modernization* (2024): aligning modernization
+  with strategy, domains and teams.
 - *Solutions Architecture Handbook*,
   [Chapter 18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
   modernizing a legacy ERP order capability as a solution.

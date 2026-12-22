@@ -700,7 +700,36 @@ joined the federated model as part of the integration described in Chapter 19.
 - In product organizations, intent, guardrails, runway and cross-team decision mechanisms are explicit.
 :::
 
-## 2.7 Further Reading
+## 2.7 Chapter Review
+
+### 2.7.1 Key Takeaways
+
+- The charter records why the practice exists, what it may decide, what it only advises on and how
+  its success is judged.
+- The operating model (centralized, federated or embedded) decides where architects sit, whom they
+  work for and how consistency is kept; most enterprises combine them.
+- A practice needs a mix of roles and competencies that no single person has, and a plan to develop
+  architects over time.
+- An engagement model and a catalogue of services make the help of enterprise architecture visible
+  and predictable, with an early brief for significant initiatives.
+- In agile and product organizations, more decisions are taken by autonomous teams; enterprise
+  architecture keeps them coherent through an advice process, a council or a design authority.
+
+### 2.7.2 Review Questions
+
+1. How strong should the mandate of an enterprise architecture practice be, and what does the
+   charter record about it (Section 2.1)?
+2. What are the trade-offs of a centralized, a federated and an embedded operating model
+   (Section 2.2)?
+3. When should enterprise architecture be involved in an initiative by default, and what does an
+   early brief give that a review gate does not (Section 2.4)?
+4. How are cross-team architecture decisions made in a product organization without a central
+   bottleneck (Section 2.5)?
+5. In the federated practice example, why was a fully independent Commerce architecture team
+   rejected, and how was the separate warehouse model brought back into the shared repository
+   (Section 2.6)?
+
+## 2.8 Further Reading
 
 - Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): how enterprise
   architecture functions are organized and engaged in practice.
@@ -708,8 +737,10 @@ joined the federated model as part of the integration described in Chapter 19.
   and the establishment of an architecture capability.
 - Gregor Hohpe, *The Software Architect Elevator* (2020): the architect's role between executives and
   engineers, and the organizational side of architecture.
-- Matthew Skelton and Manuel Pais, *Team Topologies* (2019): team types and interaction modes, relevant to
+- Matthew Skelton and Manuel Pais, *Team Topologies*, 2nd edition (2025): team types and interaction modes, relevant to
   embedded and enabling architecture roles.
+- Andrew Harmel-Law, *Facilitating Software Architecture* (2024): the advice process and
+  decentralized architecture decisions.
 - *Solutions Architecture Handbook*,
   [The Solutions Architect Role](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/front-matter/solutions-architect-role.html):
   the engagement lifecycle and RACI from the solution perspective.

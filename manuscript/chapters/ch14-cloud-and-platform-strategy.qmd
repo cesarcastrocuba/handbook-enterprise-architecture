@@ -734,20 +734,48 @@ workloads in cloud rose from 35% to 48%.
 - Unit cost measures connect cloud spending to business volume.
 :::
 
-## 14.7 Further Reading
+## 14.7 Chapter Review
+
+### 14.7.1 Key Takeaways
+
+- An enterprise cloud strategy states a posture (cloud-first, cloud-only or selective) and the
+  reasons behind it.
+- Landing zones built from a provider's reference design give every workload the same identity,
+  network, policy and logging foundation.
+- Multi-cloud, sovereignty and exit are risk decisions: keep portability for critical services where
+  an exit must be credible.
+- The platform portfolio composes managed services with a thin internal layer before building or
+  buying a full platform.
+- Cloud financial management makes costs visible to teams through showback or chargeback with unit
+  measures.
+
+### 14.7.2 Review Questions
+
+1. What are the trade-offs between a cloud-first, a cloud-only and a selective cloud posture
+   (Section 14.1)?
+2. How should a landing zone be built, and why adapt a provider's reference design (Section 14.2)?
+3. When does portability for critical services justify its cost compared with deep use of one
+   provider (Section 14.3)?
+4. How should cloud costs reach the teams that cause them (Section 14.5)?
+5. In the first migration wave, why was moving the whole data centre in one wave rejected, and what
+   caused the replenishment overrun at cut-over (Section 14.6)?
+
+## 14.8 Further Reading
 
 - Barry Briggs and Eduardo Kassner, *Enterprise Cloud Strategy*, 2nd edition (2017): business framing of
   cloud adoption.
-- J. R. Storment and Mike Fuller, *Cloud FinOps* (2020): cloud financial management practice.
+- J. R. Storment and Mike Fuller, *Cloud FinOps*, 2nd edition (2023): cloud financial management practice.
 - FinOps Foundation, *FinOps Framework*: principles, phases and capabilities.
 - Cornelia Davis, *Cloud Native Patterns* (2019): designing applications that benefit from cloud.
 - Gregor Hohpe, *Platform Strategy* (2024): internal platforms and harmonization.
 - Mauricio Salatino, *Platform Engineering on Kubernetes* (2024): building internal platforms from
   open-source components.
-- Matthew Skelton and Manuel Pais, *Team Topologies* (2019): platform teams and interaction modes.
+- Matthew Skelton and Manuel Pais, *Team Topologies*, 2nd edition (2025): platform teams and interaction modes.
 - Simon Wardley, *Wardley Maps*: evolution of components and when to consume utilities.
 - Provider adoption frameworks, as labelled examples: AWS Cloud Adoption Framework, Microsoft Cloud
   Adoption Framework for Azure, Google Cloud Adoption Framework.
+- Camille Fournier and Ian Nowland, *Platform Engineering* (2024): building and running internal
+  platforms as products.
 - *Solutions Architecture Handbook*,
   [Chapter 12](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html)
   and

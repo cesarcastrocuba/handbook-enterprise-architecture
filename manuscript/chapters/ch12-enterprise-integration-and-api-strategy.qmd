@@ -760,7 +760,35 @@ an owner.
 - Partner dependencies are mapped to important business services, with fallbacks and exit plans.
 :::
 
-## 12.8 Further Reading
+## 12.8 Chapter Review
+
+### 12.8.1 Key Takeaways
+
+- An integration strategy starts from an inventory of interfaces, harvested automatically from the
+  platforms and reconciled with the repository.
+- The integration topology (decentralized, federated or central hub) decides who builds integrations
+  and who owns the platforms.
+- APIs are products with an audience, an owner and a lifecycle; start with the audience that serves
+  the strategy.
+- An event and streaming backbone lets domains publish facts once for many consumers.
+- Integration governance enables domain teams with platforms, standards and guidance rather than
+  doing all integration centrally.
+- Partners connect through standard APIs and events, with gateway translation for those that cannot
+  use them.
+
+### 12.8.2 Review Questions
+
+1. How should the interface inventory be maintained, and why is a periodic manual survey not enough
+   (Section 12.1)?
+2. What are the trade-offs of a decentralized, a federated and a central-hub integration topology
+   (Section 12.2)?
+3. How should events be provided across the enterprise: one backbone, per-domain brokers or provider
+   services per application (Section 12.4)?
+4. How should partners connect when some can use APIs and others only files or EDI (Section 12.6)?
+5. In the carrier and marketplace example, why was a multi-carrier shipping platform rejected, and
+   what happened when one carrier's API failed during peak season (Section 12.7)?
+
+## 12.9 Further Reading
 
 - Gregor Hohpe and Bobby Woolf, *Enterprise Integration Patterns* (2002): the pattern language of
   messaging and integration.

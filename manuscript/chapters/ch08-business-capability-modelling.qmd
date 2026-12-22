@@ -708,7 +708,33 @@ capability-based plan (Section 8.4) and the starting point of the roadmap in Cha
 - Changes to the map go through a change request and are versioned.
 :::
 
-## 8.7 Further Reading
+## 8.7 Chapter Review
+
+### 8.7.1 Key Takeaways
+
+- A capability is what the business does, independent of how, who or where; it differs from a
+  process and from an organizational function.
+- Start a capability map from a reference model or from the enterprise's own sources, and keep one
+  capability for one business ability, not one per channel or unit.
+- Assessment and heat maps show where capability gaps limit strategy, with ratings backed by
+  evidence and calibration.
+- Capability-based planning ties the portfolio to the capability increments that strategy needs.
+- Capabilities, domains and bounded contexts are related many-to-many; a capability is a planning
+  view, not a service boundary.
+
+### 8.7.2 Review Questions
+
+1. How do capabilities differ from processes and functions, and how much should they be classified
+   (Section 8.1)?
+2. Where should a capability map start, and what are the risks of tailoring an industry reference
+   model (Section 8.2)?
+3. How deep should capability assessment go, and what makes a heat map credible (Section 8.3)?
+4. Why is "one service per capability" a weak way to relate capabilities to software boundaries
+   (Section 8.5)?
+5. In the retailer's capability map, why was "Online Order Management" not accepted as a separate
+   level 1 capability, and what did the map show the board (Section 8.6)?
+
+## 8.8 Further Reading
 
 - Business Architecture Guild, *A Guide to the Business Architecture Body of Knowledge (BIZBOK
   Guide)*, current version: capability mapping rules, tiers and the relation between capabilities,

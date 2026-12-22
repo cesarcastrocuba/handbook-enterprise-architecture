@@ -731,7 +731,34 @@ business had reached 55%.
 - Repeated exceptions trigger a review of the standard concerned.
 :::
 
-## 6.7 Further Reading
+## 6.7 Chapter Review
+
+### 6.7.1 Key Takeaways
+
+- Normative content comes as principles, policies, standards and guidelines that differ in
+  generality, authority and enforceability; confusing them makes compliance impossible to check.
+- Good principles are few, specific to the enterprise and argued, and they change behaviour because
+  they sometimes say no.
+- Policies and standards age, so they need a lifecycle with owners, review dates and an approval
+  route proportionate to their reach.
+- Reviews do not scale; guardrails enforce a standard automatically and paved roads make the
+  compliant way the easiest one.
+- An exception is a recorded, approved and time-bound permission to deviate, decided by risk-based
+  tiers.
+
+### 6.7.2 Review Questions
+
+1. How do principles, policies, standards and guidelines differ, and what goes wrong when they are
+   confused (Section 6.1)?
+2. What makes a principle change behaviour, and who should own the enterprise principles
+   (Section 6.2)?
+3. When should a standard be enforced by a preventive guardrail, by a paved road with a detective
+   guardrail, or by review only (Section 6.4)?
+4. How should exceptions be decided, and why must they be time-bound (Section 6.5)?
+5. In the acquisition example, why were the guardrails applied in detective mode before preventive
+   mode, and how was the conflict over the local assortment tool resolved (Section 6.6)?
+
+## 6.8 Further Reading
 
 - The Open Group, *The TOGAF Standard, 10th Edition* (2025): architecture principles, their components
   and the qualities of a good set.

@@ -725,10 +725,34 @@ The realized benefits were recorded as reference data for future stock and fulfi
 - Architecture practice is adapted to where investment decisions are taken.
 :::
 
-## 17.7 Further Reading
+## 17.7 Chapter Review
+
+### 17.7.1 Key Takeaways
+
+- The depth of a business case follows the investment: a full case with options and life-cycle
+  costs, a lean case with hypotheses and measures, or a staged platform case.
+- Prioritization balances the portfolio with weighted scoring, cost of delay and WSJF, or strategic
+  themes with capacity allocation.
+- Value is realized only when benefits are tracked after delivery, by benefits reviews or outcome
+  measures in product teams.
+- Total cost of ownership at enterprise scale includes shared technology costs, allocated by
+  showback or chargeback.
+- Project, product and lean portfolio funding fit different kinds of investment.
+
+### 17.7.2 Review Questions
+
+1. How deep should a business case be for a given investment (Section 17.1)?
+2. When does cost of delay and WSJF fit better than weighted scoring (Section 17.2)?
+3. How should benefits be tracked after an investment is delivered (Section 17.3)?
+4. Which funding model fits which kind of investment: project, product or lean portfolio
+   (Section 17.5)?
+5. In the single stock view example, why did cancellations fall less than expected in the minimum
+   viable product, and what did full rollout achieve (Section 17.6)?
+
+## 17.8 Further Reading
 
 - Mik Kersten, *Project to Product* (2018): flow metrics and the move from project to product funding.
-- J. R. Storment and Mike Fuller, *Cloud FinOps* (2020): cloud financial management and unit economics.
+- J. R. Storment and Mike Fuller, *Cloud FinOps*, 2nd edition (2023): cloud financial management and unit economics.
 - Robert L. Nord and others, *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost
   Benefit Analysis Method (CBAM)*, Software Engineering Institute (2003).
 - Scaled Agile, Inc., *SAFe 6.0 Framework*: lean portfolio management, lean business cases and

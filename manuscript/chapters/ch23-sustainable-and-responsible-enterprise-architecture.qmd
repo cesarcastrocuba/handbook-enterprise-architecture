@@ -837,7 +837,31 @@ readiness review.
 - Sustainability, ethics and accessibility measures appear in the architecture scorecard.
 :::
 
-## 23.6 Further Reading
+## 23.6 Chapter Review
+
+### 23.6.1 Key Takeaways
+
+- Sustainability goals need reporting built on reliable data, best as a data product on the
+  enterprise data platform.
+- Technology emissions come from devices, hosting and software; focus first where the estate's
+  footprint is largest.
+- Responsible technology is embedded in platforms, standards and design systems rather than left to
+  principles alone.
+- Accessibility and inclusion are enterprise standards, delivered through an accessible design
+  system and procurement requirements.
+- Compare emissions only on a consistent basis; mixing market-based and location-based figures
+  produces false progress.
+
+### 23.6.2 Review Questions
+
+1. How should sustainability reporting be built, and why as a data product (Section 23.1)?
+2. Where should a technology emissions reduction effort start (Section 23.2)?
+3. How can responsible technology be embedded so that it changes design decisions (Section 23.3)?
+4. How can accessibility be achieved across many products (Section 23.4)?
+5. In the data centre exit example, why were certificates rejected as a substitute for reduction,
+   and what was wrong with the first SCI comparison (Section 23.5)?
+
+## 23.7 Further Reading
 
 - Anne Currie, Sarah Hsu and Sara Bergman, *Building Green Software* (2024): principles and practices of
   green software.

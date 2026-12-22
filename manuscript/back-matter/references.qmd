@@ -10,6 +10,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Lapalme, J. “Three Schools of Thought on Enterprise Architecture.” *IT Professional* 14(6), 2012, pp. 37–43.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy: Creating a Foundation for Business Execution*. Harvard Business School Press, 2006. Recommended acquisition.
 - Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal* 26(3), 1987, pp. 276–292.
+- Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024. Recommended acquisition.
 
 ## Enterprise Architecture Frameworks and Standards
 
@@ -73,6 +74,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O’Reilly, 2022.
 - Strengholt, P. *Data Management at Scale*. O’Reilly, 2020.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O’Reilly, 2024.
+- Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O’Reilly, 2026. Recommended acquisition.
 
 ## Applications, Integration and Technology
 
@@ -90,8 +92,9 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - FinOps Foundation. *FinOps Framework*.
 - Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024. Recommended acquisition.
 - Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.
-- Storment, J. R. and Fuller, M. *Cloud FinOps*. O’Reilly, 2020.
+- Storment, J. R. and Fuller, M. *Cloud FinOps*, 2nd ed. O’Reilly, 2023.
 - Cloud provider adoption frameworks, as labelled examples: AWS Cloud Adoption Framework, Microsoft Cloud Adoption Framework for Azure, Google Cloud Adoption Framework.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O’Reilly, 2024. Recommended acquisition.
 
 ## Security, Risk and Resilience
 
@@ -119,8 +122,11 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.
 - Hiatt, J. M. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006. Recommended acquisition.
 - Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996. Recommended acquisition.
-- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*. IT Revolution, 2019.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology for Fast Flow of Value*, 2nd ed. IT Revolution, 2025. Recommended acquisition.
 - Westrum, R. “A Typology of Organisational Cultures.” *Quality and Safety in Health Care* 13(Suppl II), 2004, pp. ii22–ii27.
+- Ciceri, C., Farley, D., Ford, N., Harmel-Law, A., Keeling, M., Lilienthal, C., Rosa, J., von Zitzewitz, A., Weiss, R. and Woods, E. *Software Architecture Metrics*. O’Reilly, 2022. Recommended acquisition.
+- DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
+- Tune, N. and Perrin, J.-G. *Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure*. Manning, 2024. Recommended acquisition.
 
 ## Enterprise AI
 
@@ -136,6 +142,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. genai.owasp.org, 2025.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications*, 2026 edition. genai.owasp.org, 2026.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O’Reilly, 2025. Recommended acquisition.
 
 ## Sustainability, Ethics and Accessibility
 

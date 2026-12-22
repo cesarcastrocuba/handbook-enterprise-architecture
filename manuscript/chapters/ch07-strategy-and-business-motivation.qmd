@@ -692,7 +692,35 @@ year, the outcome measures were reported quarterly against the vision.
 - The architecture vision is short, written in business terms and approved by the sponsor.
 :::
 
-## 7.7 Further Reading
+## 7.7 Chapter Review
+
+### 7.7.1 Key Takeaways
+
+- Architecture turns strategy into decisions: it can contribute to forming strategy, translate an
+  approved one, or inform it only through portfolio reviews.
+- Motivation modelling links drivers, goals and measurable outcomes to the capabilities and
+  initiatives that serve them.
+- The operating model (unification, coordination, replication or diversification) decides what the
+  architecture must standardize and integrate.
+- Strategic analysis techniques such as Wardley maps show which components differentiate the
+  business and which should be bought or consumed as a service.
+- An architecture vision is short, approved by the sponsor and written in terms its stakeholders
+  understand; an undefined term in it will be read differently by each of them.
+
+### 7.7.2 Review Questions
+
+1. How involved should architecture be in forming strategy, and what changes when it only translates
+   an approved strategy (Section 7.1)?
+2. How are drivers, goals and outcomes modelled, and how do they link to capabilities and
+   initiatives (Section 7.2)?
+3. How does the choice between unification, coordination and replication shape the architecture an
+   enterprise needs (Section 7.3)?
+4. How does a Wardley map inform whether a component is built, bought or consumed as a service
+   (Section 7.4)?
+5. In the retailer example, why was replacing the e-commerce platform first rejected, and how did
+   the undefined term "unified commerce" mislead the finance director (Section 7.6)?
+
+## 7.8 Further Reading
 
 - Richard Rumelt, *Good Strategy/Bad Strategy: The Difference and Why It Matters* (2011): the kernel of
   strategy.

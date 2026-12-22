@@ -84,7 +84,7 @@ The chapters are grouped in five parts, each answering one question.
 - **Part V (Chapters 19–23)** covers enterprise transformation and modernization, operating model and organization design, measuring EA, enterprise AI strategy and governance, and sustainable and responsible EA.
 - **Conclusions** draw the cross-cutting principles together. **Appendices** provide worked cases on the reference scenario, reusable artifact schemas, reference models and viewpoints, a governance and assurance checklist, a catalog of patterns and anti-patterns, a decision catalog and the glossary. **References** list the sources cited and recommended for further reading.
 
-Every chapter follows the same anatomy: when to use it, a key takeaway, sections made of units that answer what a concept is, what it is for, what it includes and why it is needed, an example from the reference scenario for each section, a common pitfall, a decision and trade-off table, a worked example, a review checklist and further reading. Each concept is explained in one primary location and referenced elsewhere.
+Every chapter follows the same anatomy: when to use it, a key takeaway, sections made of units that answer what a concept is, what it is for, what it includes and why it is needed, an example from the reference scenario for each section, a common pitfall, a decision and trade-off table, a worked example, a review checklist, a chapter review and further reading. The chapter review lists the key takeaways and asks five review questions; each question names the section that answers it. Each concept is explained in one primary location and referenced elsewhere.
 
 ## How to Use This Handbook
 

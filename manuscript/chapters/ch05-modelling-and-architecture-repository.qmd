@@ -787,7 +787,37 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 - Content maintained as code is validated automatically and synchronized in one direction.
 :::
 
-## 5.8 Further Reading
+## 5.8 Chapter Review
+
+### 5.8.1 Key Takeaways
+
+- A metamodel defines the element types, attributes and relationships the enterprise model may
+  contain; it is the schema of the repository.
+- ArchiMate gives a uniform language for strategy, business, applications, technology and change;
+  choose how formally to model it.
+- Stakeholders need many views of one model; viewpoints define what each view shows, for whom and
+  why.
+- Much repository content already exists in configuration, integration, finance and portfolio
+  systems; integrate with authoritative sources rather than re-entering data.
+- A repository is useful only if its data is trusted, through defined ownership, measured quality
+  and visible use.
+- Content maintained by engineers can live as code, beside a repository tool used for enterprise
+  analysis.
+
+### 5.8.2 Review Questions
+
+1. Where should a metamodel start, and why is it described as the schema of the repository
+   (Section 5.1)?
+2. What are the trade-offs of generating views from the repository rather than drawing them by hand
+   for each audience (Section 5.3)?
+3. How should the repository be populated, and why is integration with authoritative sources
+   preferred to manual entry (Section 5.4)?
+4. Who should maintain repository data, and which measures show how far it can be trusted
+   (Section 5.5)?
+5. In the resilience example, why did the first generated view miss the payment provider, and why
+   was a separate spreadsheet register rejected (Section 5.7)?
+
+## 5.9 Further Reading
 
 - The Open Group, *ArchiMate 3.2 Specification* (2022) and *ArchiMate 4 Specification* (2026): the
   enterprise architecture modelling language.

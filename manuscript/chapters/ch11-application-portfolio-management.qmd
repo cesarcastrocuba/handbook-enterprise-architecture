@@ -755,7 +755,32 @@ redirected to the invest applications that supported the differentiating capabil
 - Landscape views are generated from the repository and organized by capability.
 :::
 
-## 11.8 Further Reading
+## 11.8 Chapter Review
+
+### 11.8.1 Key Takeaways
+
+- The application inventory is the base of portfolio management; choose its granularity so that each
+  entry has an owner and a cost.
+- Business fit and technical fit, scored and calibrated, set each application's disposition, such as
+  invest, tolerate, migrate or eliminate.
+- Rationalization removes applications only when retirement is funded and every interface is known.
+- An end-of-support date forces a choice between upgrading in place, migrating or replacing, and
+  time-bound extended support.
+- Business-led technology is governed through a fast approval route with guardrails and discovery,
+  not by central approval of every purchase.
+
+### 11.8.2 Review Questions
+
+1. How granular should an application inventory be, and why are products and suites usually the unit
+   (Section 11.1)?
+2. How are dispositions set from business and technical fit, and who should approve them
+   (Section 11.2)?
+3. How should the retirement of applications be funded (Section 11.3)?
+4. How should SaaS purchases and shadow IT be governed without blocking the business (Section 11.5)?
+5. In the rationalization example, why was a uniform 10% budget cut rejected, and what did the
+   stopped price file show about the inventory (Section 11.7)?
+
+## 11.9 Further Reading
 
 - Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): landscapes,
   inventories and their use in enterprise architecture practice.

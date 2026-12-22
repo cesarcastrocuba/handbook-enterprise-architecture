@@ -720,7 +720,34 @@ acquisition and the resilience regulation — are used throughout the book.
 - The approach is revisited after major changes such as acquisitions or new regulation.
 :::
 
-## 1.7 Further Reading
+## 1.7 Chapter Review
+
+### 1.7.1 Key Takeaways
+
+- Enterprise architecture is easy to define too broadly or too narrowly; a precise definition lets
+  the function choose its work and tells others when to involve it.
+- The enterprise is described in four related domains (business, data, application and technology),
+  so that a change in one can be traced to its effects on the others.
+- Executives judge enterprise architecture by outcomes such as lower cost, faster change, lower risk
+  and better execution, not by models produced or reviews held.
+- Enterprise, solutions and software architecture work at different levels and hand work to each
+  other, for example through a one-page architecture brief.
+- The schools of enterprise architecture differ in scope and style; choose the balance between
+  planning and decision support deliberately.
+
+### 1.7.2 Review Questions
+
+1. What should the primary focus of an enterprise architecture function be, and what does each
+   option leave out (Section 1.1)?
+2. Why describe the enterprise in four domains, and where should modelling start (Section 1.2)?
+3. How can enterprise architecture demonstrate value with outcomes rather than activity measures
+   (Section 1.3)?
+4. How do enterprise architects engage with solutions, and what does the architecture brief carry
+   from one level to the next (Section 1.4)?
+5. In the reference retailer example, why did the team reject a complete current-state model before
+   any target, and what did it start with instead (Section 1.6)?
+
+## 1.8 Further Reading
 
 - The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the definition of
   enterprise architecture, the architecture domains and the Architecture Development Method.

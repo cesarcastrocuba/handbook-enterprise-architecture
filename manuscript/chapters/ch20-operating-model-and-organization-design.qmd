@@ -760,11 +760,37 @@ from 38 to 61 percent.
 - Architects work in the open and share ownership of architecture with teams.
 :::
 
-## 20.7 Further Reading
+## 20.7 Chapter Review
+
+### 20.7.1 Key Takeaways
+
+- The operating model (coordination, replication or unification) sets how much business areas share
+  processes and data.
+- Product orientation gives long-lived teams ownership of outcomes; define product boundaries by
+  business capability rather than by existing application.
+- Team structures at scale range from lightweight domain groups to release trains and
+  platform-centred structures.
+- Sourcing a capability means insourcing it, buying a product or managed service, or partnering in
+  an ecosystem.
+- Architecture and culture shape each other: architects who advise and coach build more capacity
+  than architects who only decide.
+
+### 20.7.2 Review Questions
+
+1. How does the choice between coordination, replication and unification shape the architecture of a
+   business area (Section 20.1)?
+2. How should product boundaries be defined, and why not by existing application (Section 20.2)?
+3. Which scaling structure fits a domain, and what does each cost in coordination (Section 20.3)?
+4. How should architects engage with teams, and what does each style do to the culture
+   (Section 20.5)?
+5. In the value stream example, why was organizing by channel rejected, and how was the cognitive
+   load of the order orchestration team reduced (Section 20.6)?
+
+## 20.8 Further Reading
 
 - Jeanne W. Ross, Peter Weill and David C. Robertson, *Enterprise Architecture as Strategy* (2006):
   operating models, the foundation for execution and architecture maturity stages.
-- Matthew Skelton and Manuel Pais, *Team Topologies* (2019): team types, interaction modes and cognitive
+- Matthew Skelton and Manuel Pais, *Team Topologies*, 2nd edition (2025): team types, interaction modes and cognitive
   load.
 - Mik Kersten, *Project to Product* (2018): product orientation and flow.
 - Nicole Forsgren, Jez Humble and Gene Kim, *Accelerate* (2018): delivery performance and culture.

@@ -793,7 +793,35 @@ within the four-hour tolerance.
 - Backups and recovery are designed for destructive cyber attacks.
 :::
 
-## 15.8 Further Reading
+## 15.8 Chapter Review
+
+### 15.8.1 Key Takeaways
+
+- Enterprise security architecture structures controls from business attributes, for example with
+  SABSA integrated into the EA repository.
+- A significant technology risk is treated by architectural change, additional controls or formal
+  acceptance within the risk appetite.
+- Zero trust is an enterprise strategy delivered in steps, starting with identity, segmentation or
+  data protection.
+- Identity is an enterprise capability, with one governed platform for each population of users and
+  workloads.
+- A common control framework anchored on one standard maps once to many compliance obligations.
+- Operational resilience sets an impact tolerance for each important business service and meets it
+  with redundancy, degraded operation or an alternative supplier.
+
+### 15.8.2 Review Questions
+
+1. How can security architecture be structured, and what does SABSA add when integrated with the EA
+   repository (Section 15.1)?
+2. When should a significant technology risk be treated by architectural change rather than
+   additional controls or acceptance (Section 15.2)?
+3. Where should a zero trust journey start, and what decides the order (Section 15.3)?
+4. Which standard should anchor a common control framework, and how does one mapping serve several
+   obligations (Section 15.5)?
+5. In the operational resilience example, why were application disaster recovery plans not enough,
+   and what did the ransomware tabletop reveal about the backups (Section 15.7)?
+
+## 15.9 Further Reading
 
 - John Sherwood, Andrew Clark and David Lynas, *Enterprise Security Architecture: A Business-Driven
   Approach* (2005): the SABSA framework.

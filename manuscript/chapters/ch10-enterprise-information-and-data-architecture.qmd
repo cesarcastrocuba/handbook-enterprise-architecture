@@ -747,7 +747,33 @@ calculations were retired.
 - The data platform portfolio has a direction, and operational and analytical needs are served deliberately.
 :::
 
-## 10.9 Further Reading
+## 10.9 Chapter Review
+
+### 10.9.1 Key Takeaways
+
+- An enterprise information model defines shared concepts so that different systems mean the same
+  thing by the same word.
+- Data domains aligned with business domains give every data set an accountable owner.
+- Data strategy chooses between a central data team, a hybrid with data products in mature domains,
+  and a full data mesh.
+- Master and reference data are managed in a style (registry, consolidation, coexistence or
+  centralized) chosen per domain.
+- Data governance works best as a federation with computational global rules, and privacy controls
+  are delivered as shared platform services.
+
+### 10.9.2 Review Questions
+
+1. How broad should the enterprise information model be, and what does a full canonical model cost
+   (Section 10.1)?
+2. Why should data domains follow business domains rather than major systems (Section 10.2)?
+3. When does a hybrid data organization fit better than a central team or a full data mesh
+   (Section 10.3)?
+4. How do the registry, consolidation, coexistence and centralized styles of master data management
+   differ (Section 10.4)?
+5. In the single view of stock example, why was keeping the ERP as the single source rejected, and
+   what failed on the first busy weekend (Section 10.8)?
+
+## 10.10 Further Reading
 
 - DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd edition (2017): data
   governance, architecture, master data and quality.
@@ -760,6 +786,8 @@ calculations were retired.
 - Marco Tranquillin, Valliappa Lakshmanan and Firat Tekiner, *Architecting Data and Machine Learning
   Platforms* (2024): platform patterns and trade-offs.
 - ISO/IEC 27701, *Privacy information management*: requirements and guidance for managing personal data.
+- Martin Kleppmann and Chris Riccomini, *Designing Data-Intensive Applications*, 2nd edition (2026):
+  replication, partitioning and consistency in data systems.
 - *Solutions Architecture Handbook*,
   [Chapter 9](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html):
   data architecture for a solution, including ownership, contracts and distributed data.
