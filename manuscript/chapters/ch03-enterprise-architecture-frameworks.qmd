@@ -751,8 +751,35 @@ roadmap described in Chapter 19 was built on this basis.
 - An owner approves changes to the tailored framework.
 :::
 
-## 3.9 Further Reading
+## 3.9 Chapter Review
 
+### 3.9.1 Key Takeaways
+
+- The TOGAF Standard is the most widely used framework; its ADM is a generic method that each
+  organization tailors and iterates.
+- The Zachman Framework is an ontology, not a method: a classification of descriptive
+  representations by perspective and question, useful as a completeness check.
+- Government and defence frameworks contribute reference models, viewpoints and federation ideas
+  that other sectors can borrow.
+- ISO/IEC/IEEE 42010, 42020 and 42030 give a neutral reference for architecture descriptions,
+  processes and evaluation.
+- Lightweight and agile approaches focus on a small set of artifacts and continuous, collaborative
+  practice.
+- No single framework covers everything: combine them by purpose and record the mapping, so the
+  combination is explicit rather than accidental.
+
+### 3.9.2 Review Questions
+
+1. How closely should an enterprise follow the ADM, and what does tailoring it involve
+   (Section 3.1)?
+2. When is a baseline-first, a target-first or a decision-scoped iteration the right choice
+   (Section 3.2)?
+3. What role can the Zachman Framework play in a practice that uses another method (Section 3.3)?
+4. How do ISO/IEC/IEEE 42010, 42020 and 42030 differ from a framework such as TOGAF (Section 3.5)?
+5. In the acquisition example, how did the two teams combine their frameworks, and what went wrong
+   in the first workshop with the word "capability" (Section 3.8)?
+
+## 3.10 Further Reading
 - The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the Architecture
   Development Method, its techniques and the architecture content framework.
 - The Open Group, *The TOGAF Standard, 10th Edition — Series Guides* (2025): guidance on business

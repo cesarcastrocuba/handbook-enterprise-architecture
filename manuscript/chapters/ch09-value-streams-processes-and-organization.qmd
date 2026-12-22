@@ -693,8 +693,31 @@ product, and the orchestration rules excluded stores within an hour of closing.
 - Omnichannel patterns are built on shared services for core information.
 :::
 
-## 9.7 Further Reading
+## 9.7 Chapter Review
 
+### 9.7.1 Key Takeaways
+
+- A value stream describes how value reaches a stakeholder end to end; cross-mapped to capabilities,
+  it shows which capabilities each stage depends on.
+- Map in detail only the streams on the critical path of a strategic goal or with known customer
+  pain, and measure their flow (lead time, handoffs, %C&A).
+- Process architecture is kept at upper levels by architecture and in detail by process owners.
+- Cross-unit capabilities need a clear owner, or projects end up deciding for them.
+- Omnichannel consistency comes from shared services for core information with channel-specific
+  front ends.
+
+### 9.7.2 Review Questions
+
+1. How do business architecture value streams and lean value stream maps differ, and when is each
+   used (Section 9.1)?
+2. Which value streams deserve detailed mapping, and which flow measures show where time is lost
+   (Section 9.2)?
+3. Who should own a capability that several business units use (Section 9.4)?
+4. What are the ways to achieve consistency across channels, and what does each cost (Section 9.5)?
+5. In the "Fulfil order" example, why would more picking staff not have helped, and what did the
+   store opening hours teach the team after go-live (Section 9.6)?
+
+## 9.8 Further Reading
 - Business Architecture Guild, *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*:
   value streams, stages and cross-mapping to capabilities.
 - The Open Group, *TOGAF Series Guide: Value Streams*: value streams in the context of the TOGAF Standard.

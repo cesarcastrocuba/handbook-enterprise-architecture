@@ -824,8 +824,36 @@ the end of tranche 3.
 - Every migration has a strategy, system-of-record rules, rehearsed rollback and a decommissioning plan.
 :::
 
-## 16.8 Further Reading
+## 16.8 Chapter Review
 
+### 16.8.1 Key Takeaways
+
+- Baseline and target architectures are drawn to the depth that decisions need; an outcome-led
+  direction with guardrails is often enough.
+- Gap analysis compares baseline and target, best done on capabilities and kept continuous in the
+  repository.
+- Gaps are grouped into work packages by capability or value stream, with their dependencies made
+  explicit.
+- Transition architectures are a few planned plateaus, each a stable and valuable state the
+  enterprise can stop at.
+- Roadmaps are shaped for their audience; a plateau and outcome view or a now, next, later view
+  shows confidence honestly.
+- Migration is phased or incremental behind an interface; a big bang concentrates the risk in one
+  cut-over.
+
+### 16.8.2 Review Questions
+
+1. How much target architecture should be designed, and when is an outcome-led direction with
+   guardrails enough (Section 16.1)?
+2. How should gaps be grouped into work packages, and why by capability or value stream
+   (Section 16.3)?
+3. Why plan a few transition architectures rather than a single cut-over or continuous evolution
+   only (Section 16.4)?
+4. Which roadmap format suits which audience, and how should confidence be shown (Section 16.5)?
+5. In the acquisition roadmap, why were the holding structure and the big-bang migration rejected,
+   and what did the customer account rehearsal find (Section 16.7)?
+
+## 16.9 Further Reading
 - The Open Group, *TOGAF Standard, 10th Edition: Fundamental Content* (2025): Phases E and F, gap
   analysis and transition architectures.
 - The Open Group, *TOGAF Standard, 10th Edition: Series Guides* (2025): guidance on architecture roadmaps

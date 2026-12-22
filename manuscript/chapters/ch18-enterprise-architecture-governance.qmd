@@ -772,8 +772,33 @@ conformance and conditions, which closed the audit finding.
 - Governance is measured by lead time, outcomes, conformance and satisfaction, and is reviewed yearly.
 :::
 
-## 18.8 Further Reading
+## 18.8 Chapter Review
 
+### 18.8.1 Key Takeaways
+
+- Governance structures range from a single review board to a board, design authority and domain
+  councils, or guardrails and decision records without standing forums.
+- Compliance reviews are tiered by risk, with automated assurance and exception review for routine
+  change.
+- An architecture contract records what an initiative agreed to deliver, from a formal contract to
+  an accepted architecture brief.
+- In federated and agile settings, policy as code enforces standards, starting in warn mode before
+  enforce mode.
+- Architecture governance integrates with IT governance, service management, security and portfolio
+  processes, and its effectiveness is measured and improved.
+
+### 18.8.2 Review Questions
+
+1. What are the trade-offs between a single review board and a structure of board, design authority
+   and domain councils (Section 18.1)?
+2. Why tier compliance reviews by risk, and what can continuous automated assurance replace
+   (Section 18.2)?
+3. When is an accepted architecture brief enough as an architecture contract (Section 18.3)?
+4. Why does policy as code usually start in warn mode before enforce mode (Section 18.4)?
+5. In the governance redesign, why was abolishing reviews entirely rejected, and what did the
+   blocked store edge fix teach the team (Section 18.7)?
+
+## 18.9 Further Reading
 - The Open Group, *TOGAF Standard, 10th Edition: Fundamental Content* (2025): architecture governance,
   the architecture board, compliance and contracts.
 - ISACA, *COBIT 2019 Framework: Introduction and Methodology* and *Governance and Management Objectives*:

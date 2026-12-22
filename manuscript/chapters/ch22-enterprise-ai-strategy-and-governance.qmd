@@ -781,8 +781,32 @@ answers fell below the threshold agreed by the AI governance board.
 - Guardrails keep AI-generated code within the enterprise architecture.
 :::
 
-## 22.7 Further Reading
+## 22.7 Chapter Review
 
+### 22.7.1 Key Takeaways
+
+- An AI strategy states which capabilities AI serves and how each is sourced: embedded in products,
+  foundation models through a shared platform, or custom models.
+- The AI use-case portfolio is managed with federated intake and central risk tiering, with
+  self-service for low-risk uses.
+- AI governance sits within existing risk and architecture governance where possible, and tracks
+  regulation such as the EU AI Act.
+- Shared AI platforms give teams governed access to models through a gateway and to trusted data
+  foundations.
+- AI can support the EA practice itself, with human review of what it drafts.
+
+### 22.7.2 Review Questions
+
+1. How should an AI capability be sourced, and what does each posture cost in control and dependence
+   (Section 22.1)?
+2. How should AI use-case intake be managed, and why tier it by risk (Section 22.2)?
+3. Where should AI governance sit, and when is a dedicated board or a certified management system
+   justified (Section 22.3)?
+4. Why give teams access to models through a shared gateway rather than directly (Section 22.4)?
+5. In the customer service example, why was the assistant embedded in the SaaS product rejected, and
+   why did the assistant quote the wrong return period after launch (Section 22.6)?
+
+## 22.8 Further Reading
 - National Institute of Standards and Technology, *Artificial Intelligence Risk Management Framework (AI RMF
   1.0)* (2023) and *Generative Artificial Intelligence Profile* (NIST AI 600-1, 2024).
 - ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.
@@ -801,6 +825,8 @@ answers fell below the threshold agreed by the AI governance board.
   practice.
 - John Berryman and Albert Ziegler, *Prompt Engineering for LLMs* (2025): building applications on large
   language models.
+- Chip Huyen, *AI Engineering* (2025): building, evaluating and operating applications on foundation
+  models.
 - *Solutions Architecture Handbook*,
   [Chapter 19](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html):
   AI and machine learning architecture for a solution.

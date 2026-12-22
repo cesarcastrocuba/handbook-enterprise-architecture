@@ -775,8 +775,33 @@ unsupported version and database incidents had fallen by about 40%.
 - Technical debt is registered, prioritized by business impact and funded by reserved capacity.
 :::
 
-## 13.8 Further Reading
+## 13.8 Chapter Review
 
+### 13.8.1 Key Takeaways
+
+- A technology reference model gives one vocabulary for the technology estate; base it on published
+  references rather than a vendor's taxonomy.
+- A standards catalogue and a technology radar limit the preferred choices per category, so that
+  skills, support and security scale.
+- Every technology has a lifecycle; decide who upgrades shared technology before its end-of-support
+  date arrives.
+- Innovation is managed through bounded experiments with a route to adoption or retirement.
+- The hosting portfolio and portfolio-level technical debt are investment decisions, with
+  remediation funded explicitly.
+
+### 13.8.2 Review Questions
+
+1. Where should a technology reference model come from, and why not adopt a tool vendor's or a cloud
+   provider's categories (Section 13.1)?
+2. How many preferred choices should a standards category allow, and what does each option cost
+   (Section 13.2)?
+3. Who should perform upgrades of shared technology: platform teams, application teams or the vendor
+   (Section 13.3)?
+4. How should technical debt be funded at portfolio level (Section 13.6)?
+5. In the database consolidation example, why was a single relational database for everything
+   rejected, and what did the collation change teach the team (Section 13.7)?
+
+## 13.9 Further Reading
 - The Open Group, *The TOGAF Standard, 10th Edition* (2025): technology architecture and building
   blocks.
 - Titus Winters, Tom Manshreck and Hyrum Wright, *Software Engineering at Google* (2020): large-scale
