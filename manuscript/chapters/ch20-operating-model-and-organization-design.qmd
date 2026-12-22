@@ -787,6 +787,7 @@ from 38 to 61 percent.
    load of the order orchestration team reduced (Section 20.6)?
 
 ## 20.8 Further Reading
+
 - Jeanne W. Ross, Peter Weill and David C. Robertson, *Enterprise Architecture as Strategy* (2006):
   operating models, the foundation for execution and architecture maturity stages.
 - Matthew Skelton and Manuel Pais, *Team Topologies*, 2nd edition (2025): team types, interaction modes and cognitive

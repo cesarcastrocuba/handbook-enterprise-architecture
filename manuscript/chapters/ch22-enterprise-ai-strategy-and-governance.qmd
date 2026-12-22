@@ -807,6 +807,7 @@ answers fell below the threshold agreed by the AI governance board.
    why did the assistant quote the wrong return period after launch (Section 22.6)?
 
 ## 22.8 Further Reading
+
 - National Institute of Standards and Technology, *Artificial Intelligence Risk Management Framework (AI RMF
   1.0)* (2023) and *Generative Artificial Intelligence Profile* (NIST AI 600-1, 2024).
 - ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.

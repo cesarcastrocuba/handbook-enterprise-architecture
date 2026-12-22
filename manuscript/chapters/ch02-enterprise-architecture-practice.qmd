@@ -730,6 +730,7 @@ joined the federated model as part of the integration described in Chapter 19.
    (Section 2.6)?
 
 ## 2.8 Further Reading
+
 - Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): how enterprise
   architecture functions are organized and engaged in practice.
 - The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the Preliminary Phase

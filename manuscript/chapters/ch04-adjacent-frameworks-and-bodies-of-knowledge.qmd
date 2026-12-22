@@ -978,6 +978,7 @@ removed.
    kept, and why was the change authority not enough as the only architecture control (Section 4.9)?
 
 ## 4.11 Further Reading
+
 - ISO/IEC 38500:2024, *Information technology — Governance of IT for the organization*: principles and
   the governance model for the governing body.
 - ISACA, *COBIT 2019 Framework: Introduction and Methodology* and *Governance and Management Objectives*

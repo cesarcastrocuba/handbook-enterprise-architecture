@@ -759,6 +759,7 @@ business had reached 55%.
    mode, and how was the conflict over the local assortment tool resolved (Section 6.6)?
 
 ## 6.8 Further Reading
+
 - The Open Group, *The TOGAF Standard, 10th Edition* (2025): architecture principles, their components
   and the qualities of a good set.
 - Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): principles, policies

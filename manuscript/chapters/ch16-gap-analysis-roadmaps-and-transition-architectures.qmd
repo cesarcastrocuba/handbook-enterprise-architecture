@@ -854,6 +854,7 @@ the end of tranche 3.
    and what did the customer account rehearsal find (Section 16.7)?
 
 ## 16.9 Further Reading
+
 - The Open Group, *TOGAF Standard, 10th Edition: Fundamental Content* (2025): Phases E and F, gap
   analysis and transition architectures.
 - The Open Group, *TOGAF Standard, 10th Edition: Series Guides* (2025): guidance on architecture roadmaps

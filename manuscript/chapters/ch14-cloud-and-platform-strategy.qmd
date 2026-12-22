@@ -761,6 +761,7 @@ workloads in cloud rose from 35% to 48%.
    caused the replenishment overrun at cut-over (Section 14.6)?
 
 ## 14.8 Further Reading
+
 - Barry Briggs and Eduardo Kassner, *Enterprise Cloud Strategy*, 2nd edition (2017): business framing of
   cloud adoption.
 - J. R. Storment and Mike Fuller, *Cloud FinOps*, 2nd edition (2023): cloud financial management practice.

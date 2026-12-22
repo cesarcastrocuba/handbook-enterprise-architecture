@@ -781,6 +781,7 @@ redirected to the invest applications that supported the differentiating capabil
    stopped price file show about the inventory (Section 11.7)?
 
 ## 11.9 Further Reading
+
 - Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): landscapes,
   inventories and their use in enterprise architecture practice.
 - The Open Group, *The TOGAF Standard, 10th Edition* (2025): application architecture, application

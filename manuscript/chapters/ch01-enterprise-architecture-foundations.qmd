@@ -748,6 +748,7 @@ acquisition and the resilience regulation — are used throughout the book.
    any target, and what did it start with instead (Section 1.6)?
 
 ## 1.8 Further Reading
+
 - The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the definition of
   enterprise architecture, the architecture domains and the Architecture Development Method.
 - Jeanne W. Ross, Peter Weill and David C. Robertson, *Enterprise Architecture as Strategy: Creating a

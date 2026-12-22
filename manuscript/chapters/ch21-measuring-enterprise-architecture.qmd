@@ -790,6 +790,7 @@ dimensions, and the practice's budget was renewed with one additional architect 
    discover that two domains had gamed the application count (Section 21.6)?
 
 ## 21.8 Further Reading
+
 - Nicole Forsgren, Jez Humble and Gene Kim, *Accelerate* (2018): delivery performance measures and their
   relationship to architecture and culture.
 - Mik Kersten, *Project to Product* (2018): flow metrics and the flow framework.

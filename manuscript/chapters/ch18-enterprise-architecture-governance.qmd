@@ -799,6 +799,7 @@ conformance and conditions, which closed the audit finding.
    blocked store edge fix teach the team (Section 18.7)?
 
 ## 18.9 Further Reading
+
 - The Open Group, *TOGAF Standard, 10th Edition: Fundamental Content* (2025): architecture governance,
   the architecture board, compliance and contracts.
 - ISACA, *COBIT 2019 Framework: Introduction and Methodology* and *Governance and Management Objectives*:

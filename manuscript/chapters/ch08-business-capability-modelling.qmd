@@ -735,6 +735,7 @@ capability-based plan (Section 8.4) and the starting point of the roadmap in Cha
    level 1 capability, and what did the map show the board (Section 8.6)?
 
 ## 8.8 Further Reading
+
 - Business Architecture Guild, *A Guide to the Business Architecture Body of Knowledge (BIZBOK
   Guide)*, current version: capability mapping rules, tiers and the relation between capabilities,
   value streams and information.

@@ -789,6 +789,7 @@ an owner.
    what happened when one carrier's API failed during peak season (Section 12.7)?
 
 ## 12.9 Further Reading
+
 - Gregor Hohpe and Bobby Woolf, *Enterprise Integration Patterns* (2002): the pattern language of
   messaging and integration.
 - Daniel Jacobson, Greg Brail and Dan Woods, *APIs: A Strategy Guide* (2012): APIs as business assets.

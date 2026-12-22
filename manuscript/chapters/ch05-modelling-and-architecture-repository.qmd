@@ -818,6 +818,7 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
    was a separate spreadsheet register rejected (Section 5.7)?
 
 ## 5.9 Further Reading
+
 - The Open Group, *ArchiMate 3.2 Specification* (2022) and *ArchiMate 4 Specification* (2026): the
   enterprise architecture modelling language.
 - Marc Lankhorst et al., *Enterprise Architecture at Work: Modelling, Communication and Analysis*, 4th

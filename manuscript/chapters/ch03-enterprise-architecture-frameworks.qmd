@@ -780,6 +780,7 @@ roadmap described in Chapter 19 was built on this basis.
    in the first workshop with the word "capability" (Section 3.8)?
 
 ## 3.10 Further Reading
+
 - The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the Architecture
   Development Method, its techniques and the architecture content framework.
 - The Open Group, *The TOGAF Standard, 10th Edition — Series Guides* (2025): guidance on business

@@ -750,6 +750,7 @@ The realized benefits were recorded as reference data for future stock and fulfi
    viable product, and what did full rollout achieve (Section 17.6)?
 
 ## 17.8 Further Reading
+
 - Mik Kersten, *Project to Product* (2018): flow metrics and the move from project to product funding.
 - J. R. Storment and Mike Fuller, *Cloud FinOps*, 2nd edition (2023): cloud financial management and unit economics.
 - Robert L. Nord and others, *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost

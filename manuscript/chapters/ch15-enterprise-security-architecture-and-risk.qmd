@@ -822,6 +822,7 @@ within the four-hour tolerance.
    and what did the ransomware tabletop reveal about the backups (Section 15.7)?
 
 ## 15.9 Further Reading
+
 - John Sherwood, Andrew Clark and David Lynas, *Enterprise Security Architecture: A Business-Driven
   Approach* (2005): the SABSA framework.
 - National Institute of Standards and Technology, *Cybersecurity Framework 2.0* (2024) and *Special

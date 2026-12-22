@@ -859,6 +859,7 @@ working days.
    first parallel month-end close find (Section 19.6)?
 
 ## 19.8 Further Reading
+
 - William Ulrich and Neal McWhorter, *Business Architecture: The Art and Practice of Business
   Transformation* (2010): capability-based transformation planning.
 - Sam Newman, *Monolith to Microservices* (2020): incremental decomposition patterns.
