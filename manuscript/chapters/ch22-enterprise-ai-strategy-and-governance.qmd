@@ -338,6 +338,17 @@ AI risk assessment and treatment. AI system impact assessment, for which ISO/IEC
 Controls for data, development, operation and third parties. Monitoring, internal audit and continual
 improvement. Integration with ISO/IEC 27001 where both are used.
 
+The main AI frameworks and regulations play different roles in one governance system, as the table summarizes.
+
+| Instrument | Type | What it provides |
+| :--- | :--- | :--- |
+| NIST AI Risk Management Framework, with the Generative AI Profile (NIST AI 600-1) | Voluntary framework | Govern, map, measure and manage functions for AI risk |
+| ISO/IEC 42001:2023 | Certifiable management system standard | Policy, risk treatment, controls and continual improvement for AI |
+| ISO/IEC 42005 | Guidance standard | Method for AI system impact assessment |
+| EU AI Act | Regulation | Prohibitions, transparency duties and obligations by risk tier |
+| OWASP Top 10 for LLM Applications and for Agentic Applications | Community risk catalogues | Application and agent risks that controls must address |
+| ETSI EN 304 223 | European standard | Baseline cyber security requirements for AI models and systems |
+
 **Why it is needed.** A management system makes AI governance repeatable and auditable instead of dependent
 on individuals. Enterprises that already run ISO/IEC 27001 can extend familiar processes rather than build
 new ones.

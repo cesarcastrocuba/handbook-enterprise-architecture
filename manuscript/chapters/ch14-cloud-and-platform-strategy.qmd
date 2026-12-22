@@ -341,6 +341,15 @@ time to move and the skills needed. Architectural choices that reduce exit cost,
 data formats and abstraction over provider-specific services where the cost is justified. Periodic tests
 of data export and, for the most critical services, of redeployment.
 
+Each exit scenario has a different trigger and calls for different preparation, as the table summarizes.
+
+| Scenario | Trigger | Preparation that reduces exit cost |
+| :--- | :--- | :--- |
+| Provider failure | Prolonged outage or insolvency | Tested data export and restore in an alternative environment |
+| Unacceptable price change | Contract renewal or pricing change | Containers and open data formats for critical services |
+| Regulatory requirement | A regulator or law demands a change of provider or location | Data location mapped by classification and jurisdiction |
+| Strategic change | A new sourcing or partnership strategy | Abstraction over provider-specific services where justified |
+
 **Why it is needed.** Exit plans written only to satisfy auditors are rarely executable. Plans tested in
 part, such as by restoring data in an alternative environment, give real assurance.
 

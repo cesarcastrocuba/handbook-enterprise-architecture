@@ -103,6 +103,14 @@ consequences.
 dispositions within the domain, domain data products and tier 2 reviews. Use of the enterprise principles,
 standards and conventions. Escalation to the design authority for cross-domain impacts.
 
+The three layers of forums differ in membership, cadence and the decisions they take, as the table compares.
+
+| Forum | Members | Cadence | Decides | Escalates to |
+| :--- | :--- | :--- | :--- | :--- |
+| Enterprise architecture board | Business and technology leadership | Quarterly or monthly | Principles, targets, enterprise standards, high-risk exceptions | Executive committee, which approves its mandate |
+| Design authority | Lead architects from domains, platforms, security and data | Weekly or fortnightly | Tier 1 reviews and cross-domain decisions | Enterprise architecture board |
+| Domain council | Domain architect as facilitator, with domain participants | Set by the domain | Domain targets, application dispositions, tier 2 reviews | Design authority |
+
 **Why it is needed.** In a federated practice (Chapter 2), most decisions belong to domains. Domain councils
 make that delegation explicit and give domain architects a forum with authority, rather than leaving
 decisions to informal conversations.

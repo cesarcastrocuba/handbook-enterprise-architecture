@@ -431,6 +431,14 @@ high-level designs, interface agreements and decision records for one solution. 
 works with styles, modules, domain models, code structure and tests for one system. Figure 1.4 shows
 the three levels with what flows down and what flows back up.
 
+The three levels differ less in technique than in scope, horizon and the decisions they own, as the table summarizes.
+
+| Level | Unit of analysis | Typical horizon | Main artifacts | Decisions it owns |
+| :--- | :--- | :--- | :--- | :--- |
+| Enterprise architecture | The enterprise or a large segment | Several years | Capability maps, portfolios, principles, standards, roadmaps | Targets, standards, investment priorities |
+| Solutions architecture | One solution or initiative | The life of the initiative | Requirements, quality attribute scenarios, high-level designs, interface agreements | Solution design and its alignment with enterprise standards |
+| Software architecture | One system | Releases of the system | Styles, modules, domain models, code structure, tests | Internal structure of the system |
+
 **Why it is needed.** When the scopes are confused, enterprise architects review interface details
 they cannot judge, and solutions architects make enterprise-wide technology choices for the sake of
 one project. Each mistake produces either delay or inconsistency.

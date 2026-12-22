@@ -497,6 +497,15 @@ management system, and its Annex A of 93 controls in four themes: organizational
 technological. The CIS Critical Security Controls as a prioritized set of technical safeguards. Sector
 standards such as the Payment Card Industry Data Security Standard (PCI DSS) version 4.0 for card data.
 
+The main frameworks differ in purpose and structure, which is why a common control framework maps them to one catalogue.
+
+| Framework | Publisher | Structure | Typical use |
+| :--- | :--- | :--- | :--- |
+| NIST Cybersecurity Framework 2.0 (2024) | NIST | Six functions: govern, identify, protect, detect, respond, recover | Board-level outcomes and maturity profiles |
+| ISO/IEC 27001:2022 | ISO and IEC | Management system requirements and Annex A of 93 controls in four themes | Certifiable information security management |
+| CIS Critical Security Controls | Center for Internet Security | Prioritized technical safeguards | Sequencing technical controls |
+| PCI DSS version 4.0 | PCI Security Standards Council | Requirements for environments that handle card data | Card payment scope, such as store terminals |
+
 **Why it is needed.** Most enterprises must align with several of these at once. Knowing their structure
 lets architects design controls that satisfy many at the same time.
 

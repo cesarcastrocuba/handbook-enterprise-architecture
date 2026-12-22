@@ -83,6 +83,13 @@ a scale from 0 to 5, including APO03 (Managed Enterprise Architecture).
 expected capability levels. Target levels set according to the enterprise's design factors. Use of the same
 scale for related objectives, such as portfolio management (APO05) and risk (APO12).
 
+The two public models used most often in architecture practice differ in what they assess and in how they are used, as the table compares.
+
+| Model | What it assesses | Scale | Best used for |
+| :--- | :--- | :--- | :--- |
+| Architecture Capability Maturity Model (ACMM) | The architecture practice, through characteristics such as business linkage and governance | Levels for each characteristic, reported as a profile | Improving the practice characteristic by characteristic |
+| COBIT capability levels | The capability of processes such as APO03, APO05 and APO12 | From incomplete to optimizing | Aligning architecture with the enterprise's IT governance |
+
 **Why it is needed.** Internal audit and boards often already use COBIT. Expressing architecture maturity
 in COBIT terms makes it visible in the governance reporting they read and connects architecture improvement
 to other governance improvements.

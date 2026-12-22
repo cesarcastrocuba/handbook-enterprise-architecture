@@ -278,6 +278,16 @@ transactions. Cost analysis: applications with high cost relative to their busin
 applications on unsupported technology or with poor security posture. Contract analysis: renewal dates
 that open a window for change.
 
+Each analysis uses a different source and points to a different kind of change, as the table summarizes.
+
+| Analysis | Source | Signal | Typical action |
+| :--- | :--- | :--- | :--- |
+| Redundancy | Capability-to-application mapping | Several applications support one capability | Consolidate on one platform |
+| Low use | Usage and transaction data | Few users or transactions | Retire or merge into another application |
+| Cost | Cost and business fit assessment | High cost relative to business fit | Replace, renegotiate or simplify |
+| Risk | Technology lifecycle and security posture | Unsupported technology or weak security | Upgrade, migrate or retire |
+| Contract | Supplier and licence inventory | A renewal date approaching | Decide before the renewal window closes |
+
 **Why it is needed.** Rationalization driven by anecdotes targets the applications that are most
 complained about, which are not always those with the largest benefit. Systematic analysis finds the
 opportunities that matter.

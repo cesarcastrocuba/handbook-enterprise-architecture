@@ -101,6 +101,16 @@ mapping (Chapter 11) records which systems realize each capability and reveals r
 in the portfolio. Information mapping (Chapter 10) records which information concepts each
 capability creates or uses and is the starting point for data ownership.
 
+The concepts describe the same business from different angles, answer different questions and change at different speeds, as the table shows.
+
+| Concept | Question it answers | Changes when | Example |
+| :--- | :--- | :--- | :--- |
+| Capability | What can the enterprise do? | The business model or strategy changes | Order Orchestration |
+| Process | How, and in which order, is the work done? | Ways of working are improved | Handle a return |
+| Function | Which skills or disciplines group the work? | Rarely; it follows professional disciplines | Finance and Accounting |
+| Organization unit | Who is accountable for the work? | The enterprise reorganizes | The logistics department |
+| Application | Which system supports the work? | Systems are replaced or consolidated | The order management system |
+
 **Why it is needed.** Without explicit relationships, the map is a picture. With them, it answers
 questions that nothing else in the enterprise answers cheaply: which capabilities have no system
 support, which are realized by four overlapping applications, which are performed by three units in

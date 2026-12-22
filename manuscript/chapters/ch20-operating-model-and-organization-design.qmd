@@ -196,6 +196,17 @@ Product*.
 **What it includes.** Product owners accountable for outcomes. Teams that build and run their products.
 Funding by product or value stream. Outcome measures and flow metrics. Continuous discovery and delivery.
 
+The two orientations differ across funding, teams, governance and measures, as the table compares.
+
+| Dimension | Project orientation | Product orientation |
+| :--- | :--- | :--- |
+| Funding | Per project, approved through a business case | Per product or value stream, for a period |
+| Teams | Temporary; disband after delivery | Persistent; build and run their products |
+| Accountability | Scope, time and budget | Outcomes for customers and the business |
+| Governance | Stage gates and change control | Guardrails, roadmaps and outcome reviews |
+| After delivery | Handover to support teams | The same team runs and evolves the product |
+| Measures | Delivery against plan | Outcome measures and flow metrics |
+
 **Why it is needed.** Digital products are never finished. Persistent teams learn their domain, improve
 their architecture over time and respond to change without the overhead of starting new projects.
 

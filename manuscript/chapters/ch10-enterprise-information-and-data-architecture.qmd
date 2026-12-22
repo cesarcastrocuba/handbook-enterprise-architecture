@@ -322,6 +322,16 @@ employee), product, location and asset. For each: the system of record, the attr
 consumers, the quality problems and their business effects. Common problems: duplicates, inconsistent
 attributes across systems, missing identifiers and divergent hierarchies.
 
+The master data domains differ in their usual system of record and in the problems that hurt most, as the table shows for a retailer.
+
+| Domain | Usual system of record | Main consumers | Common problem |
+| :--- | :--- | :--- | :--- |
+| Customer | Customer relationship management or a registry hub | E-commerce, loyalty, service | Duplicate identities across channels |
+| Product | Product information system | ERP, e-commerce, store systems | The same item under different codes |
+| Supplier | ERP or supplier portal | Procurement, finance, merchandising | Missing or inconsistent identifiers |
+| Location | ERP or store master | Fulfilment, finance, reporting | Divergent store and region hierarchies |
+| Employee | Human resources system | Workforce management, identity | Delayed updates for joiners and leavers |
+
 **Why it is needed.** Master data problems are often the hidden cause of business problems that appear
 elsewhere: orders that cannot be fulfilled because product attributes differ between systems, customers
 who receive duplicate communications, or reports that cannot be reconciled.

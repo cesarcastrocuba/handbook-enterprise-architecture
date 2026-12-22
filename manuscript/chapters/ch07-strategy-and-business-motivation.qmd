@@ -461,6 +461,18 @@ forces for competitive pressure; value chain analysis for where the enterprise a
 elicitation that records each goal's source, subject, object, environment, measure and value, and uses it
 to set quality priorities such as availability or time to market for the enterprise's key systems.
 
+Each classic technique answers a different question, and architects use them for different inputs, as the table shows.
+
+| Technique | Question it answers | Typical use in architecture |
+| :--- | :--- | :--- |
+| SWOT | Which internal strengths and weaknesses meet which external opportunities and threats? | Framing the architecture vision with the sponsor |
+| PESTLE | Which political, economic, social, technological, legal and environmental forces act on the enterprise? | Finding drivers and constraints, such as regulation |
+| Five forces | Where does competitive pressure come from? | Judging which capabilities must differentiate |
+| Value chain analysis | Where does the enterprise add value? | Linking capabilities and investment to value |
+| Business goal elicitation | Which measurable goals shape quality priorities? | Setting quality attributes for key systems |
+| Wardley map | How evolved is each component that meets a user need? | Sourcing and method choices per component |
+| Scenario planning | How do strategies hold up in different plausible futures? | Testing targets and roadmaps against uncertainty |
+
 **Why it is needed.** Executives and strategy teams already use these techniques. Architects who build on
 them avoid introducing new vocabulary, and those who connect business goals to quality priorities give
 solution architects a firm basis for their trade-offs.

@@ -421,6 +421,16 @@ Run: infrastructure, hosting, support, operations and security. Change: upgrades
 integration maintenance. Business-side costs: user time, training, manual workarounds and data
 corrections. Exit: data migration, contract termination and decommissioning.
 
+The components of total cost of ownership differ in where they are recorded and how often they are missed, as the table summarizes.
+
+| Component | Examples | Usually recorded in | Often missed |
+| :--- | :--- | :--- | :--- |
+| Acquisition and build | Licences, subscriptions, development, implementation | Project budgets | Rarely |
+| Run | Infrastructure, hosting, support, operations, security | IT operating budget | Shared costs not allocated |
+| Change | Upgrades, enhancements, integration maintenance | Product or maintenance budgets | Upgrades forced by end of support |
+| Business-side | User time, training, manual workarounds, data corrections | Not recorded | Almost always |
+| Exit | Data migration, contract termination, decommissioning | Not recorded until needed | Almost always |
+
 **Why it is needed.** Decisions based on acquisition cost favour options that are cheap to buy and
 expensive to keep. A TCO view over five or more years often reverses the ranking of options.
 
