@@ -21,6 +21,8 @@ packt = "packt"
 # Book diagram node ids, author and publisher names.
 wil = "wil"
 technics = "technics"
+# Graphviz node identifier named in a video script.
+strat = "strat"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]
