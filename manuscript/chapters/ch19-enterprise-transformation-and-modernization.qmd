@@ -736,7 +736,8 @@ budget. The board approved its retirement as part of the transformation, with th
 responsible for the modernization architecture and the chief financial officer as sponsor.
 
 **Context and constraints.** The ERP supported order, stock, finance, procurement and merchandise planning
-functions. Order and stock were differentiating capabilities; finance and procurement were parity. The
+functions. Order orchestration, with the stock view it depends on, was a differentiating capability; finance and
+procurement were parity. The
 data centre exit (Chapter 14) depended on the ERP's retirement. No cutover could take place in peak trading
 or at financial year-end. The finance team had been through a failed ERP upgrade six years earlier.
 
@@ -754,8 +755,8 @@ consumers were moved to them. Direct interfaces to the ERP fell from 96 to 11 be
 migrated.
 
 **Step 4 — Sequencing.** Order and stock went first, because their APIs and data products already existed.
-Merchandise planning followed. Finance and procurement went last, cut over at the start of a financial
-quarter after two parallel month-end closes.
+Merchandise planning followed. Finance and procurement went last, planned to cut over at the start of a
+financial quarter after two parallel month-end closes.
 
 **Step 5 — Adoption.** Finance users helped design the new close process; champions in each finance team
 supported colleagues; adoption was measured by the share of journals posted without manual adjustment.
@@ -794,7 +795,7 @@ data centre open and extended support costs rose each year.
 
 **Failure scenario.** The first parallel month-end close found that tax postings for click-and-collect
 orders differed between the old and new systems, because the old ERP derived the tax location from the
-store, while the new mapping used the customer's address. The cutover was postponed by one month, the
+store, while the new mapping used the customer's address. The cutover moved by one month, to the second month of the quarter, the
 mapping was corrected with the tax team, and a second parallel close matched before go-live.
 
 **Outcome.** The ERP was switched off 34 months after the start, within its end-of-support date. The primary
