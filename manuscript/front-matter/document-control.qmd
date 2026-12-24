@@ -10,7 +10,7 @@
 | Date | December 2026 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Enterprise Architect Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Enterprise Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | *Solutions Architecture Handbook*, which designs one solution across several systems, and *Software Architecture Handbook*, which structures one system; both are cross-referenced rather than repeated |
 | Review cycle | At least annually, and whenever a referenced standard, framework or regulation publishes a new version |
 
