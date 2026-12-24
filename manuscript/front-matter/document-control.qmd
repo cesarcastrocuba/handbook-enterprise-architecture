@@ -5,7 +5,7 @@
 | Title | Enterprise Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.5.0 |
+| Version | 1.6.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -27,6 +27,7 @@
 | 1.0.6 | December 2026 | Security trilogy: each chapter's Further Reading lists, section by section, the chapters of the *Security Architecture Handbook*, the *Secure Software Delivery Handbook* and the *Detection and Incident Response Handbook* that develop the topic, with links to them; the content is otherwise unchanged (toolkit 0.37.0) |
 | 1.1.0 | December 2026 | Artificial intelligence across the book: Sections 5.4.3, 6.3.5, 12.3.4, 17.3.4, 18.5.4, 19.2.5 and 21.4.4 connect their topic to AI systems and agents; Chapter 22 adds agents to the AI inventory and to the risk tiering, and names the AI security frameworks (OWASP Top 10 for LLM and for Agentic Applications, ETSI EN 304 223, NIST SP 800-218A) with links to the *Security Architecture Handbook* and the *Software Architecture Handbook* (toolkit 0.42.0) |
 | 1.2.0 | December 2026 | Chapter review: every chapter closes with Key Takeaways and five Review Questions, each naming the section that answers it, before Further Reading, which moves one number on; References grow from 104 to 111 entries with current editions (*Team Topologies*, 2nd ed.; *Cloud FinOps*, 2nd ed.) and new works on facilitating decisions, data systems, platform engineering, architecture modernization, architecture metrics, AI engineering and the DORA 2025 report (standard profile 1.2.0, toolkit 0.43.0) |
+| 1.6.0 | December 2026 | Learning inside the book: Appendix I, Answers to the Review Questions (one short answer per review question, each restating the section it cites); a "Practice this chapter" box after each chapter's Review Questions (with a QR code in the PDF, Word and EPUB editions); a "Study this book" section with an overview, practice by chapter (flashcards, quiz, mind map with its own control bar, guided tour and per-chapter downloads), reading paths by role, a final exam and the book's flashcards as Anki and CSV downloads. No chapter text changes. |
 | 1.5.0 | December 2026 | Reference cards redrawn: every card stands upright in every edition and is followed by its boxes as text (What it is, Key Takeaways and When to Use This Chapter; for the book card, the Objectives and where to start), and a box that does not fit moves whole to the next page; in Word the card is drawn with native shapes and text boxes laid out as in the PDF, so every word can be searched and edited; the book card prints at the full text width (toolkit 0.48.0) |
 | 1.4.2 | December 2026 | Corrections of facts that disagreed between chapters: the stock view serves order orchestration, one of the five differentiating capabilities (17.6, 19.6, A.2); the uncited principle was replaced, so the set stayed at ten (Chapter 6); 84% of orders from the single stock view is reached six months after full rollout (10.8, 17.6, A.2); the finance cutover was planned for the start of a quarter and moved by one month (19.6) |
 | 1.4.1 | December 2026 | Web reference cards sit on the page colour: the light card no longer draws a white background of its own; PDF and Word are unchanged (toolkit 0.46.0) |
