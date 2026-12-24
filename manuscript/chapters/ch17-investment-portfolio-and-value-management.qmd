@@ -668,7 +668,8 @@ supply chain value streams.
 **Step 1 — Options.** Four options were compared: do minimum (nightly stock files with buffers), extend the
 ERP's stock module, buy a SaaS order management system with its own stock service, and build a stock data
 product with events and change data capture from the ERP. The principle "build for differentiation" pointed
-to building, because stock visibility was classified as differentiating.
+to building, because the stock view serves order orchestration, one of the five differentiating
+capabilities (Section 8.6).
 
 **Step 2 — TCO.** Five-year TCO included the data product team, the event streaming platform's allocated
 cost, ERP change data capture licences, store edge changes and the business-side cost of manual stock
@@ -689,7 +690,7 @@ region were compared with stores not yet migrated.
 
 **Alternatives considered.** Extending the ERP was rejected because it was reaching end of support within
 four years and would deepen dependence on it. The SaaS order management system was kept as an option for
-order capture capabilities that are not differentiating, but not for stock visibility.
+order capture capabilities that are not differentiating, but not for the stock view on which orchestration depends.
 
 **Failure scenario.** In the minimum viable product, the share of orders promised from the single view
 reached 70 percent, but cancellations fell less than expected because store staff did not trust the stock
@@ -697,7 +698,7 @@ figures and kept manual buffers. The benefits map had underestimated the busines
 routine and store dashboards were added, funded from the epic's contingency, before the full rollout was
 released.
 
-**Outcome.** After full rollout, 84 percent of online orders were promised from the single stock view, stock
+**Outcome.** Six months after full rollout, 84 percent of online orders were promised from the single stock view, stock
 cancellations fell from 6.5 to 2.1 percent and ship-from-store lead time fell from about 52 to 24 hours.
 The realized benefits were recorded as reference data for future stock and fulfilment business cases.
 

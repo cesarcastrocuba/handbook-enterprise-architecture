@@ -720,7 +720,7 @@ after a network fault, and the data product showed stock that had already been s
 promised from that store and had to be re-sourced. A freshness monitor per location was added, and the
 orchestration service was changed to exclude locations whose data was older than five minutes.
 
-**Outcome.** Within six months, the share of online orders promised from the single view of stock reached
+**Outcome.** Six months after the full rollout, the share of online orders promised from the single view of stock reached
 84%, above the 80% outcome target. Sourcing %C&A reached 94% (Chapter 9), and the three channel
 calculations were retired.
 
@@ -730,7 +730,7 @@ calculations were retired.
 | Data domains | 4 (Commerce, Merchandising, Supply Chain, Finance) |
 | Data products in catalogue after first year | 14 |
 | Stock availability contract | 60-second freshness; ≥99.5% completeness of active product-location pairs |
-| Online orders promised from the single view of stock | 84% after six months (target 80%) |
+| Online orders promised from the single view of stock | 84% six months after full rollout (target 80%) |
 | Critical data elements with quality targets | 26 |
 | Processing activities linked to the repository | 38 |
 | MDM styles | Product: coexistence (product information hub); customer: registry |

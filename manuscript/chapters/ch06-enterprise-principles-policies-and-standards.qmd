@@ -272,7 +272,8 @@ Embedding them in the artifacts people already use keeps them present without ca
 They included "buy for parity, build for differentiation", "one system of record per business object",
 "customer journeys are consistent across channels" and "important business services tolerate the loss
 of one site". In the first year, the 41 logged decisions cited "one system of record" fourteen times and
-"buy for parity" eleven times; one principle was never cited and was merged into another.
+"buy for parity" eleven times; one principle was never cited. It was merged into another and
+a new one took its place, so the set stayed at ten.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Too many principles. A set of thirty principles covers every topic, contradicts itself and cannot be

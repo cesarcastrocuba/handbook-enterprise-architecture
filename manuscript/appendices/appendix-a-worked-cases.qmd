@@ -25,7 +25,7 @@ This case follows one decision — exposing orders and stock as API products —
 | Level | What is decided | Artifact | Where described |
 | :--- | :--- | :--- | :--- |
 | Strategy | Compete on delivery reliability and stock availability; promise 80% of online orders from one stock view | Motivation model, architecture vision | Section 7.6 |
-| Capability | Order Orchestration and stock visibility are differentiating; maturity from 1 to 3 | Capability map and heat map | Section 8.6 |
+| Capability | Order Orchestration, which the stock view serves, is differentiating; maturity from 1 to 3 | Capability map and heat map | Section 8.6 |
 | Principle | One system of record per business object; build for differentiation | Principles catalogue | Section 6.6 |
 | Information | Order owned by Commerce, inventory by Supply Chain; stock data product with 60-second freshness | Information model, data domains | Section 10.8 |
 | Integration | Orders and Stock Availability exposed as API products in front of the ERP | API portfolio, integration target | Section 12.3 |
@@ -39,9 +39,9 @@ This case follows one decision — exposing orders and stock as API products —
 
 **What flows down.** Each level gives the next a context that narrows its choices: the strategy makes stock visibility worth investing in; the capability classification makes it a build decision; the principle fixes ownership; the API portfolio fixes the interface; the roadmap fixes the order; and the solution and system designs implement it within those constraints.
 
-**What flows up.** Evidence returns the other way. The Order service's load tests and incident data show the cost of meeting the 60-second freshness target; the solution design reveals that store systems need offline replenishment; and the stock data product's measures show 84 percent of online orders promised from one view after six months. That evidence updated the roadmap, the business case's realized benefits and the resilience map.
+**What flows up.** Evidence returns the other way. The Order service's load tests and incident data show the cost of meeting the 60-second freshness target; the solution design reveals that store systems need offline replenishment; and the stock data product's measures show 84 percent of online orders promised from one view six months after full rollout. That evidence updated the roadmap, the business case's realized benefits and the resilience map.
 
-**Lesson.** No level can make the decision alone. The enterprise level cannot design the Order service, and the Order service team cannot decide that stock visibility is a differentiating capability. The trace works because each level records its decision where the next level can find it.
+**Lesson.** No level can make the decision alone. The enterprise level cannot design the Order service, and the Order service team cannot decide that order orchestration is a differentiating capability. The trace works because each level records its decision where the next level can find it.
 
 ## A.3 A Year in the Architecture Cycle
 
