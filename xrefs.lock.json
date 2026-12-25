@@ -1,28 +1,52 @@
 {
   "books": {
-    "DIR": {
+    "AIE": {
       "edition": "1.2.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
+      "slug": "ai-software-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "d3808f40658b729cef60103e99970dce42f09cf92bf995e532ee453f047e3942",
+      "tag": "v1.2.0"
+    },
+    "AIG": {
+      "edition": "1.2.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
+      "slug": "enterprise-ai-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "5b2990d3dd53408f7701e0ff74aadea69b7bc61fabb7cf12f764cbc2db4ecd9c",
+      "tag": "v1.2.0"
+    },
+    "AIS": {
+      "edition": "1.2.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
+      "slug": "ai-systems-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "c34cfca24e0d6ff7030684d4322be28c41f42256e582768e28006baeb053c869",
+      "tag": "v1.2.0"
+    },
+    "DIR": {
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.2.0/book-source.zip",
-      "source_sha256": "fc15be110380af9dc5f56381895afb7564e7903ae8888b59336a8dba7547b236",
-      "tag": "v1.2.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "b6d1295f757d257e592439539e195afb0e55aae08b9b725f53ba08332f6f6877",
+      "tag": "v1.9.0"
     },
     "SEC": {
-      "edition": "1.2.0",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.2.0/book-source.zip",
-      "source_sha256": "d0fd59d1d36417f98ed3f0ce4ceae53a617f0699c54a5486707adc8f1d944589",
-      "tag": "v1.2.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "bd614153daa45ca137b05b60db1ed5bbc70ee825af80a8adffe93fb1b172d6ae",
+      "tag": "v1.9.0"
     },
     "SSD": {
-      "edition": "1.2.0",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
       "slug": "secure-software-delivery-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.2.0/book-source.zip",
-      "source_sha256": "c7c4980be514f147fbeb72c1f6ef7700d94e8bc05340c90b0befdec9b9e569ec",
-      "tag": "v1.2.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "2156f5fe4a29f820cc8d5d394b6d0b82e53d19127a144cefa293cbbaba9c37f0",
+      "tag": "v1.9.0"
     }
   },
   "companions": [
@@ -78,8 +102,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/latest/download/cases-index.json",
-      "index_sha256": "3a766fa572be3a88cb82756712424ef312142018564bc4798f1eb0105407c7e4",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/download/v1.0.6/",
+      "index_sha256": "d12fc2861cf057aa3da75551eb4ffdd0b2de5365d64dabd5712adf6ce9d6b974",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/download/v1.2.0/",
       "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture",
       "site": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/",
       "title": "Enterprise architecture cases"
@@ -87,6 +111,86 @@
   ],
   "schema_version": "1.1",
   "targets": {
+    "AIE:1.1": {
+      "number": "1.1",
+      "title": "1.1 Software with Models and Software by Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch01-ai-software-engineering-foundations.html#sec-with-models-by-agents"
+    },
+    "AIG:1.1": {
+      "number": "1.1",
+      "title": "1.1 What Enterprise AI Governance Covers",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch01-enterprise-ai-foundations.html#sec-what-enterprise-ai-governance-covers"
+    },
+    "AIG:11.1": {
+      "number": "11.1",
+      "title": "11.1 The EU AI Act and Its Timeline",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch11-ai-regulatory-landscape.html#sec-eu-ai-act-timeline"
+    },
+    "AIG:12.4": {
+      "number": "12.4",
+      "title": "12.4 Enterprise Risk Tiers",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch12-ai-inventory-and-risk-tiering.html#sec-enterprise-risk-tiers"
+    },
+    "AIG:16.1": {
+      "number": "16.1",
+      "title": "16.1 The AI Platform as a Product",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch16-shared-ai-platform-strategy.html#sec-platform-as-product"
+    },
+    "AIG:16.2": {
+      "number": "16.2",
+      "title": "16.2 Model Access and Gateways",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch16-shared-ai-platform-strategy.html#sec-model-access-gateways"
+    },
+    "AIG:17.1": {
+      "number": "17.1",
+      "title": "17.1 Data Governance for AI",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch17-data-and-knowledge-foundations.html#sec-data-governance-ai"
+    },
+    "AIG:2.1": {
+      "number": "2.1",
+      "title": "2.1 From Business Strategy to AI Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch02-ai-strategy-and-ambition.html#sec-business-strategy-to-ai-strategy"
+    },
+    "AIG:20.2": {
+      "number": "20.2",
+      "title": "20.2 Architecture Reviews of AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch20-architecture-governance-for-ai.html#sec-ai-architecture-reviews"
+    },
+    "AIG:20.5": {
+      "number": "20.5",
+      "title": "20.5 AI in the Architecture Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch20-architecture-governance-for-ai.html#sec-ai-architecture-practice"
+    },
+    "AIG:3.1": {
+      "number": "3.1",
+      "title": "3.1 The Enterprise AI Capability Map",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch03-ai-capability-model-and-maturity.html#sec-enterprise-ai-capability-map"
+    },
+    "AIG:5.3": {
+      "number": "5.3",
+      "title": "5.3 Intake Criteria and Triage",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch05-use-case-discovery-and-intake.html#sec-intake-criteria-triage"
+    },
+    "AIG:6.1": {
+      "number": "6.1",
+      "title": "6.1 Scoring Value, Feasibility and Risk",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch06-portfolio-prioritization-and-roadmap.html#sec-scoring-value-feasibility-risk"
+    },
+    "AIG:6.3": {
+      "number": "6.3",
+      "title": "6.3 Stage Gates from Experiment to Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch06-portfolio-prioritization-and-roadmap.html#sec-stage-gates"
+    },
+    "AIG:9.2": {
+      "number": "9.2",
+      "title": "9.2 Bodies, Roles and Decision Rights",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch09-ai-governance-operating-model.html#sec-bodies-roles-decision-rights"
+    },
+    "AIS:1.1": {
+      "number": "1.1",
+      "title": "1.1 What an AI System Is Made Of",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch01-ai-systems-architecture-foundations.html#sec-what-ai-system-is-made-of"
+    },
     "DIR:1": {
       "number": "1",
       "title": "1. Detection and Response Foundations",

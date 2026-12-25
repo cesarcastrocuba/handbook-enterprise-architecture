@@ -13,6 +13,11 @@ investment, how risks and regulation are governed, which shared platforms and da
 and how the architecture practice itself should use AI. This chapter answers them. The architecture of a
 single AI solution and of model-backed components inside a system is covered in the companion books.
 
+The AI trilogy develops the subject of this chapter in three books. The *Enterprise AI Governance
+Handbook* covers the enterprise level from {AIG:1.1}. The *AI Systems Architecture Handbook* covers
+the design of one AI system from {AIS:1.1}. The *AI Software Engineering Handbook* covers the
+software and the work with coding agents from {AIE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Business units are launching AI use cases without a shared strategy or priorities.
 - The enterprise does not know how many AI systems it uses, including those embedded in purchased products.
@@ -846,3 +851,8 @@ answers fell below the threshold agreed by the AI governance board.
   [Chapter 25](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html):
   model-backed components and AI-assisted development inside a system.
 - Section 22.3 in the security trilogy: *Security Architecture Handbook*, [Chapter 20, Security Architecture for AI Systems]({SEC:20}); *Detection and Incident Response Handbook*, [Chapter 21, Detection and Response in the Age of AI]({DIR:21}).
+- Section 22.1 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 2.1, From Business Strategy to AI Strategy]({AIG:2.1}) and [Section 3.1, The Enterprise AI Capability Map]({AIG:3.1}).
+- Section 22.2 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 5.3, Intake Criteria and Triage]({AIG:5.3}) and [Section 6.1, Scoring Value, Feasibility and Risk]({AIG:6.1}) and [Section 6.3, Stage Gates from Experiment to Scale]({AIG:6.3}).
+- Section 22.3 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 9.2, Bodies, Roles and Decision Rights]({AIG:9.2}) and [Section 11.1, The EU AI Act and Its Timeline]({AIG:11.1}) and [Section 12.4, Enterprise Risk Tiers]({AIG:12.4}).
+- Section 22.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 16.1, The AI Platform as a Product]({AIG:16.1}) and [Section 16.2, Model Access and Gateways]({AIG:16.2}) and [Section 17.1, Data Governance for AI]({AIG:17.1}).
+- Section 22.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.2, Architecture Reviews of AI Systems]({AIG:20.2}) and [Section 20.5, AI in the Architecture Practice]({AIG:20.5}).
