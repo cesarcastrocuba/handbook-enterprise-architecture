@@ -49,6 +49,7 @@ Where a framework or standard is named, the definition gives its role in this bo
 | Critical data element | A data element whose quality materially affects important decisions, services or regulatory obligations and is therefore governed with priority. | 10.5.2 |
 | CSRD | Corporate Sustainability Reporting Directive: the EU directive that requires in-scope companies to report on sustainability matters. | 23.1.3 |
 | DAMA-DMBOK | The Data Management Body of Knowledge published by DAMA International. | 4.6.3 |
+| Data space | An arrangement in which independent organizations share data under common rules, identities and contracts, each keeping control of its own data. | 12.6.5 |
 | Data domain | A grouping of related data with a single accountable owner, usually aligned with a business domain. | 10.2.1 |
 | Data mesh | An approach to analytical data based on domain ownership, data as a product, a self-serve platform and federated computational governance. | 10.3.2 |
 | Data product | A data set published by a domain for others to use, with an owner, a contract, documentation and service levels. | 10.3.3 |
@@ -57,6 +58,7 @@ Where a framework or standard is named, the definition gives its role in this bo
 | Dispensation | A formally approved, time-limited exception to a principle, policy or standard, with risk and compensating controls recorded. | 6.5.1 |
 | Domain council | A forum that takes architecture decisions within one business domain under delegated authority. | 18.1.4 |
 | Driver | An internal or external condition that motivates an organization to define goals and make changes. | 7.2.3 |
+| Digital product passport | Product data required by law, reachable through a data carrier on the product and kept available for its life. | 10.4.5 |
 | EA function | The organizational unit and practice responsible for enterprise architecture. | 2.1.1 |
 | Early warning indicator | A measure with an agreed threshold that signals a transformation drifting towards failure while there is still time to act. | 19.5.7 |
 | Enabling team | A team that helps stream-aligned teams acquire missing capabilities, then steps back. | 20.3.2 |

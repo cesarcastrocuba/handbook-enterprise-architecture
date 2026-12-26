@@ -460,6 +460,26 @@ generation and portal publication; access control; model exchange formats such a
 ArchiMate Model Exchange File Format; and total cost. A proof of concept with the enterprise's own data
 and questions.
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples | Strength |
+| :--- | :--- | :--- |
+| Dedicated enterprise architecture management tools | Ardoq, Avolution ABACUS, Bizzdesign Horizzon, MEGA HOPEX, Orbus iServer, SAP LeanIX | Inventories, surveys, analysis and portals for many contributors |
+| General modelling tools | Archi (open source), Sparx Systems Enterprise Architect, Visual Paradigm | Rich ArchiMate and UML modelling at low cost |
+| Configuration databases with architecture features | Service management platforms with application portfolio modules | Close to operational data; weak in modelling |
+| Models as code | Structurizr; ArchiMate exchange files in version control | Reviews and checks like software (Section 5.6) |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Dedicated tools suit a practice that wants many people to maintain inventories and to read
+portals, and they are the most expensive option. General modelling tools suit a small team that
+models in depth; they rarely work as an inventory for the whole enterprise. Configuration databases
+already hold applications and servers, and extending them avoids a second inventory, at the cost of
+weaker views. Models as code suit teams that already work with version control and want automated
+checks. Many enterprises combine an inventory in one tool with detailed models in another, connected
+through the exchange format; what fails is buying the tool before the metamodel and the questions
+are known.
+
 **Why it is needed.** Tools are often chosen for the quality of their diagrams, then fail at the
 integration and data-quality work that determines whether the repository is used. Evaluating with real
 questions avoids that.
