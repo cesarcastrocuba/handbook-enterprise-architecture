@@ -394,22 +394,6 @@ system, the e-commerce platform and the loyalty system, without moving attribute
 about 38,000 product items from the acquired company were matched against the retailer's catalogue, of
 which about 11,000 were the same items under different codes.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Treating MDM as a technology purchase. An MDM platform is installed, but data owners, stewards, matching
-rules and quality processes are not established, and the hub becomes one more system with inconsistent
-data. Establish ownership and processes first, and choose the technology to support them.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose the MDM style for a master data domain.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Registry | Identities must be linked; sources must not change | Low disruption; attributes remain inconsistent |
-| Consolidation | Reporting and analytics need a single view | Better analytics; operational systems unchanged |
-| Coexistence or centralized | Operational consistency is essential | Strong consistency; significant change to sources and processes |
-:::
-
 ### 10.4.5 Product Passports and Regulatory Product Data
 
 **Definition.** A digital product passport is a set of data about a product, required by law,
@@ -450,6 +434,22 @@ and origin data in one agreed format. The same data domain will serve the textil
 Building the passport as a website. A team publishes a page per product and calls it done. The
 passport must be reachable for the product's life, linked to a registered identifier and fed from the
 master data. Design it as a data product with an owner, not as content.
+:::
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Treating MDM as a technology purchase. An MDM platform is installed, but data owners, stewards, matching
+rules and quality processes are not established, and the hub becomes one more system with inconsistent
+data. Establish ownership and processes first, and choose the technology to support them.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the MDM style for a master data domain.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Registry | Identities must be linked; sources must not change | Low disruption; attributes remain inconsistent |
+| Consolidation | Reporting and analytics need a single view | Better analytics; operational systems unchanged |
+| Coexistence or centralized | Operational consistency is essential | Strong consistency; significant change to sources and processes |
 :::
 
 ## 10.5 Data Governance Organization {#sec-data-governance}

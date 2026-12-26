@@ -368,22 +368,6 @@ project. The operating model was confirmed as coordination for stores and online
 order data with local store processes — and the acquired business was planned to move from
 diversification to coordination over the integration tranches.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Analysing the enterprise in isolation. The architecture describes the enterprise's own applications and
-processes in detail and treats partners as external boxes. Map the ecosystem flows and dependencies,
-because many strategic risks and opportunities lie in them.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose the operating model the architecture supports.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Unification | Units serve the same customers with the same processes | Maximum sharing and efficiency; low local flexibility |
-| Coordination | Shared customers and data, different local processes | Shared data platforms; process diversity remains |
-| Replication or diversification | Units are independent or franchised | Local autonomy; limited shared architecture beyond standards |
-:::
-
 ### 7.3.6 Assistants and Agents as Sales Channels
 
 **Definition.** Assistants and agents as channels are the paths by which customers find, compare
@@ -416,6 +400,22 @@ rising from almost nothing to a small but fast-growing share of new visitors dur
 architecture board assigned the channel to the e-commerce director, made product data quality a
 measured objective, and decided to allow the major assistants' crawlers on product pages while
 keeping prices for logged-in customers and member offers closed.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Analysing the enterprise in isolation. The architecture describes the enterprise's own applications and
+processes in detail and treats partners as external boxes. Map the ecosystem flows and dependencies,
+because many strategic risks and opportunities lie in them.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the operating model the architecture supports.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Unification | Units serve the same customers with the same processes | Maximum sharing and efficiency; low local flexibility |
+| Coordination | Shared customers and data, different local processes | Shared data platforms; process diversity remains |
+| Replication or diversification | Units are independent or franchised | Local autonomy; limited shared architecture beyond standards |
+:::
 
 ## 7.4 Strategic Analysis Techniques, including Wardley Maps {#sec-strategic-analysis}
 

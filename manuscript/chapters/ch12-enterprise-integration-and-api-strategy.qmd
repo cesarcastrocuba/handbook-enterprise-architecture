@@ -678,22 +678,6 @@ Shipments API product and shipment events, with the EDI and file formats transla
 carriers that could not use the API. Marketplaces connected through the Orders and Stock Availability
 APIs.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Giving partners direct access to internal systems. A partner is connected straight to the ERP or an
-internal database because it is quick, and the enterprise can no longer change that system without
-coordinating with the partner. Route all partner access through the edge.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how partners connect.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Standard partner APIs and events, with gateway translation for others | Many partners of varying maturity | Scalable onboarding; gateway translation to maintain |
-| Industry standard formats only | Mature sector standards | Low mapping effort; limited flexibility |
-| Bespoke integration per partner | Few strategic partners | Fits each partner; does not scale |
-:::
-
 ### 12.6.5 Data Spaces
 
 **Definition.** A data space is an arrangement in which independent organizations share data under
@@ -721,6 +705,22 @@ with carriers. The architects assessed it with the ecosystem risk criteria of Se
 decided to join with one use case, forecasts to the three largest carriers, using an open-source
 connector. Product passport data for suppliers was kept for a later decision, once the delegated
 acts were known.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Giving partners direct access to internal systems. A partner is connected straight to the ERP or an
+internal database because it is quick, and the enterprise can no longer change that system without
+coordinating with the partner. Route all partner access through the edge.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how partners connect.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Standard partner APIs and events, with gateway translation for others | Many partners of varying maturity | Scalable onboarding; gateway translation to maintain |
+| Industry standard formats only | Mature sector standards | Low mapping effort; limited flexibility |
+| Bespoke integration per partner | Few strategic partners | Fits each partner; does not scale |
+:::
 
 ## 12.7 Worked Example — Opening the Fulfilment Ecosystem to Carriers and Marketplaces {#sec-integration-worked-example}
 
