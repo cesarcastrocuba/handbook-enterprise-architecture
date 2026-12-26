@@ -24,8 +24,8 @@ site (`book-html.zip`) unpacked into `_site/`.
 - source: the chapter card's header and the first Key Takeaway
 - caption: Sustainability, ethics and accessibility as qualities.
 
-Sustainable and responsible enterprise architecture. Treat sustainability, ethics and accessibility
-as enterprise qualities, with owners, standards and measures.
+Sustainable and responsible enterprise architecture. Sustainability, ethics and accessibility are
+enterprise qualities, each with owners, standards and measures.
 
 ## 2. The chapter at a glance
 
