@@ -380,8 +380,8 @@ question, with owners and investments, rather than as a technical curiosity.
 answers "which waterproof jacket under 100 euros?" from what it finds on the web, and the customer
 may never see a search results page. *Comparison and recommendation*: the assistant reads product
 data, reviews and prices from several retailers. *Purchase*: an agent completes the order with the
-customer's permission, through the checkout protocols described in {AIS:8.2.6} and governed as in
-{AIG:19.4.6}.
+customer's permission, through checkout protocols, which the *AI Systems Architecture Handbook* describes in {AIS:8.2.6}
+and the *Enterprise AI Governance Handbook* governs in {AIG:19.4.6}.
 
 The architecture consequences are concrete. Product data becomes a channel asset: complete,
 structured and machine-readable, with prices and stock that agree everywhere. A crawler policy
