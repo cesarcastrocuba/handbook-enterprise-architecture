@@ -368,6 +368,39 @@ project. The operating model was confirmed as coordination for stores and online
 order data with local store processes — and the acquired business was planned to move from
 diversification to coordination over the integration tranches.
 
+### 7.3.6 Assistants and Agents as Sales Channels
+
+**Definition.** Assistants and agents as channels are the paths by which customers find, compare
+and buy products through AI assistants rather than through the enterprise's own website or app.
+
+**Purpose.** They let the architecture treat a shift in customer behaviour as a business model
+question, with owners and investments, rather than as a technical curiosity.
+
+**What it includes.** Three stages, which arrive at different speeds. *Discovery*: an assistant
+answers "which waterproof jacket under 100 euros?" from what it finds on the web, and the customer
+may never see a search results page. *Comparison and recommendation*: the assistant reads product
+data, reviews and prices from several retailers. *Purchase*: an agent completes the order with the
+customer's permission, through checkout protocols, which the *AI Systems Architecture Handbook* describes in {AIS:8.2.6}
+and the *Enterprise AI Governance Handbook* governs in {AIG:19.4.6}.
+
+The architecture consequences are concrete. Product data becomes a channel asset: complete,
+structured and machine-readable, with prices and stock that agree everywhere. A crawler policy
+decides which AI crawlers may read which content, and whether content is licensed; the *Security
+Architecture Handbook* treats the bot side in {SEC:8.2.3}. Measurement needs new signals, since a
+sale prepared by an assistant may arrive without a click. Customer relationships change, because the
+assistant, not the retailer, holds the conversation.
+
+**Why it is needed.** Many strategy documents still mention AI only as an internal
+productivity tool. A shift in how customers discover products changes channel economics, marketing
+budgets and the value of product data. Without an owner, each department reacts alone: marketing
+buys tools, e-commerce blocks crawlers and nobody decides.
+
+**Example.** The reference retailer's e-commerce analytics showed referrals from AI assistants
+rising from almost nothing to a small but fast-growing share of new visitors during 2026. The
+architecture board assigned the channel to the e-commerce director, made product data quality a
+measured objective, and decided to allow the major assistants' crawlers on product pages while
+keeping prices for logged-in customers and member offers closed.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Analysing the enterprise in isolation. The architecture describes the enterprise's own applications and
 processes in detail and treats partners as external boxes. Map the ecosystem flows and dependencies,

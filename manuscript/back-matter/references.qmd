@@ -76,6 +76,11 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O’Reilly, 2024.
 - Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O’Reilly, 2026. Recommended acquisition.
 
+- European Commission. *Digital Product Passport*. Single Market and Economy, 2026.
+- European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign
+  requirements for sustainable products*. 2024.
+- European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.
+
 ## Applications, Integration and Technology
 
 - Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.
@@ -84,6 +89,9 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.
 - Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O’Reilly, 2020.
+
+- Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.
+- Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.
 
 ## Cloud, Platforms and Cost
 
@@ -154,3 +162,18 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - ISO/IEC 21031:2024, *Information technology — Software Carbon Intensity (SCI) specification*.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. W3C Recommendation, 2023.
 - World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised ed., with the *Scope 2 Guidance* and the *Corporate Value Chain (Scope 3) Standard*.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products as examples, not as
+recommendations. Their documentation is updated continuously and is cited without a date.
+
+- Amazon Web Services. *AWS Cloud Adoption Framework*; *AWS European Sovereign Cloud*.
+- European Commission. *Cloud Sovereignty Framework*. 2025.
+- Google Cloud. *Google Cloud Adoption Framework*; documentation of sovereign cloud offerings.
+- Microsoft. *Microsoft Cloud Adoption Framework for Azure*; documentation of Microsoft Sovereign
+  Cloud.
+- ANSSI. *SecNumCloud* qualification scheme.
+- Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
+  Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway,
+  Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.

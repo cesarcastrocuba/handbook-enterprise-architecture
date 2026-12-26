@@ -394,6 +394,48 @@ system, the e-commerce platform and the loyalty system, without moving attribute
 about 38,000 product items from the acquired company were matched against the retailer's catalogue, of
 which about 11,000 were the same items under different codes.
 
+### 10.4.5 Product Passports and Regulatory Product Data
+
+**Definition.** A digital product passport is a set of data about a product, required by law,
+reachable through a data carrier on the product and kept available for the product's life.
+
+**Purpose.** It makes product data that used to serve sales into data that serves regulators,
+customers, repairers and recyclers.
+
+**What it includes.** The Ecodesign for Sustainable Products Regulation, (EU) 2024/1781, creates
+the passport, and delegated acts define the data for each product group. The European registry
+became operational on 20 July 2026. It stores unique identifiers and registration data; the full
+passport stays with the economic operator or a passport service provider. A data carrier, such as a
+QR code, links the physical product to it. Batteries come first, under their own regulation: their
+passport is mandatory from 18 February 2027 for electric vehicle, light transport and industrial
+batteries. The Commission's plan foresees delegated acts for iron and steel in 2026, construction
+products in 2027, textiles, aluminium and tyres in 2027, furniture in 2028 and mattresses in 2029.
+Typical contents are origin, materials, substances of concern, repairability and recycling
+information.
+
+For the architecture, this is master data with new owners and new consumers. The product
+information system or the product master (Section 10.4.2) becomes the source. Suppliers deliver
+much of the data, so supplier onboarding (Chapter 12) needs contracts and formats for it. Global
+identifiers, such as GS1 identifiers, reduce mapping. Data must stay available for years after the
+product leaves the range, which changes retention and archiving.
+
+**Why it is needed.** A retailer that sells its own brands is the economic operator and owns the
+passport. One that only resells must still check that the passport exists and is reachable. Treating
+each delegated act as a separate project creates one system per product group. One information model
+and one supply path for regulatory product data serve them all.
+
+**Example.** The reference retailer sells own-brand textiles and electric bicycles with batteries.
+Its first passport is therefore for batteries in February 2027, and textiles follow when their
+delegated act applies. The architects added a regulatory data domain to the product master, with
+a data owner in product compliance, and asked the 40 largest own-brand suppliers to deliver material
+and origin data in one agreed format. The same data domain will serve the textile passport.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Building the passport as a website. A team publishes a page per product and calls it done. The
+passport must be reachable for the product's life, linked to a registered identifier and fed from the
+master data. Design it as a data product with an owner, not as content.
+:::
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Treating MDM as a technology purchase. An MDM platform is installed, but data owners, stewards, matching
 rules and quality processes are not established, and the hub becomes one more system with inconsistent
