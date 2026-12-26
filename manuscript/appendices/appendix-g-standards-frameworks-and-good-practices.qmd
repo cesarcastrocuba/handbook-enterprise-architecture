@@ -123,7 +123,9 @@ Regulations are binding only where they apply. The book uses European Union law 
 | GDPR | Regulation (EU) 2016/679 | Lawful processing, data protection by design, personal data inventory | Sections 10.6 and 23.3 |
 | AI Act | Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 | Risk-based obligations for AI providers and deployers; drives the AI inventory and risk tiers | Section 22.3 |
 | DORA | Regulation (EU) 2022/2554 | Digital operational resilience for financial entities; reference for resilience practices and third-party risk | Sections 14.3 and 15.8 |
-| Data Act | Regulation (EU) 2023/2854 | Data access and cloud switching obligations; informs exit planning | Section 14.3 |
+| Data Act | Regulation (EU) 2023/2854 | Data access and cloud switching obligations; no switching charges from 12 January 2027; informs exit planning | Section 14.3 |
+| Ecodesign for Sustainable Products Regulation | Regulation (EU) 2024/1781; registry operational since 20 July 2026 | Digital product passports by product group, through delegated acts | Section 10.4.5 |
+| Batteries Regulation | Regulation (EU) 2023/1542; battery passport from 18 February 2027 | First mandatory product passport | Section 10.4.5 |
 | CSRD | Directive (EU) 2022/2464, as amended by Directive (EU) 2026/470 | Sustainability reporting scope and timing; drives the sustainability data product | Section 23.1 |
 | European Accessibility Act | Directive (EU) 2019/882 | Accessibility requirements for products and services, applicable since 28 June 2025 | Section 23.4 |
 

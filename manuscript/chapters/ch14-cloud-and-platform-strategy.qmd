@@ -167,6 +167,26 @@ worked for others.
 security and operations. Readiness assessments. Reference landing zone designs. Migration and
 modernization guidance. Governance and management practices.
 
+**Market examples (as of December 2026).**
+
+| Provider | Framework | How it is organized |
+| :--- | :--- | :--- |
+| Amazon Web Services | AWS Cloud Adoption Framework | Six perspectives: business, people, governance, platform, security, operations |
+| Google Cloud | Google Cloud Adoption Framework | Four themes (learn, lead, scale, secure) across three phases of maturity (tactical, strategic, transformational) |
+| Microsoft | Microsoft Cloud Adoption Framework for Azure | Methodologies along a journey: strategy, plan, ready, adopt, govern, secure, manage |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The three frameworks cover the same ground and cut it differently. The AWS framework sorts the work
+by stakeholder perspective, which helps to assign owners. The Google framework describes maturity,
+which helps to say where the enterprise stands and what the next step is. The Microsoft framework
+follows the sequence of an adoption, which helps to plan it. An enterprise that uses more than one
+provider gains from mapping its own cloud strategy (Section 14.1) once to the areas all three share,
+such as governance, security, landing zones and operations. Each provider's framework then serves as
+a checklist for work inside that provider, and none of them becomes the enterprise's own method.
+Each framework is complemented by the provider's well-architected framework, which reviews individual
+workloads; the *Solutions Architecture Handbook* compares those in {SA:12.7}.
+
 **Why it is needed.** Cloud adoption touches almost every part of the technology function. A framework
 helps ensure nothing important is forgotten. Provider frameworks are naturally oriented to their own
 services; enterprises should use them as checklists and adapt the guidance to a vendor-neutral strategy.
@@ -323,6 +343,30 @@ enterprise-controlled keys where required. Sovereign or regional cloud offerings
 Assessment of provider access by foreign authorities. The European Union Data Act, whose cloud-switching
 provisions apply from September 2025, as an example of regulation that strengthens customers' ability to
 change providers.
+
+Sovereign offerings answer different parts of the question. The table groups them by what they
+change: who operates the service, which law the operator is under, and where data and keys stay.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What changes |
+| :--- | :--- | :--- |
+| Separate sovereign partition of a global provider | AWS European Sovereign Cloud (in operation since January 2026); Microsoft Sovereign Cloud offerings; Google Cloud sovereign and air-gapped offerings | Operation and support by staff resident in the region; separate control planes to different degrees |
+| Global technology operated by a local partner | Delos Cloud (Germany), S3NS (France) | A European company operates and holds the contract |
+| European providers | IONOS, OVHcloud, Scaleway, STACKIT | Provider under European law; smaller service catalogue |
+| Assessment schemes | EU Cloud Sovereignty Framework for public procurement; SecNumCloud (France) | Criteria to compare offers, not offers themselves |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The first two kinds keep most of a global provider's services and reduce the exposure to foreign law
+by changing operation and contracts; how far the separation goes differs between offers and must be
+read in each provider's terms. European providers remove the foreign parent company, and the
+enterprise accepts fewer managed services and more own engineering. Assessment schemes are useful
+whichever option is chosen, because they turn "sovereign" from a label into criteria. The choice
+follows the data classification: most retail data needs none of these, while payment, health or
+public-sector data may need one of them. The Data Act strengthens every option, because from 12
+January 2027 providers may no longer charge for switching; until then they may charge only their
+direct costs.
 
 **Why it is needed.** Sovereignty requirements can rule out services or regions late in a project. Mapping
 them early lets the architecture choose compliant options from the start.

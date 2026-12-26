@@ -678,6 +678,34 @@ Shipments API product and shipment events, with the EDI and file formats transla
 carriers that could not use the API. Marketplaces connected through the Orders and Stock Availability
 APIs.
 
+### 12.6.5 Data Spaces
+
+**Definition.** A data space is an arrangement in which independent organizations share data under
+common rules, identities and contracts, while each keeps control over its own data.
+
+**Purpose.** It allows data exchange with many partners without building one central platform or one
+bilateral interface per partner.
+
+**What it includes.** Common rules for joining, identity and trust of participants. Usage policies
+attached to the data, such as purpose or retention, that the receiving connector enforces.
+Catalogues of what each participant offers. A protocol for negotiating contracts and transferring
+data: the Eclipse Dataspace Protocol, released as version 1.0 in 2025, is the common one, with
+open-source connectors that implement it. The European Union funds common data spaces for sectors
+such as mobility, energy and manufacturing, and the Data Spaces Support Centre publishes a blueprint.
+Gaia-X and the International Data Spaces Association provide trust frameworks and reference
+architectures.
+
+**Why it is needed.** Retail supply chains need to share sustainability, product passport and
+logistics data with hundreds of suppliers and carriers. A central platform run by one party gives
+that party power over the others, and bilateral interfaces multiply. Data spaces offer a third way,
+at the cost of an ecosystem that is still young.
+
+**Example.** The reference retailer was asked by a logistics data space to share delivery forecasts
+with carriers. The architects assessed it with the ecosystem risk criteria of Section 12.6.4 and
+decided to join with one use case, forecasts to the three largest carriers, using an open-source
+connector. Product passport data for suppliers was kept for a later decision, once the delegated
+acts were known.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Giving partners direct access to internal systems. A partner is connected straight to the ERP or an
 internal database because it is quick, and the enterprise can no longer change that system without
