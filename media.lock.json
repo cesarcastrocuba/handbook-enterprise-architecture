@@ -1,0 +1,724 @@
+{
+  "schema": "mediaforge.media-lock/1",
+  "videos": [
+    {
+      "id": "en/ch01-enterprise-architecture-foundations",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch01-enterprise-architecture-foundations.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 1, Enterprise Architecture Foundations",
+      "seconds": 82.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch01-enterprise-architecture-foundations.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch01-enterprise-architecture-foundations.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch01-enterprise-architecture-foundations.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch01-enterprise-architecture-foundations.mp3"
+      },
+      "sha256": {
+        "mp4": "6a8c6ec3ea116b747336c44636f721a08de0b4c1a95082335d9d4b17eb5dca46",
+        "poster": "61a03e2ab495c68b18b693e7c2f485e65b9f886be492eb5cbd467661fe6ee22d",
+        "vtt": "319fb4156a7c1045d379619ea899e236728e14b414c48434a674f146e30d4d60",
+        "mp3": "6de7ce72a3a5d5a69187e220b68582aba28575cbf52dc3228fc978e82be938fb"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7427741,
+        "poster": 111172,
+        "vtt": 2202,
+        "mp3": 961958
+      },
+      "published": "2026-12-27T00:46:41+00:00"
+    },
+    {
+      "id": "en/ch02-enterprise-architecture-practice",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch02-enterprise-architecture-practice.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 2, The Enterprise Architecture Practice",
+      "seconds": 81.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch02-enterprise-architecture-practice.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch02-enterprise-architecture-practice.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch02-enterprise-architecture-practice.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch02-enterprise-architecture-practice.mp3"
+      },
+      "sha256": {
+        "mp4": "2d829deae9f590b8f78ca364fc4ae3908dabb41b4677c3f3d22719404e958966",
+        "poster": "5fb1070d68c37e1ded360045e43643c90760410c1d01b6f6c0fdebb179194e44",
+        "vtt": "785424c3e6677301df49b6132e10927338c71e4bc4f8b1f29c6c9255abe01dfb",
+        "mp3": "2c0f61d575c15e29277a1910678c46a580241572be69f42b8f42242157a40026"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7400753,
+        "poster": 111807,
+        "vtt": 2056,
+        "mp3": 941583
+      },
+      "published": "2026-12-27T00:46:49+00:00"
+    },
+    {
+      "id": "en/ch03-enterprise-architecture-frameworks",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch03-enterprise-architecture-frameworks.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 3, Enterprise Architecture Frameworks",
+      "seconds": 78.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch03-enterprise-architecture-frameworks.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch03-enterprise-architecture-frameworks.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch03-enterprise-architecture-frameworks.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch03-enterprise-architecture-frameworks.mp3"
+      },
+      "sha256": {
+        "mp4": "d38abd71d4227b02533aa1a2f3670d5747aeccb5a4ce9dda49bc297ec8fd77bc",
+        "poster": "17e597e358a43f22d316b7e3dd633f2302fde56a2001ac4dfb184eef17cca503",
+        "vtt": "0764f336322c8cacc36bb57afe76363bbfb5df41e657d4d7bc7cc92d41074be8",
+        "mp3": "5e40005f2fe744d75986b15103639599122bd1f2ac8a686039067d9eb4280d68"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 6705743,
+        "poster": 107642,
+        "vtt": 2060,
+        "mp3": 912742
+      },
+      "published": "2026-12-27T00:46:55+00:00"
+    },
+    {
+      "id": "en/ch04-adjacent-frameworks-and-bodies-of-knowledge",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch04-adjacent-frameworks-and-bodies-of-knowledge.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 4, Adjacent Frameworks and Bodies of Knowledge",
+      "seconds": 82.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch04-adjacent-frameworks-and-bodies-of-knowledge.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch04-adjacent-frameworks-and-bodies-of-knowledge.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch04-adjacent-frameworks-and-bodies-of-knowledge.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch04-adjacent-frameworks-and-bodies-of-knowledge.mp3"
+      },
+      "sha256": {
+        "mp4": "a07964a231376ed4d3699090d64526215776c6e25154406325fbaddf043fb7f9",
+        "poster": "d33ad0e553f023a18a05cf39f327da921566965a461b108372069b3e731fba1a",
+        "vtt": "2c531d6d5b50f69b2a0d964768d58cb68e8074a734cba4169fb76292180fce67",
+        "mp3": "d95a078f0d493bc0a024751187bb44843b436088691728d0139a9b22d0452a20"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 9018832,
+        "poster": 126636,
+        "vtt": 2141,
+        "mp3": 956323
+      },
+      "published": "2026-12-27T00:47:03+00:00"
+    },
+    {
+      "id": "en/ch05-modelling-and-architecture-repository",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch05-modelling-and-architecture-repository.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 5, Modelling and the Architecture Repository",
+      "seconds": 84.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch05-modelling-and-architecture-repository.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch05-modelling-and-architecture-repository.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch05-modelling-and-architecture-repository.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch05-modelling-and-architecture-repository.mp3"
+      },
+      "sha256": {
+        "mp4": "443976f17d79622550cb661319080a1aca81945704bb081aa5d23415feb9e7d0",
+        "poster": "1fdceda0958d60f238f89d26f7bced851f62720c38d7f832c419b4ed67354268",
+        "vtt": "6f3ad22b2488f1354d553749e0712f1768e9b60a469352f2b0b6d388881d77d1",
+        "mp3": "80663aada2aa1e28dcc359f41c1c74523c444b92646feb6c707ed3b49b226a0c"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7924932,
+        "poster": 115898,
+        "vtt": 2167,
+        "mp3": 984847
+      },
+      "published": "2026-12-27T00:47:22+00:00"
+    },
+    {
+      "id": "en/ch06-enterprise-principles-policies-and-standards",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch06-enterprise-principles-policies-and-standards.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 6, Enterprise Principles, Policies and Standards",
+      "seconds": 81.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch06-enterprise-principles-policies-and-standards.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch06-enterprise-principles-policies-and-standards.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch06-enterprise-principles-policies-and-standards.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch06-enterprise-principles-policies-and-standards.mp3"
+      },
+      "sha256": {
+        "mp4": "beb25ec9e29a305048cb850536e5c1a16fbb9a9b8bf24fa16093d08aa27a9079",
+        "poster": "0e69a17f9344e5f3edfd0c92b7f3b5970387eb078e835ae15d00e924ec6ef5ba",
+        "vtt": "9e7b3ca56c30c0f2e8b42f510fbcf32d230eeaf9bb5e577e985cd2e91bbb6753",
+        "mp3": "accf6777ae0183bb2178cdf0eb5cbbb509798770ec41290435930d3053ff9c56"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7566124,
+        "poster": 126978,
+        "vtt": 2097,
+        "mp3": 944413
+      },
+      "published": "2026-12-27T00:47:40+00:00"
+    },
+    {
+      "id": "en/ch07-strategy-and-business-motivation",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch07-strategy-and-business-motivation.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 7, Strategy and Business Motivation",
+      "seconds": 86.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch07-strategy-and-business-motivation.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch07-strategy-and-business-motivation.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch07-strategy-and-business-motivation.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch07-strategy-and-business-motivation.mp3"
+      },
+      "sha256": {
+        "mp4": "20e4690535179af16fd9dce40185de5832ebba144b8bd600352b93fb0b0854a6",
+        "poster": "625e86088dbba4bcf98a06782f78dcf669677d08a5d03f82362441e5dc0a2096",
+        "vtt": "b83b58c9b2a40582af135a07e3293a47fd44189a1cd9ede38f03464e688d0bc9",
+        "mp3": "98367a475bc03dcd5f35d229898bd7af82d88210c63a351a62402935d9df9d0a"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7512725,
+        "poster": 105451,
+        "vtt": 2278,
+        "mp3": 1000825
+      },
+      "published": "2026-12-27T00:47:47+00:00"
+    },
+    {
+      "id": "en/ch08-business-capability-modelling",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch08-business-capability-modelling.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 8, Business Capability Modelling",
+      "seconds": 81.9,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch08-business-capability-modelling.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch08-business-capability-modelling.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch08-business-capability-modelling.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch08-business-capability-modelling.mp3"
+      },
+      "sha256": {
+        "mp4": "3658339299ef8d2e50c6d705717ca1b5a4c8e6c0a38495be5cf627c5c845a16f",
+        "poster": "032477620fe79eb06eff0de75c52628672d8bebb99560eb7abb14c108e053776",
+        "vtt": "5de61f6fa7568bbd44e3177bbd05a5c3b4b34a487cbec5cb833ea505143e4d77",
+        "mp3": "50c6ce61a2bf6361c2948026d01f637ac202428beb0e6ccbee5bbdf4a85c2721"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7000507,
+        "poster": 104970,
+        "vtt": 2067,
+        "mp3": 951921
+      },
+      "published": "2026-12-27T00:47:54+00:00"
+    },
+    {
+      "id": "en/ch09-value-streams-processes-and-organization",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch09-value-streams-processes-and-organization.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 9, Value Streams, Processes and Organization",
+      "seconds": 81.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch09-value-streams-processes-and-organization.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch09-value-streams-processes-and-organization.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch09-value-streams-processes-and-organization.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch09-value-streams-processes-and-organization.mp3"
+      },
+      "sha256": {
+        "mp4": "ee92b5166d9b514ccd12fd3afb463f7802d97b4bf19cc980963bf18aac0fb35e",
+        "poster": "b2bb70e062e611bef474e07979667f1072a6bc29fe508ed224eeac51eb3ab036",
+        "vtt": "a2a8cd4d4e6bcf5bff09adcb287b4a8ecb9527cd508cf4cdb16da23c73c47086",
+        "mp3": "6ffdec8a7779c11c54b3a3bf6c5ebf530290fdb1c0e0fed362c29eb0deb7eb4b"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7965643,
+        "poster": 116801,
+        "vtt": 2168,
+        "mp3": 948171
+      },
+      "published": "2026-12-27T00:48:00+00:00"
+    },
+    {
+      "id": "en/ch10-enterprise-information-and-data-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch10-enterprise-information-and-data-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 10, Enterprise Information and Data Architecture",
+      "seconds": 83.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch10-enterprise-information-and-data-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch10-enterprise-information-and-data-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch10-enterprise-information-and-data-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch10-enterprise-information-and-data-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "cdb17e49b6f3d9ec785074af2a264a0a3371f628a7bea94bf70ab455e06f809f",
+        "poster": "47155cc3aebcab8defa14ca52b2337669a1ccaf8257421a4396ffd5f5ada50fa",
+        "vtt": "dd2c76d779ce9aae1dd93bcc43cf31028f038e3fcc6ebb2955589e46408f5ce1",
+        "mp3": "4608ab0cc19a15cebe1bcb5b4b222e38e839d73f5f70228b4115a2b2fd000570"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 8088202,
+        "poster": 122658,
+        "vtt": 2190,
+        "mp3": 970745
+      },
+      "published": "2026-12-27T00:48:23+00:00"
+    },
+    {
+      "id": "en/ch11-application-portfolio-management",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch11-application-portfolio-management.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 11, Application Portfolio Management",
+      "seconds": 85.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch11-application-portfolio-management.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch11-application-portfolio-management.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch11-application-portfolio-management.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch11-application-portfolio-management.mp3"
+      },
+      "sha256": {
+        "mp4": "5895722aeb1f0afd2132b5cf762ee020aacc276791e2673d8dd737b62a177ebf",
+        "poster": "5213b5d77f773a5f5c17d90b8792cf8c0d882d70974dca5208333f07cb8a5008",
+        "vtt": "fa1f829b410f46f2d3dee9932b9b1c2030329728f821e743ef55fa11bbfbdf31",
+        "mp3": "7d7cf1e3babcd5c20306db643159071ec707889f9642cc1ea6bd2761afcc99c6"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7554576,
+        "poster": 108756,
+        "vtt": 2148,
+        "mp3": 990481
+      },
+      "published": "2026-12-27T00:48:30+00:00"
+    },
+    {
+      "id": "en/ch12-enterprise-integration-and-api-strategy",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch12-enterprise-integration-and-api-strategy.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 12, Enterprise Integration and API Strategy",
+      "seconds": 84.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch12-enterprise-integration-and-api-strategy.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch12-enterprise-integration-and-api-strategy.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch12-enterprise-integration-and-api-strategy.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch12-enterprise-integration-and-api-strategy.mp3"
+      },
+      "sha256": {
+        "mp4": "598492a1565b1ed48066b80f6dd0a5f402c92c3e45cc16a59be60772cb5ef81a",
+        "poster": "dae611d06c519c95f7a36383b5b41ae48f7410349157f685c62c035f3e6dac2b",
+        "vtt": "b6c8b80952bb2faba7658d98c55290f065e3d6223771d1bab10543f4914ff7f1",
+        "mp3": "d8e9899c744a9d5d514176ce7cf2df54c7fcdda0bf5ea7e0ef1e7ce37fbea196"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7287886,
+        "poster": 114516,
+        "vtt": 2250,
+        "mp3": 983279
+      },
+      "published": "2026-12-27T00:48:49+00:00"
+    },
+    {
+      "id": "en/ch13-technology-architecture-and-standards",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch13-technology-architecture-and-standards.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 13, Technology Architecture and Standards",
+      "seconds": 84.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch13-technology-architecture-and-standards.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch13-technology-architecture-and-standards.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch13-technology-architecture-and-standards.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch13-technology-architecture-and-standards.mp3"
+      },
+      "sha256": {
+        "mp4": "e96fd0937fa74605d564d058b5ba935295a1452039d6b1ad946f2512c7a66cb6",
+        "poster": "a1a33c5d3dedbbe942ced08eab34854ca351b9b9a7c19288f7dfbd482d5ad18f",
+        "vtt": "7ee15e1510d8f8c8dfdfc8eca0e6f1920406e092df623b31a08f50ed012be1f1",
+        "mp3": "bc47e4fcaa0ab8574da19077b884f71654ed1247cc9cef91df256a12a607a509"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7177664,
+        "poster": 117032,
+        "vtt": 2179,
+        "mp3": 984844
+      },
+      "published": "2026-12-27T00:48:57+00:00"
+    },
+    {
+      "id": "en/ch14-cloud-and-platform-strategy",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch14-cloud-and-platform-strategy.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 14, Cloud and Platform Strategy",
+      "seconds": 83.2,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch14-cloud-and-platform-strategy.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch14-cloud-and-platform-strategy.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch14-cloud-and-platform-strategy.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch14-cloud-and-platform-strategy.mp3"
+      },
+      "sha256": {
+        "mp4": "42b2105f5907f55a5dcc21b4f2b897b7f836cc4b8a5c5fb44f7724d33e8568ef",
+        "poster": "ae6cabc2624e8a78c495a74d4a555b26bf361a7f79fe0f11491c96f0e0cbeb8e",
+        "vtt": "b8fc9d23d797daab975e876f85921fd99ebc03987c898e73c46291c8b1727e0d",
+        "mp3": "c6482dd5fcd3832202d7ee79762005a7eeba277c3a8b24b360daf0de548ca675"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7917844,
+        "poster": 105146,
+        "vtt": 2146,
+        "mp3": 967280
+      },
+      "published": "2026-12-27T00:49:06+00:00"
+    },
+    {
+      "id": "en/ch15-enterprise-security-architecture-and-risk",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch15-enterprise-security-architecture-and-risk.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 15, Enterprise Security Architecture and Risk",
+      "seconds": 90.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch15-enterprise-security-architecture-and-risk.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch15-enterprise-security-architecture-and-risk.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch15-enterprise-security-architecture-and-risk.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch15-enterprise-security-architecture-and-risk.mp3"
+      },
+      "sha256": {
+        "mp4": "a1b441c5e879ba71cf92525089a7fc90af6952138b2a740a66524cc3dfad1a18",
+        "poster": "04c90ba7e9165a3452aeafe480c4744039d558741f55dcfc63c15aa10e2583fd",
+        "vtt": "b7e593f9a53fff4411b4cda2f806d2ec011931d93a8839665b145ead3ed4f355",
+        "mp3": "61765ce5389108f0186f3a9e543f84138fb6b5bc84ab0c7e46903ad4b6243a8c"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 8360445,
+        "poster": 115515,
+        "vtt": 2242,
+        "mp3": 1052871
+      },
+      "published": "2026-12-27T00:49:22+00:00"
+    },
+    {
+      "id": "en/ch16-gap-analysis-roadmaps-and-transition-architectures",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 16, Gap Analysis, Roadmaps and Transition Architectures",
+      "seconds": 84.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch16-gap-analysis-roadmaps-and-transition-architectures.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch16-gap-analysis-roadmaps-and-transition-architectures.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch16-gap-analysis-roadmaps-and-transition-architectures.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch16-gap-analysis-roadmaps-and-transition-architectures.mp3"
+      },
+      "sha256": {
+        "mp4": "f29b3df08f4f0372464acddbcc34ae68eba4113a040f4c51c628dd8daa2ec73f",
+        "poster": "932741e168b1ced48029310c3b6335d99a949b8a1203a7ae377a6deebecc02ec",
+        "vtt": "da45575bc8ba10993cd529461a56f1dd06e9bbe90435c78da40e60e05b542a0a",
+        "mp3": "a2abaeac3b267995e18dd74fbc5649ba98c80a9c5ff5328a03029d6343c64493"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 8161933,
+        "poster": 131546,
+        "vtt": 2206,
+        "mp3": 984544
+      },
+      "published": "2026-12-27T00:49:29+00:00"
+    },
+    {
+      "id": "en/ch17-investment-portfolio-and-value-management",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch17-investment-portfolio-and-value-management.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 17, Investment, Portfolio and Value Management",
+      "seconds": 81.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch17-investment-portfolio-and-value-management.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch17-investment-portfolio-and-value-management.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch17-investment-portfolio-and-value-management.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch17-investment-portfolio-and-value-management.mp3"
+      },
+      "sha256": {
+        "mp4": "81325ee1f2d7fd95db2401de495ebd0dbf188551fc4ef420f94a2ea125237f47",
+        "poster": "8cc691effbd2dcb8b29430eaf1395593e398485037522aa2ff6af8e14bbb3919",
+        "vtt": "20f7b800c64ff2b66adfc53189a6fd9919af4e5eeb21e125991014ffd60f24da",
+        "mp3": "605d3504e103b2fc0287bde2238d80547e9cc8b56d1aa078889bdb3e7e977f0b"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 6915319,
+        "poster": 120318,
+        "vtt": 2189,
+        "mp3": 945352
+      },
+      "published": "2026-12-27T00:49:45+00:00"
+    },
+    {
+      "id": "en/ch18-enterprise-architecture-governance",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch18-enterprise-architecture-governance.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 18, Enterprise Architecture Governance",
+      "seconds": 79.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch18-enterprise-architecture-governance.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch18-enterprise-architecture-governance.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch18-enterprise-architecture-governance.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch18-enterprise-architecture-governance.mp3"
+      },
+      "sha256": {
+        "mp4": "c46f49cc9343974ff874c28368a667bffc956f5fa6d5c60363e67ad2953a240f",
+        "poster": "fb51b9d807331e151917371abd7e5f061aedd79035125c6058d5bc58a82f4dc8",
+        "vtt": "1e50b930f5a19fef6899b320323c597cad84d6c6d22873bf3433b774ca2afc39",
+        "mp3": "0d353308fa08c3914c5f6591ea2f76c0a1e5cd38c7abe7a836dc9dcbe13024c5"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7590239,
+        "poster": 112297,
+        "vtt": 2087,
+        "mp3": 922774
+      },
+      "published": "2026-12-27T00:50:00+00:00"
+    },
+    {
+      "id": "en/ch19-enterprise-transformation-and-modernization",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch19-enterprise-transformation-and-modernization.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 19, Enterprise Transformation and Modernization",
+      "seconds": 84.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch19-enterprise-transformation-and-modernization.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch19-enterprise-transformation-and-modernization.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch19-enterprise-transformation-and-modernization.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch19-enterprise-transformation-and-modernization.mp3"
+      },
+      "sha256": {
+        "mp4": "d5ee5a3d920166b363e1a1a2ace263162c64f2227010f941d2ac1204b7bac567",
+        "poster": "308d5d5968db69b6ba46f786dd7c56f2ca2f0e52d236210673e5dbfc9a730f97",
+        "vtt": "2a6156fe97a4f3f2a1ccd4fe9d82f3be1031e4a7fb64aec0fcc4ef13f2d748f3",
+        "mp3": "0f5afe44e34becb6e8213ada17d51a80fddcdbbd9fc64c58616d19dab94ef8ea"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7769405,
+        "poster": 121893,
+        "vtt": 2198,
+        "mp3": 979834
+      },
+      "published": "2026-12-27T00:50:16+00:00"
+    },
+    {
+      "id": "en/ch20-operating-model-and-organization-design",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch20-operating-model-and-organization-design.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 20, Operating Model and Organization Design",
+      "seconds": 85.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch20-operating-model-and-organization-design.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch20-operating-model-and-organization-design.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch20-operating-model-and-organization-design.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch20-operating-model-and-organization-design.mp3"
+      },
+      "sha256": {
+        "mp4": "75f54187c0051d3f22e9627f3c2a13711a68e950758ea7480433a3be87d13a38",
+        "poster": "4ee302a1eba10450476bfcd2b4b246b08e53d1878aa3f20e5956e75ead249b1a",
+        "vtt": "ff7921c74d8e4ce5a4191965bcc751129f8972a349f44d76eb6ca6fa41254419",
+        "mp3": "76b8948adc445d1c33ac761db7350adb3edcd2cbf8b872ea0f2d61da87a6c370"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 8363646,
+        "poster": 120738,
+        "vtt": 2232,
+        "mp3": 988921
+      },
+      "published": "2026-12-27T00:50:24+00:00"
+    },
+    {
+      "id": "en/ch21-measuring-enterprise-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch21-measuring-enterprise-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 21, Measuring Enterprise Architecture",
+      "seconds": 75.9,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch21-measuring-enterprise-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch21-measuring-enterprise-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch21-measuring-enterprise-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch21-measuring-enterprise-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "81cdf01ae9345416bf3964bc1b8774375cacd77c55e986c5d509258fc61756af",
+        "poster": "549cab758a7c80b233dd860b7475df183ec567e211c54a92ee491114ad1306ab",
+        "vtt": "0bb9fd3fa52d20e9c1646394636a98fc076701d326214c105ccdde309ee25bcd",
+        "mp3": "f918c51c40ce24b2c6967b1533056f905411fd8a48eda1aa2f020868130c3a40"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 6212427,
+        "poster": 108678,
+        "vtt": 1935,
+        "mp3": 879514
+      },
+      "published": "2026-12-27T00:50:31+00:00"
+    },
+    {
+      "id": "en/ch22-enterprise-ai-strategy-and-governance",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 22, Enterprise AI Strategy and Governance",
+      "seconds": 82.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch22-enterprise-ai-strategy-and-governance.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch22-enterprise-ai-strategy-and-governance.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch22-enterprise-ai-strategy-and-governance.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch22-enterprise-ai-strategy-and-governance.mp3"
+      },
+      "sha256": {
+        "mp4": "3b88a23e7bb6b6842debf516b77f8bcdb5fa430d92e4c440762fc84310ae6566",
+        "poster": "e0fdd48699cc9767ad838f23358ef2d5a452f3c9bfbc156c700a2416c7a20e94",
+        "vtt": "e91f3a08f18b90295e95745a3268955e1fc6a1018f87d772c0e3930f8126f55d",
+        "mp3": "6f8ac9397591e02eb4a5e1e5266e8de6adfe5673982ccfd5ca0afe540108de28"
+      },
+      "script_commit": "9d651e875c2b3b4d8a853230836d02a1ad1b67ad",
+      "bytes": {
+        "mp4": 7469663,
+        "poster": 118509,
+        "vtt": 2193,
+        "mp3": 955691
+      },
+      "published": "2026-12-27T00:50:39+00:00"
+    },
+    {
+      "id": "en/ch23-sustainable-and-responsible-enterprise-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch23-sustainable-and-responsible-enterprise-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: chapter 23, Sustainable and Responsible Enterprise Architecture",
+      "seconds": 83.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch23-sustainable-and-responsible-enterprise-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch23-sustainable-and-responsible-enterprise-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch23-sustainable-and-responsible-enterprise-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-ch23-sustainable-and-responsible-enterprise-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "8e493ccef9c515bcbd37c3866746f3cba691fc2ee05c8f2f8fb92a87d2fc07f6",
+        "poster": "eebe2d71779216353b15651a6cb6b5122356599d9d9553e30a78cc2132717976",
+        "vtt": "94e9cf9d2376271738284239626c88d3c6e5d3cbf132e35aa91ee321f0aec626",
+        "mp3": "cbb6908b83c9e57e50fd9f8ac08bb4cbe366a26e9dd67b89362b0d29ea4545c4"
+      },
+      "script_commit": "00ac046818e2e4ab95b1cca590d2f85c77062558",
+      "bytes": {
+        "mp4": 8785971,
+        "poster": 134290,
+        "vtt": 2149,
+        "mp3": 971692
+      },
+      "published": "2026-12-27T00:50:46+00:00"
+    },
+    {
+      "id": "en/overview",
+      "subject": {
+        "kind": "overview"
+      },
+      "language": "en",
+      "title": "Enterprise Architecture Handbook: overview",
+      "seconds": 106.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-overview.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-overview.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-overview.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/en-overview.mp3"
+      },
+      "sha256": {
+        "mp4": "cc524e99024ebb64ba5efbf4fabd46ee7285770e9ce4be0ae1032e9c5e307d70",
+        "poster": "99a2afb2f33f050138394d4a9b62916eabd79386a5ed3b1462b13ba89aadfdfb",
+        "vtt": "fce4bc4c292d978fb8ed0b185963462a745fd649ca915809339f5b624d8e5c79",
+        "mp3": "96f7d180d8d2ba5b35b959790014138ac29d3ef13cfc17dd13c48d5d40a6a820"
+      },
+      "script_commit": "a6c8d177476aa3f46ac0fb3f9e5c0aa930d38e87",
+      "bytes": {
+        "mp4": 4928347,
+        "poster": 141754,
+        "vtt": 2691,
+        "mp3": 1240907
+      },
+      "published": "2026-12-27T00:50:53+00:00"
+    }
+  ]
+}
