@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.720
+Technology architecture and standards.
+
+00:00:04.140 --> 00:00:08.620
+Keep a small set of preferred technologies
+per category, each with an owner,
+
+00:00:08.740 --> 00:00:13.220
+a lifecycle state and support dates,
+and manage obsolescence as funded work.
+
+00:00:13.970 --> 00:00:15.830
+Here is the chapter at a glance.
+
+00:00:16.010 --> 00:00:19.710
+At its center, the retailer's
+technology facts: eight top-level
+
+00:00:19.710 --> 00:00:23.470
+categories, about nineteen hundred
+technology instances, and a
+
+00:00:23.470 --> 00:00:27.270
+database estate cut from nine
+products to six in eighteen months.
+
+00:00:27.610 --> 00:00:31.910
+In short, technology at enterprise
+level is managed as a portfolio.
+
+00:00:32.250 --> 00:00:35.530
+The key ideas: one reference
+model gives a shared vocabulary,
+
+00:00:35.530 --> 00:00:39.590
+and a standards catalog and a
+radar limit the preferred choices.
+
+00:00:39.830 --> 00:00:41.190
+Seven sections cover it.
+
+00:00:41.677 --> 00:00:44.117
+A question from the chapter review: who
+
+00:00:44.117 --> 00:00:46.577
+should perform upgrades
+of shared technology?
+
+00:00:46.817 --> 00:00:47.697
+Think about it.
+
+00:00:47.697 --> 00:00:51.317
+Platform teams, through managed
+services, where shared platforms exist.
+
+00:00:51.937 --> 00:00:55.397
+Application teams with central tracking
+where technologies are diverse.
+
+00:00:55.437 --> 00:00:57.757
+And vendors, for commodity categories.
+
+00:00:58.237 --> 00:01:01.597
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:02.207 --> 00:01:06.607
+To see it applied, the worked example
+links every database instance to its
+
+00:01:06.607 --> 00:01:11.447
+application and support date, and migrates
+those nearing end of support first.
+
+00:01:11.627 --> 00:01:14.347
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:14.347 --> 00:01:17.287
+mind map and guided tour,
+then Study this book.
+
+00:01:18.038 --> 00:01:20.738
+The full chapter, with its
+tables and its sources,
+
+00:01:20.738 --> 00:01:23.198
+is in the Enterprise
+Architecture Handbook.

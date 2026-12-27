@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.780
+Operating model and organization design.
+
+00:00:03.780 --> 00:00:06.240
+Choose an operating model
+that states which processes
+
+00:00:06.240 --> 00:00:09.740
+and data are shared, and
+organize persistent teams around
+
+00:00:09.740 --> 00:00:13.060
+value streams, with platforms
+that reduce their load.
+
+00:00:13.840 --> 00:00:15.980
+Here is the chapter at a glance.
+
+00:00:16.240 --> 00:00:20.640
+At its center, organizing technology
+around value streams: about
+
+00:00:20.640 --> 00:00:23.880
+three hundred and eighty staff,
+four domains, and the channel
+
+00:00:23.880 --> 00:00:27.640
+structure the team rejected because
+it duplicated shared capabilities.
+
+00:00:28.040 --> 00:00:31.680
+In short, architecture and
+organization shape each other.
+
+00:00:31.720 --> 00:00:34.400
+The key ideas: the operating
+model sets how much business
+
+00:00:34.400 --> 00:00:37.920
+areas share, and long-lived
+product teams own outcomes.
+
+00:00:38.080 --> 00:00:39.640
+Six sections cover it.
+
+00:00:40.113 --> 00:00:42.773
+A question from the chapter
+review: how should product
+
+00:00:42.773 --> 00:00:46.213
+boundaries be defined, and why
+not by existing application?
+
+00:00:46.353 --> 00:00:47.313
+Think about it.
+
+00:00:47.353 --> 00:00:50.413
+By business capability when
+capabilities are reused across
+
+00:00:50.413 --> 00:00:54.373
+journeys, or by customer journey
+when experience differentiates.
+
+00:00:54.673 --> 00:00:57.693
+Boundaries by existing application
+reproduce existing dependencies.
+
+00:00:57.693 --> 00:01:02.413
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:02.946 --> 00:01:06.986
+To see it applied, the worked example
+defines four technology domains
+
+00:01:06.986 --> 00:01:11.686
+and thirty-one products, served by
+twenty-six stream-aligned teams.
+
+00:01:11.946 --> 00:01:14.686
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:14.686 --> 00:01:17.626
+mind map and guided tour,
+then Study this book.
+
+00:01:18.376 --> 00:01:21.076
+The full chapter, with its
+tables and its sources,
+
+00:01:21.076 --> 00:01:23.536
+is in the Enterprise
+Architecture Handbook.

@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.040
+Enterprise security architecture and risk.
+
+00:00:04.320 --> 00:00:08.400
+Derive security from business risk,
+provide it as shared services, and
+
+00:00:08.400 --> 00:00:12.880
+control access by identity and context
+rather than by network location.
+
+00:00:13.690 --> 00:00:15.650
+Here is the chapter at a glance.
+
+00:00:15.950 --> 00:00:19.010
+At its center, operational
+resilience for important business
+
+00:00:19.010 --> 00:00:22.670
+services: why each application's
+disaster recovery plan
+
+00:00:22.670 --> 00:00:26.030
+was not enough, and what a
+ransomware exercise revealed.
+
+00:00:26.410 --> 00:00:29.870
+In short, enterprise security
+is a set of enterprise
+
+00:00:29.870 --> 00:00:33.370
+decisions, not the sum
+of secure solutions.
+
+00:00:33.650 --> 00:00:37.870
+The key ideas: treat a significant
+risk by architectural change,
+
+00:00:37.870 --> 00:00:42.590
+added controls or formal acceptance,
+and deliver zero trust in steps.
+
+00:00:42.710 --> 00:00:44.230
+Seven sections cover it.
+
+00:00:45.413 --> 00:00:49.133
+A question from the chapter review:
+where should a zero trust journey start?
+
+00:00:49.253 --> 00:00:50.033
+Think about it.
+
+00:00:50.033 --> 00:00:54.853
+Most enterprises start with identity and
+remote access, for fast risk reduction.
+
+00:00:55.073 --> 00:00:57.433
+The order follows the most
+risk reduced for the least
+
+00:00:57.433 --> 00:01:00.933
+disruption, because large
+network redesigns stall.
+
+00:01:01.153 --> 00:01:05.193
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:05.683 --> 00:01:09.523
+To see it applied, the worked
+example identifies six important
+
+00:01:09.523 --> 00:01:12.983
+business services, and tests
+twelve severe but plausible
+
+00:01:12.983 --> 00:01:17.023
+scenarios, from ransomware
+to a lost payment provider.
+
+00:01:17.303 --> 00:01:20.003
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:20.003 --> 00:01:22.963
+mind map and guided tour,
+then Study this book.
+
+00:01:23.713 --> 00:01:26.413
+The full chapter, with its
+tables and its sources,
+
+00:01:26.413 --> 00:01:28.873
+is in the Enterprise
+Architecture Handbook.

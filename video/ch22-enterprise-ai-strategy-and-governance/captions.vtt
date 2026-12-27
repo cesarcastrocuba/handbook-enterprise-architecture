@@ -1,0 +1,96 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.460
+Enterprise strategy and governance
+for artificial intelligence.
+
+00:00:04.780 --> 00:00:08.380
+Tie it to business capabilities
+and outcomes, manage its use cases
+
+00:00:08.380 --> 00:00:12.000
+as a portfolio, and govern it
+through an inventory and risk tiers.
+
+00:00:12.760 --> 00:00:14.700
+Here is the chapter at a glance.
+
+00:00:14.880 --> 00:00:17.980
+At its center, the retailer's
+facts: forty-seven systems
+
+00:00:17.980 --> 00:00:21.320
+using artificial intelligence,
+two high-risk, thirty-one
+
+00:00:21.320 --> 00:00:25.700
+use cases proposed and twelve
+funded, and a shared platform.
+
+00:00:25.960 --> 00:00:28.480
+In short, it has moved from experiments to
+
+00:00:28.480 --> 00:00:30.800
+a concern for every
+part of the enterprise.
+
+00:00:31.140 --> 00:00:34.380
+The key ideas: state how each
+capability is sourced, tier
+
+00:00:34.380 --> 00:00:37.600
+use cases by risk, and verify
+what assistants produce.
+
+00:00:37.980 --> 00:00:39.740
+Six sections cover it.
+
+00:00:40.223 --> 00:00:42.943
+A question from the chapter
+review: why give teams access
+
+00:00:42.943 --> 00:00:45.603
+to models through a shared
+gateway rather than directly?
+
+00:00:45.903 --> 00:00:46.703
+Think about it.
+
+00:00:46.703 --> 00:00:50.703
+Models and providers change rapidly, and
+direct bindings are expensive to move.
+
+00:00:50.983 --> 00:00:54.003
+A gateway applies
+routing, policy, logging,
+
+00:00:54.003 --> 00:00:56.683
+cost tracking and fallback, in one place.
+
+00:00:56.983 --> 00:01:00.223
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:00.823 --> 00:01:05.063
+To see it applied, the worked
+example tiers forty-seven systems,
+
+00:01:05.103 --> 00:01:08.863
+funds an assistant for customers,
+and defers autonomous refunds.
+
+00:01:09.203 --> 00:01:11.883
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:11.883 --> 00:01:14.883
+mind map and guided tour,
+then Study this book.
+
+00:01:15.623 --> 00:01:18.323
+The full chapter, with its
+tables and its sources,
+
+00:01:18.323 --> 00:01:20.783
+is in the Enterprise
+Architecture Handbook.
