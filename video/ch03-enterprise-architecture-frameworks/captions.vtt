@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.480
+Enterprise architecture frameworks.
+
+00:00:03.860 --> 00:00:06.980
+Treat frameworks as libraries
+of practice, not as recipes.
+
+00:00:07.900 --> 00:00:10.020
+Here is the chapter at a glance.
+
+00:00:10.300 --> 00:00:14.760
+At its center, the retailer's
+framework facts: one tailored method on
+
+00:00:14.760 --> 00:00:19.100
+three levels, one modeling language,
+a yearly completeness check, four
+
+00:00:19.100 --> 00:00:22.840
+core viewpoints, and one framework
+ten weeks after an acquisition.
+
+00:00:23.300 --> 00:00:27.300
+In short, a framework is a reusable
+structure for doing architecture.
+
+00:00:27.460 --> 00:00:30.620
+The key ideas: tailor the most
+widely used method and iterate
+
+00:00:30.620 --> 00:00:33.800
+it, and use a classification
+grid to check completeness.
+
+00:00:33.840 --> 00:00:35.220
+Eight sections cover it.
+
+00:00:35.703 --> 00:00:39.003
+A question from the chapter
+review: what role can the Zachman
+
+00:00:39.003 --> 00:00:41.943
+Framework play in a practice
+that uses another method?
+
+00:00:42.003 --> 00:00:42.703
+Think about it.
+
+00:00:42.703 --> 00:00:47.183
+Its best role is a completeness checklist
+when a method and metamodel already exist.
+
+00:00:47.303 --> 00:00:50.163
+It has no method or
+relationships, so use the
+
+00:00:50.163 --> 00:00:53.123
+grid to check and classify,
+not as a work plan.
+
+00:00:53.123 --> 00:00:57.063
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.603 --> 00:01:01.043
+To see it applied, the worked
+example brings two teams to one
+
+00:01:01.043 --> 00:01:05.223
+tailored method and one repository,
+ten weeks after an acquisition.
+
+00:01:05.623 --> 00:01:08.363
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:08.363 --> 00:01:11.303
+mind map and guided tour,
+then Study this book.
+
+00:01:12.043 --> 00:01:14.743
+The full chapter, with its
+tables and its sources,
+
+00:01:14.743 --> 00:01:17.203
+is in the Enterprise
+Architecture Handbook.

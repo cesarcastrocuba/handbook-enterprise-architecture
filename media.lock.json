@@ -720,5 +720,9 @@
       },
       "published": "2026-12-27T00:50:53+00:00"
     }
-  ]
+  ],
+  "links": {
+    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-enterprise-architecture/HEAD/podcast/en.xml",
+    "spotify": "https://open.spotify.com/show/4NloxnRbs4VXHGvEYScpIH"
+  }
 }
