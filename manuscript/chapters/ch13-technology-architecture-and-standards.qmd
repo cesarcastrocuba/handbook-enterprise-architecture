@@ -828,3 +828,4 @@ unsupported version and database incidents had fallen by about 40%.
   [Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
   technical debt and large-scale change inside a system.
 - Section 13.1 in the security trilogy: *Detection and Incident Response Handbook*, [Section 5.4, SIEM, Data Lake and Federated Search]({DIR:5.4}) and [Section 11.2, Data and Tools for Hunting]({DIR:11.2}).
+- Section 13.7 in the data trilogy: *Data Governance Handbook*, [Section 18.6, Consolidation and Exit]({DG:18.6}); *Data Architecture Handbook*, [Section 23.1, Database Migration]({DA:23.1}).

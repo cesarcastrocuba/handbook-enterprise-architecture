@@ -774,3 +774,4 @@ acquisition and the resilience regulation — are used throughout the book.
 - *Solutions Architecture Handbook*,
   [Chapter 8](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch08-architecture-frameworks-methods-and-standards.html):
   architecture frameworks, methods and standards from the solution perspective.
+- Section 1.2 in the data trilogy: *Data Architecture Handbook*, [Section 1.1, What Data Architecture Decides]({DA:1.1}); *Data Governance Handbook*, [Section 1.3, Governance, Management and Architecture]({DG:1.3}).

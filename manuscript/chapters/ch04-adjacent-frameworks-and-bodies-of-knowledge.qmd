@@ -1016,3 +1016,4 @@ removed.
   and
   [Chapter 15](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html):
   frameworks and change enablement from the solution perspective.
+- Section 4.6 in the data trilogy: *Data Governance Handbook*, [Section 1.3, Governance, Management and Architecture]({DG:1.3}).

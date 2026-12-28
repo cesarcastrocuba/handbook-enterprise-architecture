@@ -868,3 +868,4 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 - *Software Architecture Handbook*,
   [Chapter 22](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html):
   architecture as code within a system.
+- Section 5.5 in the data trilogy: *Data Governance Handbook*, [Section 7.2, Rules, Thresholds and Critical Data Elements]({DG:7.2}).

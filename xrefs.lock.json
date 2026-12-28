@@ -1,60 +1,84 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.7.0",
+      "edition": "1.9.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.7.0/book-source.zip",
-      "source_sha256": "928ea6cd9fd67a8ea20eb1b419bef6a97aa5c785464cdc4c4f6356a6d9b1d2a6",
-      "tag": "v1.7.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.1/book-source.zip",
+      "source_sha256": "f1877c7a5f53c2801e9b77506687e69f9c1be949ac64b19b007d62d52e50185e",
+      "tag": "v1.9.1"
     },
     "AIG": {
-      "edition": "1.6.1",
+      "edition": "1.7.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
       "slug": "enterprise-ai-governance-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.6.1/book-source.zip",
-      "source_sha256": "d59fc5df88934b13158da52874209e822f4955d214758eebcdb86d3798ef9dda",
-      "tag": "v1.6.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.7.0/book-source.zip",
+      "source_sha256": "db819763568ae39db20e014e322ba8d87e87fc37b89d13be5400cebd5075e157",
+      "tag": "v1.7.0"
     },
     "AIS": {
-      "edition": "1.6.0",
+      "edition": "1.8.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.6.0/book-source.zip",
-      "source_sha256": "94bbc66b202a8ce2fa6895d98018780283cea1f205949fe8211eb8cfa5e84590",
-      "tag": "v1.6.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "843a08c9a6b7851c3dcdc8db3698939d83960876723886d74a4ddd52333d53fa",
+      "tag": "v1.8.0"
+    },
+    "DA": {
+      "edition": "1.0.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
+      "slug": "data-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book-source.zip",
+      "source_sha256": "fde7bf6217d3fcc2cbb41a396c35e78b476863f518f7de6e5965b28956b19d99",
+      "tag": "v1.0.0"
+    },
+    "DE": {
+      "edition": "1.0.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-engineering/",
+      "slug": "data-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book-source.zip",
+      "source_sha256": "27c8d676bb922d9e2d33eeaa629f975bc44f7cc7616fe51292d5450ada8688b5",
+      "tag": "v1.0.0"
+    },
+    "DG": {
+      "edition": "1.0.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-governance/",
+      "slug": "data-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.1/book-source.zip",
+      "source_sha256": "37fb295026e7f60b1bf525d868286a7db931fd8f9f041e584dff5177ecae60a0",
+      "tag": "v1.0.1"
     },
     "DIR": {
-      "edition": "1.12.0",
+      "edition": "1.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.12.0/book-source.zip",
-      "source_sha256": "7b38197b701cdb6466b323eb1d5258f98ae0753dac1055b4998c2c33b5b7e3d6",
-      "tag": "v1.12.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "2a911798f4e17b74a6f914da93457358f1ab643cc7038c38ada6012a4a1528b0",
+      "tag": "v1.13.1"
     },
     "SA": {
-      "edition": "6.12.0",
+      "edition": "6.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.12.0/book-source.zip",
-      "source_sha256": "e3b7a9e41f724b88299e0762e27c4a1d3f7f1d5089e18067d705b9346ee0258b",
-      "tag": "v6.12.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-source.zip",
+      "source_sha256": "7fab16eab49d4fc58099ecfb45bc0378f4f1377faa73a284ca393252e85893a8",
+      "tag": "v6.13.1"
     },
     "SEC": {
-      "edition": "1.12.1",
+      "edition": "1.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.12.1/book-source.zip",
-      "source_sha256": "1f768eadd2b3108be31df3e188ef943f0b0738e66f12fb6748e753f1358773ab",
-      "tag": "v1.12.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "dd4ee5880d4e9eba90abc081cb68ef08b304eed91b6db446a978330629ba668c",
+      "tag": "v1.13.1"
     },
     "SSD": {
-      "edition": "1.12.1",
+      "edition": "1.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
       "slug": "secure-software-delivery-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.12.1/book-source.zip",
-      "source_sha256": "0f4ea57c9c324b7376562ebbc6e24ddb31c28e3589b7ef8d2022f2c4ea613787",
-      "tag": "v1.12.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "f725b329fd448c21f51f86a397debb25f8e16a8f7a3c5ef25bfcc516add33be1",
+      "tag": "v1.13.1"
     }
   },
   "companions": [
@@ -208,6 +232,136 @@
       "number": "8.2.6",
       "title": "8.2.6 Functions for Agents of Others",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch08-integration-and-tool-architecture.html#sec_8_2_6"
+    },
+    "DA:1.1": {
+      "number": "1.1",
+      "title": "1.1 What Data Architecture Decides",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch01-data-architecture-foundations.html#sec-what-data-architecture-decides"
+    },
+    "DA:13.5": {
+      "number": "13.5",
+      "title": "13.5 Lakehouse or Warehouse",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch13-lakehouse-open-table-formats.html#sec-lakehouse-or-warehouse"
+    },
+    "DA:14.3": {
+      "number": "14.3",
+      "title": "14.3 Event Streaming Platforms",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch14-data-integration-streaming.html#sec-event-streaming-platforms"
+    },
+    "DA:15.1": {
+      "number": "15.1",
+      "title": "15.1 Data Mesh Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch15-data-mesh-fabric-data-products.html#sec-data-mesh-architecture"
+    },
+    "DA:15.3": {
+      "number": "15.3",
+      "title": "15.3 Data Product Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch15-data-mesh-fabric-data-products.html#sec-data-product-architecture"
+    },
+    "DA:2.1": {
+      "number": "2.1",
+      "title": "2.1 Conceptual, Logical and Physical Models",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch02-data-modeling.html#sec-conceptual-logical-physical"
+    },
+    "DA:20.2": {
+      "number": "20.2",
+      "title": "20.2 Training Data Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch20-data-architecture-for-ai.html#sec-training-data-architecture"
+    },
+    "DA:23.1": {
+      "number": "23.1",
+      "title": "23.1 Database Migration",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch23-evolving-data-architectures.html#sec-database-migration"
+    },
+    "DE:1.1": {
+      "number": "1.1",
+      "title": "1.1 The Data Engineering Lifecycle",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch01-data-engineering-foundations.html#sec-de-lifecycle"
+    },
+    "DG:1.1": {
+      "number": "1.1",
+      "title": "1.1 What Data Governance Is For",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch01-data-governance-foundations.html#sec-what-data-governance-is-for"
+    },
+    "DG:1.3": {
+      "number": "1.3",
+      "title": "1.3 Governance, Management and Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch01-data-governance-foundations.html#sec-governance-management-architecture"
+    },
+    "DG:10.1": {
+      "number": "10.1",
+      "title": "10.1 Privacy Principles and Lawful Basis",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch10-privacy-governance.html#sec-privacy-principles"
+    },
+    "DG:13.1": {
+      "number": "13.1",
+      "title": "13.1 Residency and Sovereignty",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch13-sovereignty-transfers-and-sharing.html#sec-residency-and-sovereignty"
+    },
+    "DG:14.1": {
+      "number": "14.1",
+      "title": "14.1 Data Ethics Principles",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch14-data-ethics-and-responsible-use.html#sec-data-ethics-principles"
+    },
+    "DG:18.1": {
+      "number": "18.1",
+      "title": "18.1 The Storage Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch18-storage-strategy-and-cost-governance.html#sec-storage-portfolio"
+    },
+    "DG:18.6": {
+      "number": "18.6",
+      "title": "18.6 Consolidation and Exit",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch18-storage-strategy-and-cost-governance.html#sec-consolidation-and-exit"
+    },
+    "DG:19.1": {
+      "number": "19.1",
+      "title": "19.1 Rights to Use Data for Training and Grounding",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch19-governing-data-for-ai.html#sec-rights-to-use-data"
+    },
+    "DG:2.1": {
+      "number": "2.1",
+      "title": "2.1 From Business Strategy to Data Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch02-data-strategy-and-value.html#sec-business-to-data-strategy"
+    },
+    "DG:2.4": {
+      "number": "2.4",
+      "title": "2.4 The Data Investment Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch02-data-strategy-and-value.html#sec-investment-portfolio"
+    },
+    "DG:3.1": {
+      "number": "3.1",
+      "title": "3.1 Governance Bodies and Forums",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch03-operating-model-roles-and-stewardship.html#sec-governance-bodies"
+    },
+    "DG:3.2": {
+      "number": "3.2",
+      "title": "3.2 Owners, Stewards and Custodians",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch03-operating-model-roles-and-stewardship.html#sec-owners-stewards-custodians"
+    },
+    "DG:3.3": {
+      "number": "3.3",
+      "title": "3.3 Central, Federated and Computational Models",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch03-operating-model-roles-and-stewardship.html#sec-operating-models"
+    },
+    "DG:7.2": {
+      "number": "7.2",
+      "title": "7.2 Rules, Thresholds and Critical Data Elements",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch07-data-quality-management.html#sec-rules-thresholds"
+    },
+    "DG:8.1": {
+      "number": "8.1",
+      "title": "8.1 Master Data Domains",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch08-master-and-reference-data.html#sec-master-data-domains"
+    },
+    "DG:8.3": {
+      "number": "8.3",
+      "title": "8.3 Implementation Styles and Their Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch08-master-and-reference-data.html#sec-mdm-styles"
+    },
+    "DG:8.5": {
+      "number": "8.5",
+      "title": "8.5 Identifiers Across the Enterprise",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch08-master-and-reference-data.html#sec-identifiers"
     },
     "DIR:1": {
       "number": "1",
