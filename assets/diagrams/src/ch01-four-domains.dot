@@ -6,5 +6,5 @@ digraph G {
  t [label="Technology architecture\nplatforms, hosting, cloud,\nnetworks, standards"];
  x [shape=note, label="Cross-cutting\nsecurity, risk, resilience,\nsustainability, governance"];
  b->d [label="information needs"]; d->a [label="data served by"]; a->t [label="runs on"];
- x->b [style=dashed]; x->t [style=dashed];
+ x->b [style=dashed]; x->d [style=dashed]; x->a [style=dashed]; x->t [style=dashed];
 }

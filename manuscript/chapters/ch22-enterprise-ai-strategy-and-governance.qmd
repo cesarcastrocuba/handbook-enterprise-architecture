@@ -320,9 +320,9 @@ accountability, explainability, privacy and fairness (measure). Prioritized trea
 models.
 
 Security-focused frameworks complement them. The [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}, in its 2026 edition,
-and the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} (2026) catalogue the application and agent risks, such as
+and the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} for 2026 catalogue the application and agent risks, such as
 prompt injection, excessive agency, tool misuse and identity and privilege abuse, that tier controls must
-address. [ETSI EN 304 223]{source=etsi-en-304-223} sets baseline cyber security requirements for AI models and systems across their
+address; the agentic list was published in 2025. [ETSI EN 304 223]{source=etsi-en-304-223} sets baseline cyber security requirements for AI models and systems across their
 life, from design to end of life, and can serve as the security baseline of the enterprise's AI standards.
 Enterprise-wide AI security is covered by the *Security Architecture Handbook*, [Section 20.4, AI Security
 Frameworks and Regulation]({SEC:20.4}).
@@ -370,12 +370,16 @@ European Union.
 
 **What it includes.** Prohibited practices, applying since February 2025. Obligations for general-purpose
 AI model providers, applying since August 2025. Transparency obligations, such as informing people that
-they are interacting with an AI system and marking generated content. High-risk obligations, such as risk
+they are interacting with an AI system and marking generated content. Transparency obligations under
+Article 50 have applied since 2 August 2026. Systems placed on the market before that date must mark
+generated content by 2 December 2026. High-risk obligations, such as risk
 management, data governance, documentation, human oversight and post-market monitoring for systems in areas
 such as employment and access to essential services. The Digital Omnibus on AI, Regulation (EU) 2026/1744,
 postponed the main high-risk obligations to December 2027 for the areas listed in Annex III and to August
 2028 for AI in regulated products. Deployers of high-risk systems have their own obligations, including
-human oversight and monitoring.
+human oversight and monitoring. An employer that deploys a high-risk system at the workplace must first
+inform workers' representatives and the affected workers. Deployers also keep logs and follow the
+provider's instructions for use.
 
 **Why it is needed.** The AI Act applies to enterprises that deploy AI, not only to those that build it. A
 retailer that uses an AI tool to screen job candidates is a deployer of a high-risk system. Architects
@@ -435,7 +439,8 @@ customers or the press.
 **Example.** The reference retailer established an AI governance board chaired by the chief risk officer
 with the chief architect, the head of data, legal and customer operations. It tiered all 47 inventoried
 systems: none prohibited, 2 high-risk (a candidate screening feature in the HR suite and a shift
-allocation and performance feature in the workforce management suite, both as deployer), 21 elevated and 24 minimal. It scoped an AI
+allocation and performance feature in the workforce management suite, both as deployer), 21 elevated and 24 minimal. For both high-risk features, HR had to inform workers'
+representatives and the affected staff before use. It scoped an AI
 management system aligned with [ISO/IEC 42001]{source=iso-iec-42001} on its existing [ISO/IEC 27001]{source=iso-iec-27001} processes.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -744,8 +749,8 @@ evaluation service and retrieval over a curated customer policy knowledge base.
 **Step 4 — Knowledge.** Customer policies were consolidated into one authoritative set with owners in
 customer operations and a monthly review, replacing 140 scattered documents.
 
-**Step 5 — Controls.** Customers were told they were talking to an AI assistant and could reach a person at
-any time. Answers cited the policy used. Agent copilot suggestions required agent confirmation. Quality was
+**Step 5 — Controls.** Customers were told at the start of each conversation that they were talking to an
+AI assistant, as Article 50 of the AI Act requires from 2 August 2026. They could reach a person at any time. Answers cited the policy used. Agent copilot suggestions required agent confirmation. Quality was
 monitored daily from samples and complaints.
 
 **Alternatives considered.** Buying the assistant embedded in the customer service SaaS product was
@@ -803,10 +808,11 @@ answers fell below the threshold agreed by the AI governance board.
 
 - An AI strategy states which capabilities AI serves and how each is sourced: embedded in products,
   foundation models through a shared platform, or custom models.
-- The AI use-case portfolio is managed with federated intake and central risk tiering, with
-  self-service for low-risk uses.
-- AI governance sits within existing risk and architecture governance where possible, and tracks
-  regulation such as the [EU AI Act]{source=eu-regulation-2024-1689}.
+- The AI use-case portfolio is managed through one of several intake models; the retailer chose
+  federated intake with central risk tiering, with self-service for low-risk uses.
+- AI governance builds on existing risk and architecture governance and tracks regulation such as
+  the [EU AI Act]{source=eu-regulation-2024-1689}; the retailer added a dedicated AI board because of
+  its regulatory exposure.
 - Shared AI platforms give teams governed access to models through a gateway and to trusted data
   foundations.
 - AI can support the EA practice itself, with human review of what it drafts.
@@ -852,8 +858,6 @@ answers fell below the threshold agreed by the AI governance board.
   Platforms*. O'Reilly Media, 2023. Data and machine learning platforms on public clouds.
 - Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025. Case studies of
   responsible engineering practice.
-- Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025. Building
-  applications on large language models.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
   Building, evaluating and operating applications on foundation models.
 

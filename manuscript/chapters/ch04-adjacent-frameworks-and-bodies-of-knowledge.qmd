@@ -132,7 +132,7 @@ objectives that carry real risk.
 **Example.** At the reference retailer, internal audit assessed APO03 at capability level 1 at the
 start of the architecture practice: architecture work was performed, but inconsistently. The design
 workshop placed APO03, APO05 and BAI06 among the priority objectives because of the unified commerce
-programme and the operational-resilience regulation. The target was level 3 within eighteen months. The
+programme and the [NIS2]{source=eu-directive-2022-2555} continuity duties. The target was level 3 within eighteen months. The
 evidence offered was the decision log, the architecture briefs and the roadmap, not new documents.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -881,7 +881,7 @@ Choose how to manage the relationships between frameworks.
 
 *In practice:* A year after the architecture practice was established, the reference retailer's internal
 audit planned a review of information technology governance against COBIT, prompted by the new
-operational-resilience regulation. At the same time, teams complained that an initiative had to pass an
+NIS2 continuity duties. At the same time, teams complained that an initiative had to pass an
 architecture review, a portfolio review, a project stage gate and a change approval that all asked
 similar questions. The chief architect was asked to align the practice with the other frameworks before
 the audit.

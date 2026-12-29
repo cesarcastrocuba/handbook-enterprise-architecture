@@ -233,7 +233,7 @@ executives.
 
 **Example.** The reference retailer modelled six drivers: the shift of customers to online and
 marketplace channels, competitors' faster delivery promises, the end of support for the ERP version in
-four years, the operational-resilience regulation, the acquisition and cost pressure from energy and
+four years, the [NIS2]{source=eu-directive-2022-2555} continuity duties, the acquisition and cost pressure from energy and
 labour. The three goals were refined into nine outcomes, among them online sales at twice the baseline,
 80% of online orders promised from a single view of stock, and IT cost per order reduced by 20%. Every
 initiative above the portfolio threshold had to link to one of the nine outcomes.

@@ -153,9 +153,9 @@ and to change it when the context changes.
 **Example.** The reference retailer's enterprise architecture team kept one strategic view (a
 capability map with 64 level 2 capabilities, a one-page application landscape and a technology
 standards list), three segment views for Commerce, Supply Chain and Finance, and handed each
-funded initiative to a solutions architect with a short architecture brief. The checkout
-redesign of the *Solutions Architecture Handbook* started from such a brief: it named the
-capabilities affected, the principles that applied and the target state for order capture.
+funded initiative to a solutions architect with a short architecture brief. The retailer's
+checkout redesign started from such a brief: it named the capabilities affected, the principles
+that applied and the target state for order capture.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Starting with a complete current-state model. Teams spend a year documenting every application,
@@ -263,7 +263,7 @@ databases, integration tools and hosting models, each chosen locally. Treating c
 in one domain only leads to controls that exist on paper in the technology layer but are bypassed
 in business processes.
 
-**Example.** When the reference retailer faced a new operational-resilience regulation, the
+**Example.** When the reference retailer faced new [NIS2]{source=eu-directive-2022-2555} continuity duties (Article 21), the
 enterprise architecture team traced the requirement through all four domains: the business
 architecture identified the important business services (taking orders, fulfilling orders, taking
 payments); the data architecture identified the information each needed; the application view
@@ -418,7 +418,7 @@ section explains how the three disciplines divide the work and how they exchange
 ### 1.4.1 Scope, Horizon and Unit of Analysis
 
 **Definition.** The three disciplines differ in scope (whole organization, one solution, one system),
-horizon (several years, months to two years, releases) and unit of analysis (capability and
+horizon (several years, typically three to five; months to two years; releases) and unit of analysis (capability and
 portfolio, solution and interface, module and component).
 
 **Purpose.** These differences explain why each discipline uses different artifacts and different
@@ -435,8 +435,8 @@ The three levels differ less in technique than in scope, horizon and the decisio
 
 | Level | Unit of analysis | Typical horizon | Main artifacts | Decisions it owns |
 | :--- | :--- | :--- | :--- | :--- |
-| Enterprise architecture | The enterprise or a large segment | Several years | Capability maps, portfolios, principles, standards, roadmaps | Targets, standards, investment priorities |
-| Solutions architecture | One solution or initiative | The life of the initiative | Requirements, quality attribute scenarios, high-level designs, interface agreements | Solution design and its alignment with enterprise standards |
+| Enterprise architecture | The enterprise or a large segment | Several years (typically three to five) | Capability maps, portfolios, principles, standards, roadmaps | Targets, standards, investment priorities |
+| Solutions architecture | One solution or initiative | Months to two years (the life of the initiative) | Requirements, quality attribute scenarios, high-level designs, interface agreements | Solution design and its alignment with enterprise standards |
 | Software architecture | One system | Releases of the system | Styles, modules, domain models, code structure, tests | Internal structure of the system |
 
 **Why it is needed.** When the scopes are confused, enterprise architects review interface details
@@ -506,8 +506,8 @@ the front matter of this book.
 the enterprise question ("should we standardize?") is decided differently from the solution question
 ("what does this project need?"), even when the same person answers both.
 
-**Example.** In the reference retailer, the checkout of the *Solutions Architecture Handbook* sits in
-the Order Management capability. The enterprise architecture brief for its redesign stated three
+**Example.** In the reference retailer, the checkout sits in the Order Management capability. The
+*Solutions Architecture Handbook* designs a comparable checkout for another retailer. The enterprise architecture brief for its redesign stated three
 inputs: the principle "one order capture service across channels", the standard event backbone for
 order events, and the planned retirement of the ERP's order module within three years. The solutions
 architect requested one exception — keeping a direct ERP interface for invoicing until the ERP's
@@ -655,14 +655,14 @@ standards list and reviewed projects at a late gate.
 
 **Context and constraints.** The enterprise ran about 150 applications, including an on-premises ERP
 that was the system of record for inventory and invoices, an e-commerce platform, a store system, a
-SaaS CRM and a data warehouse. A regional competitor with its own ERP was being acquired, and a new
-operational-resilience regulation would apply within two years. The chief architect had a team of five
+SaaS CRM and a data warehouse. A regional competitor with its own ERP was being acquired, and NIS2
+continuity duties (Article 21) would apply within two years. The chief architect had a team of five
 and a mandate from the CIO and the chief operating officer.
 
 **Step 1 — Questions first.** In interviews with eight executives, the chief architect collected the
 questions they could not answer: where would online growth need investment; which of the 150
 applications could be retired; what the acquisition would mean for systems and data; and which
-services the resilience regulation would cover. These four questions became the function's first-year
+services needed a board impact tolerance under NIS2. These four questions became the function's first-year
 agenda.
 
 **Step 2 — Scope and approach.** The team chose an enterprise integrating scope and a decision-driven
@@ -691,8 +691,8 @@ required it. The proposal was replaced by the decision-driven approach, with a c
 the models domain by domain.
 
 **Failure scenario.** In the fourth month, a business unit bought a SaaS order management tool for its
-marketplace business without consulting the architecture team, creating a fifth order capture
-application. The team did not block the purchase after the fact; it recorded the decision, made the
+marketplace business without consulting the architecture team. It became a fifth order capture
+application beside the four already identified. The team did not block the purchase after the fact; it recorded the decision, made the
 case for a principle on shared order capture, and secured a rule in the portfolio process that any
 application purchase above a threshold required an architecture brief. The marketplace tool was later
 included in the order capture consolidation.
@@ -700,7 +700,7 @@ included in the order capture consolidation.
 **Outcome.** By the end of the first year, the board could see the capabilities that online growth
 depended on, the application rationalization opportunities and the first transition steps of the
 roadmap. The retailer's facts established here — 150 applications, the ERP as system of record, the
-acquisition and the resilience regulation — are used throughout the book.
+acquisition and the NIS2 continuity duties — are used throughout the book.
 
 | Fact | Value |
 | :--- | :--- |

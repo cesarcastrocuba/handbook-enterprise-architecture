@@ -4,7 +4,7 @@ The chapters develop the reference retailer one concern at a time, in the exampl
 
 ## A.1 The Reference Enterprise
 
-**Context.** The reference retailer is a fictitious, mid-size omnichannel retailer. It sells through about 180 own stores, a web shop, a mobile app, a call centre and a marketplace channel. At the start of its three-year strategy it ran about 150 applications, a legacy ERP reaching end of support, an owned primary data centre with a colocated secondary site and a growing cloud estate. It operates the online checkout that the *Solutions Architecture Handbook* designs and the *Software Architecture Handbook* builds. Figure A.1 shows its main domains and shared platforms at the end of the book.
+**Context.** The reference retailer is a fictitious, mid-size omnichannel retailer. It sells through about 180 own stores, which became about 220 with the acquired stores, and a web shop, a mobile app, a call centre and a marketplace channel. At the start of its three-year strategy it ran about 150 applications, a legacy ERP reaching end of support, an owned primary data centre with a colocated secondary site and a growing cloud estate. The companion books' checkout belongs to a separate online retailer of their case sites, not to this one. Figure A.1 shows its main domains and shared platforms at the end of the book.
 
 ![Figure A.1 — Domains and shared platforms of the reference retailer](../../assets/diagrams/rendered/appa-retailer.png){#fig-a-1 width="100%"}
 
@@ -14,11 +14,11 @@ The chapters develop the reference retailer one concern at a time, in the exampl
 
 **Landscape.** Twelve level-1 and 64 level-2 capabilities describe the business; five are differentiating: Assortment Planning, Pricing and Promotion, Order Orchestration, Customer Insight and Last-Mile Fulfilment (Section 8.6). Information is organized in four data domains, and the stock data product, owned by supply chain, provides stock with 60-second freshness (Section 10.8). Integration runs through API management, event streaming and an iPaaS for SaaS (Section 12.7). Five shared platforms — developer, data, integration, store edge and AI — reduce the load on 26 stream-aligned teams in four technology domains (Sections 14.6, 20.6 and 22.4).
 
-**Events of the strategy.** During the three years, the retailer acquired a regional competitor and integrated it in three tranches (Sections 16.7 and 19.3), became subject to operational resilience regulation for six important business services (Section 15.7), retired its legacy ERP in three slices (Section 19.6), exited its primary data centre (Section 14.6) and introduced generative AI in customer service (Section 22.6).
+**Events of the strategy.** During the three years, the retailer acquired a regional competitor and integrated it in three tranches (Sections 16.7 and 19.3), became subject to [NIS2]{source=eu-directive-2022-2555} continuity duties for six important business services (Section 15.7), retired its legacy ERP in three slices (Section 19.6), exited its primary data centre (Section 14.6) and introduced generative AI in customer service (Section 22.6).
 
 ## A.2 Following One Decision from Strategy to Code
 
-This case follows one decision — exposing orders and stock as API products — from the enterprise's strategy to the code of the Order service, across the three handbooks. It shows what each level decides and what it hands to the next. Figure A.2 shows the trace.
+This case follows one decision — exposing orders and stock as API products — from the enterprise's strategy to the retailer's order teams. It shows what each level decides and what it hands to the next. The last two rows point to the companion books, whose checkout shows the same hand-over at the solution and system levels. Figure A.2 shows the trace.
 
 ![Figure A.2 — Trace of one decision from goal to code](../../assets/diagrams/rendered/appa-decision-trace.png){#fig-a-2 width="100%"}
 
@@ -31,7 +31,7 @@ This case follows one decision — exposing orders and stock as API products —
 | Integration | Orders and Stock Availability exposed as API products in front of the ERP | API portfolio, integration target | Section 12.3 |
 | Roadmap | APIs on the critical path of the order management segment, funded first | Work packages, dependency map | Section 16.3 |
 | Investment | Stock visibility funded as an epic with an MVP region before full rollout | Lean business case, benefits map | Section 17.6 |
-| Governance | Tier 1 review; architecture brief accepted by the checkout teams | Brief, conformance record | Section 18.2 |
+| Governance | Tier 1 review; architecture brief accepted by the order capture teams | Brief, conformance record | Section 18.2 |
 | Solution | Checkout calls Inventory and Payments; Order service owns orders | High-level design | *Solutions Architecture Handbook*, [Appendix A.1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-a-worked-architecture-cases.html) |
 | System | Order aggregate, ports and adapters, outbox, idempotent API | Component design, decision records | *Software Architecture Handbook*, [Appendix A](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/appendices/appendix-a-worked-cases.html) |
 
@@ -128,7 +128,7 @@ The chapters share the facts in Table A.1. New examples that use the reference r
 
 | Area | Fact | Value | Section |
 | :--- | :--- | :--- | :--- |
-| Enterprise | Stores | ~180 own stores | 9.6 |
+| Enterprise | Stores | ~180 own stores; 220 with the 40 acquired stores from 2026 | 9.6 |
 | Enterprise | Applications | 150 at start; 131 after 2 years; target ~118 in 3 years | 11.7, 21.6 |
 | Enterprise | Technology staff | ~380 internal | 20.6 |
 | Strategy | Goals | Online sales 2× baseline; 80% of online orders from one stock view; technology cost per order −20% | 7.6 |

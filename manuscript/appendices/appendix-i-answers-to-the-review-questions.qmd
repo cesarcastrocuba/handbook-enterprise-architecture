@@ -568,8 +568,8 @@ reasoning, the decision table and the worked example. Try each question before r
    scalable, but needs a fast exception path, so modes such as advise, warn and enforce are used
    progressively. The retailer ran 18 policies in warn mode and switched them to enforce mode after
    three months (Section 18.4).
-5. Abolishing reviews in favour of decision records was rejected because the resilience regulation
-   required evidence of assurance for important services. In the first month of enforce mode, an
+5. Abolishing reviews in favour of decision records was rejected because [NIS2]{source=eu-directive-2022-2555} continuity duties and
+   the board's impact tolerances required evidence of assurance for important services. In the first month of enforce mode, an
    approved-regions policy blocked an urgent store edge fix for three hours because its disaster
    recovery site was in a region added after the policy was written; the region was added through
    the exception path, the policy corrected, and every enforced policy now needs a named owner on

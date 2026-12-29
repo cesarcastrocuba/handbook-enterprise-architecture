@@ -657,8 +657,7 @@ sharper boundary definitions between "Order Capture" and "Order Orchestration". 
 "Fulfil order" value stream confirmed that every stage was enabled by at least one capability.
 
 **Step 4 — Approval and publication.** The approved map had 12 level 1 and 64 level 2 capabilities
-(Figure 8.3). "Order Management", the capability that contains the checkout of the *Solutions
-Architecture Handbook*, had five level 2 children: Order Capture, Order Orchestration, Returns
+(Figure 8.3). "Order Management", the capability that contains the retailer's checkout, had five level 2 children: Order Capture, Order Orchestration, Returns
 Management, Order Payment Handling and Customer Order Service. Only Order Orchestration needed
 level 3, because the coming ERP retirement would move sourcing decisions out of the ERP. The map
 was loaded into the architecture repository with identifiers, definitions and owners.

@@ -1,5 +1,5 @@
 {
-  "commit": "83d5e14a2f55568345983628aee4ba11090893ed",
+  "commit": "0da3835b790206ed7b9d73185fda000716e40091",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
@@ -173,6 +173,15 @@
       "title": "ArchiMate 4 Specification",
       "year": 2026
     },
+    "asyncapi-spec": {
+      "aliases": [
+        "AsyncAPI Specification"
+      ],
+      "citation": "AsyncAPI Initiative. *AsyncAPI Specification*. asyncapi.com.",
+      "kind": "standard",
+      "label": "AsyncAPI",
+      "title": "AsyncAPI Specification"
+    },
     "aws-cloud-adoption-framework": {
       "aliases": [
         "AWS Cloud Adoption Framework",
@@ -232,12 +241,6 @@
       "title": "Building an Event-Driven Data Mesh",
       "year": 2023
     },
-    "berryman-2025-prompt-engineering-llms": {
-      "citation": "Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.",
-      "kind": "book",
-      "title": "Prompt Engineering for LLMs",
-      "year": 2025
-    },
     "bian-banking-industry-architecture": {
       "citation": "BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.",
       "kind": "web",
@@ -281,6 +284,12 @@
       "kind": "book",
       "title": "Documenting Software Architectures: Views and Beyond",
       "year": 2002
+    },
+    "cloudevents-cloudevents-specification": {
+      "citation": "CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.",
+      "kind": "specification",
+      "label": "CloudEvents",
+      "title": "CloudEvents Specification"
     },
     "cohn-2009-succeeding-agile": {
       "citation": "Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.",
@@ -326,6 +335,14 @@
       "kind": "web",
       "title": "State of AI-assisted Software Development",
       "year": 2025
+    },
+    "dora-research-program": {
+      "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
+      "kind": "web",
+      "label": "DORA",
+      "title": "DORA Research Program and Software Delivery Performance Metrics",
+      "url": "https://dora.dev/",
+      "year": 2026
     },
     "dssc-data-spaces-blueprint": {
       "citation": "Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.",
@@ -388,6 +405,17 @@
       "kind": "law",
       "label": "Directive (EU) 2022/2464",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
+      "year": 2022
+    },
+    "eu-directive-2022-2555": {
+      "aliases": [
+        "NIS2",
+        "NIS2 Directive"
+      ],
+      "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
+      "kind": "law",
+      "label": "Directive (EU) 2022/2555",
+      "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
     "eu-regulation-2022-2554": {
@@ -671,7 +699,7 @@
       "label": "ISO/IEC/IEEE 42010",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
-      "year": 2010
+      "year": 2022
     },
     "iso-iec-ieee-42020": {
       "aliases": [
@@ -926,6 +954,15 @@
       "kind": "framework",
       "label": "UAF",
       "title": "Unified Architecture Framework (UAF)"
+    },
+    "openapi-initiative-openapi-specification": {
+      "aliases": [
+        "OpenAPI"
+      ],
+      "citation": "OpenAPI Initiative. *OpenAPI Specification*, version 3.1.",
+      "kind": "specification",
+      "label": "OpenAPI Specification",
+      "title": "OpenAPI Specification"
     },
     "osterwalder-2010-business-model-generation": {
       "citation": "Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.",
@@ -1803,6 +1840,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DG": "A critical data element is a data element whose quality or definition has a large impact on important decisions, processes or obligations."
+      },
       "definition": "A data element whose quality materially affects important decisions, services or regulatory obligations and is therefore governed with priority.",
       "example": {
         "source": "book:EA:10.5.2",
@@ -1855,6 +1895,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DA": "An approach in which domains own and publish data as products on a shared platform."
+      },
       "definition": "An approach to analytical data based on domain ownership, data as a product, a self-serve platform and federated computational governance.",
       "example": {
         "source": "book:EA:10.3.2",
@@ -1870,6 +1913,8 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "A data set with an owner, a contract, guarantees and consumers.",
+        "DE": "A data set offered to consumers with an owner, contract, documentation and support.",
         "EA": "A data set published by a domain for others to use, with an owner, a contract, documentation and service levels."
       },
       "definition": "A maintained set of data with an owner, a description and a promise to its users.",
@@ -1880,6 +1925,10 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DA": "A federation for sharing data between organizations under common rules, identities and usage policies.",
+        "DG": "A data space is a federated arrangement for sharing data under common rules and standards, in which each participant keeps control."
+      },
       "definition": "An arrangement in which independent organizations share data under common rules, identities and contracts, each keeping control of its own data.",
       "example": {
         "source": "book:EA:12.6.5",
@@ -1895,6 +1944,9 @@
         "architecture",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "DG": "A decision rights matrix records which role or body may make each type of decision about data, and which must be consulted."
+      },
       "definition": "A table that states which body or role decides, is consulted on or is informed of each type of architecture decision.",
       "example": {
         "source": "book:EA:18.1.5",
@@ -2059,6 +2111,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DA": "The practice of managing cloud cost together by engineering, finance and business.",
         "EA": "A practice that brings financial accountability to variable cloud spend through collaboration between engineering, finance and business.",
         "SA": "The practice that links cloud consumption to accountable teams and business value through cost allocation, optimization and forecasting."
       },
@@ -2239,6 +2292,7 @@
         "data"
       ],
       "book_definitions": {
+        "DG": "Master data management",
         "EA": "Master data management: the disciplines and tools that keep shared business entities, such as product, customer and location, consistent across systems."
       },
       "definition": "Master data management: governance of shared reference entities and identity resolution across systems.",
@@ -2715,6 +2769,9 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "DG": "Transitional service agreement"
+      },
       "definition": "Transitional service agreement: an agreement under which one party continues to provide services to another for a period after a divestiture.",
       "note": "Transition service agreement; the seller runs services for a carved-out business for a limited period.",
       "reviewed": "2026-12-29",

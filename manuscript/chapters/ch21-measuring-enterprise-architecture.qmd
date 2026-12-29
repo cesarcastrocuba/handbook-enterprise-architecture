@@ -287,7 +287,7 @@ organizations or industry surveys.
 **Purpose.** It gives context to internal measures and helps set ambitious but realistic targets.
 
 **What it includes.** Peer comparisons through industry groups or user communities. Published surveys, such
-as the [DORA]{source=eu-regulation-2022-2554} reports for delivery performance. Cost benchmarks for technology spending by industry and size.
+as the [DORA]{source=dora-research-program} reports for delivery performance. Cost benchmarks for technology spending by industry and size.
 Careful normalization for differences in scope, size and definitions. Use of benchmarks as prompts for
 inquiry, not as verdicts.
 
@@ -325,7 +325,7 @@ across teams and value streams, show whether the architecture enables or constra
 
 ### 21.3.1 Software Delivery Performance
 
-**Definition.** Software delivery performance is measured by the four key metrics identified by the [DORA]{source=eu-regulation-2022-2554}
+**Definition.** Software delivery performance is measured by the four key metrics identified by the [DORA]{source=dora-research-program}
 research programme and reported by Nicole Forsgren, Jez Humble and Gene Kim in *Accelerate*: deployment
 frequency, lead time for changes, change failure rate and time to restore service.
 
@@ -624,7 +624,7 @@ rankings. Separation of improvement measures from individual performance evaluat
 measures are used.
 
 **Why it is needed.** When measures affect pay, promotion or funding directly, people optimize them. When
-they are used to learn, people want them to be accurate. The *Accelerate* research and the [DORA]{source=eu-regulation-2022-2554} programme
+they are used to learn, people want them to be accurate. The *Accelerate* research and the [DORA]{source=dora-research-program} programme
 recommend this approach for delivery metrics.
 
 ### 21.5.4 Qualitative Evidence

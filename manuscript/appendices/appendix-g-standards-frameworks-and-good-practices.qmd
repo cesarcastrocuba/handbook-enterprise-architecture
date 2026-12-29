@@ -146,7 +146,7 @@ These are widely used techniques without a single formal owner. They are listed 
 | Architecture decision records | Good practice | Recording significant decisions with context and consequences | Section 18.4 |
 | Policy as code | Good practice | Expressing standards as automated checks | Section 6.4 |
 | Team Topologies | Skelton and Pais | Team types and interaction modes for aligning teams with architecture | Section 20.3 |
-| [DORA]{source=eu-regulation-2022-2554} software delivery measures | DORA research programme; *Accelerate* | Throughput and stability measures of delivery performance | Section 21.3 |
+| [DORA]{source=dora-research-program} software delivery measures | DORA research programme; *Accelerate* | Throughput and stability measures of delivery performance | Section 21.3 |
 | Flow metrics | Good practice, described in *Project to Product* | Flow time, load, efficiency and distribution of work | Section 21.3 |
 | ADKAR | Prosci | Individual change model used in adoption planning | Section 19.4 |
 

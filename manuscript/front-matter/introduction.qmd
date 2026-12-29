@@ -133,11 +133,11 @@ Rows are ordered by the handbook's reading sequence.
 
 ## Reference Scenario
 
-All three handbooks use the same organization, so that examples describe it at different levels. This handbook uses a fictitious, mid-size omnichannel retailer, which operates the online checkout that the companion books design and build. Its assumptions are fixed:
+The three handbooks work at different levels of the same kind of organization. This handbook uses a fictitious, mid-size omnichannel retailer. Its assumptions are fixed:
 
-- The retailer sells through about 180 own stores, a web shop and a mobile app, with a call centre and a marketplace channel. It has about 150 applications, a legacy ERP reaching end of support, an owned primary data centre and a growing cloud estate.
+- The retailer sells through about 180 own stores, a web shop and a mobile app, with a call centre and a marketplace channel. The acquired stores later raise the count to about 220. It has about 150 applications, a legacy ERP reaching end of support, an owned primary data centre and a growing cloud estate.
 - Its three-year strategy competes on delivery reliability and stock availability: online sales doubled, 80 percent of online orders promised from a single view of stock, and technology cost per order reduced by 20 percent.
-- During the strategy, it acquires a regional competitor, becomes subject to operational resilience regulation for its important business services, and introduces generative AI in customer service.
+- During the strategy, it acquires a regional competitor and introduces generative AI in customer service. It also becomes subject to [NIS2]{source=eu-directive-2022-2555} continuity duties (Article 21), for which the board sets an impact tolerance per important business service.
 - Its enterprise architecture practice is federated: a small core team with domain architects for commerce, merchandising and supply chain.
 
-The checkout of the companion books is one of the retailer's applications: its Order service, Inventory, Payments and Notification services realize the Order Capture and Order Payment Handling capabilities of Chapter 8. Numbers in examples, such as application counts, lead times and cost reductions, illustrate the reasoning and are not benchmarks. Appendix A assembles the worked examples into one consistent case and lists the canonical facts of the scenario.
+The companion books design and build an online checkout, which their case sites place in a separate online retailer. It is not one of this retailer's applications. Where this book cites it, it shows a solution shaped by an enterprise brief. Its Order service, Inventory, Payments and Notification services realize capabilities like Order Capture and Order Payment Handling (Chapter 8). Numbers in examples, such as application counts, lead times and cost reductions, illustrate the reasoning and are not benchmarks. Appendix A assembles the worked examples into one consistent case and lists the canonical facts of the scenario.

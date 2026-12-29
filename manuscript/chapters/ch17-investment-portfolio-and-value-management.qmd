@@ -263,7 +263,7 @@ portfolio altogether when something urgent arrives. Architects make rebalancing 
 depends on an initiative before it is cut.
 
 **Example.** The reference retailer's yearly portfolio cycle received 64 proposals and funded 28, plus
-mandatory items for end of support and resilience regulation. Architecture criteria carried 20 percent of
+mandatory items for end of support and [NIS2]{source=eu-directive-2022-2555} continuity duties. Architecture criteria carried 20 percent of
 the score. The investment mix moved from 62 percent run, 25 percent grow and 13 percent transform to a
 target of 55, 28 and 17 percent over three years, and each value stream was limited to a fixed number of
 active initiatives.
