@@ -157,8 +157,8 @@ they turn cloud from a set of accounts into an enterprise platform.
 
 **Definition.** A cloud adoption framework is structured guidance for adopting cloud across strategy,
 planning, readiness, migration, innovation, governance, security and operations. The major providers
-publish their own, for example the AWS Cloud Adoption Framework, the Microsoft Cloud Adoption Framework
-for Azure and the Google Cloud Adoption Framework.
+publish their own, for example the [AWS Cloud Adoption Framework]{source=aws-cloud-adoption-framework}, the [Microsoft Cloud Adoption Framework]{source=microsoft-cloud-adoption-framework}
+for Azure and the [Google Cloud Adoption Framework]{source=google-cloud-adoption-framework}.
 
 **Purpose.** These frameworks give enterprises a checklist of the areas to address and patterns that have
 worked for others.
@@ -315,7 +315,7 @@ investment.
 
 **Definition.** Concentration risk is the exposure created when many important services depend on one
 provider, region or service. Regulators in several sectors, for example through the European Union's
-Digital Operational Resilience Act (DORA) for financial entities, expect firms to manage this risk and to
+[Digital Operational Resilience Act]{source=eu-regulation-2022-2554} (DORA) for financial entities, expect firms to manage this risk and to
 have exit strategies for critical providers.
 
 **Purpose.** Understanding concentration lets the enterprise judge whether a provider outage or failure
@@ -351,10 +351,10 @@ change: who operates the service, which law the operator is under, and where dat
 
 | Kind | Examples | What changes |
 | :--- | :--- | :--- |
-| Separate sovereign partition of a global provider | AWS European Sovereign Cloud (in operation since January 2026); Microsoft Sovereign Cloud offerings; Google Cloud sovereign and air-gapped offerings | Operation and support by staff resident in the region; separate control planes to different degrees |
-| Global technology operated by a local partner | Delos Cloud (Germany), S3NS (France) | A European company operates and holds the contract |
-| European providers | IONOS, OVHcloud, Scaleway, STACKIT | Provider under European law; smaller service catalogue |
-| Assessment schemes | EU Cloud Sovereignty Framework for public procurement; SecNumCloud (France) | Criteria to compare offers, not offers themselves |
+| Separate sovereign partition of a global provider | [AWS European Sovereign Cloud]{product=aws-european-sovereign-cloud} (in operation since January 2026); [Microsoft Sovereign Cloud]{product=microsoft-sovereign-cloud} offerings; Google Cloud sovereign and air-gapped offerings | Operation and support by staff resident in the region; separate control planes to different degrees |
+| Global technology operated by a local partner | [Delos Cloud]{product=delos-cloud} (Germany), [S3NS]{product=s3ns} (France) | A European company operates and holds the contract |
+| European providers | [IONOS]{product=ionos-cloud}, [OVHcloud]{product=ovhcloud}, [Scaleway]{product=scaleway}, [STACKIT]{product=stackit} | Provider under European law; smaller service catalogue |
+| Assessment schemes | [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework} for public procurement; [SecNumCloud]{source=anssi-secnumcloud} (France) | Criteria to compare offers, not offers themselves |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -815,24 +815,39 @@ workloads in cloud rose from 35% to 48%.
 
 ## 14.8 Further Reading
 
-- Barry Briggs and Eduardo Kassner, *Enterprise Cloud Strategy*, 2nd edition (2017): business framing of
-  cloud adoption.
-- J. R. Storment and Mike Fuller, *Cloud FinOps*, 2nd edition (2023): cloud financial management practice.
-- FinOps Foundation, *FinOps Framework*: principles, phases and capabilities.
-- Cornelia Davis, *Cloud Native Patterns* (2019): designing applications that benefit from cloud.
-- Gregor Hohpe, *Platform Strategy* (2024): internal platforms and harmonization.
-- Mauricio Salatino, *Platform Engineering on Kubernetes* (2024): building internal platforms from
+<!-- library:further-reading ch14 -->
+- Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.
+  Business framing of cloud adoption.
+- Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023. Cloud financial
+  management practice.
+- FinOps Foundation. *FinOps Framework*. Consulted December 2026. Principles, phases and
+  capabilities.
+- Davis, C. *Cloud Native Patterns*. Manning, 2019. Designing applications that benefit from cloud.
+- Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024. Internal platforms
+  and harmonization.
+- Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024. Building internal platforms from
   open-source components.
-- Matthew Skelton and Manuel Pais, *Team Topologies*, 2nd edition (2025): platform teams and interaction modes.
-- Simon Wardley, *Wardley Maps*: evolution of components and when to consume utilities.
-- Provider adoption frameworks, as labelled examples: AWS Cloud Adoption Framework, Microsoft Cloud
-  Adoption Framework for Azure, Google Cloud Adoption Framework.
-- Camille Fournier and Ian Nowland, *Platform Engineering* (2024): building and running internal
-  platforms as products.
-- *Solutions Architecture Handbook*,
-  [Chapter 12](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html)
-  and
-  [Chapter 17](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html):
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025. Platform teams and interaction modes.
+- Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence. Evolution of
+  components and when to consume utilities.
+- Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026. A labelled
+  example of a provider adoption framework.
+- Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026. A
+  labelled example of a provider adoption framework.
+- Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026. A labelled example of a
+  provider adoption framework.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
+  Leaders*. O'Reilly Media, 2024. Building and running internal platforms as products.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  12](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html)
+  and [Chapter
+  17](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html):
   cloud foundations and platform architecture for a solution.
-- Section 14.2 in the security trilogy: *Security Architecture Handbook*, [Chapter 12, Cloud Security Architecture]({SEC:12}).
-- Section 14.3 in the data trilogy: *Data Governance Handbook*, [Section 13.1, Residency and Sovereignty]({DG:13.1}).
+- Section 14.2 in the security trilogy: *Security Architecture Handbook*, [Chapter 12, Cloud
+  Security Architecture]({SEC:12}).
+- Section 14.3 in the data trilogy: *Data Governance Handbook*, [Section 13.1, Residency and
+  Sovereignty]({DG:13.1}).

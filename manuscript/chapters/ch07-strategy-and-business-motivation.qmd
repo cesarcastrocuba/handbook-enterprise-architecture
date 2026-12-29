@@ -164,7 +164,7 @@ model.
 ### 7.2.1 Motivation Concepts
 
 **Definition.** Motivation concepts describe why the enterprise and its architecture are as they are or
-should change. The ArchiMate motivation elements are stakeholder, driver, assessment, goal, outcome,
+should change. The [ArchiMate]{source=archimate-3-2} motivation elements are stakeholder, driver, assessment, goal, outcome,
 principle, requirement, constraint, meaning and value; the Object Management Group's Business Motivation
 Model (BMM) offers a related vocabulary of ends, means, influencers and assessments.
 
@@ -558,7 +558,7 @@ Choose how to decide sourcing for a component.
 
 The architecture vision is the bridge between strategy and the detailed architecture work: a short,
 high-level description of the target, its value and its scope, agreed with the sponsor before detailed
-work begins. It corresponds to Phase A of the TOGAF Architecture Development Method. This section
+work begins. It corresponds to Phase A of the [TOGAF]{source=togaf-10-fundamental-content} Architecture Development Method. This section
 explains how to identify and manage stakeholders, write the vision and obtain agreement.
 
 ![Figure 7.5 — Inputs and outputs of the architecture vision](../../assets/diagrams/rendered/ch07-vision.png){#fig-7-5 width="100%"}
@@ -582,7 +582,7 @@ regardless of its merits. Early mapping avoids surprises.
 
 ### 7.5.2 Business Scenarios
 
-**Definition.** A business scenario, as described in the TOGAF Standard, is a structured description of a
+**Definition.** A business scenario, as described in the [TOGAF Standard]{source=togaf-10-fundamental-content}, is a structured description of a
 business problem, the environment in which it occurs, the people and systems involved and the desired
 outcome, used to derive architecture requirements.
 
@@ -767,19 +767,25 @@ year, the outcome measures were reported quarterly against the vision.
 
 ## 7.8 Further Reading
 
-- Richard Rumelt, *Good Strategy/Bad Strategy: The Difference and Why It Matters* (2011): the kernel of
-  strategy.
-- Alexander Osterwalder and Yves Pigneur, *Business Model Generation* (2010): the Business Model Canvas.
-- Simon Wardley, *Wardley Maps* (published openly online): value chains, evolution, climatic patterns and
-  doctrine.
-- Jeanne W. Ross, Peter Weill and David C. Robertson, *Enterprise Architecture as Strategy* (2006):
-  operating models and the foundation for execution.
-- The Open Group, *ArchiMate 3.2 Specification* (2022): motivation and strategy elements.
-- Object Management Group, *Business Motivation Model*: ends, means, influencers and assessments.
-- The Open Group, *The TOGAF Standard, 10th Edition* (2025): Phase A, stakeholder management and business
-  scenarios.
-- Len Bass, Paul Clements and Rick Kazman, *Software Architecture in Practice*, 4th edition (2022):
-  business goals and their influence on architecture.
-- *Solutions Architecture Handbook*,
-  [Chapter 1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch01-architecture-requirements.html):
+<!-- library:further-reading ch07 -->
+- Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.
+  The kernel of strategy.
+- Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010. The Business Model
+  Canvas.
+- Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence. Value chains,
+  evolution, climatic patterns and doctrine.
+- Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
+  Business School Press, 2006. Operating models and the foundation for execution.
+- The Open Group. *ArchiMate 3.2 Specification*. 2022. Motivation and strategy elements.
+- Object Management Group. *Business Motivation Model (BMM)*. Ends, means, influencers and
+  assessments.
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
+  Phase A, stakeholder management and business scenarios.
+- Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley,
+  2021. Business goals and their influence on architecture.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch01-architecture-requirements.html):
   from business drivers to solution requirements.

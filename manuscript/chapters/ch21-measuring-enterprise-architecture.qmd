@@ -57,7 +57,7 @@ that governance cannot work before principles and a basic repository exist.
 ### 21.1.2 The Architecture Capability Maturity Model
 
 **Definition.** The Architecture Capability Maturity Model (ACMM), originally developed by the United States
-Department of Commerce and referenced in the TOGAF Series Guides, defines six levels, from 0 (none) to 5
+Department of Commerce and referenced in the [TOGAF Series Guides]{source=togaf-10-series-guides}, defines six levels, from 0 (none) to 5
 (measured), across nine characteristics of an architecture practice.
 
 **Purpose.** It provides a widely known, publicly available reference for assessing an architecture
@@ -287,7 +287,7 @@ organizations or industry surveys.
 **Purpose.** It gives context to internal measures and helps set ambitious but realistic targets.
 
 **What it includes.** Peer comparisons through industry groups or user communities. Published surveys, such
-as the DORA reports for delivery performance. Cost benchmarks for technology spending by industry and size.
+as the [DORA]{source=eu-regulation-2022-2554} reports for delivery performance. Cost benchmarks for technology spending by industry and size.
 Careful normalization for differences in scope, size and definitions. Use of benchmarks as prompts for
 inquiry, not as verdicts.
 
@@ -325,7 +325,7 @@ across teams and value streams, show whether the architecture enables or constra
 
 ### 21.3.1 Software Delivery Performance
 
-**Definition.** Software delivery performance is measured by the four key metrics identified by the DORA
+**Definition.** Software delivery performance is measured by the four key metrics identified by the [DORA]{source=eu-regulation-2022-2554}
 research programme and reported by Nicole Forsgren, Jez Humble and Gene Kim in *Accelerate*: deployment
 frequency, lead time for changes, change failure rate and time to restore service.
 
@@ -624,7 +624,7 @@ rankings. Separation of improvement measures from individual performance evaluat
 measures are used.
 
 **Why it is needed.** When measures affect pay, promotion or funding directly, people optimize them. When
-they are used to learn, people want them to be accurate. The *Accelerate* research and the DORA programme
+they are used to learn, people want them to be accurate. The *Accelerate* research and the [DORA]{source=eu-regulation-2022-2554} programme
 recommend this approach for delivery metrics.
 
 ### 21.5.4 Qualitative Evidence
@@ -798,25 +798,33 @@ dimensions, and the practice's budget was renewed with one additional architect 
 
 ## 21.8 Further Reading
 
-- Nicole Forsgren, Jez Humble and Gene Kim, *Accelerate* (2018): delivery performance measures and their
-  relationship to architecture and culture.
-- Mik Kersten, *Project to Product* (2018): flow metrics and the flow framework.
-- The Open Group, *TOGAF Standard, 10th Edition: Series Guides* (2025): architecture maturity models,
-  including the Architecture Capability Maturity Model.
-- ISACA, *COBIT 2019 Framework: Introduction and Methodology* and *Governance and Management Objectives*:
-  capability levels and APO03.
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): what successful
-  practices have in common and the limits of maturity models.
-- Robert S. Kaplan and David P. Norton, *The Balanced Scorecard* (1996): balanced performance
-  measurement.
-- Christian Ciceri et al., *Software Architecture Metrics* (2022): measures and fitness functions
-  for architecture.
-- DORA, *State of AI-assisted Software Development* (2025): delivery performance and the effect of
-  AI assistance on it.
-- *Solutions Architecture Handbook*,
-  [Chapter 17](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html):
+<!-- library:further-reading ch21 -->
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018. Delivery performance measures and their relationship to architecture and
+  culture.
+- Kersten, M. *Project to Product*. IT Revolution, 2018. Flow metrics and the flow framework.
+- The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.
+  Architecture maturity models, including the Architecture Capability Maturity Model.
+- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. Capability levels and
+  APO03 (Managed Enterprise Architecture).
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. What successful practices have in common and the
+  limits of maturity models.
+- Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
+  Harvard Business School Press, 1996. Balanced performance measurement.
+- Ciceri, C., Farley, D., Ford, N., Harmel-Law, A., Keeling, M., Lilienthal, C., Rosa, J., von
+  Zitzewitz, A., Weiss, R. and Woods, E. *Software Architecture Metrics*. O’Reilly, 2022. Measures
+  and fitness functions for architecture.
+- DORA. *State of AI-assisted Software Development*. Google Cloud, 2025. Delivery performance and
+  the effect of AI assistance on it.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  17](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html):
   platform architecture and its measures.
-- *Software Architecture Handbook*,
-  [Chapter 24](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html):
+- *Software Architecture Handbook*, [Chapter
+  24](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html):
   delivery performance and socio-technical design of a single system.
-- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 23, Measuring and Evolving Security Architecture]({SEC:23}).
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 23, Measuring and
+  Evolving Security Architecture]({SEC:23}).

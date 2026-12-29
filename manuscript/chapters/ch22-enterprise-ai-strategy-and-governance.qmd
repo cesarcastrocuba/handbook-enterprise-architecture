@@ -21,7 +21,7 @@ software and the work with coding agents from {AIE:1.1}.
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Business units are launching AI use cases without a shared strategy or priorities.
 - The enterprise does not know how many AI systems it uses, including those embedded in purchased products.
-- Regulation such as the EU AI Act applies, and the enterprise must classify and govern its AI systems.
+- Regulation such as the [EU AI Act]{source=eu-regulation-2024-1689} applies, and the enterprise must classify and govern its AI systems.
 - Several teams are building their own access to models, retrieval and evaluation.
 - Architects want to use AI in their own work without weakening the quality of decisions.
 :::
@@ -190,7 +190,7 @@ it acts, the human who approves its consequential actions, and the limits on wha
 An agent whose tools reach payments or customer data is tiered on those actions, not on the model it uses
 (Section 22.3.4).
 
-**Why it is needed.** Enterprises cannot govern what they do not know. Regulation such as the EU AI Act
+**Why it is needed.** Enterprises cannot govern what they do not know. Regulation such as the [EU AI Act]{source=eu-regulation-2024-1689}
 assigns obligations according to the role and risk of each AI system, which requires knowing which systems
 exist. Embedded AI in purchased products is the category most often missed.
 
@@ -306,8 +306,8 @@ enterprise governance to address them, using recognized frameworks and standards
 ### 22.3.1 Frameworks for AI Risk Management
 
 **Definition.** AI risk management frameworks provide structured approaches for identifying, assessing and
-treating AI risks. The NIST AI Risk Management Framework (AI RMF 1.0) organizes AI risk management into four
-functions: govern, map, measure and manage. ISO/IEC 23894 gives guidance on AI risk management based on ISO
+treating AI risks. The NIST AI Risk Management Framework ([AI RMF 1.0]{source=nist-2023-artificial-intelligence-risk}) organizes AI risk management into four
+functions: govern, map, measure and manage. [ISO/IEC 23894]{source=iso-iec-23894} gives guidance on AI risk management based on ISO
 31000.
 
 **Purpose.** They give the enterprise a recognized structure for AI risk management that auditors and
@@ -316,13 +316,13 @@ regulators understand.
 **What it includes.** Governance structures and policies (govern). Context, purpose and impact of each
 system (map). Evaluation of risks and trustworthiness characteristics such as validity, safety, security,
 accountability, explainability, privacy and fairness (measure). Prioritized treatment and monitoring
-(manage). NIST's Generative AI Profile (NIST AI 600-1), which addresses risks specific to generative
+(manage). NIST's [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} (NIST AI 600-1), which addresses risks specific to generative
 models.
 
-Security-focused frameworks complement them. The OWASP Top 10 for LLM Applications, in its 2026 edition,
-and the OWASP Top 10 for Agentic Applications (2026) catalogue the application and agent risks, such as
+Security-focused frameworks complement them. The [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}, in its 2026 edition,
+and the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} (2026) catalogue the application and agent risks, such as
 prompt injection, excessive agency, tool misuse and identity and privilege abuse, that tier controls must
-address. ETSI EN 304 223 sets baseline cyber security requirements for AI models and systems across their
+address. [ETSI EN 304 223]{source=etsi-en-304-223} sets baseline cyber security requirements for AI models and systems across their
 life, from design to end of life, and can serve as the security baseline of the enterprise's AI standards.
 Enterprise-wide AI security is covered by the *Security Architecture Handbook*, [Section 20.4, AI Security
 Frameworks and Regulation]({SEC:20.4}).
@@ -332,27 +332,27 @@ recognized frameworks saves effort, covers known risks systematically and suppor
 
 ### 22.3.2 AI Management Systems
 
-**Definition.** ISO/IEC 42001:2023 specifies requirements for an AI management system: policies,
+**Definition.** [ISO/IEC 42001:2023]{source=iso-iec-42001} specifies requirements for an AI management system: policies,
 objectives, processes and controls for the responsible development and use of AI, structured like other ISO
 management system standards.
 
 **Purpose.** It embeds AI governance into the enterprise's management system and allows certification.
 
 **What it includes.** Scope and context of the AI management system. Leadership commitment and AI policy.
-AI risk assessment and treatment. AI system impact assessment, for which ISO/IEC 42005 provides guidance.
+AI risk assessment and treatment. AI system impact assessment, for which [ISO/IEC 42005]{source=iso-iec-42005} provides guidance.
 Controls for data, development, operation and third parties. Monitoring, internal audit and continual
-improvement. Integration with ISO/IEC 27001 where both are used.
+improvement. Integration with [ISO/IEC 27001]{source=iso-iec-27001} where both are used.
 
 The main AI frameworks and regulations play different roles in one governance system, as the table summarizes.
 
 | Instrument | Type | What it provides |
 | :--- | :--- | :--- |
-| NIST AI Risk Management Framework, with the Generative AI Profile (NIST AI 600-1) | Voluntary framework | Govern, map, measure and manage functions for AI risk |
+| NIST AI Risk Management Framework, with the [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} (NIST AI 600-1) | Voluntary framework | Govern, map, measure and manage functions for AI risk |
 | ISO/IEC 42001:2023 | Certifiable management system standard | Policy, risk treatment, controls and continual improvement for AI |
 | ISO/IEC 42005 | Guidance standard | Method for AI system impact assessment |
-| EU AI Act | Regulation | Prohibitions, transparency duties and obligations by risk tier |
-| OWASP Top 10 for LLM Applications and for Agentic Applications | Community risk catalogues | Application and agent risks that controls must address |
-| ETSI EN 304 223 | European standard | Baseline cyber security requirements for AI models and systems |
+| [EU AI Act]{source=eu-regulation-2024-1689} | Regulation | Prohibitions, transparency duties and obligations by risk tier |
+| [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} and for Agentic Applications | Community risk catalogues | Application and agent risks that controls must address |
+| [ETSI EN 304 223]{source=etsi-en-304-223} | European standard | Baseline cyber security requirements for AI models and systems |
 
 **Why it is needed.** A management system makes AI governance repeatable and auditable instead of dependent
 on individuals. Enterprises that already run ISO/IEC 27001 can extend familiar processes rather than build
@@ -360,7 +360,7 @@ new ones.
 
 ### 22.3.3 The EU AI Act and Risk Tiers
 
-**Definition.** Regulation (EU) 2024/1689, the EU AI Act, regulates AI systems according to risk:
+**Definition.** [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}, the EU AI Act, regulates AI systems according to risk:
 prohibited practices, high-risk systems with extensive obligations, systems with transparency obligations
 and general-purpose AI models with specific obligations for their providers. It distinguishes the roles of
 providers and deployers.
@@ -436,7 +436,7 @@ customers or the press.
 with the chief architect, the head of data, legal and customer operations. It tiered all 47 inventoried
 systems: none prohibited, 2 high-risk (a candidate screening feature in the HR suite and a shift
 allocation and performance feature in the workforce management suite, both as deployer), 21 elevated and 24 minimal. It scoped an AI
-management system aligned with ISO/IEC 42001 on its existing ISO/IEC 27001 processes.
+management system aligned with [ISO/IEC 42001]{source=iso-iec-42001} on its existing [ISO/IEC 27001]{source=iso-iec-27001} processes.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Governance by prohibition. Worried by risks, the enterprise bans generative AI tools. Employees use them
@@ -651,7 +651,7 @@ assistants, such as standards, paved roads and decision records. Fitness functio
 pipelines (Chapter 18). Specifications and design records that guide generation. Measures of quality and
 rework.
 
-NIST SP 800-218A, the community profile of the Secure Software Development Framework for generative AI and
+[NIST SP 800-218A]{source=nist-2024-secure-software-development}, the community profile of the Secure Software Development Framework for generative AI and
 dual-use foundation models, can serve as the reference for the secure development practices required of
 teams that train, fine-tune or adapt models. The *Software Architecture Handbook* covers the team-level
 practices in [Section
@@ -729,7 +729,7 @@ using customer service as the first domain.
 **Context and constraints.** Customer order service handled contacts from online and store customers. The
 checkout's assisted mode was used by the call centre (Chapter 11). Knowledge about returns, delivery and
 refunds was scattered across the intranet, the acquired business's documents and team wikis. Customers
-were in the European Union. The enterprise had ISO/IEC 27001 processes but no AI-specific governance.
+were in the European Union. The enterprise had [ISO/IEC 27001]{source=iso-iec-27001} processes but no AI-specific governance.
 
 **Step 1 — Inventory and tiering.** Discovery found 47 AI systems. Each was tiered. The customer assistant
 was elevated: customer-facing, with transparency obligations, but not high-risk because it did not decide on
@@ -774,7 +774,7 @@ answers fell below the threshold agreed by the AI governance board.
 | Customer assistant | 34% of order contacts resolved without an agent after 6 months |
 | Agent copilot | Handling time −18% |
 | Architecture assistant | ~600 questions in first quarter; 9% escalated |
-| AI governance | Board chaired by the chief risk officer; AI management system aligned with ISO/IEC 42001 |
+| AI governance | Board chaired by the chief risk officer; AI management system aligned with [ISO/IEC 42001]{source=iso-iec-42001} |
 
 : Reference retailer enterprise AI facts
 
@@ -786,7 +786,7 @@ answers fell below the threshold agreed by the AI governance board.
 - An AI inventory includes embedded AI in purchased products and employee tools.
 - Use cases pass through intake, assessment, experiment, scale or stop decisions.
 - AI costs, including model usage and human oversight, are in every business case.
-- AI risk management follows a recognized framework such as the NIST AI RMF.
+- AI risk management follows a recognized framework such as the [NIST AI RMF]{source=nist-2023-artificial-intelligence-risk}.
 - An AI management system is scoped and aligned with ISO/IEC 42001 where appropriate.
 - Every AI system is classified under applicable regulation, including deployer obligations.
 - Risk tiers determine controls, evaluation thresholds and human oversight.
@@ -806,7 +806,7 @@ answers fell below the threshold agreed by the AI governance board.
 - The AI use-case portfolio is managed with federated intake and central risk tiering, with
   self-service for low-risk uses.
 - AI governance sits within existing risk and architecture governance where possible, and tracks
-  regulation such as the EU AI Act.
+  regulation such as the [EU AI Act]{source=eu-regulation-2024-1689}.
 - Shared AI platforms give teams governed access to models through a gateway and to trusted data
   foundations.
 - AI can support the EA practice itself, with human review of what it drafts.
@@ -824,36 +824,65 @@ answers fell below the threshold agreed by the AI governance board.
 
 ## 22.8 Further Reading
 
-- National Institute of Standards and Technology, *Artificial Intelligence Risk Management Framework (AI RMF
-  1.0)* (2023) and *Generative Artificial Intelligence Profile* (NIST AI 600-1, 2024).
-- ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.
-- ISO/IEC 23894:2023, *Information technology — Artificial intelligence — Guidance on risk management*.
-- ISO/IEC 42005:2025, *Information technology — Artificial intelligence — AI system impact assessment*.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital
-  Omnibus on AI).
-- OWASP GenAI Security Project, *OWASP Top 10 for LLM Applications* (2026 edition) and *OWASP Top 10 for
-  Agentic Applications* (2026).
-- ETSI EN 304 223 V2.1.1, *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for
-  AI Models and Systems* (2025), and NIST SP 800-218A, *Secure Software Development Practices for Generative
-  AI and Dual-Use Foundation Models* (2024).
-- Marco Tranquillin, Valliappa Lakshmanan and Firat Tekiner, *Architecting Data and Machine Learning
-  Platforms* (2024).
-- Daniel J. Barrett, *Responsible Software Engineering* (2025): case studies of responsible engineering
-  practice.
-- John Berryman and Albert Ziegler, *Prompt Engineering for LLMs* (2025): building applications on large
-  language models.
-- Chip Huyen, *AI Engineering* (2025): building, evaluating and operating applications on foundation
-  models.
-- *Solutions Architecture Handbook*,
-  [Chapter 19](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html):
+<!-- library:further-reading ch22 -->
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
+  (AI RMF 1.0)*. NIST AI 100-1, 2023. Govern, map, measure and manage AI risks.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management
+  Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024. Risks specific to
+  generative AI and suggested actions.
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
+- ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
+  Management*.
+- ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
+  Assessment*.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). The AI Act, as
+  amended by the Digital Omnibus on AI.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026. The main risks of
+  applications built on large language models.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025. The main
+  risks of agentic applications.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025. Baseline cyber security requirements for AI models
+  and systems.
+- National Institute of Standards and Technology. *Secure Software Development Practices for
+  Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.
+  Secure development practices for generative AI and dual-use foundation models.
+- Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
+  Platforms*. O'Reilly Media, 2023. Data and machine learning platforms on public clouds.
+- Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025. Case studies of
+  responsible engineering practice.
+- Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025. Building
+  applications on large language models.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+  Building, evaluating and operating applications on foundation models.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  19](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html):
   AI and machine learning architecture for a solution.
-- *Software Architecture Handbook*,
-  [Chapter 25](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html):
+- *Software Architecture Handbook*, [Chapter
+  25](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html):
   model-backed components and AI-assisted development inside a system.
-- Section 22.3 in the security trilogy: *Security Architecture Handbook*, [Chapter 20, Security Architecture for AI Systems]({SEC:20}); *Detection and Incident Response Handbook*, [Chapter 21, Detection and Response in the Age of AI]({DIR:21}).
-- Section 22.1 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 2.1, From Business Strategy to AI Strategy]({AIG:2.1}) and [Section 3.1, The Enterprise AI Capability Map]({AIG:3.1}).
-- Section 22.2 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 5.3, Intake Criteria and Triage]({AIG:5.3}) and [Section 6.1, Scoring Value, Feasibility and Risk]({AIG:6.1}) and [Section 6.3, Stage Gates from Experiment to Scale]({AIG:6.3}).
-- Section 22.3 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 9.2, Bodies, Roles and Decision Rights]({AIG:9.2}) and [Section 11.1, The EU AI Act and Its Timeline]({AIG:11.1}) and [Section 12.4, Enterprise Risk Tiers]({AIG:12.4}).
-- Section 22.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 16.1, The AI Platform as a Product]({AIG:16.1}) and [Section 16.2, Model Access and Gateways]({AIG:16.2}) and [Section 17.1, Data Governance for AI]({AIG:17.1}).
-- Section 22.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.2, Architecture Reviews of AI Systems]({AIG:20.2}) and [Section 20.5, AI in the Architecture Practice]({AIG:20.5}).
-- Section 22.4 in the data trilogy: *Data Governance Handbook*, [Section 19.1, Rights to Use Data for Training and Grounding]({DG:19.1}); *Data Architecture Handbook*, [Section 20.2, Training Data Architecture]({DA:20.2}).
+- Section 22.3 in the security trilogy: *Security Architecture Handbook*, [Chapter 20, Security
+  Architecture for AI Systems]({SEC:20}); *Detection and Incident Response Handbook*, [Chapter 21,
+  Detection and Response in the Age of AI]({DIR:21}).
+- Section 22.1 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 2.1, From Business
+  Strategy to AI Strategy]({AIG:2.1}) and [Section 3.1, The Enterprise AI Capability
+  Map]({AIG:3.1}).
+- Section 22.2 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 5.3, Intake Criteria
+  and Triage]({AIG:5.3}) and [Section 6.1, Scoring Value, Feasibility and Risk]({AIG:6.1}) and
+  [Section 6.3, Stage Gates from Experiment to Scale]({AIG:6.3}).
+- Section 22.3 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 9.2, Bodies, Roles
+  and Decision Rights]({AIG:9.2}) and [Section 11.1, The EU AI Act and Its Timeline]({AIG:11.1}) and
+  [Section 12.4, Enterprise Risk Tiers]({AIG:12.4}).
+- Section 22.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 16.1, The AI
+  Platform as a Product]({AIG:16.1}) and [Section 16.2, Model Access and Gateways]({AIG:16.2}) and
+  [Section 17.1, Data Governance for AI]({AIG:17.1}).
+- Section 22.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.2, Architecture
+  Reviews of AI Systems]({AIG:20.2}) and [Section 20.5, AI in the Architecture
+  Practice]({AIG:20.5}).
+- Section 22.4 in the data trilogy: *Data Governance Handbook*, [Section 19.1, Rights to Use Data
+  for Training and Grounding]({DG:19.1}); *Data Architecture Handbook*, [Section 20.2, Training Data
+  Architecture]({DA:20.2}).

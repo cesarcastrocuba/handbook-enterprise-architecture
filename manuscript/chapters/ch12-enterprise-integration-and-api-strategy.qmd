@@ -689,7 +689,7 @@ bilateral interface per partner.
 **What it includes.** Common rules for joining, identity and trust of participants. Usage policies
 attached to the data, such as purpose or retention, that the receiving connector enforces.
 Catalogues of what each participant offers. A protocol for negotiating contracts and transferring
-data: the Eclipse Dataspace Protocol, released as version 1.0 in 2025, is the common one, with
+data: the [Eclipse Dataspace Protocol]{source=eclipse-dataspace-protocol-1-0}, released as version 1.0 in 2025, is the common one, with
 open-source connectors that implement it. The European Union funds common data spaces for sectors
 such as mobility, energy and manufacturing, and the Data Spaces Support Centre publishes a blueprint.
 Gaia-X and the International Data Spaces Association provide trust frameworks and reference
@@ -828,21 +828,27 @@ an owner.
 
 ## 12.9 Further Reading
 
-- Gregor Hohpe and Bobby Woolf, *Enterprise Integration Patterns* (2002): the pattern language of
-  messaging and integration.
-- Daniel Jacobson, Greg Brail and Dan Woods, *APIs: A Strategy Guide* (2012): APIs as business assets.
-- Adam Bellemare, *Building Event-Driven Microservices* (2020): event streams as the enterprise's data
-  communication layer.
-- Piethein Strengholt, *Data Management at Scale* (2020): integration and data distribution patterns in
-  large enterprises.
-- Chanaka Fernando, *Solution Architecture Patterns for Enterprise* (2023): enterprise integration and
-  API patterns.
-- *Solutions Architecture Handbook*,
-  [Chapter 10](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch10-integration-architecture.html):
+<!-- library:further-reading ch12 -->
+- Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003. The pattern
+  language of messaging and integration.
+- Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012. APIs as business
+  assets.
+- Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020. Event streams as the
+  enterprise's data communication layer.
+- Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023. Integration and data
+  distribution patterns in large enterprises.
+- Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023. Enterprise integration
+  and API patterns.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  10](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch10-integration-architecture.html):
   integration architecture for a solution.
-- *Software Architecture Handbook*,
-  [Chapter 12](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html)
-  and
-  [Chapter 14](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch14-messaging-events.html):
+- *Software Architecture Handbook*, [Chapter
+  12](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html)
+  and [Chapter
+  14](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch14-messaging-events.html):
   API design and messaging inside a system.
-- Section 12.4 in the data trilogy: *Data Architecture Handbook*, [Section 14.3, Event Streaming Platforms]({DA:14.3}).
+- Section 12.4 in the data trilogy: *Data Architecture Handbook*, [Section 14.3, Event Streaming
+  Platforms]({DA:14.3}).

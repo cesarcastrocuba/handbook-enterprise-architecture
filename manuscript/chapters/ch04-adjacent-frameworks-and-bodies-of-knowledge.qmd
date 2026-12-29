@@ -16,7 +16,7 @@ connect them so that they reinforce one another instead of producing duplicate r
 inventories. The enterprise architecture frameworks themselves are the subject of Chapter 3.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
-- Internal audit or a regulator assesses information technology governance against COBIT or ISO/IEC 38500.
+- Internal audit or a regulator assesses information technology governance against COBIT or [ISO/IEC 38500]{source=iso-iec-38500}.
 - Service management, portfolio management or delivery frameworks are being introduced or revised.
 - Architecture reviews duplicate change approvals, stage gates or portfolio reviews.
 - The application inventory in the architecture repository disagrees with the configuration database.
@@ -33,7 +33,7 @@ artifact or decision point both use. One inventory, one roadmap and one review p
 ## 4.1 IT Governance: ISO/IEC 38500 and COBIT {#sec-it-governance-frameworks}
 
 Governance decides who sets direction for the use of information technology, who is accountable for its
-results and how performance is monitored. Two references dominate: ISO/IEC 38500, a short standard
+results and how performance is monitored. Two references dominate: [ISO/IEC 38500]{source=iso-iec-38500}, a short standard
 addressed to the governing body, and COBIT, a detailed framework from ISACA that translates governance
 into objectives that management can implement and auditors can assess. Enterprise architecture is one
 of those objectives, which makes the relationship direct.
@@ -42,7 +42,7 @@ of those objectives, which makes the relationship direct.
 
 ### 4.1.1 ISO/IEC 38500: Governance of IT for the Organization
 
-**Definition.** ISO/IEC 38500 is the international standard that gives principles, definitions and a
+**Definition.** [ISO/IEC 38500]{source=iso-iec-38500} is the international standard that gives principles, definitions and a
 model for the governing body of an organization — the board or its equivalent — to govern the current
 and future use of information technology. The 2024 edition builds on the model and principles of the
 2015 edition and aligns them with ISO 37000, the standard for the governance of organizations.
@@ -149,7 +149,7 @@ Choose how to relate the architecture practice to the governance framework.
 | :--- | :--- | :--- |
 | Map the practice to APO03 and related objectives | Most enterprises with internal audit | Shared language with auditors; little extra effort |
 | Adopt COBIT as the governance system, with architecture inside it | Regulated sectors; governance programme already under way | Complete and assessable; needs sponsorship and sustained effort |
-| Reference ISO/IEC 38500 only, at board level | Small enterprises; no audit requirement | Clear accountability; no detailed assessment basis |
+| Reference [ISO/IEC 38500]{source=iso-iec-38500} only, at board level | Small enterprises; no audit requirement | Clear accountability; no detailed assessment basis |
 :::
 
 ## 4.2 Service Management: ITIL and ISO/IEC 20000 {#sec-service-management-frameworks}
@@ -166,7 +166,7 @@ Service management practices reach each solution as production readiness criteri
 ### 4.2.1 ITIL 4 and the Service Value System
 
 **Definition.** ITIL is a widely used body of guidance for service management, now published by
-PeopleCert. ITIL 4, published in 2019, describes a service value system in which opportunity and demand
+PeopleCert. [ITIL 4]{source=axelos-itil-4}, published in 2019, describes a service value system in which opportunity and demand
 are turned into value through guiding principles, governance, a service value chain, practices and
 continual improvement.
 
@@ -186,7 +186,7 @@ changes and configuration records that operations teams actually manage.
 
 ### 4.2.2 Architecture Management Within ITIL
 
-**Definition.** Architecture management is one of the general management practices of ITIL 4. Its
+**Definition.** Architecture management is one of the general management practices of [ITIL 4]{source=axelos-itil-4}. Its
 stated purpose is to provide an understanding of all the elements that make up an organization and how
 they relate, so that the organization can achieve its current and future objectives.
 
@@ -207,7 +207,7 @@ same identifiers.
 
 ### 4.2.3 ITIL Version 5
 
-**Definition.** ITIL Version 5 is the successor to ITIL 4, released by PeopleCert from 2026. It keeps
+**Definition.** ITIL Version 5 is the successor to [ITIL 4]{source=axelos-itil-4}, released by PeopleCert from 2026. It keeps
 the guiding principles, the four dimensions, the value system and continual improvement of ITIL 4 and
 organizes guidance around an end-to-end product and service lifecycle.
 
@@ -227,14 +227,14 @@ rather than secondary summaries.
 
 ### 4.2.4 ISO/IEC 20000 and the Service Management System
 
-**Definition.** ISO/IEC 20000-1:2018 specifies requirements for establishing, implementing, maintaining
+**Definition.** [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1} specifies requirements for establishing, implementing, maintaining
 and continually improving a service management system. It is certifiable, which ITIL is not.
 
 **Purpose.** The standard lets an organization demonstrate to customers and regulators that its service
 management meets a defined level, independently of the guidance it uses to get there.
 
 **What it includes.** Requirements organized in the common management system structure shared with
-ISO/IEC 27001 and ISO 9001: context, leadership, planning, support, operation, performance evaluation
+[ISO/IEC 27001]{source=iso-iec-27001} and ISO 9001: context, leadership, planning, support, operation, performance evaluation
 and improvement. Operational requirements for service portfolio, relationship and agreement, supply and
 demand, service design, build and transition, resolution and fulfilment, and service assurance. The
 structure makes integrated management systems — service, security and quality — practical.
@@ -243,7 +243,7 @@ structure makes integrated management systems — service, security and quality 
 change services, such as transition architectures, enter its controlled processes. Knowing the clauses
 helps architects produce evidence once, in the form the system needs.
 
-**Example.** The reference retailer's operations function used ITIL 4 terms and held a configuration
+**Example.** The reference retailer's operations function used [ITIL 4]{source=axelos-itil-4} terms and held a configuration
 database with 187 application entries, against 150 applications in the architecture repository. The two
 teams agreed that the repository would be the master for applications and their capabilities and the
 configuration database the master for deployed instances, and they shared one application identifier.
@@ -273,7 +273,7 @@ perspective in the
 ## 4.3 The IT Value Chain: IT4IT {#sec-it4it}
 
 Service management frameworks describe practices; they say less about how information and tools should
-flow across the whole technology lifecycle. The IT4IT Standard from The Open Group fills that gap with a
+flow across the whole technology lifecycle. The [IT4IT Standard]{source=it4it-3-0-1} from The Open Group fills that gap with a
 reference architecture for managing the business of technology. For enterprise architects it is both a
 reference model for the technology function's own landscape and a description of where architecture
 roadmaps enter the delivery lifecycle.
@@ -282,7 +282,7 @@ roadmaps enter the delivery lifecycle.
 
 ### 4.3.1 Structure of the IT4IT Standard
 
-**Definition.** The IT4IT Standard, version 3.0.1, is a reference architecture for digital management: it
+**Definition.** The [IT4IT Standard]{source=it4it-3-0-1}, version 3.0.1, is a reference architecture for digital management: it
 defines the value streams, functional components and data objects that an organization needs to manage
 digital products and services across their lifecycle.
 
@@ -304,7 +304,7 @@ IT4IT provides a vendor-neutral target for that landscape.
 
 ### 4.3.2 IT4IT and Enterprise Architecture
 
-**Definition.** The relationship between IT4IT and enterprise architecture runs in two directions:
+**Definition.** The relationship between [IT4IT]{source=it4it-3-0-1} and enterprise architecture runs in two directions:
 architecture roadmaps are inputs to the Evaluate and Explore value streams, and IT4IT is a reference
 architecture that the enterprise architect applies to the technology function itself.
 
@@ -322,7 +322,7 @@ influence what gets built. IT4IT names the points where they must enter.
 
 ### 4.3.3 Adopting IT4IT Selectively
 
-**Definition.** Selective adoption uses IT4IT as a reference for specific decisions — integrating two
+**Definition.** Selective adoption uses [IT4IT]{source=it4it-3-0-1} as a reference for specific decisions — integrating two
 management tools, defining a data object, rationalizing a tool portfolio — rather than implementing the
 full reference architecture.
 
@@ -369,8 +369,8 @@ them.
 
 ### 4.4.1 SAFe and Its Architecture Roles
 
-**Definition.** The Scaled Agile Framework (SAFe), maintained by Scaled Agile, Inc. and currently in its
-version 6 releases, is a knowledge base of roles, events and artifacts for applying lean and agile
+**Definition.** The Scaled Agile Framework (SAFe), maintained by Scaled Agile, Inc., whose current
+version, AI-Native SAFe, followed the version 6 releases in August 2026, is a knowledge base of roles, events and artifacts for applying lean and agile
 practices across teams of teams, portfolios and the enterprise.
 
 **Purpose.** SAFe aligns many agile teams on shared objectives and cadences, and connects their work to
@@ -479,7 +479,7 @@ when architecture decisions are taken, who owns them and how compliance is check
 
 ### 4.5.1 The PMBOK Guide
 
-**Definition.** *A Guide to the Project Management Body of Knowledge* (PMBOK Guide), published by the
+**Definition.** *A Guide to the Project Management Body of Knowledge* ([PMBOK Guide]{source=pmi-2025-pmbok-guide-8}), published by the
 Project Management Institute together with *The Standard for Project Management*, describes principles,
 performance domains and practices for managing projects. The seventh edition (2021) replaced the earlier
 process groups with principles and performance domains; the eighth edition, released at the end of 2025,
@@ -533,7 +533,7 @@ The three methods work at different levels and give architecture different entry
 
 | Method | Owner and edition | Level | Core structure | Where architecture enters |
 | :--- | :--- | :--- | :--- | :--- |
-| PMBOK Guide | Project Management Institute, eighth edition | Project | Principles, performance domains, tailoring, models and methods | Planning, delivery and uncertainty domains |
+| [PMBOK Guide]{source=pmi-2025-pmbok-guide-8} | Project Management Institute, eighth edition | Project | Principles, performance domains, tailoring, models and methods | Planning, delivery and uncertainty domains |
 | PRINCE2 | PeopleCert, seventh edition (2023) | Project | Seven principles, seven practices, seven processes | Project assurance at stage boundaries |
 | MSP | AXELOS, now PeopleCert, fifth edition (2020) | Programme | Principles, governance themes, transformational flow | Programme design and tranches as transition architectures |
 
@@ -694,7 +694,7 @@ benchmarks possible, but they are generic by design and must be adapted.
 
 ### 4.7.1 Cross-Industry Process Models: APQC PCF
 
-**Definition.** The APQC Process Classification Framework (PCF) is a taxonomy of business processes
+**Definition.** The [APQC Process Classification Framework]{source=apqc-process-classification-framework} (PCF) is a taxonomy of business processes
 maintained by APQC, available in a cross-industry version and in industry-specific versions, including
 retail.
 
@@ -712,7 +712,7 @@ processes, or a process without a capability, deserves a question.
 
 ### 4.7.2 Retail Standards: ARTS
 
-**Definition.** ARTS (Association for Retail Technology Standards) is a set of retail technology
+**Definition.** [ARTS]{source=omg-arts-retail-standards} (Association for Retail Technology Standards) is a set of retail technology
 standards, originally developed under the National Retail Federation and transferred to the Object
 Management Group in 2017.
 
@@ -764,7 +764,7 @@ reference so that later releases can be compared.
 capabilities, which matter most for strategy, are exactly the ones a generic model treats as ordinary.
 
 **Example.** The reference retailer started its process map from the APQC retail PCF and its information
-model from the ARTS data model. Of the PCF's level-two process groups, about two-thirds were kept, the
+model from the [ARTS]{source=omg-arts-retail-standards} data model. Of the PCF's level-two process groups, about two-thirds were kept, the
 rest were merged or removed, and omnichannel processes such as ship-from-store were added. The mapping
 table is kept in the repository with the version of each reference.
 
@@ -809,11 +809,11 @@ receives from architecture, shared artifact, shared identifier, decision point a
 
 | Framework or function | Provides to EA | Receives from EA | Shared artifact or decision point |
 | :--- | :--- | :--- | :--- |
-| Governance (ISO/IEC 38500, COBIT) | Mandate, objectives, assessment | Target state, roadmap, APO03 evidence | Board direction on roadmap; audit assessment |
+| Governance ([ISO/IEC 38500]{source=iso-iec-38500}, COBIT) | Mandate, objectives, assessment | Target state, roadmap, APO03 evidence | Board direction on roadmap; audit assessment |
 | Service management (ITIL, ISO/IEC 20000) | Operational inventory, incidents, changes | Standards, lifecycle states, target state | Application identifier; change risk threshold |
-| IT4IT toolchain | Portfolio and delivery data | Architecture roadmap, briefs | Initiative identifier |
+| [IT4IT]{source=it4it-3-0-1} toolchain | Portfolio and delivery data | Architecture roadmap, briefs | Initiative identifier |
 | Agile portfolio (SAFe/LPM) | Epics, budgets, runway status | Guardrails, enabler epics | Epic analysis state |
-| Programmes and projects (MSP, PRINCE2, PMBOK) | Plans, stage boundaries, assurance | Transition architectures, contracts | Tranche reviews; stage boundaries |
+| Programmes and projects (MSP, PRINCE2, [PMBOK]{source=pmi-2025-pmbok-guide-8}) | Plans, stage boundaries, assurance | Transition architectures, contracts | Tranche reviews; stage boundaries |
 | Bodies of knowledge (BIZBOK, BABOK, DMBOK) | Techniques, analysis, data governance | Capability map, information model | Model ownership table |
 | Industry reference models | Seeds, vocabulary, benchmarks | Mapping and adaptation | Mapping table with versions |
 
@@ -845,7 +845,7 @@ formalities.
 **Definition.** Keeping the map current is the routine of reviewing the interface map when a framework
 is introduced, upgraded or retired, and at least once a year.
 
-**Purpose.** Frameworks change — COBIT, ITIL, SAFe and the PMBOK Guide have all been revised in recent
+**Purpose.** Frameworks change — COBIT, ITIL, SAFe and the [PMBOK Guide]{source=pmi-2025-pmbok-guide-8} have all been revised in recent
 years — and the enterprise's use of them changes with reorganizations.
 
 **What it includes.** An owner of the map, usually the chief architect. A trigger list: new framework
@@ -886,7 +886,7 @@ architecture review, a portfolio review, a project stage gate and a change appro
 similar questions. The chief architect was asked to align the practice with the other frameworks before
 the audit.
 
-**Context and constraints.** The frameworks in use were COBIT for audit, ITIL 4 for operations, lean
+**Context and constraints.** The frameworks in use were COBIT for audit, [ITIL 4]{source=axelos-itil-4} for operations, lean
 portfolio management for the commerce division's two release trains, PRINCE2-style stage boundaries for
 other projects, and the tailored ADM of Chapter 3 for architecture. The 23 applications supporting
 important business services (Chapter 1) had to show traceable governance from roadmap to change. No new
@@ -931,7 +931,7 @@ removed.
 
 | Fact | Value |
 | :--- | :--- |
-| Frameworks mapped | COBIT, ITIL 4, LPM, PRINCE2-style stages, IT4IT (selective), BIZBOK, DMBOK, APQC PCF, ARTS |
+| Frameworks mapped | COBIT, ITIL 4, LPM, PRINCE2-style stages, [IT4IT]{source=it4it-3-0-1} (selective), BIZBOK, DMBOK, [APQC PCF]{source=apqc-process-classification-framework}, [ARTS]{source=omg-arts-retail-standards} |
 | Framework touchpoints in one initiative | 14, of which 5 conformance checks |
 | Conformance checks kept | 2 (brief review in LPM analysis; design authority above risk threshold) |
 | Application records before / after reconciliation | 187 / 150 |
@@ -964,20 +964,20 @@ removed.
 
 - Enterprise architecture works alongside governance, service management, portfolio, programme and
   data frameworks that each own part of the lifecycle.
-- ISO/IEC 38500 and COBIT set direction and accountability for IT; the architecture practice maps to
+- [ISO/IEC 38500]{source=iso-iec-38500} and COBIT set direction and accountability for IT; the architecture practice maps to
   COBIT objectives such as APO03.
 - ITIL and ISO/IEC 20000 own change, incident, configuration and service level; architecture
   connects to change enablement above a risk threshold.
 - Scaling frameworks and lean portfolio management reshape how investment decisions are taken, and
   architecture enters them as guardrails and enabler epics.
-- Bodies of knowledge (BIZBOK, BABOK, DAMA-DMBOK) and industry reference models (APQC, ARTS, BIAN,
+- Bodies of knowledge (BIZBOK, BABOK, DAMA-DMBOK) and industry reference models (APQC, [ARTS]{source=omg-arts-retail-standards}, BIAN,
   TM Forum) are seeds and checklists to adapt, not standards to adopt whole.
 - One interface map that assigns each shared artifact to one owner removes duplicate checks between
   frameworks.
 
 ### 4.10.2 Review Questions
 
-1. How does the architecture practice relate to COBIT and ISO/IEC 38500 (Section 4.1)?
+1. How does the architecture practice relate to COBIT and [ISO/IEC 38500]{source=iso-iec-38500} (Section 4.1)?
 2. How should architecture connect to change enablement in service management (Section 4.2)?
 3. How does architecture enter an agile portfolio run with lean portfolio management (Section 4.4)?
 4. How should an industry reference model be used, and what is the risk of adopting it as the
@@ -987,33 +987,51 @@ removed.
 
 ## 4.11 Further Reading
 
-- ISO/IEC 38500:2024, *Information technology — Governance of IT for the organization*: principles and
-  the governance model for the governing body.
-- ISACA, *COBIT 2019 Framework: Introduction and Methodology* and *Governance and Management Objectives*
-  (2018): the 40 objectives, design factors and goals cascade.
-- AXELOS, *ITIL Foundation: ITIL 4 Edition* (2019): the service value system and its practices.
-- PeopleCert, *ITIL (Version 5)* (2026): the product and service lifecycle and practice guidance.
-- ISO/IEC 20000-1:2018, *Service management system requirements*.
-- The Open Group, *The IT4IT Standard, Version 3.0.1*: value streams, functional components and the
+<!-- library:further-reading ch04 -->
+- ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*. Principles
+  and the governance model for the governing body.
+- ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018. Design factors, the
+  goals cascade and the governance system.
+- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. The 40 governance and
+  management objectives.
+- AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019. The service value system and its
+  practices.
+- PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026. The product and service lifecycle and practice
+  guidance.
+- ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management
+  System Requirements*.
+- The Open Group. *The IT4IT Standard*, version 3.0.1. Value streams, functional components and the
   data metamodel for digital management.
-- Scaled Agile, Inc., *SAFe 6.0 Framework*: lean portfolio management, architectural runway and
-  architecture roles.
-- Mike Cohn, *Succeeding with Agile: Software Development Using Scrum* (2010): organizational patterns
-  for scaling agile.
-- Project Management Institute, *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
-  seventh (2021) and eighth (2025) editions.
-- PeopleCert, *Managing Successful Projects with PRINCE2*, 7th edition (2023).
-- AXELOS, *Managing Successful Programmes*, 5th edition (2020).
-- Business Architecture Guild, *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*.
-- International Institute of Business Analysis, *A Guide to the Business Analysis Body of Knowledge
-  (BABOK Guide)*, version 3 (2015).
-- DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd edition (2017).
-- APQC, *Process Classification Framework*, cross-industry and retail versions.
-- Object Management Group, *ARTS* retail standards; BIAN, *Service Landscape*; TM Forum, *Open Digital
-  Architecture* and Open APIs.
-- *Solutions Architecture Handbook*,
-  [Chapter 8](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch08-architecture-frameworks-methods-and-standards.html)
-  and
-  [Chapter 15](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html):
+- Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026. Lean portfolio management, architectural
+  runway and architecture roles.
+- Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009. Organizational patterns for scaling agile.
+- Project Management Institute. *The Standard for Project Management and A Guide to the Project
+  Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021. The principle-based edition.
+- Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
+  8th ed. PMI, 2025. The current edition.
+- PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023. Project
+  management method: principles, practices and processes.
+- AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Programme management for
+  transformational change.
+- Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
+  Guide)*.
+- International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge
+  (BABOK Guide)*, version 3. 2015.
+- DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd
+  edition, 2017.
+- APQC. *Process Classification Framework*, cross-industry and retail versions.
+- Object Management Group. *ARTS* retail standards. Retail reference data and process models.
+- BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org. The banking industry
+  reference architecture.
+- TM Forum. *Open Digital Architecture (ODA)* and *Open APIs*. tmforum.org. The telecommunications
+  reference architecture.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  8](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch08-architecture-frameworks-methods-and-standards.html)
+  and [Chapter
+  15](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html):
   frameworks and change enablement from the solution perspective.
-- Section 4.6 in the data trilogy: *Data Governance Handbook*, [Section 1.3, Governance, Management and Architecture]({DG:1.3}).
+- Section 4.6 in the data trilogy: *Data Governance Handbook*, [Section 1.3, Governance, Management
+  and Architecture]({DG:1.3}).

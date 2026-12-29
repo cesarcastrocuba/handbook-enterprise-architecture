@@ -91,7 +91,7 @@ reports, contracts, data products and conversations.
 **What it includes.** A business glossary with terms, definitions, owners, synonyms and related concepts,
 linked to the information model and to the data catalogue. Enterprise identifier schemes for key
 concepts, such as customer, product, location and order, with rules for issuing and mapping them. Industry
-identifiers where they exist, such as global trade item numbers for products. The ARTS data model as a
+identifiers where they exist, such as global trade item numbers for products. The [ARTS]{source=omg-arts-retail-standards} data model as a
 reference for retail concepts (Chapter 4).
 
 **Why it is needed.** Many integration and reporting problems are identifier problems: the same product
@@ -407,7 +407,7 @@ reachable through a data carrier on the product and kept available for the produ
 **Purpose.** It makes product data that used to serve sales into data that serves regulators,
 customers, repairers and recyclers.
 
-**What it includes.** The Ecodesign for Sustainable Products Regulation, (EU) 2024/1781, creates
+**What it includes.** The [Ecodesign for Sustainable Products Regulation]{source=eu-regulation-2024-1781}, (EU) 2024/1781, creates
 the passport, and delegated acts define the data for each product group. The European registry
 became operational on 20 July 2026. It stores unique identifiers and registration data; the full
 passport stays with the economic operator or a passport service provider. A data carrier, such as a
@@ -832,31 +832,51 @@ calculations were retired.
 
 ## 10.10 Further Reading
 
-- DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd edition (2017): data
-  governance, architecture, master data and quality.
-- Piethein Strengholt, *Data Management at Scale* (2020): data distribution, domains and
-  products in large enterprises.
-- Zhamak Dehghani, *Data Mesh: Delivering Data-Driven Value at Scale* (2022): the four principles of data
-  mesh.
-- Adam Bellemare, *Building an Event-Driven Data Mesh* (2023): event streams as data products.
-- Joe Reis and Matt Housley, *Fundamentals of Data Engineering* (2022): the data engineering lifecycle.
-- Marco Tranquillin, Valliappa Lakshmanan and Firat Tekiner, *Architecting Data and Machine Learning
-  Platforms* (2024): platform patterns and trade-offs.
-- ISO/IEC 27701, *Privacy information management*: requirements and guidance for managing personal data.
-- Martin Kleppmann and Chris Riccomini, *Designing Data-Intensive Applications*, 2nd edition (2026):
-  replication, partitioning and consistency in data systems.
-- *Solutions Architecture Handbook*,
-  [Chapter 9](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html):
+<!-- library:further-reading ch10 -->
+- DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd
+  edition, 2017. Data governance, architecture, master data and quality.
+- Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023. Data distribution,
+  domains and products in large enterprises.
+- Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022. The four
+  principles of data mesh.
+- Bellemare, A. *Building an Event-Driven Data Mesh*. O’Reilly, 2023. Event streams as data
+  products.
+- Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022. The data
+  engineering lifecycle.
+- Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
+  Platforms*. O'Reilly Media, 2023. Platform patterns and trade-offs.
+- ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
+  Requirements and guidance for managing personal data.
+- Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
+  2026. Replication, partitioning and consistency in data systems.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  9](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html):
   data architecture for a solution, including ownership, contracts and distributed data.
-- *Software Architecture Handbook*,
-  [Chapter 10](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html):
+- *Software Architecture Handbook*, [Chapter
+  10](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html):
   data design inside a system.
-- Section 10.3 in the security trilogy: *Security Architecture Handbook*, [Section 14.5, Securing Analytics and Data Products]({SEC:14.5}).
-- Section 10.6 in the security trilogy: *Security Architecture Handbook*, [Chapter 14, Data Security Architecture]({SEC:14}) and [Chapter 16, Privacy Engineering Architecture]({SEC:16}).
-- Section 10.1 in the data trilogy: *Data Architecture Handbook*, [Section 2.1, Conceptual, Logical and Physical Models]({DA:2.1}); *Data Governance Handbook*, [Section 8.5, Identifiers Across the Enterprise]({DG:8.5}).
-- Section 10.2 in the data trilogy: *Data Governance Handbook*, [Section 3.2, Owners, Stewards and Custodians]({DG:3.2}); *Data Architecture Handbook*, [Section 15.1, Data Mesh Architecture]({DA:15.1}).
-- Section 10.3 in the data trilogy: *Data Governance Handbook*, [Section 2.1, From Business Strategy to Data Strategy]({DG:2.1}) and [Section 2.4, The Data Investment Portfolio]({DG:2.4}); *Data Architecture Handbook*, [Section 15.3, Data Product Architecture]({DA:15.3}).
-- Section 10.4 in the data trilogy: *Data Governance Handbook*, [Section 8.1, Master Data Domains]({DG:8.1}) and [Section 8.3, Implementation Styles and Their Governance]({DG:8.3}).
-- Section 10.5 in the data trilogy: *Data Governance Handbook*, [Section 3.1, Governance Bodies and Forums]({DG:3.1}) and [Section 3.3, Central, Federated and Computational Models]({DG:3.3}).
-- Section 10.6 in the data trilogy: *Data Governance Handbook*, [Section 10.1, Privacy Principles and Lawful Basis]({DG:10.1}) and [Section 14.1, Data Ethics Principles]({DG:14.1}).
-- Section 10.7 in the data trilogy: *Data Architecture Handbook*, [Section 13.5, Lakehouse or Warehouse]({DA:13.5}); *Data Governance Handbook*, [Section 18.1, The Storage Portfolio]({DG:18.1}).
+- Section 10.3 in the security trilogy: *Security Architecture Handbook*, [Section 14.5, Securing
+  Analytics and Data Products]({SEC:14.5}).
+- Section 10.6 in the security trilogy: *Security Architecture Handbook*, [Chapter 14, Data Security
+  Architecture]({SEC:14}) and [Chapter 16, Privacy Engineering Architecture]({SEC:16}).
+- Section 10.1 in the data trilogy: *Data Architecture Handbook*, [Section 2.1, Conceptual, Logical
+  and Physical Models]({DA:2.1}); *Data Governance Handbook*, [Section 8.5, Identifiers Across the
+  Enterprise]({DG:8.5}).
+- Section 10.2 in the data trilogy: *Data Governance Handbook*, [Section 3.2, Owners, Stewards and
+  Custodians]({DG:3.2}); *Data Architecture Handbook*, [Section 15.1, Data Mesh
+  Architecture]({DA:15.1}).
+- Section 10.3 in the data trilogy: *Data Governance Handbook*, [Section 2.1, From Business Strategy
+  to Data Strategy]({DG:2.1}) and [Section 2.4, The Data Investment Portfolio]({DG:2.4}); *Data
+  Architecture Handbook*, [Section 15.3, Data Product Architecture]({DA:15.3}).
+- Section 10.4 in the data trilogy: *Data Governance Handbook*, [Section 8.1, Master Data
+  Domains]({DG:8.1}) and [Section 8.3, Implementation Styles and Their Governance]({DG:8.3}).
+- Section 10.5 in the data trilogy: *Data Governance Handbook*, [Section 3.1, Governance Bodies and
+  Forums]({DG:3.1}) and [Section 3.3, Central, Federated and Computational Models]({DG:3.3}).
+- Section 10.6 in the data trilogy: *Data Governance Handbook*, [Section 10.1, Privacy Principles
+  and Lawful Basis]({DG:10.1}) and [Section 14.1, Data Ethics Principles]({DG:14.1}).
+- Section 10.7 in the data trilogy: *Data Architecture Handbook*, [Section 13.5, Lakehouse or
+  Warehouse]({DA:13.5}); *Data Governance Handbook*, [Section 18.1, The Storage
+  Portfolio]({DG:18.1}).

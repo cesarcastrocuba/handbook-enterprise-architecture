@@ -746,19 +746,25 @@ capability-based plan (Section 8.4) and the starting point of the roadmap in Cha
 
 ## 8.8 Further Reading
 
-- Business Architecture Guild, *A Guide to the Business Architecture Body of Knowledge (BIZBOK
-  Guide)*, current version: capability mapping rules, tiers and the relation between capabilities,
-  value streams and information.
-- The Open Group, *The TOGAF Standard, 10th Edition — Business Architecture* (2025 update): business
+<!-- library:further-reading ch08 -->
+- Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
+  Guide)*. Capability mapping rules, tiers and the relation between capabilities, value streams and
+  information.
+- The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025. Business
   capabilities and business capability planning within the TOGAF Architecture Development Method.
-- William Ulrich and Neal McWhorter, *Business Architecture: The Art and Practice of Business
-  Transformation* (2010): capability mapping as the basis of business transformation.
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): business
-  capability models as one of the most widely used artifacts in real EA practices.
-- The Open Group, *ArchiMate 3.2 Specification* (2023): the capability element and its relationships
+- Ulrich, W. and McWhorter, N. *Business Architecture: The Art and Practice of Business
+  Transformation*. Meghan-Kiffer Press, 2010. Capability mapping as the basis of business
+  transformation.
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. Business capability models as one of the most widely
+  used artifacts in real EA practices.
+- The Open Group. *ArchiMate 3.2 Specification*. 2022. The capability element and its relationships
   to value streams, resources and behaviour.
-- Vlad Khononov, *Learning Domain-Driven Design* (2022): subdomains and their relation to business
-  strategy, the counterpart of capabilities inside software design.
-- *Software Architecture Handbook*,
-  [Chapter 8](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html):
+- Khononov, V. *Learning Domain-Driven Design*. O’Reilly, 2022. Subdomains and their relation to
+  business strategy, the counterpart of capabilities inside software design.
+
+<!-- /library -->
+
+- *Software Architecture Handbook*, [Chapter
+  8](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html):
   subdomains and bounded contexts inside one system.

@@ -85,7 +85,7 @@ different terms.
 
 **What it includes.** Security attributes and classifications as attributes of repository elements
 (Chapter 5). Security viewpoints, such as trust boundaries and data flows of classified data. The
-TOGAF Series Guide on security architecture, which maps security concerns to the ADM phases (Chapter 3).
+[TOGAF]{source=togaf-10-fundamental-content} Series Guide on security architecture, which maps security concerns to the ADM phases (Chapter 3).
 Joint review of target states and roadmaps by enterprise and security architects.
 
 **Why it is needed.** When security architects maintain their own diagrams and inventories, the two
@@ -155,7 +155,7 @@ shows where risks sit, and it is itself a major means of treating them.
 
 ### 15.2.1 ISO 31000 and Risk Management Basics
 
-**Definition.** ISO 31000:2018 provides principles, a framework and a process for managing risk in any
+**Definition.** [ISO 31000:2018]{source=iso-31000} provides principles, a framework and a process for managing risk in any
 organization: establishing scope and context, identifying, analysing and evaluating risks, treating them,
 and monitoring, reviewing, communicating and recording.
 
@@ -283,7 +283,7 @@ compromise. Zero trust limits that movement.
 ### 15.3.2 Maturity Models and Pillars
 
 **Definition.** Zero trust maturity models, such as the Cybersecurity and Infrastructure Security
-Agency's Zero Trust Maturity Model, describe progress across pillars — identity, devices, networks,
+Agency's [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2}, describe progress across pillars — identity, devices, networks,
 applications and workloads, and data — and stages from traditional to optimal.
 
 **Purpose.** They help the enterprise assess its starting point and plan progress pillar by pillar.
@@ -491,8 +491,8 @@ which organizations design and assess their security programmes.
 **Purpose.** They provide recognized structures for security management and a shared language with
 auditors, customers and regulators.
 
-**What it includes.** The NIST Cybersecurity Framework 2.0 (2024), with six functions: govern, identify,
-protect, detect, respond and recover. ISO/IEC 27001:2022, which specifies an information security
+**What it includes.** The [NIST Cybersecurity Framework 2.0]{source=nist-csf-2} (2024), with six functions: govern, identify,
+protect, detect, respond and recover. [ISO/IEC 27001:2022]{source=iso-iec-27001}, which specifies an information security
 management system, and its Annex A of 93 controls in four themes: organizational, people, physical and
 technological. The CIS Critical Security Controls as a prioritized set of technical safeguards. Sector
 standards such as the Payment Card Industry Data Security Standard (PCI DSS) version 4.0 for card data.
@@ -572,7 +572,7 @@ linked to controls and repository elements. A watch process with the legal and c
 third-party management or resilience testing — that take years to implement. Early analysis provides the
 lead time.
 
-**Example.** The reference retailer's common control framework had 142 controls mapped to ISO/IEC 27001,
+**Example.** The reference retailer's common control framework had 142 controls mapped to [ISO/IEC 27001]{source=iso-iec-27001},
 PCI DSS and the applicable data protection and resilience regulations. Tokenization of card data at the
 payment provider kept the order services out of most PCI DSS scope, which was limited to the payment
 terminals in stores and the tokenization interface. Evidence for 61% of controls was collected
@@ -590,7 +590,7 @@ Choose the anchor for the common control framework.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | ISO/IEC 27001 Annex A | Certification is required or valued | Recognized internationally; management system overhead |
-| NIST CSF 2.0 | Outcome-oriented programme; board reporting | Clear structure for governance; less prescriptive |
+| [NIST CSF 2.0]{source=nist-csf-2} | Outcome-oriented programme; board reporting | Clear structure for governance; less prescriptive |
 | Sector framework (for example PCI DSS) | One dominant sector obligation | Direct compliance; may not cover the wider estate |
 :::
 
@@ -638,7 +638,7 @@ about. The repository makes mapping repeatable and current.
 
 ### 15.6.3 Business Continuity and Disaster Recovery
 
-**Definition.** Business continuity management, specified in ISO 22301:2019, plans how the enterprise
+**Definition.** Business continuity management, specified in [ISO 22301:2019]{source=iso-22301}, plans how the enterprise
 continues critical activities during disruption; disaster recovery restores technology services after a
 failure.
 
@@ -832,29 +832,60 @@ within the four-hour tolerance.
 
 ## 15.9 Further Reading
 
-- John Sherwood, Andrew Clark and David Lynas, *Enterprise Security Architecture: A Business-Driven
-  Approach* (2005): the SABSA framework.
-- National Institute of Standards and Technology, *Cybersecurity Framework 2.0* (2024) and *Special
-  Publication 800-207, Zero Trust Architecture* (2020).
-- Cybersecurity and Infrastructure Security Agency, *Zero Trust Maturity Model*, version 2.0 (2023).
-- ISO/IEC 27001:2022, *Information security management systems — Requirements*.
-- ISO 31000:2018, *Risk management — Guidelines*.
-- ISO 22301:2019, *Business continuity management systems — Requirements*.
-- Regulation (EU) 2022/2554, *Digital Operational Resilience Act (DORA)*: an example of resilience
-  regulation for financial entities and their ICT providers.
-- Razi Rais, Christina Morillo, Evan Gilman and Doug Barth, *Zero Trust Networks*, 2nd edition (2024).
-- Izar Tarandach and Matthew J. Coles, *Threat Modeling: A Practical Guide for Development Teams* (2021).
-- The Open Group, *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
-  Architecture*.
-- *Solutions Architecture Handbook*,
-  [Chapter 13](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html):
+<!-- library:further-reading ch15 -->
+- Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven
+  Approach*. CRC Press, 2005. The SABSA framework.
+- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
+  CSWP 29, 2024. Govern, identify, protect, detect, respond and recover.
+- Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special
+  Publication 800-207. National Institute of Standards and Technology, 2020. Zero trust principles
+  and deployment models.
+- Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*. Information security management systems:
+  requirements.
+- ISO 31000:2018. *Risk Management — Guidelines*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+  Business continuity management systems: requirements.
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). An
+  example of resilience regulation for financial entities and their ICT providers.
+- Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in
+  Untrusted Networks*, 2nd ed. O'Reilly, 2024. Designing networks and systems under zero trust.
+- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*.
+  O'Reilly, 2020. Threat modelling practice for development teams.
+- The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
+  Architecture*. Risk and security within the Architecture Development Method.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  13](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html):
   security architecture for a solution.
-- *Software Architecture Handbook*,
-  [Chapter 18](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html):
+- *Software Architecture Handbook*, [Chapter
+  18](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html):
   secure software design inside a system.
-- This chapter in the security trilogy: *Security Architecture Handbook*, [Section 1.2, Security at Enterprise, Solution and Software Level]({SEC:1.2}).
-- Section 15.1 in the security trilogy: *Security Architecture Handbook*, [Chapter 3, Security Frameworks and Reference Architectures]({SEC:3}).
-- Section 15.2 in the security trilogy: *Security Architecture Handbook*, [Chapter 4, Security Risk Engineering]({SEC:4}) and [Chapter 19, Third-Party and Ecosystem Security]({SEC:19}); *Secure Software Delivery Handbook*, [Section 11.3, Frameworks: SLSA, NIST SP 800-161 and SP 800-204D]({SSD:11.3}).
-- Section 15.4 in the security trilogy: *Security Architecture Handbook*, [Chapter 6, Identity Architecture]({SEC:6}), [Chapter 8, Customer and Partner Identity]({SEC:8}) and [Chapter 9, Workload and Machine Identity]({SEC:9}).
-- Section 15.5 in the security trilogy: *Security Architecture Handbook*, [Chapter 3, Security Frameworks and Reference Architectures]({SEC:3}), [Section 5.3, Control Catalogues and Common Control Frameworks]({SEC:5.3}) and [Chapter 22, Security Governance, Compliance and Regulation]({SEC:22}); *Secure Software Delivery Handbook*, [Chapter 20, Vulnerability Management for Software]({SSD:20}) and [Section 22.1, Mapping Delivery Controls to Standards]({SSD:22.1}); *Detection and Incident Response Handbook*, [Chapter 18, Regulatory Notification and Reporting]({DIR:18}) and [Chapter 22, Measuring Detection and Response]({DIR:22}).
-- Section 15.6 in the security trilogy: *Security Architecture Handbook*, [Chapter 21, Cyber Resilience Architecture]({SEC:21}); *Detection and Incident Response Handbook*, [Chapter 1, Detection and Response Foundations]({DIR:1}), [Section 3.3, A Threat Profile for Retail]({DIR:3.3}), [Section 4.1, Policy and Plan]({DIR:4.1}), [Chapter 15, Containment, Eradication and Recovery]({DIR:15}), [Chapter 16, Incident Playbooks]({DIR:16}), [Chapter 17, Crisis Management and Communication]({DIR:17}) and [Chapter 20, Exercises and Adversary Emulation]({DIR:20}).
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Section 1.2, Security at
+  Enterprise, Solution and Software Level]({SEC:1.2}).
+- Section 15.1 in the security trilogy: *Security Architecture Handbook*, [Chapter 3, Security
+  Frameworks and Reference Architectures]({SEC:3}).
+- Section 15.2 in the security trilogy: *Security Architecture Handbook*, [Chapter 4, Security Risk
+  Engineering]({SEC:4}) and [Chapter 19, Third-Party and Ecosystem Security]({SEC:19}); *Secure
+  Software Delivery Handbook*, [Section 11.3, Frameworks: SLSA, NIST SP 800-161 and SP
+  800-204D]({SSD:11.3}).
+- Section 15.4 in the security trilogy: *Security Architecture Handbook*, [Chapter 6, Identity
+  Architecture]({SEC:6}), [Chapter 8, Customer and Partner Identity]({SEC:8}) and [Chapter 9,
+  Workload and Machine Identity]({SEC:9}).
+- Section 15.5 in the security trilogy: *Security Architecture Handbook*, [Chapter 3, Security
+  Frameworks and Reference Architectures]({SEC:3}), [Section 5.3, Control Catalogues and Common
+  Control Frameworks]({SEC:5.3}) and [Chapter 22, Security Governance, Compliance and
+  Regulation]({SEC:22}); *Secure Software Delivery Handbook*, [Chapter 20, Vulnerability Management
+  for Software]({SSD:20}) and [Section 22.1, Mapping Delivery Controls to Standards]({SSD:22.1});
+  *Detection and Incident Response Handbook*, [Chapter 18, Regulatory Notification and
+  Reporting]({DIR:18}) and [Chapter 22, Measuring Detection and Response]({DIR:22}).
+- Section 15.6 in the security trilogy: *Security Architecture Handbook*, [Chapter 21, Cyber
+  Resilience Architecture]({SEC:21}); *Detection and Incident Response Handbook*, [Chapter 1,
+  Detection and Response Foundations]({DIR:1}), [Section 3.3, A Threat Profile for
+  Retail]({DIR:3.3}), [Section 4.1, Policy and Plan]({DIR:4.1}), [Chapter 15, Containment,
+  Eradication and Recovery]({DIR:15}), [Chapter 16, Incident Playbooks]({DIR:16}), [Chapter 17,
+  Crisis Management and Communication]({DIR:17}) and [Chapter 20, Exercises and Adversary
+  Emulation]({DIR:20}).

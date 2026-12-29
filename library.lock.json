@@ -1,0 +1,2824 @@
+{
+  "commit": "83d5e14a2f55568345983628aee4ba11090893ed",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {
+    "archi": {
+      "category": "ea-modelling-tools",
+      "licence": "open source; licence file not read from this environment",
+      "name": "Archi",
+      "status": "active",
+      "url": "https://www.archimatetool.com/"
+    },
+    "ardoq": {
+      "category": "ea-management-tools",
+      "licence": "proprietary subscription",
+      "name": "Ardoq",
+      "status": "active",
+      "url": "https://www.ardoq.com/"
+    },
+    "avolution-abacus": {
+      "category": "ea-management-tools",
+      "licence": "proprietary",
+      "name": "Avolution ABACUS",
+      "status": "active",
+      "url": "https://www.avolutionsoftware.com/"
+    },
+    "aws-european-sovereign-cloud": {
+      "category": "sovereign-offerings-with-hyperscaler-technology",
+      "licence": "proprietary service (GA Jan 2026)",
+      "name": "AWS European Sovereign Cloud",
+      "status": "active",
+      "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty/"
+    },
+    "bizzdesign-horizzon": {
+      "category": "ea-management-tools",
+      "licence": "proprietary subscription",
+      "name": "Bizzdesign Horizzon",
+      "status": "active",
+      "url": "https://bizzdesign.com/"
+    },
+    "delos-cloud": {
+      "category": "sovereign-offerings-with-hyperscaler-technology",
+      "licence": "proprietary service",
+      "name": "Delos Cloud",
+      "status": "active",
+      "url": "https://www.deloscloud.de/"
+    },
+    "ionos-cloud": {
+      "aliases": [
+        "IONOS"
+      ],
+      "category": "regional-and-european-providers",
+      "licence": "proprietary service",
+      "name": "IONOS Cloud",
+      "status": "active",
+      "url": "https://cloud.ionos.com/"
+    },
+    "mega-hopex": {
+      "category": "ea-management-tools",
+      "licence": "proprietary",
+      "name": "MEGA HOPEX",
+      "status": "active",
+      "url": "https://www.mega.com/"
+    },
+    "microsoft-sovereign-cloud": {
+      "category": "sovereign-offerings-with-hyperscaler-technology",
+      "licence": "proprietary service",
+      "name": "Microsoft Sovereign Cloud",
+      "status": "active",
+      "url": "https://www.microsoft.com/en-us/industry/sovereignty/cloud"
+    },
+    "orbus-iserver": {
+      "category": "ea-management-tools",
+      "licence": "proprietary subscription",
+      "name": "Orbus iServer",
+      "status": "active",
+      "url": "https://www.orbussoftware.com/"
+    },
+    "ovhcloud": {
+      "category": "regional-and-european-providers",
+      "licence": "proprietary service",
+      "name": "OVHcloud",
+      "status": "active",
+      "url": "https://www.ovhcloud.com/"
+    },
+    "s3ns": {
+      "category": "sovereign-offerings-with-hyperscaler-technology",
+      "licence": "proprietary service",
+      "name": "S3NS",
+      "status": "active",
+      "url": "https://www.s3ns.io/"
+    },
+    "sap-leanix": {
+      "category": "ea-management-tools",
+      "licence": "proprietary subscription",
+      "name": "SAP LeanIX",
+      "status": "active",
+      "url": "https://www.leanix.net/"
+    },
+    "scaleway": {
+      "category": "regional-and-european-providers",
+      "licence": "proprietary service",
+      "name": "Scaleway",
+      "status": "active",
+      "url": "https://www.scaleway.com/"
+    },
+    "sparx-enterprise-architect": {
+      "category": "ea-modelling-tools",
+      "licence": "proprietary",
+      "name": "Sparx Systems Enterprise Architect",
+      "status": "active",
+      "url": "https://sparxsystems.com/"
+    },
+    "stackit": {
+      "category": "regional-and-european-providers",
+      "licence": "proprietary service",
+      "name": "STACKIT",
+      "status": "active",
+      "url": "https://www.stackit.de/en/"
+    },
+    "structurizr": {
+      "aliases": [
+        "Structurizr DSL"
+      ],
+      "category": "diagrams-as-code",
+      "licence": "Apache-2.0 tooling; hosted service is commercial",
+      "name": "Structurizr",
+      "status": "active",
+      "url": "https://structurizr.com/"
+    },
+    "visual-paradigm": {
+      "category": "ea-modelling-tools",
+      "licence": "proprietary; free community edition for non-commercial use",
+      "name": "Visual Paradigm",
+      "status": "active",
+      "url": "https://www.visual-paradigm.com/"
+    }
+  },
+  "schema_version": "1.0",
+  "sources": {
+    "anssi-secnumcloud": {
+      "citation": "ANSSI. *SecNumCloud* qualification scheme.",
+      "kind": "framework",
+      "label": "SecNumCloud",
+      "title": "SecNumCloud"
+    },
+    "apqc-process-classification-framework": {
+      "aliases": [
+        "Process Classification Framework",
+        "APQC Process Classification Framework"
+      ],
+      "citation": "APQC. *Process Classification Framework*, cross-industry and retail versions.",
+      "kind": "framework",
+      "label": "APQC PCF",
+      "title": "Process Classification Framework"
+    },
+    "archimate-3-2": {
+      "aliases": [
+        "ArchiMate"
+      ],
+      "citation": "The Open Group. *ArchiMate 3.2 Specification*. 2022.",
+      "kind": "standard",
+      "label": "ArchiMate 3.2",
+      "title": "ArchiMate 3.2 Specification",
+      "year": 2022
+    },
+    "archimate-4": {
+      "aliases": [
+        "ArchiMate 4 Specification"
+      ],
+      "citation": "The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026.",
+      "kind": "standard",
+      "label": "ArchiMate 4",
+      "title": "ArchiMate 4 Specification",
+      "year": 2026
+    },
+    "aws-cloud-adoption-framework": {
+      "aliases": [
+        "AWS Cloud Adoption Framework",
+        "AWS CAF"
+      ],
+      "citation": "Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.",
+      "kind": "framework",
+      "title": "AWS Cloud Adoption Framework (AWS CAF)",
+      "url": "https://aws.amazon.com/cloud-adoption-framework/",
+      "year": 2026
+    },
+    "aws-european-sovereign-cloud": {
+      "citation": "Amazon Web Services. *AWS European Sovereign Cloud* documentation.",
+      "kind": "documentation",
+      "title": "AWS European Sovereign Cloud"
+    },
+    "axelos-2020-msp-5": {
+      "aliases": [
+        "Managing Successful Programmes"
+      ],
+      "citation": "AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020.",
+      "kind": "book",
+      "label": "MSP",
+      "title": "Managing Successful Programmes",
+      "year": 2020
+    },
+    "axelos-itil-4": {
+      "aliases": [
+        "ITIL 4"
+      ],
+      "citation": "AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.",
+      "kind": "framework",
+      "title": "ITIL 4: Foundation",
+      "year": 2019
+    },
+    "barrett-2025-responsible-software-engineering": {
+      "citation": "Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Responsible Software Engineering",
+      "year": 2025
+    },
+    "bass-2021-software-architecture-practice": {
+      "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
+      "kind": "book",
+      "title": "Software Architecture in Practice",
+      "year": 2021
+    },
+    "bellemare-2020-building-event-driven": {
+      "citation": "Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.",
+      "kind": "web",
+      "title": "Building Event-Driven Microservices",
+      "year": 2020
+    },
+    "bellemare-2023-building-event-driven": {
+      "citation": "Bellemare, A. *Building an Event-Driven Data Mesh*. O’Reilly, 2023.",
+      "kind": "book",
+      "title": "Building an Event-Driven Data Mesh",
+      "year": 2023
+    },
+    "berryman-2025-prompt-engineering-llms": {
+      "citation": "Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Prompt Engineering for LLMs",
+      "year": 2025
+    },
+    "bian-banking-industry-architecture": {
+      "citation": "BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.",
+      "kind": "web",
+      "title": "Banking Industry Architecture Network Service Landscape"
+    },
+    "briggs-2017-enterprise-cloud-strategy": {
+      "aliases": [
+        "*Enterprise Cloud Strategy*"
+      ],
+      "citation": "Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.",
+      "kind": "book",
+      "title": "Enterprise Cloud Strategy",
+      "year": 2017
+    },
+    "brooks-1975-mythical-man-month": {
+      "citation": "Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley, 1975.",
+      "kind": "book",
+      "title": "The Mythical Man-Month: Essays on Software Engineering",
+      "year": 1975
+    },
+    "business-architecture-guild-business-architecture-body": {
+      "citation": "Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*.",
+      "kind": "web",
+      "title": "A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)"
+    },
+    "ciceri-2022-software-architecture-metrics": {
+      "citation": "Ciceri, C., Farley, D., Ford, N., Harmel-Law, A., Keeling, M., Lilienthal, C., Rosa, J., von Zitzewitz, A., Weiss, R. and Woods, E. *Software Architecture Metrics*. O’Reilly, 2022.",
+      "kind": "web",
+      "title": "Software Architecture Metrics",
+      "year": 2022
+    },
+    "cisa-zero-trust-maturity-model-2": {
+      "citation": "Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.",
+      "kind": "framework",
+      "label": "Zero Trust Maturity Model",
+      "title": "Zero Trust Maturity Model",
+      "year": 2023
+    },
+    "clements-2002-documenting-software-architectures": {
+      "citation": "Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley, 2002.",
+      "kind": "book",
+      "title": "Documenting Software Architectures: Views and Beyond",
+      "year": 2002
+    },
+    "cohn-2009-succeeding-agile": {
+      "citation": "Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.",
+      "kind": "book",
+      "title": "Succeeding with Agile",
+      "year": 2009
+    },
+    "currie-2024-building-green-software": {
+      "citation": "Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.",
+      "kind": "book",
+      "title": "Building Green Software",
+      "year": 2024
+    },
+    "dama-international-2017-dama-dmbok-data": {
+      "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd edition, 2017.",
+      "kind": "web",
+      "title": "DAMA-DMBOK: Data Management Body of Knowledge",
+      "year": 2017
+    },
+    "davis-2019-cloud-native-patterns": {
+      "citation": "Davis, C. *Cloud Native Patterns*. Manning, 2019.",
+      "kind": "book",
+      "title": "Cloud Native Patterns",
+      "year": 2019
+    },
+    "dehghani-2022-data-mesh-delivering": {
+      "citation": "Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.",
+      "kind": "book",
+      "title": "Data Mesh: Delivering Data-Driven Value at Scale",
+      "year": 2022
+    },
+    "dodaf-2-02": {
+      "aliases": [
+        "DoD Architecture Framework"
+      ],
+      "citation": "US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02.",
+      "kind": "framework",
+      "label": "DoDAF",
+      "title": "DoD Architecture Framework (DoDAF)"
+    },
+    "dora-2025-state-ai-assisted": {
+      "citation": "DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.",
+      "kind": "web",
+      "title": "State of AI-assisted Software Development",
+      "year": 2025
+    },
+    "dssc-data-spaces-blueprint": {
+      "citation": "Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.",
+      "kind": "guideline",
+      "label": "Data Spaces Blueprint",
+      "title": "Data Spaces Blueprint"
+    },
+    "eclipse-dataspace-protocol-1-0": {
+      "aliases": [
+        "Eclipse Dataspace Protocol",
+        "Dataspace Protocol"
+      ],
+      "citation": "Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.",
+      "kind": "standard",
+      "label": "Dataspace Protocol 1.0",
+      "title": "Eclipse Dataspace Protocol",
+      "year": 2025
+    },
+    "etsi-2026-en-301-549": {
+      "aliases": [
+        "EN 301 549 V4.1.1"
+      ],
+      "citation": "ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services*. 2026.",
+      "kind": "standard",
+      "label": "EN 301 549",
+      "title": "EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services",
+      "year": 2026
+    },
+    "etsi-en-304-223": {
+      "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
+      "kind": "standard",
+      "label": "ETSI EN 304 223",
+      "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
+      "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
+      "year": 2025
+    },
+    "eu-digital-product-passport": {
+      "citation": "European Commission. *Digital Product Passport*. Single Market and Economy, 2026.",
+      "kind": "web",
+      "label": "Digital Product Passport",
+      "title": "Digital Product Passport",
+      "year": 2026
+    },
+    "eu-directive-2019-882": {
+      "aliases": [
+        "European Accessibility Act"
+      ],
+      "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
+      "kind": "law",
+      "label": "Directive (EU) 2019/882",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
+      "year": 2019
+    },
+    "eu-directive-2022-2464": {
+      "aliases": [
+        "Corporate Sustainability Reporting Directive",
+        "CSRD"
+      ],
+      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).",
+      "kind": "law",
+      "label": "Directive (EU) 2022/2464",
+      "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
+      "year": 2022
+    },
+    "eu-regulation-2022-2554": {
+      "aliases": [
+        "Digital Operational Resilience Act",
+        "DORA"
+      ],
+      "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
+      "kind": "law",
+      "label": "Regulation (EU) 2022/2554",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "year": 2022
+    },
+    "eu-regulation-2023-1542": {
+      "aliases": [
+        "Regulation (EU) 2023/1542"
+      ],
+      "citation": "European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.",
+      "kind": "law",
+      "label": "Batteries Regulation",
+      "title": "Regulation (EU) 2023/1542 concerning batteries and waste batteries",
+      "year": 2023
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "year": 2026
+    },
+    "eu-regulation-2024-1781": {
+      "aliases": [
+        "Regulation (EU) 2024/1781",
+        "ESPR"
+      ],
+      "citation": "European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign requirements for sustainable products*. 2024.",
+      "kind": "law",
+      "label": "Ecodesign for Sustainable Products Regulation",
+      "title": "Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign requirements for sustainable products",
+      "year": 2024
+    },
+    "european-commission-cloud-sovereignty-framework": {
+      "aliases": [
+        "EU Cloud Sovereignty Framework",
+        "Cloud Sovereignty Framework"
+      ],
+      "citation": "European Commission. *Cloud Sovereignty Framework*. Directorate-General for Digital Services, 2025-2026 (used in the Cloud III dynamic purchasing system).",
+      "kind": "framework",
+      "title": "Cloud Sovereignty Framework",
+      "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
+      "year": 2025
+    },
+    "fernando-2023-solution-architecture-patterns": {
+      "citation": "Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.",
+      "kind": "book",
+      "title": "Solution Architecture Patterns for Enterprise",
+      "year": 2023
+    },
+    "finops-framework": {
+      "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "FinOps Framework",
+      "title": "FinOps Framework",
+      "url": "https://www.finops.org/framework/",
+      "year": 2026
+    },
+    "forsgren-2018-accelerate-science-lean": {
+      "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
+      "kind": "book",
+      "title": "Accelerate: The Science of Lean Software and DevOps",
+      "year": 2018
+    },
+    "fournier-2024-platform-engineering-technical": {
+      "citation": "Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly Media, 2024.",
+      "kind": "book",
+      "title": "Platform Engineering: A Guide for Technical, Product, and People Leaders",
+      "year": 2024
+    },
+    "ghg-protocol-corporate-standard": {
+      "aliases": [
+        "GHG Protocol Corporate Standard",
+        "GHG Protocol"
+      ],
+      "citation": "World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.",
+      "kind": "standard",
+      "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard",
+      "url": "https://ghgprotocol.org/corporate-standard",
+      "year": 2004
+    },
+    "google-cloud-adoption-framework": {
+      "aliases": [
+        "Google Cloud Adoption Framework"
+      ],
+      "citation": "Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "title": "Google Cloud Adoption Framework",
+      "url": "https://cloud.google.com/adoption-framework",
+      "year": 2026
+    },
+    "google-sovereign-cloud-documentation": {
+      "citation": "Google Cloud. Documentation of sovereign cloud offerings.",
+      "kind": "documentation"
+    },
+    "green-software-foundation-guidance": {
+      "citation": "Green Software Foundation. Guidance and patterns on software carbon intensity.",
+      "kind": "documentation"
+    },
+    "harmel-law-2024-facilitating-software-architecture": {
+      "citation": "Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024.",
+      "kind": "web",
+      "title": "Facilitating Software Architecture",
+      "year": 2024
+    },
+    "hiatt-2006-adkar-model-change": {
+      "citation": "Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.",
+      "kind": "framework",
+      "title": "ADKAR: A Model for Change in Business, Government and Our Community",
+      "year": 2006
+    },
+    "hohpe-2003-enterprise-integration-patterns": {
+      "citation": "Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.",
+      "kind": "book",
+      "title": "Enterprise Integration Patterns",
+      "year": 2003
+    },
+    "hohpe-2020-software-architect-elevator": {
+      "citation": "Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "The Software Architect Elevator",
+      "year": 2020
+    },
+    "hohpe-2024-platform-strategy-innovation": {
+      "citation": "Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.",
+      "kind": "web",
+      "title": "Platform Strategy: Innovation Through Harmonization",
+      "year": 2024
+    },
+    "huyen-2025-ai-engineering-building": {
+      "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "AI Engineering: Building Applications with Foundation Models",
+      "year": 2025
+    },
+    "iiba-2015-business-analysis-body": {
+      "citation": "International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, version 3. 2015.",
+      "kind": "web",
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide)",
+      "year": 2015
+    },
+    "isaca-2018-cobit-2019-framework": {
+      "citation": "ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.",
+      "kind": "framework",
+      "title": "COBIT 2019 Framework: Governance and Management Objectives",
+      "year": 2018
+    },
+    "isaca-2018-cobit-2019-introduction": {
+      "citation": "ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018.",
+      "kind": "framework",
+      "label": "COBIT 2019: Introduction and Methodology",
+      "title": "COBIT 2019 Framework: Introduction and Methodology",
+      "year": 2018
+    },
+    "iso-22301": {
+      "aliases": [
+        "ISO 22301"
+      ],
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "edition": "2019",
+      "kind": "standard",
+      "label": "ISO 22301:2019",
+      "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/22301",
+      "year": 2019
+    },
+    "iso-31000": {
+      "citation": "ISO 31000:2018. *Risk Management — Guidelines*.",
+      "edition": "2018",
+      "kind": "standard",
+      "label": "ISO 31000:2018",
+      "title": "Risk Management — Guidelines",
+      "url": "https://www.iso.org/standard/31000",
+      "year": 2018
+    },
+    "iso-iec-20000-1": {
+      "citation": "ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.",
+      "kind": "standard",
+      "label": "ISO/IEC 20000-1:2018",
+      "title": "Information Technology — Service Management — Part 1: Service Management System Requirements",
+      "url": "https://www.iso.org/standard/70636.html",
+      "year": 2018
+    },
+    "iso-iec-21031": {
+      "aliases": [
+        "ISO/IEC 21031"
+      ],
+      "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
+      "kind": "standard",
+      "label": "ISO/IEC 21031:2024",
+      "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
+      "url": "https://www.iso.org/standard/86612.html",
+      "year": 2024
+    },
+    "iso-iec-23894": {
+      "aliases": [
+        "ISO/IEC 23894"
+      ],
+      "citation": "ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk Management*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 23894:2023",
+      "title": "Information Technology — Artificial Intelligence — Guidance on Risk Management",
+      "year": 2023
+    },
+    "iso-iec-27001": {
+      "aliases": [
+        "ISO/IEC 27001"
+      ],
+      "citation": "ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27001:2022",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/27001",
+      "year": 2022
+    },
+    "iso-iec-27701": {
+      "citation": "ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 27701:2025",
+      "title": "Privacy Information Management Systems — Requirements and Guidance",
+      "year": 2025
+    },
+    "iso-iec-38500": {
+      "aliases": [
+        "ISO/IEC 38500"
+      ],
+      "citation": "ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.",
+      "edition": "2024",
+      "kind": "standard",
+      "label": "ISO/IEC 38500:2024",
+      "title": "Information Technology — Governance of IT for the Organization",
+      "year": 2024
+    },
+    "iso-iec-42001": {
+      "aliases": [
+        "ISO/IEC 42001"
+      ],
+      "citation": "ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 42001:2023",
+      "title": "Information Technology — Artificial Intelligence — Management System",
+      "url": "https://www.iso.org/standard/42001",
+      "year": 2023
+    },
+    "iso-iec-42005": {
+      "aliases": [
+        "ISO/IEC 42005"
+      ],
+      "citation": "ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact Assessment*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 42005:2025",
+      "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
+      "url": "https://www.iso.org/standard/42005",
+      "year": 2025
+    },
+    "iso-iec-ieee-42010": {
+      "aliases": [
+        "ISO/IEC/IEEE 42010:2022"
+      ],
+      "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42010",
+      "title": "Software, Systems and Enterprise — Architecture Description",
+      "url": "https://www.iso.org/standard/74393.html",
+      "year": 2010
+    },
+    "iso-iec-ieee-42020": {
+      "aliases": [
+        "ISO/IEC/IEEE 42020"
+      ],
+      "citation": "ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42020:2019",
+      "title": "Software, systems and enterprise — Architecture processes",
+      "year": 2019
+    },
+    "iso-iec-ieee-42030": {
+      "aliases": [
+        "ISO/IEC/IEEE 42030"
+      ],
+      "citation": "ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42030:2019",
+      "title": "Software, systems and enterprise — Architecture evaluation framework",
+      "year": 2019
+    },
+    "it4it-3-0-1": {
+      "aliases": [
+        "IT4IT Standard"
+      ],
+      "citation": "The Open Group. *The IT4IT Standard*, version 3.0.1.",
+      "kind": "standard",
+      "label": "IT4IT",
+      "title": "The IT4IT Standard"
+    },
+    "jacobson-2012-apis-strategy": {
+      "citation": "Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.",
+      "kind": "book",
+      "title": "APIs: A Strategy Guide",
+      "year": 2012
+    },
+    "kaplan-1996-balanced-scorecard-translating": {
+      "citation": "Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*. Harvard Business School Press, 1996.",
+      "kind": "book",
+      "title": "The Balanced Scorecard: Translating Strategy into Action",
+      "year": 1996
+    },
+    "kersten-2018-project-product": {
+      "citation": "Kersten, M. *Project to Product*. IT Revolution, 2018.",
+      "kind": "book",
+      "title": "Project to Product",
+      "year": 2018
+    },
+    "khononov-2022-learning-domain-driven": {
+      "citation": "Khononov, V. *Learning Domain-Driven Design*. O’Reilly, 2022.",
+      "kind": "book",
+      "title": "Learning Domain-Driven Design",
+      "year": 2022
+    },
+    "kleppmann-2026-designing-data-intensive": {
+      "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
+      "kind": "book",
+      "title": "Designing Data-Intensive Applications",
+      "year": 2026
+    },
+    "kotter-1996-leading-change": {
+      "citation": "Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.",
+      "kind": "book",
+      "title": "Leading Change",
+      "year": 1996
+    },
+    "kotusev-2021-practice-enterprise-architecture": {
+      "citation": "Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment*. SK Publishing, 2nd edition, 2021.",
+      "kind": "book",
+      "title": "The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment",
+      "year": 2021
+    },
+    "lankhorst-2017-enterprise-architecture-work": {
+      "citation": "Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*. Springer, 4th edition, 2017.",
+      "kind": "book",
+      "title": "Enterprise Architecture at Work: Modelling, Communication and Analysis",
+      "year": 2017
+    },
+    "lapalme-2012-three-schools": {
+      "citation": "Lapalme, J. “Three Schools of Thought on Enterprise Architecture.” *IT Professional* 14(6), 2012, pp. 37–43.",
+      "kind": "article",
+      "title": "IT Professional",
+      "year": 2012
+    },
+    "lemaire-2021-refactoring-scale": {
+      "citation": "Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.",
+      "kind": "book",
+      "title": "Refactoring at Scale",
+      "year": 2021
+    },
+    "market-ea-vendors": {
+      "citation": "Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.",
+      "kind": "documentation"
+    },
+    "martin-2013-value-stream-mapping": {
+      "citation": "Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.",
+      "kind": "web",
+      "title": "Value Stream Mapping",
+      "year": 2013
+    },
+    "martraire-2019-living-documentation": {
+      "citation": "Martraire, C. *Living Documentation*. Addison-Wesley, 2019.",
+      "kind": "book",
+      "title": "Living Documentation",
+      "year": 2019
+    },
+    "microsoft-cloud-adoption-framework": {
+      "aliases": [
+        "Microsoft Cloud Adoption Framework"
+      ],
+      "citation": "Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.",
+      "kind": "framework",
+      "title": "Cloud Adoption Framework for Azure",
+      "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/",
+      "year": 2026
+    },
+    "microsoft-sovereign-cloud": {
+      "citation": "Microsoft. Documentation of Microsoft Sovereign Cloud.",
+      "kind": "documentation"
+    },
+    "nato-architecture-framework-4": {
+      "aliases": [
+        "NATO Architecture Framework"
+      ],
+      "citation": "NATO. *NATO Architecture Framework*, version 4.",
+      "kind": "framework",
+      "label": "NAF",
+      "title": "NATO Architecture Framework"
+    },
+    "newman-2019-monolith-microservices": {
+      "citation": "Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.",
+      "kind": "book",
+      "title": "Monolith to Microservices",
+      "year": 2019
+    },
+    "nist-2023-artificial-intelligence-risk": {
+      "aliases": [
+        "NIST AI RMF 1.0",
+        "NIST's AI Risk Management Framework",
+        "AI RMF 1.0"
+      ],
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.",
+      "kind": "framework",
+      "label": "NIST AI RMF",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "year": 2023
+    },
+    "nist-2024-artificial-intelligence-risk": {
+      "aliases": [
+        "Generative AI Profile"
+      ],
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
+      "kind": "framework",
+      "label": "NIST AI 600-1",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "year": 2024
+    },
+    "nist-2024-secure-software-development": {
+      "aliases": [
+        "SP 800-218A"
+      ],
+      "citation": "National Institute of Standards and Technology. *Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.",
+      "kind": "guideline",
+      "label": "NIST SP 800-218A",
+      "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+      "year": 2024
+    },
+    "nist-csf-2": {
+      "aliases": [
+        "CSF 2.0",
+        "NIST CSF 2.0",
+        "NIST Cybersecurity Framework"
+      ],
+      "citation": "National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.",
+      "kind": "framework",
+      "label": "NIST Cybersecurity Framework 2.0",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "year": 2024
+    },
+    "nist-sp-800-207": {
+      "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-207",
+      "title": "Zero Trust Architecture",
+      "url": "https://doi.org/10.6028/NIST.SP.800-207",
+      "year": 2020
+    },
+    "nord-2003-integrating-atam-cbam": {
+      "citation": "Nord, R. L., Barbacci, M. R., Clements, P., Kazman, R., Klein, M., O’Brien, L. and Tomayko, J. E. *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis Method (CBAM)*. Technical Note CMU/SEI-2003-TN-038. Software Engineering Institute, Carnegie Mellon University, 2003.",
+      "kind": "article",
+      "title": "Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis Method (CBAM)",
+      "year": 2003
+    },
+    "object-management-group-business-motivation-model": {
+      "citation": "Object Management Group. *Business Motivation Model (BMM)*.",
+      "kind": "framework",
+      "title": "Business Motivation Model (BMM)"
+    },
+    "object-management-group-business-process-model": {
+      "citation": "Object Management Group. *Business Process Model and Notation (BPMN)*.",
+      "kind": "framework",
+      "title": "Business Process Model and Notation (BPMN)",
+      "url": "https://www.omg.org/spec/BPMN/"
+    },
+    "object-management-group-decision-model-notation": {
+      "citation": "Object Management Group. *Decision Model and Notation (DMN)*.",
+      "kind": "framework",
+      "title": "Decision Model and Notation (DMN)"
+    },
+    "ogsp-2025-owasp-top-10": {
+      "aliases": [
+        "Top 10 for Agentic Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for Agentic Applications",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
+    "ogsp-2026-owasp-top-10": {
+      "aliases": [
+        "Top 10 for LLM Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for LLM Applications",
+      "title": "OWASP Top 10 for LLM Applications 2026",
+      "year": 2026
+    },
+    "omb-2013-feaf-2": {
+      "aliases": [
+        "Federal Enterprise Architecture Framework"
+      ],
+      "citation": "Office of Management and Budget. *Federal Enterprise Architecture Framework*, version 2, 2013.",
+      "kind": "framework",
+      "label": "FEAF",
+      "title": "Federal Enterprise Architecture Framework",
+      "year": 2013
+    },
+    "omg-arts-retail-standards": {
+      "citation": "Object Management Group. *ARTS* retail standards.",
+      "kind": "standard",
+      "label": "ARTS",
+      "title": "ARTS"
+    },
+    "omg-uaf": {
+      "aliases": [
+        "Unified Architecture Framework"
+      ],
+      "citation": "Object Management Group. *Unified Architecture Framework (UAF)*.",
+      "kind": "framework",
+      "label": "UAF",
+      "title": "Unified Architecture Framework (UAF)"
+    },
+    "osterwalder-2010-business-model-generation": {
+      "citation": "Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.",
+      "kind": "book",
+      "title": "Business Model Generation",
+      "year": 2010
+    },
+    "peoplecert-2023-prince2-7": {
+      "aliases": [
+        "PRINCE2 7"
+      ],
+      "citation": "PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023.",
+      "kind": "book",
+      "label": "PRINCE2",
+      "title": "Managing Successful Projects with PRINCE2",
+      "year": 2023
+    },
+    "peoplecert-2026-itil-5": {
+      "aliases": [
+        "ITIL 5"
+      ],
+      "citation": "PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026.",
+      "kind": "framework",
+      "label": "ITIL (Version 5)",
+      "title": "ITIL (Version 5)",
+      "year": 2026
+    },
+    "pmi-2021-pmbok-guide-7": {
+      "citation": "Project Management Institute. *The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021.",
+      "kind": "guideline",
+      "label": "PMBOK Guide, 7th edition",
+      "title": "The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
+      "year": 2021
+    },
+    "pmi-2025-pmbok-guide-8": {
+      "aliases": [
+        "PMBOK Guide, 8th edition",
+        "PMBOK"
+      ],
+      "citation": "Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*, 8th ed. PMI, 2025.",
+      "kind": "guideline",
+      "label": "PMBOK Guide",
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
+      "year": 2025
+    },
+    "rais-2024-zero-trust-networks": {
+      "citation": "Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in Untrusted Networks*, 2nd ed. O'Reilly, 2024.",
+      "kind": "book",
+      "title": "Zero Trust Networks: Building Secure Systems in Untrusted Networks",
+      "year": 2024
+    },
+    "ray-2024-policy-as-code": {
+      "citation": "Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.",
+      "kind": "book",
+      "title": "Policy as Code: Improving Cloud Native Security",
+      "year": 2024
+    },
+    "reis-2022-fundamentals-data-engineering": {
+      "citation": "Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.",
+      "kind": "book",
+      "title": "Fundamentals of Data Engineering",
+      "year": 2022
+    },
+    "ross-2006-enterprise-architecture-as": {
+      "citation": "Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard Business School Press, 2006.",
+      "kind": "book",
+      "title": "Enterprise Architecture as Strategy",
+      "year": 2006
+    },
+    "rumelt-2011-good-strategy-bad": {
+      "aliases": [
+        "Richard Rumelt's"
+      ],
+      "citation": "Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.",
+      "kind": "web",
+      "title": "Good Strategy/Bad Strategy: The Difference and Why It Matters",
+      "year": 2011
+    },
+    "safe-ai-native": {
+      "aliases": [
+        "SAFe"
+      ],
+      "citation": "Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.",
+      "kind": "framework",
+      "label": "AI-Native SAFe",
+      "title": "AI-Native SAFe",
+      "year": 2026
+    },
+    "salatino-2024-platform-engineering-kubernetes": {
+      "citation": "Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.",
+      "kind": "book",
+      "title": "Platform Engineering on Kubernetes",
+      "year": 2024
+    },
+    "sherwood-2005-enterprise-security-architecture": {
+      "citation": "Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*. CRC Press, 2005.",
+      "kind": "book",
+      "title": "Enterprise Security Architecture: A Business-Driven Approach",
+      "year": 2005
+    },
+    "skelton-2025-team-topologies-organizing": {
+      "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
+      "kind": "book",
+      "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+      "year": 2025
+    },
+    "storment-2023-cloud-finops": {
+      "aliases": [
+        "Cloud FinOps"
+      ],
+      "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
+      "kind": "book",
+      "title": "Cloud FinOps",
+      "year": 2023
+    },
+    "strengholt-2023-data-management-scale": {
+      "citation": "Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Data Management at Scale",
+      "year": 2023
+    },
+    "tarandach-2020-threat-modeling-practical": {
+      "citation": "Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.",
+      "kind": "book",
+      "title": "Threat Modeling: A Practical Guide for Development Teams",
+      "year": 2020
+    },
+    "the-open-group-togaf-business-capabilities": {
+      "citation": "The Open Group. *TOGAF Series Guide: Business Capabilities*. The TOGAF Standard, 10th Edition.",
+      "kind": "web",
+      "title": "TOGAF Series Guide: Business Capabilities"
+    },
+    "the-open-group-togaf-value-streams": {
+      "citation": "The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.",
+      "kind": "web",
+      "title": "TOGAF Series Guide: Value Streams"
+    },
+    "tm-forum-open-digital-architecture": {
+      "citation": "TM Forum. *Open Digital Architecture (ODA)* and *Open APIs*. tmforum.org.",
+      "kind": "web",
+      "title": "Open Digital Architecture (ODA)"
+    },
+    "togaf-10-fundamental-content": {
+      "aliases": [
+        "TOGAF",
+        "TOGAF Standard, 10th Edition"
+      ],
+      "citation": "The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.",
+      "kind": "framework",
+      "label": "TOGAF Standard",
+      "title": "The TOGAF Standard, 10th Edition: Fundamental Content",
+      "year": 2025
+    },
+    "togaf-10-series-guides": {
+      "citation": "The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.",
+      "kind": "framework",
+      "label": "TOGAF Series Guides",
+      "title": "The TOGAF Standard, 10th Edition: Series Guides",
+      "year": 2025
+    },
+    "togaf-guide-risk-security": {
+      "citation": "The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture*.",
+      "kind": "guideline",
+      "label": "TOGAF Series Guide: Integrating Risk and Security",
+      "title": "TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture"
+    },
+    "tranquillin-2023-architecting-data-machine": {
+      "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Architecting Data and Machine Learning Platforms",
+      "year": 2023
+    },
+    "tune-2024-architecture-modernization-socio": {
+      "citation": "Tune, N. and Perrin, J.-G. *Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure*. Manning, 2024.",
+      "kind": "book",
+      "title": "Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure",
+      "year": 2024
+    },
+    "ulrich-2010-business-architecture": {
+      "citation": "Ulrich, W. and McWhorter, N. *Business Architecture: The Art and Practice of Business Transformation*. Meghan-Kiffer Press, 2010.",
+      "kind": "book",
+      "title": "Business Architecture: The Art and Practice of Business Transformation",
+      "year": 2010
+    },
+    "van-der-aalst-2016-process-mining": {
+      "citation": "van der Aalst, W. M. P. *Process Mining: Data Science in Action*, 2nd ed. Springer, 2016.",
+      "kind": "book",
+      "title": "Process Mining: Data Science in Action",
+      "year": 2016
+    },
+    "w3c-2023-web-content-accessibility": {
+      "aliases": [
+        "WCAG",
+        "Web Content Accessibility Guidelines"
+      ],
+      "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
+      "kind": "guideline",
+      "label": "WCAG 2.2",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "year": 2023
+    },
+    "wardley-wardley-maps": {
+      "citation": "Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.",
+      "kind": "web",
+      "title": "Wardley Maps"
+    },
+    "westrum-2004-typology-cultures": {
+      "citation": "Westrum, R. “A Typology of Organisational Cultures.” *Quality and Safety in Health Care* 13(Suppl II), 2004, pp. ii22–ii27.",
+      "kind": "article",
+      "title": "Quality and Safety in Health Care",
+      "year": 2004
+    },
+    "winters-2020-software-engineering-google": {
+      "citation": "Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "Software Engineering at Google",
+      "year": 2020
+    },
+    "zachman-1987-framework-information-systems": {
+      "citation": "Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal* 26(3), 1987, pp. 276–292.",
+      "kind": "article",
+      "title": "IBM Systems Journal",
+      "year": 1987
+    }
+  },
+  "terms": {
+    "acmm": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Architecture Capability Maturity Model: a model that rates the maturity of an architecture practice across several characteristics on a scale of levels.",
+      "example": {
+        "source": "book:EA:21.1.2",
+        "text": "The reference retailer found its practice around ACMM level 2, with business linkage and IT investment at level 1, and set level 3 as the two-year target."
+      },
+      "note": "A maturity model for the architecture practice from the TOGAF series; outcomes matter more than the level reached.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:21.1.2",
+      "term": "ACMM"
+    },
+    "acquisition-integration": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The planned combination of an acquired organization's capabilities, applications, data and people with the acquirer's, delivered in tranches towards an agreed end state.",
+      "note": "Each acquired capability is absorbed, kept or replaced by deliberate choice, delivered in tranches with transition architectures.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:19.3.3",
+      "term": "Acquisition integration"
+    },
+    "adm": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Architecture Development Method: the iterative method at the core of the TOGAF Standard, organized as phases from preliminary to architecture change management."
+      },
+      "definition": "Architecture Development Method: the TOGAF Standard’s iterative cycle from architecture vision to migration planning and implementation governance.",
+      "note": "The TOGAF cycle is adapted, not followed literally; a solution architect usually works inside phases C to G.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:8.2.1",
+      "term": "ADM"
+    },
+    "ai-act": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "Regulation (EU) 2024/1689, as amended, which sets risk-based obligations for AI systems placed on the EU market or used in the EU."
+      },
+      "definition": "Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in 2026.",
+      "example": {
+        "source": "book:AIG:11.1",
+        "text": "Regulation (EU) 2026/1744, known as the Digital Omnibus on AI, amended it in July 2026."
+      },
+      "not_confused_with": [
+        "gdpr-acronym"
+      ],
+      "note": "The AI Act regulates AI systems by risk; data protection stays with the GDPR.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:11.1",
+      "term": "AI Act"
+    },
+    "ai-inventory": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "The register of every AI system used or deployed by the enterprise, including embedded features and tools, with owner, purpose and risk tier.",
+      "example": {
+        "source": "book:EA:22.2.1",
+        "text": "The first inventory found 47 AI systems, including 19 embedded in purchased products and 9 employee tools used without approval."
+      },
+      "note": "Kept in the architecture repository and linked to applications, data and suppliers rather than as a separate list.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:22.2.1",
+      "term": "AI inventory"
+    },
+    "ai-platform": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "book_definitions": {
+        "EA": "A shared platform that provides model access through a gateway, approved models, evaluation, observability and retrieval services to teams building AI features."
+      },
+      "definition": "A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features.",
+      "example": {
+        "source": "book:SEC:20.2.1",
+        "text": "The fifth shared platform provided a model gateway with three approved models, evaluation services and curated retrieval."
+      },
+      "note": "Gives AI use one controlled path; direct access to external AI services is routed through it or blocked.",
+      "reviewed": "2026-12-29",
+      "source": "book:SEC:20.2.1",
+      "term": "AI platform"
+    },
+    "aims": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A management system for the responsible development and use of AI, as specified by ISO/IEC 42001.",
+      "example": {
+        "source": "book:EA:22.3.2",
+        "text": "The retailer scoped an AI management system aligned with ISO/IEC 42001 on its existing ISO/IEC 27001 processes."
+      },
+      "note": "The management system that ISO/IEC 42001 specifies; it can be certified.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:22.3.2",
+      "term": "AI management system (AIMS)"
+    },
+    "api-product": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "An API managed as a product, with an owner, consumers, a roadmap, versioning and service levels.",
+      "example": {
+        "source": "book:EA:12.3.2",
+        "text": "The retailer defined 12 API products in its first year, among them Orders, Stock Availability, Products, Prices and Shipments."
+      },
+      "note": "An API with an owner, consumers and a lifecycle, managed for value rather than as a project interface.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:12.3.2",
+      "term": "API product"
+    },
+    "application-inventory": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The authoritative list of applications with a defined set of mandatory attributes, used as the foundation of portfolio management.",
+      "example": {
+        "source": "book:EA:11.1.3",
+        "text": "The inventory held 150 applications under a definition that counted SaaS subscriptions and significant end-user tools but excluded infrastructure."
+      },
+      "note": "Its definition of what counts as an application decides every later count.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:11.1.3",
+      "term": "Application inventory"
+    },
+    "application-portfolio-management": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The continuous assessment of applications by business fit, technical fit, cost and risk to decide investment and retirement.",
+      "example": {
+        "source": "book:EA:11.2.3",
+        "text": "Among the four order capture applications, the checkout was classified as invest, the point-of-sale as tolerate and the other two as eliminate."
+      },
+      "note": "Assesses applications by business and technical fit and turns the assessment into dispositions and funding decisions.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:11.2.3",
+      "term": "Application portfolio management"
+    },
+    "application-rationalization": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The reduction of overlap and cost in the application portfolio through retirement, consolidation and replacement.",
+      "example": {
+        "source": "book:EA:11.3.1",
+        "text": "The plan targeted a reduction from 150 to about 118 applications in three years."
+      },
+      "note": "Reduces redundant, low-value and at-risk applications; benefits count only once systems are switched off.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:11.3.1",
+      "term": "Rationalization"
+    },
+    "apqc-pcf": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "APQC Process Classification Framework: a cross-industry taxonomy of business processes used as a reference for process architecture and benchmarking.",
+      "example": {
+        "source": "book:EA:4.7.1",
+        "text": "The reference retailer started its process map from the APQC retail PCF."
+      },
+      "note": "A reference model to start from and adapt, not a target structure to copy.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.7.1",
+      "term": "APQC PCF"
+    },
+    "archimate": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "An Open Group modelling language for enterprise architecture with business, application and technology layers and motivation and implementation extensions."
+      },
+      "definition": "A modeling language for relationships among business, application and technology elements.",
+      "note": "A modeling language; it does not prescribe a method or a template.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:8.3.2",
+      "term": "ArchiMate"
+    },
+    "architecture-board": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "definition": "The senior body that sets architecture direction, approves principles and enterprise standards and decides escalated questions.",
+      "example": {
+        "source": "book:EA:18.1.2",
+        "text": "A single monthly review board became a quarterly enterprise architecture board, a weekly design authority and four domain councils."
+      },
+      "not_confused_with": [
+        "design-authority"
+      ],
+      "note": "Sets direction and decides significant exceptions; routine reviews belong lower down.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:18.1.2",
+      "term": "Architecture board"
+    },
+    "architecture-bridge": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A temporary interface or component that lets old and new architectures coexist during a transition and is removed afterwards.",
+      "note": "A temporary interface between old and new during a transition; each bridge needs an owner and a removal date.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:16.4.3",
+      "term": "Bridge"
+    },
+    "architecture-brief": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A short document issued before design that gives an initiative its enterprise context, constraints, decisions already taken and escalation thresholds.",
+      "example": {
+        "source": "book:EA:2.4.2",
+        "text": "A template that pre-filled capabilities and principles from the repository cut the average brief lead time from seventeen to eight working days."
+      },
+      "note": "A short framing of an initiative from the enterprise view, handed to the solution architect.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:2.4.2",
+      "term": "Architecture brief"
+    },
+    "architecture-contract": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "An agreement between the architecture function and a delivery team or supplier on the conformance requirements, checkpoints and deviations of an initiative."
+      },
+      "definition": "A formal agreement between architecture governing bodies and delivery teams specifying the deliverables, quality attributes, constraints, governance criteria, and conformance targets for an implementation.",
+      "not_confused_with": [
+        "icd"
+      ],
+      "note": "An agreement on architecture commitments; it is not an interface's ICD.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:C.1.5",
+      "term": "Architecture contract"
+    },
+    "architecture-dispensation": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "definition": "A formally approved, time-limited exception to a principle, policy or standard, with risk and compensating controls recorded.",
+      "example": {
+        "source": "book:EA:6.5.1",
+        "text": "In its first year, the retailer approved 31 exceptions with a median duration of nine months."
+      },
+      "note": "A time-limited, recorded permission to deviate from a standard, with an expiry and a remediation plan.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:6.5.1",
+      "term": "Dispensation"
+    },
+    "architecture-repository": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The managed store of architecture models, inventories, standards and decisions, with defined ownership and quality."
+      },
+      "definition": "The linked record of why a system exists, who owns it, which interfaces it exposes and which evidence supports its important decisions.",
+      "example": {
+        "source": "book:SA:4.6",
+        "text": "A payment idempotency requirement links to the ADR choosing the key strategy, the API contract, the uniqueness constraint and the test that replays a request."
+      },
+      "note": "Valuable for its links; an unlinked document store is not a repository.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:4.6",
+      "term": "Architecture repository"
+    },
+    "architecture-roadmap": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A time-based view of the changes that move the enterprise from baseline to target, with dependencies and confidence."
+      },
+      "definition": "A sequenced plan of target-state capabilities, transition states, dependencies, risk retirement and measurable milestones, including explicit retirement criteria for legacy assets.",
+      "example": {
+        "source": "book:SA:18.3.2",
+        "text": "The ERP order capability is planned in three waves, each naming the slices it moves, the legacy functions it retires and its milestone evidence."
+      },
+      "note": "Includes retirement criteria; a roadmap that only adds capabilities grows the estate.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:18.3.2",
+      "term": "Architecture roadmap"
+    },
+    "architecture-vision": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A high-level description of the target, the outcomes it serves and the case for change, used to secure stakeholder agreement."
+      },
+      "definition": "A high-level description of the target architecture, its business value, stakeholder expectations, and initial scope, serving as the agreed baseline before detailed definition begins.",
+      "note": "An enterprise input that frames the solution; the solution architecture refines it rather than restating it.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:C.1.1",
+      "term": "Architecture vision"
+    },
+    "arts": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Association for Retail Technology Standards: a set of retail data and process reference models.",
+      "example": {
+        "source": "book:EA:4.7.2",
+        "text": "The retailer started its information model from the ARTS data model."
+      },
+      "note": "Retail reference models and standards now maintained by the Object Management Group.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.7.2",
+      "term": "ARTS"
+    },
+    "authoritative-source": {
+      "areas": [
+        "data"
+      ],
+      "book_definitions": {
+        "EA": "The system designated as the source of truth for a type of data or attribute."
+      },
+      "broader": [
+        "source"
+      ],
+      "definition": "The system or document whose statement counts if several sources contradict each other.",
+      "example": {
+        "source": "book:AIS:5.1.2",
+        "text": "Of two return periods, the one in a presentation from 2022 must lose to the current policy."
+      },
+      "note": "Prefer the origin of a fact over its copies.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:5.1.2",
+      "term": "Authoritative source"
+    },
+    "babok": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Business Analysis Body of Knowledge: the IIBA guide to business analysis practice.",
+      "note": "The IIBA guide to business analysis; its capability and requirements work should use the enterprise capability map.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.6.2",
+      "term": "BABOK"
+    },
+    "baseline-architecture": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A description of the existing architecture, used as the starting point for gap analysis.",
+      "not_confused_with": [
+        "target-architecture"
+      ],
+      "note": "Documented only as far as gap analysis needs; full baseline documentation rarely pays.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:16.1.1",
+      "term": "Baseline architecture"
+    },
+    "benefits-map": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A diagram that links enablers and changes to the intermediate and end benefits they produce and to the objectives they serve.",
+      "example": {
+        "source": "book:EA:17.3.2",
+        "text": "For stock visibility, the data product and API (outputs) enabled single-stock promising (business change), which produced fewer cancellations (benefits)."
+      },
+      "note": "Links outputs to business changes, benefits and objectives, so that benefits can be owned and measured.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:17.3.2",
+      "term": "Benefits map"
+    },
+    "bian": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Banking Industry Architecture Network: a reference model of service domains for banking.",
+      "note": "The banking industry reference architecture; cited in the book as an example of an industry reference model.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.7.3",
+      "term": "BIAN"
+    },
+    "bizbok-acronym": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Business Architecture Body of Knowledge: the Business Architecture Guild's guide to business architecture practice."
+      },
+      "definition": "Business Architecture Body of Knowledge",
+      "full_name": "Business Architecture Body of Knowledge",
+      "source": "book:AIG:7.8",
+      "term": "BIZBOK"
+    },
+    "building-block": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A reusable package of capability that can be combined with others to deliver architectures and solutions.",
+      "note": "A reusable component of business, IT or architectural capability, defined in TOGAF as architecture or solution building block.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:13.1.2",
+      "term": "Building block"
+    },
+    "business-attribute-profile": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "In SABSA, a set of business-defined qualities, with measures, from which security requirements are derived.",
+      "example": {
+        "source": "book:EA:15.1.2",
+        "text": "The profile for online ordering selected availability, integrity of orders and prices, confidentiality of customer and payment data and auditability, each with a target."
+      },
+      "note": "A SABSA technique that states security needs in business terms before any control is chosen.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:15.1.2",
+      "term": "Business attribute profile"
+    },
+    "business-capability": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "What an enterprise is able to do to achieve its purpose, independent of who does it, how or with which systems."
+      },
+      "definition": "A stable statement of what the organization must be able to do, expressed independently of the applications, teams or technologies that currently deliver it.",
+      "example": {
+        "source": "book:SA:1.1.1",
+        "text": "The capability is order capture, and the main path ends with a durable order in state ACCEPTED."
+      },
+      "note": "Stable while applications, teams and technology change.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:1.1.1",
+      "term": "Business capability"
+    },
+    "business-driver": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "An internal or external condition that motivates an organization to define goals and make changes.",
+      "example": {
+        "source": "book:EA:7.2.3",
+        "text": "The retailer modelled six drivers, among them competitors faster delivery promises and the end of support for its ERP version."
+      },
+      "note": "An external or internal condition that motivates change; in the motivation model it leads to goals.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:7.2.3",
+      "term": "Driver"
+    },
+    "business-model-canvas": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A one-page template that describes how an organization creates, delivers and captures value.",
+      "example": {
+        "source": "book:EA:7.3.1",
+        "text": "The canvas showed marketplaces in both the channels block and the competitor list."
+      },
+      "note": "Nine blocks on one page; it frames strategy for architecture but does not replace the capability map.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:7.3.1",
+      "term": "Business Model Canvas"
+    },
+    "business-scenario": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A description of a business problem and its context, used to derive and test architecture requirements.",
+      "example": {
+        "source": "book:EA:7.5.2",
+        "text": "Click and collect, ship from store and return in store anchored a six-page architecture vision."
+      },
+      "note": "A described business situation used in TOGAF Phase A to derive requirements and test the vision.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:7.5.2",
+      "term": "Business scenario"
+    },
+    "capability-based-planning": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Planning and prioritizing investment by the improvements needed in capabilities rather than by projects or departments.",
+      "example": {
+        "source": "book:EA:8.4.1",
+        "text": "For doubling online sales, Order Orchestration had to move from maturity 1 to 3 within 18 months, delivered in increments."
+      },
+      "note": "Plans change as increments of capability that combine process, data, technology, people and policy.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:8.4.1",
+      "term": "Capability-based planning"
+    },
+    "capability-heat-map": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A capability map coloured by an assessment dimension, such as maturity, importance or investment.",
+      "example": {
+        "source": "book:EA:8.3.3",
+        "text": "The heat map showed Order Orchestration with high importance and maturity 1."
+      },
+      "note": "Colours capabilities by an assessment such as maturity, importance or cost.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:8.3.3",
+      "term": "Heat map"
+    },
+    "capability-map": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A structured, hierarchical model of an enterprise's capabilities, usually two or three levels deep.",
+      "example": {
+        "source": "book:EA:8.2.3",
+        "text": "The approved map had 12 level 1 and 64 level 2 capabilities, with identifiers such as CAP-ORD-02 Order Orchestration."
+      },
+      "note": "Each capability appears once, children fully describe their parent and siblings do not overlap.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:8.2.3",
+      "term": "Capability map"
+    },
+    "carbon-aware-computing": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Running flexible workloads at times and in locations where electricity has a lower carbon intensity, within their deadlines and residency constraints.",
+      "note": "Shifting flexible work in time or place to when and where electricity is cleaner.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:23.2.9",
+      "term": "Carbon-aware computing"
+    },
+    "carve-out": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The separation of a business unit with its applications, data and people from the enterprise, often supported by transitional service agreements.",
+      "example": {
+        "source": "book:EA:19.3.4",
+        "text": "The retailer carved out a small wholesale unit under a nine-month transition service agreement for order processing and finance."
+      },
+      "note": "Separating a business for sale; the seller often keeps running services under a TSA for a period.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:19.3.4",
+      "term": "Carve-out"
+    },
+    "cmdb-acronym": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "EA": "Configuration management database: the store of configuration items and their relationships used by service management."
+      },
+      "definition": "Configuration management database",
+      "full_name": "Configuration management database",
+      "source": "book:ECS:15.4.1",
+      "term": "CMDB"
+    },
+    "cobit-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A framework of governance and management objectives for enterprise information and technology, published by ISACA."
+      },
+      "definition": "Governance framework of ISACA for information and technology",
+      "source": "book:AIG:9.8",
+      "term": "COBIT"
+    },
+    "cognitive-load": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The amount of information and responsibility a team must hold to work effectively, used to size team scope.",
+        "SW": "The amount of information a team must hold to deliver and operate its software."
+      },
+      "definition": "The amount of domain, technology and operational knowledge a team must hold to work effectively.",
+      "note": "A limit on team scope; platforms exist partly to reduce it.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:4.10.3",
+      "term": "Cognitive load"
+    },
+    "common-control-framework": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A single set of controls mapped to several regulations and standards, so that each control is implemented and evidenced once."
+      },
+      "definition": "One set of controls, held as data, mapped to every obligation the organization must meet.",
+      "example": {
+        "source": "book:SEC:5.3.2",
+        "text": "ISO/IEC 27001 Annex A as structural anchor, NIST CSF 2.0 for reporting, and detail from NIST SP 800-53 and the CIS Controls."
+      },
+      "note": "Held as data, so one piece of evidence serves several assessments.",
+      "reviewed": "2026-12-29",
+      "source": "book:SEC:5.3.2",
+      "term": "Common control framework"
+    },
+    "community-of-practice": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A voluntary group of practitioners who share knowledge and develop common practices across teams.",
+      "note": "A voluntary network of practitioners that spreads standards and know-how; it does not decide.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:13.2.5",
+      "term": "Community of practice"
+    },
+    "concentration-risk": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
+      "definition": "The risk that dependence on one provider of a critical service creates unacceptable exposure for the enterprise or the sector.",
+      "example": {
+        "source": "book:EA:14.3.2",
+        "text": "After the data centre exit, 19 of the 23 important-service applications would depend on the primary provider."
+      },
+      "note": "A risk for the enterprise and, at sector level, for supervisors, as in DORA.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:14.3.2",
+      "term": "Concentration risk"
+    },
+    "conway-s-law": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The observation that the structure of a system tends to mirror the communication structure of the organization that builds it.",
+        "SW": "The observation that systems tend to mirror the communication structures of the organizations that design them."
+      },
+      "definition": "The observation that a system’s structure tends to mirror the communication structure of the organization that designs it.",
+      "note": "Used deliberately in the inverse Conway manoeuvre, shaping teams to get the intended structure.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:4.10.1",
+      "term": "Conway’s law"
+    },
+    "critical-data-element": {
+      "areas": [
+        "data"
+      ],
+      "definition": "A data element whose quality materially affects important decisions, services or regulatory obligations and is therefore governed with priority.",
+      "example": {
+        "source": "book:EA:10.5.2",
+        "text": "The data council set quality targets for 26 critical data elements."
+      },
+      "note": "The few data items whose errors would harm reporting, operations or customers; quality targets are set for them first.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:10.5.2",
+      "term": "Critical data element"
+    },
+    "csrd": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "definition": "Corporate Sustainability Reporting Directive: the EU directive that requires in-scope companies to report on sustainability matters.",
+      "example": {
+        "source": "book:EA:23.1.3",
+        "text": "The retailer fell within the amended CSRD thresholds and prepared its first report covering financial year 2027."
+      },
+      "note": "Directive (EU) 2022/2464, narrowed by Omnibus I to undertakings above 1,000 employees and 450 million euros of turnover.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:23.1.3",
+      "term": "CSRD"
+    },
+    "dama-dmbok": {
+      "areas": [
+        "data"
+      ],
+      "definition": "The Data Management Body of Knowledge published by DAMA International.",
+      "note": "The DAMA body of knowledge for data management; the book uses it for data governance and architecture vocabulary.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.6.3",
+      "term": "DAMA-DMBOK"
+    },
+    "data-domain": {
+      "areas": [
+        "architecture",
+        "data"
+      ],
+      "book_definitions": {
+        "EA": "A grouping of related data with a single accountable owner, usually aligned with a business domain."
+      },
+      "definition": "A data domain groups facts that share business meaning, rules and accountability — for example Customer, Order, Payment, Shipment and Billing.",
+      "note": "Groups facts by meaning and accountability, not by database.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:9.2.1",
+      "term": "Data domain"
+    },
+    "data-mesh": {
+      "areas": [
+        "data"
+      ],
+      "definition": "An approach to analytical data based on domain ownership, data as a product, a self-serve platform and federated computational governance.",
+      "example": {
+        "source": "book:EA:10.3.2",
+        "text": "The retailer adopted a hybrid: the Supply Chain and Commerce domains published data products, starting with stock availability."
+      },
+      "note": "Domain ownership, data as a product, a self-serve platform and federated governance; adopted partly in most enterprises.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:10.3.2",
+      "term": "Data mesh"
+    },
+    "data-product": {
+      "areas": [
+        "data"
+      ],
+      "book_definitions": {
+        "EA": "A data set published by a domain for others to use, with an owner, a contract, documentation and service levels."
+      },
+      "definition": "A maintained set of data with an owner, a description and a promise to its users.",
+      "source": "book:AIG:17.2.1",
+      "term": "Data product"
+    },
+    "data-space": {
+      "areas": [
+        "data"
+      ],
+      "definition": "An arrangement in which independent organizations share data under common rules, identities and contracts, each keeping control of its own data.",
+      "example": {
+        "source": "book:EA:12.6.5",
+        "text": "A logistics data space asked the retailer to share delivery forecasts with carriers."
+      },
+      "note": "Sharing under common rules and connectors while each party keeps control of its data.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:12.6.5",
+      "term": "Data space"
+    },
+    "decision-rights-matrix": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "definition": "A table that states which body or role decides, is consulted on or is informed of each type of architecture decision.",
+      "example": {
+        "source": "book:EA:18.1.5",
+        "text": "A decision rights matrix with 14 decision types was published in the architecture portal."
+      },
+      "note": "States for each decision type who decides, who is consulted and who is informed.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:18.1.5",
+      "term": "Decision rights matrix"
+    },
+    "design-authority": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A standing forum that takes architecture decisions on initiatives and cross-domain questions within delegated limits."
+      },
+      "definition": "The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.",
+      "source": "book:ECS:1.5.3",
+      "term": "Design authority"
+    },
+    "digital-product-passport": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "definition": "Product data required by law, reachable through a data carrier on the product and kept available for its life.",
+      "example": {
+        "source": "book:EA:10.4.5",
+        "text": "The first passport is for batteries in February 2027; the architects added a regulatory data domain to the product master."
+      },
+      "note": "Created by the Ecodesign for Sustainable Products Regulation; delegated acts set the data per product group.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:10.4.5",
+      "term": "Digital product passport"
+    },
+    "domain-council": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "definition": "A forum that takes architecture decisions within one business domain under delegated authority.",
+      "note": "Takes domain decisions and tier 2 reviews within limits delegated by the design authority.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:18.1.4",
+      "term": "Domain council"
+    },
+    "ea-function": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The organizational unit and practice responsible for enterprise architecture.",
+      "note": "The organizational unit that holds the enterprise architecture mandate, services and decision rights.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:2.1.1",
+      "term": "EA function"
+    },
+    "early-warning-indicator": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A measure with an agreed threshold that signals a transformation drifting towards failure while there is still time to act.",
+      "note": "A signal that a transformation is going wrong, watched before the outcome measures show it.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:19.5.7",
+      "term": "Early warning indicator"
+    },
+    "enabling-team": {
+      "areas": [
+        "architecture"
+      ],
+      "broader": [
+        "team-topologies"
+      ],
+      "definition": "A team that helps stream-aligned teams acquire missing capabilities, then steps back.",
+      "note": "Helps stream-aligned teams acquire a capability for a limited time, then steps back.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:20.3.2",
+      "term": "Enabling team"
+    },
+    "enterprise-architecture": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The discipline that describes and directs the structure of an enterprise, its business, information, applications and technology, so that change serves strategy.",
+      "example": {
+        "source": "book:EA:1.1.1",
+        "text": "The team kept one strategic view, three segment views and handed each funded initiative to a solution architect."
+      },
+      "note": "Spans the whole enterprise and its change over time; solution and software architecture work inside it.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:1.1.1",
+      "term": "Enterprise architecture"
+    },
+    "enterprise-information-model": {
+      "areas": [
+        "data"
+      ],
+      "definition": "A conceptual model of the main business concepts of the enterprise, their definitions and relationships.",
+      "example": {
+        "source": "book:EA:10.1.1",
+        "text": "The model had 42 concepts in eight subject areas, among them Party, Product, Order and Inventory."
+      },
+      "note": "A conceptual model of the enterprise's main concepts and definitions, not a database design.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:10.1.1",
+      "term": "Enterprise information model"
+    },
+    "event-backbone": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A governed streaming platform on which domains publish business events for other domains to consume.",
+      "example": {
+        "source": "book:EA:12.4.1",
+        "text": "Within a year, the backbone carried 23 event streams with an average of four consumers each."
+      },
+      "note": "A shared event streaming platform that domains publish to and consume from.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:12.4.1",
+      "term": "Event backbone"
+    },
+    "exit-plan": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A tested plan for moving a service away from a provider within an acceptable time and cost."
+      },
+      "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
+      "source": "book:AIG:18.4.4",
+      "term": "Exit plan"
+    },
+    "feaf": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Federal Enterprise Architecture Framework: the United States federal government's enterprise architecture framework.",
+      "note": "The US federal enterprise architecture framework; the book uses its reference-model approach as an example.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:3.4.1",
+      "term": "FEAF"
+    },
+    "federated-practice": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "An operating model of the EA function in which a small core team sets shared methods and standards and domain architects work within business domains.",
+      "example": {
+        "source": "book:EA:2.2.2",
+        "text": "A core of three architects plus domain architects for Commerce, Merchandising and Supply Chain."
+      },
+      "note": "A small central core with architects embedded in domains, sharing one method and repository.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:2.2.2",
+      "term": "Federated practice"
+    },
+    "finops": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "EA": "A practice that brings financial accountability to variable cloud spend through collaboration between engineering, finance and business.",
+        "SA": "The practice that links cloud consumption to accountable teams and business value through cost allocation, optimization and forecasting."
+      },
+      "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
+      "source": "book:AIG:4.5",
+      "term": "FinOps"
+    },
+    "flow-metrics": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Measures of the movement of work through a value stream or delivery system, such as flow time, flow load and flow efficiency.",
+      "note": "Flow velocity, time, load, efficiency and distribution of work items, from the Flow Framework.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:9.2.2",
+      "term": "Flow metrics"
+    },
+    "gap-analysis": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A comparison of baseline and target architectures that identifies what must be added, changed or removed.",
+      "example": {
+        "source": "book:EA:16.2.1",
+        "text": "Comparing four order capture applications with a target of two surfaced 18 interfaces to retire and a change of system of record for returns."
+      },
+      "note": "Compares baseline and target per layer; the gaps become work packages.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:16.2.1",
+      "term": "Gap analysis"
+    },
+    "guardrail": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "EA": "A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review.",
+        "SA": "The repeatable, usually automated, control that makes the standard observable in everyday delivery.",
+        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
+        "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
+      },
+      "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
+      "example": {
+        "source": "book:AIG:2.5.2",
+        "text": "Guardrails on data, autonomy, spending, transparency and suppliers."
+      },
+      "not_confused_with": [
+        "red-line",
+        "control"
+      ],
+      "note": "A guardrail leaves room to decide inside it; a red line excludes a use altogether.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:2.5.2",
+      "term": "Guardrail"
+    },
+    "impact-tolerance": {
+      "areas": [
+        "governance-compliance",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "EA": "The maximum level of disruption to an important business service that an organization will accept, expressed as time or volume.",
+        "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
+      },
+      "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "source": "book:ECS:19.1.1",
+      "term": "Impact tolerance"
+    },
+    "important-business-service": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A service provided to external users whose disruption could cause intolerable harm to customers, the market or the firm."
+      },
+      "definition": "A service whose disruption would cause intolerable harm to customers, the market or the organization.",
+      "note": "Each has an impact tolerance that recovery is designed and tested against.",
+      "source": "book:SEC:1.6",
+      "term": "Important business service"
+    },
+    "integration-management-office": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The temporary team that plans, coordinates and tracks the integration of an acquired business across functions until the end state is reached.",
+      "note": "The temporary office that runs an acquisition integration across functions.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:19.3.7",
+      "term": "Integration management office"
+    },
+    "iso-iec-38500": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "definition": "The international standard for the governance of IT for the organization.",
+      "note": "Principles for the governance of IT by the governing body: evaluate, direct and monitor.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.1.1",
+      "term": "ISO/IEC 38500"
+    },
+    "iso-iec-ieee-42010": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The international standard for architecture description: stakeholders, concerns, viewpoints, views and correspondences."
+      },
+      "definition": "What an architecture description should contain: identified stakeholders and their concerns, viewpoints that frame those concerns, views that apply the viewpoints, and correspondences that keep views consistent.",
+      "note": "Defines what a description contains, not how it is laid out; arc42 supplies the outline.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:8.2.2",
+      "term": "ISO/IEC/IEEE 42010"
+    },
+    "it4it": {
+      "areas": [
+        "architecture",
+        "governance-compliance"
+      ],
+      "definition": "An Open Group reference architecture for managing the business of IT as a value chain.",
+      "example": {
+        "source": "book:EA:4.3.1",
+        "text": "Mapping eleven technology management tools to IT4IT showed that the portfolio tool and team backlogs shared no identifier."
+      },
+      "note": "The Open Group reference architecture for managing the business of technology.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.3.1",
+      "term": "IT4IT"
+    },
+    "itil": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A framework of service management practices organized around a service value system."
+      },
+      "definition": "A framework of IT and digital service-management practices, including change enablement.",
+      "note": "Its change enablement practice allows standard, normal and emergency changes.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:15.4.2",
+      "term": "ITIL"
+    },
+    "landing-zone": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "book_definitions": {
+        "EA": "A pre-configured cloud environment with identity, network, logging, security and tagging controls into which workloads are deployed.",
+        "SA": "The governed foundation for workloads: account or subscription hierarchy, identity, network, policy, logging, budgets and deployment baselines, established before workloads proliferate.",
+        "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
+      },
+      "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "source": "book:ECS:16.1.1",
+      "term": "Landing zone"
+    },
+    "lean-portfolio-management": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A portfolio approach that funds value streams, limits work in progress and decides with lightweight business cases.",
+      "example": {
+        "source": "book:EA:4.4.2",
+        "text": "The Order Orchestration improvement became an enabler epic with a lean business case in the commerce portfolio."
+      },
+      "note": "Funds value streams instead of projects and limits work in progress; architecture enters through enablers and guardrails.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.4.2",
+      "term": "Lean portfolio management"
+    },
+    "mdm": {
+      "areas": [
+        "architecture",
+        "data"
+      ],
+      "book_definitions": {
+        "EA": "Master data management: the disciplines and tools that keep shared business entities, such as product, customer and location, consistent across systems."
+      },
+      "definition": "Master data management: governance of shared reference entities and identity resolution across systems.",
+      "note": "Resolves identity across systems; it does not make the hub authoritative for every attribute.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:9.3.7",
+      "term": "MDM"
+    },
+    "metamodel": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "EA": "A model of the types of elements and relationships that architecture models may contain, with their attributes."
+      },
+      "definition": "The elements of a practice and the relations between them.",
+      "note": "Used in the appendix to relate the practices of the book to each other.",
+      "source": "book:AIE:C.1",
+      "term": "Metamodel"
+    },
+    "motivation-model": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A model of drivers, assessments, goals, outcomes, principles and requirements that explains why the architecture changes.",
+      "note": "Drivers, assessments, goals, outcomes and requirements, linked so that each change traces to a reason.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:7.2.1",
+      "term": "Motivation model"
+    },
+    "msp": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Managing Successful Programmes: a programme management framework organized around tranches and benefits.",
+      "example": {
+        "source": "book:EA:4.5.3",
+        "text": "The acquisition integration ran as an MSP programme with three tranches, each matching a transition architecture."
+      },
+      "note": "Managing Successful Programmes, a programme management method with tranches, blueprints and benefits.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.5.3",
+      "term": "MSP"
+    },
+    "naf": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "NATO Architecture Framework.",
+      "note": "The NATO architecture framework, a grid of viewpoints; cited as a defence example.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:3.4.2",
+      "term": "NAF"
+    },
+    "operating-model": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The way an enterprise organizes processes, data, technology and people to deliver value, including the degree of integration and standardization.",
+      "example": {
+        "source": "book:EA:7.3.3",
+        "text": "The operating model was coordination: shared customer and order data with local store processes."
+      },
+      "note": "In Ross, Weill and Robertson, the degree of business process integration and standardization.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:7.3.3",
+      "term": "Operating model"
+    },
+    "operational-resilience": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "The ability of an organization to prevent, adapt to, respond to, recover from and learn from operational disruption.",
+      "note": "Set by important business services and impact tolerances, and tested with severe but plausible scenarios.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:15.6.1",
+      "term": "Operational resilience"
+    },
+    "paved-road": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A supported, pre-approved way to build a common type of solution, with standards and controls built in.",
+        "SSD": "A supported, opinionated path for a common engineering task that includes security controls by default."
+      },
+      "definition": "A supported, secure-by-default way to build or run something, offered as a platform or template.",
+      "example": {
+        "source": "book:SEC:2.3.3",
+        "text": "Tier 3 initiatives completed a checklist against the paved roads, with champions signing off."
+      },
+      "not_confused_with": [
+        "golden-path"
+      ],
+      "note": "Close to the golden path; this book stresses its secure defaults.",
+      "reviewed": "2026-12-29",
+      "source": "book:SEC:2.3.3",
+      "term": "Paved road"
+    },
+    "platform-as-a-product": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The management of an internal platform with a product owner, a roadmap, service levels and internal customers."
+      },
+      "definition": "Running a platform with identified users, a value proposition, a needs-based roadmap and measures of adoption and benefit.",
+      "example": {
+        "source": "book:SA:17.2.1",
+        "text": "The checkout platform team interviews the five consuming teams and observes two service launches before setting its roadmap."
+      },
+      "note": "Adoption is earned; mandates cover outcomes, not tools.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:17.2.1",
+      "term": "Platform as a product"
+    },
+    "platform-team": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "EA": "A team that provides internal services that reduce the cognitive load of stream-aligned teams."
+      },
+      "definition": "A team that builds and runs shared foundations, such as landing zones, networks and identity integration, as products for other teams.",
+      "source": "book:ECS:15.1.3",
+      "term": "Platform team"
+    },
+    "policy-as-code": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "book_definitions": {
+        "EA": "The expression of policies and standards as machine-readable rules that are evaluated automatically in pipelines and platforms.",
+        "SA": "Organizational rules expressed as versioned, tested code that the platform evaluates automatically.",
+        "SEC": "Policies expressed in a machine-readable language, versioned, tested and enforced automatically.",
+        "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
+      },
+      "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "source": "book:ECS:16.4.4",
+      "term": "Policy as code"
+    },
+    "principle": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A durable, enterprise-wide rule with a rationale and implications that guides decisions."
+      },
+      "definition": "A durable preference for making decisions that applies across many cases without prescribing a single implementation.",
+      "example": {
+        "source": "book:SA:2.1",
+        "text": "The principle \"every money-moving operation is idempotent\" points to a contract review question and a duplicate-delivery test."
+      },
+      "note": "Each one has an owner and at least one guardrail, so it can be checked.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:2.1",
+      "term": "Principle"
+    },
+    "process-mining": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The analysis of event logs from information systems to discover and measure how processes actually run.",
+      "example": {
+        "source": "book:EA:9.3.4",
+        "text": "Process mining on order and ERP event logs found that 14% of online orders needed a manual sourcing correction."
+      },
+      "note": "Discovers and checks real process flows from event logs.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:9.3.4",
+      "term": "Process mining"
+    },
+    "product-orientation": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Organizing and funding work around persistent products and teams rather than temporary projects.",
+      "example": {
+        "source": "book:EA:20.2.2",
+        "text": "The retailer moved three domains to a catalogue of 31 products linked to capabilities."
+      },
+      "note": "Long-lived teams own products and outcomes, funded continuously rather than by project.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:20.2.2",
+      "term": "Product orientation"
+    },
+    "reference-model": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A generic, reusable model of a domain, such as processes, data or technology, adapted by an enterprise as a starting point.",
+      "note": "A generic model of a domain that an enterprise adapts and maps, keeping the version it started from.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:4.7.4",
+      "term": "Reference model"
+    },
+    "risk-appetite": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "The amount and type of risk an organization is willing to pursue or retain to achieve its objectives.",
+        "SEC": "The amount and type of risk an organization is willing to take, expressed in terms that guide design."
+      },
+      "definition": "The amount and type of risk that the governing body will accept in pursuit of its goals.",
+      "example": {
+        "source": "book:AIG:2.2.3",
+        "text": "No AI system decides alone on hiring, dismissal or access to credit."
+      },
+      "not_confused_with": [
+        "residual-risk"
+      ],
+      "note": "Risk appetite is set by the governing body; residual risk is what remains for one use after its controls.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:2.2.3",
+      "term": "Risk appetite"
+    },
+    "saas-management": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The governance of software-as-a-service subscriptions, including onboarding, identity, data, cost and exit.",
+      "example": {
+        "source": "book:EA:11.5.1",
+        "text": "Discovery from single sign-on and expense data found 63 SaaS subscriptions not in the inventory."
+      },
+      "note": "Keeps SaaS in the inventory with owners, contracts, data and exit terms.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:11.5.1",
+      "term": "SaaS management"
+    },
+    "sabsa": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Sherwood Applied Business Security Architecture: a business-driven framework for security architecture."
+      },
+      "definition": "A business-driven method for security architecture that derives controls from business attributes across layers.",
+      "example": {
+        "source": "book:SEC:3.1",
+        "text": "SABSA was used only for the six important business services, each with an attribute profile of nine to thirteen attributes."
+      },
+      "note": "Can be applied to the services that matter most rather than to the whole estate.",
+      "reviewed": "2026-12-29",
+      "source": "book:SEC:3.1",
+      "term": "SABSA"
+    },
+    "safe": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Scaled Agile Framework: a framework for scaling agile delivery and portfolio management."
+      },
+      "definition": "Scaled Agile Framework: defines roles and practices for agile delivery across many teams.",
+      "note": "Organizes delivery across many teams; it is not an architecture method.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:8.2.5",
+      "term": "SAFe"
+    },
+    "shadow-it": {
+      "areas": [
+        "architecture",
+        "security"
+      ],
+      "definition": "Technology acquired or built without the knowledge or approval of the IT function.",
+      "note": "Technology used without the knowledge of the technology function; discovered, then registered, replaced or cancelled.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:11.5.2",
+      "term": "Shadow IT"
+    },
+    "software-carbon-intensity": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A Green Software Foundation specification that expresses software emissions as a rate per functional unit."
+      },
+      "definition": "The emissions of software expressed per unit of work, such as per order or per request (SCI).",
+      "source": "book:CNA:23.3.2",
+      "term": "Software carbon intensity"
+    },
+    "standard": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A mandatory specification that implements a policy or principle, such as a technology, format or practice to be used."
+      },
+      "definition": "Required or preferred technical behavior; a standard becomes binding through contract, regulation or organizational policy.",
+      "note": "Binding only through contract, regulation or policy; otherwise it is guidance.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:4.3; 8.4.2",
+      "term": "Standard"
+    },
+    "standards-catalogue": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The published list of technology and practice standards with their lifecycle status."
+      },
+      "definition": "The list of approved infrastructure technologies, each with its lifecycle state, owner and dates.",
+      "source": "book:ECS:20.1.1",
+      "term": "Infrastructure standards catalogue"
+    },
+    "strangler-fig": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Replacing a system incrementally by routing functions to new components until the old system can be switched off.",
+        "SW": "Replacing a system incrementally by routing functionality to a new implementation piece by piece."
+      },
+      "definition": "The Strangler Fig pattern places a routing façade in front of the legacy system and moves capabilities to a new implementation one slice at a time while both coexist, with an anti-corruption layer translating between the legacy model and the new domain model.",
+      "note": "Moves one capability at a time behind a routing façade, with parallel runs and reconciliation.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:18.1.2",
+      "term": "Strangler Fig"
+    },
+    "stream-aligned-team": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A team aligned to a flow of work from a business domain or value stream, with end-to-end responsibility."
+      },
+      "definition": "A team that owns the end-to-end flow of change for a product, journey or capability.",
+      "example": {
+        "source": "book:SA:4.10.2",
+        "text": "Pricing and promotions change together, so the two services move to one team and most releases no longer need three teams."
+      },
+      "note": "Owns a flow of change end to end; platform and enabling teams reduce its load.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:4.10.2",
+      "term": "Stream-aligned team"
+    },
+    "target-architecture": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A description of the future state of the architecture that the enterprise intends to reach.",
+      "example": {
+        "source": "book:EA:16.1.2",
+        "text": "A three-year strategic target at application level, reviewed yearly, plus segment targets reviewed twice a year."
+      },
+      "not_confused_with": [
+        "baseline-architecture"
+      ],
+      "note": "The intended future state; held at different levels of detail and revised as strategy changes.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:16.1.2",
+      "term": "Target architecture"
+    },
+    "tco": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Total cost of ownership: all costs of acquiring, running, changing and retiring a capability or application over its life."
+      },
+      "definition": "Total cost of ownership: the multi-year cost of a capability, including operation, support and exit.",
+      "note": "Includes exit and parallel running; a comparison without them favors lock-in.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:7.3.4",
+      "term": "TCO"
+    },
+    "team-topologies": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "An approach to organization design based on four team types and three interaction modes."
+      },
+      "definition": "A model of four team types and three interaction modes for designing teams around flow.",
+      "example": {
+        "source": "book:SW:24.2.1",
+        "text": "Five stream-aligned teams are supported by a platform team, and a complicated-subsystem team owns the pricing engine."
+      },
+      "note": "Four team types and three interaction modes for designing teams around flow.",
+      "reviewed": "2026-12-29",
+      "source": "book:SW:24.2.1",
+      "term": "Team Topologies"
+    },
+    "technical-debt": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The future cost created by choices that speed delivery now but make later change harder.",
+        "SW": "The future cost of change caused by design or code choices that were expedient at the time."
+      },
+      "definition": "The future cost or constraint created by a design choice.",
+      "note": "Recorded with interest and an owner; unrecorded debt is discovered as incidents.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:18.2.1",
+      "term": "Technical debt"
+    },
+    "technology-radar": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A visual catalogue of technologies classified in rings such as adopt, trial, assess and hold.",
+      "example": {
+        "source": "book:EA:13.2.2",
+        "text": "The first radar had 68 entries from two workshops with the engineering community and was republished every six months."
+      },
+      "note": "Shows technologies by ring (adopt, trial, assess, hold); it communicates the standards, it does not replace them.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:13.2.2",
+      "term": "Technology radar"
+    },
+    "technology-reference-model": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A taxonomy of technology services and building blocks used to classify and govern technologies.",
+      "example": {
+        "source": "book:EA:13.1.1",
+        "text": "The TRM had eight top-level categories and 46 subcategories."
+      },
+      "note": "A taxonomy of technology services used to classify products and find overlaps.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:13.1.1",
+      "term": "Technology reference model (TRM)"
+    },
+    "time-model": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A portfolio classification into tolerate, invest, migrate and eliminate, based on business and technical fit.",
+      "example": {
+        "source": "book:EA:11.2.3",
+        "text": "The TIME model gave 31 invest, 64 tolerate, 27 migrate and 28 eliminate."
+      },
+      "note": "Tolerate, invest, migrate, eliminate, set from business and technical fit.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:11.2.3",
+      "term": "TIME"
+    },
+    "togaf-acronym": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance.",
+        "SA": "The Open Group Architecture Framework: an enterprise architecture standard with concepts, governance guidance and the ADM."
+      },
+      "definition": "The Open Group Architecture Framework",
+      "full_name": "The Open Group Architecture Framework",
+      "source": "book:AIG:15.1.1",
+      "term": "TOGAF"
+    },
+    "transition-architecture": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A stable, valuable intermediate state between baseline and target architectures."
+      },
+      "definition": "A stable state on the way to a target that brings benefit by itself.",
+      "source": "book:AIG:23.2.3",
+      "term": "Transition architecture"
+    },
+    "tsa": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Transitional service agreement: an agreement under which one party continues to provide services to another for a period after a divestiture.",
+      "note": "Transition service agreement; the seller runs services for a carved-out business for a limited period.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:19.3.4",
+      "term": "TSA"
+    },
+    "value-stream": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "An end-to-end set of value-adding stages that deliver a result to a customer or stakeholder."
+      },
+      "definition": "The sequence of stages through which an organization creates a result for a customer or stakeholder.",
+      "example": {
+        "source": "book:AIG:5.1.1",
+        "text": "A mark for each step at which someone reads, compares, estimates or writes."
+      },
+      "note": "A value stream follows a result for a customer; a process may be only one part of it.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:5.1.1",
+      "term": "Value stream"
+    },
+    "value-stream-mapping": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A lean technique for drawing the steps, delays and information flows of a value stream to find waste.",
+      "example": {
+        "source": "book:EA:9.2.1",
+        "text": "The ship-from-store order took about 52 hours of lead time for 21 minutes of process time."
+      },
+      "note": "Maps lead time, process time and quality (%C&A) along a flow to find waste.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:9.2.1",
+      "term": "Value stream mapping"
+    },
+    "viewpoint": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A specification of the conventions for constructing and using a view to address particular stakeholder concerns.",
+      "example": {
+        "source": "book:EA:5.3.1",
+        "text": "Four core viewpoints were published on an internal portal, generated nightly from the repository."
+      },
+      "note": "The conventions for building views for a set of concerns (ISO/IEC/IEEE 42010); a view applies a viewpoint.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:5.3.1",
+      "term": "Viewpoint"
+    },
+    "wardley-map": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A map of a value chain positioned by the evolution of each component, used to inform strategic choices.",
+      "example": {
+        "source": "book:EA:7.4.1",
+        "text": "The value chain for reliable delivery placed order orchestration and stock visibility in the custom-built stage."
+      },
+      "note": "Places components of a value chain on an evolution axis to decide what to build, buy or consume.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:7.4.1",
+      "term": "Wardley map"
+    },
+    "work-package": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A set of related changes grouped for planning and delivery on a roadmap.",
+      "example": {
+        "source": "book:EA:16.3.1",
+        "text": "The 22 order management gaps were grouped into five work packages."
+      },
+      "note": "A set of actions that closes gaps; work packages are sequenced into transition architectures.",
+      "reviewed": "2026-12-29",
+      "source": "book:EA:16.3.1",
+      "term": "Work package"
+    },
+    "zachman-framework": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "An ontology that classifies enterprise descriptions by perspective and interrogative."
+      },
+      "definition": "An ontology for classifying enterprise architecture descriptions by perspective and question.",
+      "note": "A classification scheme for descriptions, not a method for producing them.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:8.2.5",
+      "term": "Zachman Framework"
+    },
+    "zero-trust": {
+      "areas": [
+        "security"
+      ],
+      "book_definitions": {
+        "EA": "A security model that grants no implicit trust based on network location and verifies every access request."
+      },
+      "definition": "An access model that verifies every request explicitly and grants the least privilege needed, without trusting network location.",
+      "note": "Verifies every request with identity and context; network location grants nothing.",
+      "reviewed": "2026-12-29",
+      "source": "book:SA:13.4.1",
+      "term": "Zero Trust"
+    }
+  }
+}

@@ -87,13 +87,13 @@ reasoning, the decision table and the worked example. Try each question before r
    heterogeneous documents, at some metadata effort. It is rarely appropriate as the primary
    framework on its own, because it has no method or relationships. Use the grid to check and
    classify, not as a work plan (Section 3.3).
-4. They are not frameworks in the sense of TOGAF: they provide a neutral basis against which
+4. They are not frameworks in the sense of [TOGAF]{source=togaf-10-fundamental-content}: they provide a neutral basis against which
    frameworks and practices can be checked. 42010 defines what an architecture description is
    (stakeholders, concerns, viewpoints, views), 42020 defines the architecture processes, from
    governance to enablement, and 42030 defines how architecture is evaluated. They can serve as a
    reference for designing the practice, as formal conformance where contracts or regulators require
    it, or as background knowledge only (Section 3.5).
-5. They kept the tailored ADM as the method, ArchiMate as the language and the retailer's repository
+5. They kept the tailored ADM as the method, [ArchiMate]{source=archimate-3-2} as the language and the retailer's repository
    as the single store, used Zachman as the completeness check and classification for legacy
    documents, and used 42010 to redefine the four core viewpoints; of 412 legacy documents, 96 were
    converted, 140 referenced and the rest archived. In the first workshop the acquired team meant an
@@ -102,7 +102,7 @@ reasoning, the decision table and the worked example. Try each question before r
 
 ## I.4 Chapter 4. Adjacent Frameworks and Bodies of Knowledge
 
-1. ISO/IEC 38500 is addressed to the governing body and its Evaluate–Direct–Monitor model; COBIT
+1. [ISO/IEC 38500]{source=iso-iec-38500} is addressed to the governing body and its Evaluate–Direct–Monitor model; COBIT
    translates governance into objectives that management can implement and auditors can assess, and
    enterprise architecture is one of them, APO03 Managed Enterprise Architecture. Most enterprises
    with internal audit map the practice to APO03 and related objectives, which gives a shared
@@ -134,8 +134,8 @@ reasoning, the decision table and the worked example. Try each question before r
 
 ## I.5 Chapter 5. Modelling and the Architecture Repository
 
-1. Most enterprises using an ArchiMate tool start from the ArchiMate core, tailored and restricted
-   to the concepts in use; practices following the ADM closely can tailor the TOGAF content
+1. Most enterprises using an [ArchiMate]{source=archimate-3-2} tool start from the ArchiMate core, tailored and restricted
+   to the concepts in use; practices following the ADM closely can tailor the [TOGAF]{source=togaf-10-fundamental-content} content
    metamodel, and a small, inventory-focused practice can define its own minimal metamodel, which is
    fast but harder to exchange and train. It is the schema of the repository because it defines the
    element types, their attributes and the relationships allowed between types, which makes
@@ -467,8 +467,8 @@ reasoning, the decision table and the worked example. Try each question before r
    systems are exposed on flat networks, and data-centric protection first when data loss is the
    main risk. The roadmap orders changes across pillars by the most risk reduced for the least
    disruption, because initiatives that start with large network redesigns stall (Section 15.3).
-4. ISO/IEC 27001 Annex A when certification is required or valued, recognized internationally but
-   with management system overhead; NIST CSF 2.0 for an outcome-oriented programme and board
+4. [ISO/IEC 27001]{source=iso-iec-27001} Annex A when certification is required or valued, recognized internationally but
+   with management system overhead; [NIST CSF 2.0]{source=nist-csf-2} for an outcome-oriented programme and board
    reporting; a sector framework such as PCI DSS when one sector obligation dominates, though it may
    not cover the wider estate. A common control framework maps each control to the clauses of every
    obligation it satisfies, so one control implementation and its evidence serve many standards
@@ -682,14 +682,14 @@ reasoning, the decision table and the worked example. Try each question before r
    suits early adoption but can become a bottleneck; federated intake with central risk tiering
    suits several domains with AI capability; self-service within guardrails suits low-risk uses on a
    mature platform. Tiering by risk moves minimal-risk uses quickly while risks are considered from
-   the start, since regulation such as the EU AI Act assigns obligations according to each system's
+   the start, since regulation such as the [EU AI Act]{source=eu-regulation-2024-1689} assigns obligations according to each system's
    role and risk (Section 22.2).
 3. Within existing risk and architecture governance when there are few AI systems and governance is
    strong: low overhead, but AI-specific risks may be missed. A dedicated AI governance board is
    justified by many AI systems and regulatory exposure; it brings focused expertise but must
    integrate with other forums. A certified AI management system is justified when customers or
    regulators expect certification, giving strong assurance for significant effort; the retailer
-   scoped one aligned with ISO/IEC 42001 on its existing ISO/IEC 27001 processes (Section 22.3).
+   scoped one aligned with [ISO/IEC 42001]{source=iso-iec-42001} on its existing [ISO/IEC 27001]{source=iso-iec-27001} processes (Section 22.3).
 4. Models and providers change rapidly, and applications bound directly to one model's interface are
    expensive to move. A shared model gateway applies routing, authentication, policy, logging, cost
    tracking and fallback, preserving portability, enforcing data rules and giving one place to
@@ -730,7 +730,7 @@ reasoning, the decision table and the worked example. Try each question before r
    default, at an upfront investment. Product-by-product remediation gives quick fixes for few
    products with urgent gaps but inconsistent, repeated effort; accessibility requirements in
    procurement prevent new gaps where much software and many devices are purchased, but depend on
-   vendor capability. The retailer adopted WCAG 2.2 AA as an enterprise standard and rebuilt its
+   vendor capability. The retailer adopted [WCAG 2.2]{source=w3c-2023-web-content-accessibility} AA as an enterprise standard and rebuilt its
    design system components to meet it (Section 23.4).
 5. Certificates covering data centre electricity were rejected as a substitute for reduction because
    they would not change the emissions profile of the technology itself. The first SCI comparison
