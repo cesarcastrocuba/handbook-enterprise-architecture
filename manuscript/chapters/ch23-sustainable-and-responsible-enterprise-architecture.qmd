@@ -207,7 +207,7 @@ for financial reporting, avoids an expensive retrofit and makes the assurance ch
 **Example.** The reference retailer fell within the amended CSRD thresholds and prepared for its first
 report covering financial year 2027. Its materiality assessment identified climate change, packaging waste
 and working conditions in the supply chain as material. Architects designed a sustainability data product
-owned by finance, drawing on energy data from 180 stores, fleet and carrier data, procurement and cloud
+owned by finance, drawing on energy data from 220 stores, fleet and carrier data, procurement and cloud
 provider emissions reports.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

@@ -343,7 +343,8 @@ funding.
 **Example.** The reference retailer assessed its pillars against the maturity model and found identity and
 networks at the traditional stage. The first two years of its roadmap introduced phishing-resistant
 authentication for all employees, replaced the virtual private network with application-level access for
-office staff and segmented payment terminals in the 180 stores from all other store systems.
+office staff and segmented payment terminals in the stores from all other store systems. The segmentation
+covered 180 stores, then 220 after the acquired stores joined in 2026.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Buying zero trust as a product. A vendor's product is installed and declared to be zero trust, while
@@ -573,7 +574,7 @@ third-party management or resilience testing — that take years to implement. E
 lead time.
 
 **Example.** The reference retailer's common control framework had 142 controls mapped to [ISO/IEC 27001]{source=iso-iec-27001},
-PCI DSS and the applicable data protection and resilience regulations. Tokenization of card data at the
+PCI DSS, the applicable data protection laws and [NIS2]{source=eu-directive-2022-2555}. Tokenization of card data at the
 payment provider kept the order services out of most PCI DSS scope, which was limited to the payment
 terminals in stores and the tokenization interface. Evidence for 61% of controls was collected
 automatically.
@@ -730,9 +731,10 @@ Choose how to meet an impact tolerance.
 
 ## 15.7 Worked Example — Operational Resilience for Important Business Services {#sec-security-worked-example}
 
-*In practice:* The operational-resilience regulation that applied to the reference retailer required it
-to identify important business services, set impact tolerances, map dependencies, test against severe but
-plausible scenarios and remediate vulnerabilities within two years. The chief architect, the chief
+*In practice:* NIS2 continuity duties (Article 21) applied to the reference retailer as an important
+entity, because it provides an online marketplace. To meet them, the board chose to identify important
+business services and set an impact tolerance for each. The programme had two years to map dependencies,
+test against severe but plausible scenarios and remediate vulnerabilities. The chief architect, the chief
 information security officer and the head of risk were asked to lead the work jointly.
 
 **Context and constraints.** The repository held the 150 applications, the interfaces and the hosting

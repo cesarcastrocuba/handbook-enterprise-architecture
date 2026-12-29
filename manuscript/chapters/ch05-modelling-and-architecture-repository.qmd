@@ -114,8 +114,8 @@ Controlled changes keep the repository coherent while it grows with the practice
 
 **Example.** The reference retailer's metamodel started from the [ArchiMate]{source=archimate-3-2} core concepts with
 twelve element types in use and fourteen relationship types. Each application carried twelve mandatory
-attributes, including owner, lifecycle state, criticality, hosting and annual cost. When the
-operational-resilience regulation arrived, the metamodel was extended with an important business
+attributes, including owner, lifecycle state, criticality, hosting and annual cost. When
+[NIS2]{source=eu-directive-2022-2555} continuity duties arrived, the metamodel was extended with an important business
 service element type and an impact tolerance attribute, so that the 23 applications supporting
 important services (Chapter 1) could be traced to the services, data centres and suppliers they
 depended on.
@@ -743,7 +743,7 @@ are developed in the
 
 *In practice:* Eighteen months into the architecture practice, the reference retailer's risk committee
 asked which applications, data centres and suppliers each important business service depended on, as
-required by the new operational-resilience regulation. The repository existed, but its data was
+required by the new NIS2 continuity duties. The repository existed, but its data was
 incomplete and partly out of date. The architects had three months to produce answers the committee and
 the regulator could rely on.
 

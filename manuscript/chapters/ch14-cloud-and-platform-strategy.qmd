@@ -549,8 +549,8 @@ prefer because they are easier produce both, and their adoption spreads without 
 
 **Example.** The reference retailer's platform portfolio had four platforms: the internal developer
 platform, with the three paved roads of Chapter 6; the data platform of Chapter 10; the integration
-platforms of Chapter 12; and a store edge platform that managed the servers in its 180 stores from the
-cloud. A platform council of the four platform owners and the chief architect agreed boundaries and a
+platforms of Chapter 12; and a store edge platform that managed the servers in its stores from the cloud.
+It covered 180 stores, then 220 after the acquired stores joined in 2026. A platform council of the four platform owners and the chief architect agreed boundaries and a
 shared roadmap.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -709,8 +709,8 @@ FinOps and unit economics for a single solution are covered in the
 
 *In practice:* The reference retailer's data centre strategy (Chapter 13) set an exit from its owned
 primary data centre within three years. Seven of the 23 important-service applications ran only in that
-data centre, and the operational-resilience regulation required the retailer to show that each important
-business service could recover within its impact tolerance. The chief architect and the head of cloud
+data centre. [NIS2]{source=eu-directive-2022-2555} continuity duties (Article 21) required the retailer to show that each important
+business service could recover within the impact tolerance its board had set. The chief architect and the head of cloud
 platform were asked to plan and deliver the first migration wave.
 
 **Context and constraints.** The landing zone and guardrails existed (Section 14.2). The seven

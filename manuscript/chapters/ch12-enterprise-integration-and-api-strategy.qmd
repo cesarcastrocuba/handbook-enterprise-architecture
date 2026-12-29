@@ -161,7 +161,7 @@ The styles differ in coupling, latency and typical use, which is why enterprise 
 | :--- | :--- | :--- | :--- |
 | Synchronous API | Temporal: caller waits for the provider | Immediate | Queries and commands that need an answer now |
 | Asynchronous messaging | Low temporal coupling; sender knows the receiver | Seconds | Reliable commands without waiting |
-| Events | Lowest; producer does not know consumers | Seconds | Sharing state changes with many consumers |
+| Events | Lowest temporal coupling; schema and meaning remain shared | Seconds | Sharing state changes with many consumers |
 | Batch and files | Schedule and format | Hours or a day | Bulk exchanges, legacy and partner systems |
 | Shared database | Deepest: shared schema | Immediate | Generally avoided between domains |
 
@@ -234,7 +234,7 @@ consistently keeps data flowing and avoids a new generation of point-to-point co
 providers. Rules that SaaS data shared with other domains is published through the enterprise's API and
 event products rather than consumed directly from each provider. Management of provider API limits,
 versions and deprecations. Identity integration through enterprise single sign-on. Exit provisions for
-data (Chapter 11).
+data (Chapter 11), including switching rights under the EU Data Act (Chapter 14).
 
 **Why it is needed.** Each SaaS provider offers its own integration model and changes it on its own
 schedule. Without a consistent approach, every consumer integrates with every provider directly, and a
@@ -349,7 +349,7 @@ protocol such as the Model Context Protocol (a labelled example), needs its own 
 scopes and quotas at the gateway, and acts on behalf of a user or a business role whose authority it must
 not exceed. API products intended for agents publish precise descriptions of what each operation does and
 refuses, because the description becomes part of the model's instructions, while authorization stays in
-the owning service (Section 22.4.2 and Chapter 15).
+the owning service (Sections 22.2.1, 22.3.4 and 15.4.5).
 
 **Why it is needed.** Consumers who need days to obtain access and understand an API build their own
 integration instead. Developer experience is a decisive factor in whether an API strategy succeeds.
@@ -528,8 +528,10 @@ changeable.
 
 **What it includes.** Standards for styles, platforms, security, naming, error handling, observability and
 documentation. Contract requirements: specification, semantics, service levels, versioning and
-deprecation. Automated checks in pipelines, such as specification linting and contract tests.
-Registration of every interface in the catalogue.
+deprecation. Contracts written in open specifications, such as [OpenAPI]{source=openapi-initiative-openapi-specification}
+for synchronous APIs, [AsyncAPI]{source=asyncapi-spec} for event and message channels and
+[CloudEvents]{source=cloudevents-cloudevents-specification} for event envelopes. Automated checks in pipelines, such as specification linting
+and contract tests. Registration of every interface in the catalogue.
 
 **Why it is needed.** Integrations without contracts break silently when either side changes, which is one
 of the most common causes of production incidents in integrated landscapes.
@@ -673,7 +675,7 @@ critical partners.
 partner. Partner integrations must be designed with the same resilience thinking as internal ones.
 
 **Example.** The reference retailer's three last-mile carriers received orders through three channels —
-an EDI feed, a nightly file and a carrier API — as Chapter 7 noted. The edge was redesigned around a
+an EDI feed, a nightly file and a carrier API. The edge was redesigned around a
 Shipments API product and shipment events, with the EDI and file formats translated at the gateway for
 carriers that could not use the API. Marketplaces connected through the Orders and Stock Availability
 APIs.
@@ -703,8 +705,8 @@ at the cost of an ecosystem that is still young.
 **Example.** The reference retailer was asked by a logistics data space to share delivery forecasts
 with carriers. The architects assessed it with the ecosystem risk criteria of Section 12.6.4 and
 decided to join with one use case, forecasts to the three largest carriers, using an open-source
-connector. Product passport data for suppliers was kept for a later decision, once the delegated
-acts were known.
+connector. Product passport data for suppliers was kept for a later decision, once the Ecodesign
+Regulation's delegated acts for its product groups were known (Section 10.4.5).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Giving partners direct access to internal systems. A partner is connected straight to the ERP or an
@@ -823,7 +825,8 @@ an owner.
 3. How should events be provided across the enterprise: one backbone, per-domain brokers or provider
    services per application (Section 12.4)?
 4. How should partners connect when some can use APIs and others only files or EDI (Section 12.6)?
-5. In the carrier and marketplace example, why was a multi-carrier shipping platform rejected, and
+5. In the carrier and marketplace example, why was a multi-carrier shipping platform not chosen for the main
+   carriers, and
    what happened when one carrier's API failed during peak season (Section 12.7)?
 
 ## 12.9 Further Reading

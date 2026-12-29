@@ -751,8 +751,8 @@ chief architect led the architecture work with the programme director of the int
 
 **Context and constraints.** The acquired business ran its own webshop, ERP, point-of-sale and product
 data. Its documentation had been triaged into the repository (Chapter 3). The target architecture was the
-reference retailer's own three-year target, extended to cover the acquired business. The operational
-resilience regulation applied to both businesses from the date of the acquisition. Integration had a fixed
+reference retailer's own three-year target, extended to cover the acquired business. [NIS2]{source=eu-directive-2022-2555} continuity
+duties and the board's impact tolerances applied to both businesses from the date of the acquisition. Integration had a fixed
 budget, approved at the time of the deal, and synergy targets agreed with the board.
 
 **Step 1 — Baseline.** The architects harvested the acquired applications, interfaces and hosting into the

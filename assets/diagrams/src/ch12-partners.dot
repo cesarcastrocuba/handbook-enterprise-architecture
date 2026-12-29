@@ -5,5 +5,5 @@ digraph G {
  sup [label="Suppliers"];
  pedge [class="focal", label="Partner edge\nAPIs, events,\nEDI and file gateway"];
  core [label="Internal API and\nevent products"];
- car->pedge; mkt->pedge; sup->pedge; pedge->core;
+ car->pedge [dir=both, label="orders out,\nstatus in"]; mkt->pedge [dir=both]; sup->pedge [dir=both]; pedge->core [dir=both];
 }

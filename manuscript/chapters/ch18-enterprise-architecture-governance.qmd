@@ -703,7 +703,7 @@ solutions in
 
 *In practice:* Two years into the strategy, the reference retailer's delivery teams complained that
 architecture governance was the slowest step between approval and start. At the same time, the acquisition
-and the resilience regulation required stronger assurance for important business services. The chief
+and [NIS2]{source=eu-directive-2022-2555} continuity duties required stronger assurance for important business services. The chief
 architect was asked to redesign governance so that it was faster for routine change and stronger where risk
 was high.
 
@@ -731,7 +731,7 @@ checked for a conformance record or a valid exception on major changes; review o
 recorded in the repository with owners and dates.
 
 **Alternatives considered.** Abolishing reviews entirely in favour of decision records was rejected because
-the resilience regulation required evidence of assurance for important services. Adding more reviewers to
+NIS2 continuity duties and the board's impact tolerances required evidence of assurance for important services. Adding more reviewers to
 the existing board was rejected because it would have increased capacity without addressing the
 one-size-fits-all process.
 

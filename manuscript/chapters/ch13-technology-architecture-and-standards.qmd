@@ -336,7 +336,7 @@ patch dates for firmware and embedded operating systems. Refresh cycles aligned 
 between devices and applications, such as a point-of-sale application that requires a newer terminal.
 Sustainability considerations for refresh and disposal, developed in Chapter 23.
 
-**Why it is needed.** A store application upgrade that requires new terminals in 180 stores is a hardware
+**Why it is needed.** A store application upgrade that requires new terminals in 220 stores is a hardware
 programme as much as a software change. Planning both together avoids rollouts that stall for lack of
 devices.
 
@@ -575,7 +575,8 @@ operational resilience framework of Chapter 15 sets the requirements.
 let each service choose a level of resilience and inherit a tested design.
 
 **Example.** The reference retailer ran an owned primary data centre and a colocation secondary site,
-public cloud landing zones, SaaS and edge servers in its 180 stores. Seven of the 23 important-service
+public cloud landing zones, SaaS and edge servers in its stores. The 180 own stores became 220 when the
+acquired stores joined in 2026. Seven of the 23 important-service
 applications ran only in the primary data centre (Chapter 1). The data centre strategy set an exit from
 the owned site within three years, sequenced with the ERP replacement and the migration of the seven
 important-service applications, which were moved first.
@@ -762,7 +763,7 @@ unsupported version and database incidents had fallen by about 40%.
 | Instances on versions nearing end of support | 41 (30 to managed service, 11 upgraded in place) |
 | Technology radar | 68 entries, republished every six months |
 | Innovation in first year | 18 ideas, 6 experiments, 2 adoptions |
-| Hosting | Owned primary data centre (exit in three years), colocation secondary, cloud, SaaS, edge in 180 stores |
+| Hosting | Owned primary data centre (exit in three years), colocation secondary, cloud, SaaS, edge in 180 stores (220 from 2026) |
 | Technical debt register | about 140 significant items; 15% capacity reserved |
 
 : Reference retailer technology facts
