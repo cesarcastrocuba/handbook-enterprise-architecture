@@ -40,7 +40,7 @@ This appendix brings together, in one place, the frameworks, standards, bodies o
 
 | Reference | Issuer and edition | Use in enterprise architecture | See |
 | :--- | :--- | :--- | :--- |
-| SAFe | Scaled Agile, Inc., [SAFe 6.0]{source=safe-6-0} | Scaled agile delivery; enterprise architect role, architectural runway and lean portfolio management | Sections 2.5, 4.4 and 17.5 |
+| SAFe | Scaled Agile, Inc., [AI-Native SAFe]{source=safe-ai-native} (2026) | Scaled agile delivery; enterprise architect role, architectural runway and lean portfolio management | Sections 2.5, 4.4 and 17.5 |
 | [PMBOK Guide]{source=pmi-2025-pmbok-guide-8} | Project Management Institute, 7th and 8th editions | Project management principles and performance domains | Section 4.5 |
 | PRINCE2 | PeopleCert, 7th edition | Project management method with stages and tolerances | Section 4.5 |
 | MSP | AXELOS, *Managing Successful Programmes*, 5th edition | Programme management by tranches and benefits; aligns transition architectures with tranches | Sections 4.5 and 16.4 |

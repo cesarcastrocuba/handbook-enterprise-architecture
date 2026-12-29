@@ -34,7 +34,7 @@ references:
     - peoplecert-2023-prince2-7
     - pmi-2021-pmbok-guide-7
     - pmi-2025-pmbok-guide-8
-    - safe-6-0
+    - safe-ai-native
     - it4it-3-0-1
     - apqc-process-classification-framework
     - omg-arts-retail-standards
@@ -326,7 +326,7 @@ further_reading:
     - peoplecert-2026-itil-5: The product and service lifecycle and practice guidance.
     - iso-iec-20000-1
     - it4it-3-0-1: Value streams, functional components and the data metamodel for digital management.
-    - safe-6-0: Lean portfolio management, architectural runway and architecture roles.
+    - safe-ai-native: Lean portfolio management, architectural runway and architecture roles.
     - cohn-2009-succeeding-agile: Organizational patterns for scaling agile.
     - pmi-2021-pmbok-guide-7: The principle-based edition.
     - pmi-2025-pmbok-guide-8: The current edition.
@@ -452,7 +452,7 @@ further_reading:
     - kersten-2018-project-product: Flow metrics and the move from project to product funding.
     - storment-2023-cloud-finops: Cloud financial management and unit economics.
     - nord-2003-integrating-atam-cbam
-    - safe-6-0: Lean portfolio management, lean business cases and participatory budgeting.
+    - safe-ai-native: Lean portfolio management, lean business cases and participatory budgeting.
     - axelos-2020-msp-5: Benefits management and tranches.
     - isaca-2018-cobit-2019-framework: Management objectives APO05 (Managed Portfolio) and APO06 (Managed
         Budget and Costs).

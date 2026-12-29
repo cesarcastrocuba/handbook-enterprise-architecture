@@ -369,8 +369,8 @@ them.
 
 ### 4.4.1 SAFe and Its Architecture Roles
 
-**Definition.** The Scaled Agile Framework (SAFe), maintained by Scaled Agile, Inc. and currently in its
-version 6 releases, is a knowledge base of roles, events and artifacts for applying lean and agile
+**Definition.** The Scaled Agile Framework (SAFe), maintained by Scaled Agile, Inc., whose current
+version, AI-Native SAFe, followed the version 6 releases in August 2026, is a knowledge base of roles, events and artifacts for applying lean and agile
 practices across teams of teams, portfolios and the enterprise.
 
 **Purpose.** SAFe aligns many agile teams on shared objectives and cadences, and connects their work to
@@ -1002,8 +1002,8 @@ removed.
   System Requirements*.
 - The Open Group. *The IT4IT Standard*, version 3.0.1. Value streams, functional components and the
   data metamodel for digital management.
-- Scaled Agile, Inc. *SAFe 6.0 Framework*. Lean portfolio management, architectural runway and
-  architecture roles.
+- Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026. Lean portfolio management, architectural
+  runway and architecture roles.
 - Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009. Organizational patterns for scaling agile.
 - Project Management Institute. *The Standard for Project Management and A Guide to the Project
   Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021. The principle-based edition.

@@ -771,8 +771,8 @@ The realized benefits were recorded as reference data for future stock and fulfi
   *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
   Method (CBAM)*. Technical Note CMU/SEI-2003-TN-038. Software Engineering Institute, Carnegie
   Mellon University, 2003.
-- Scaled Agile, Inc. *SAFe 6.0 Framework*. Lean portfolio management, lean business cases and
-  participatory budgeting.
+- Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026. Lean portfolio management, lean business
+  cases and participatory budgeting.
 - AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Benefits management and tranches.
 - ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. Management objectives
   APO05 (Managed Portfolio) and APO06 (Managed Budget and Costs).

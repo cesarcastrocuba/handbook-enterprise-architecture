@@ -57,7 +57,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021.
 - Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
   8th ed. PMI, 2025.
-- Scaled Agile, Inc. *SAFe 6.0 Framework*.
+- Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.
 - The Open Group. *The IT4IT Standard*, version 3.0.1.
 - APQC. *Process Classification Framework*, cross-industry and retail versions.
 - Object Management Group. *ARTS* retail standards.

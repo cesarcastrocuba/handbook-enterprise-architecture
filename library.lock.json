@@ -1,5 +1,5 @@
 {
-  "commit": "c2ae50016119e1f1a6ebddd675efd4f1df8797f4",
+  "commit": "097a2d6d800c11670eaaada664bac2bb3d03fa37",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
@@ -1004,11 +1004,15 @@
       "title": "Good Strategy/Bad Strategy: The Difference and Why It Matters",
       "year": 2011
     },
-    "safe-6-0": {
-      "citation": "Scaled Agile, Inc. *SAFe 6.0 Framework*.",
+    "safe-ai-native": {
+      "aliases": [
+        "SAFe"
+      ],
+      "citation": "Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.",
       "kind": "framework",
-      "label": "SAFe 6.0",
-      "title": "SAFe 6.0 Framework"
+      "label": "AI-Native SAFe",
+      "title": "AI-Native SAFe",
+      "year": 2026
     },
     "salatino-2024-platform-engineering-kubernetes": {
       "citation": "Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.",
@@ -1154,6 +1158,12 @@
         "architecture"
       ],
       "definition": "Architecture Capability Maturity Model: a model that rates the maturity of an architecture practice across several characteristics on a scale of levels.",
+      "example": {
+        "source": "book:EA:21.1.2",
+        "text": "The reference retailer found its practice around ACMM level 2, with business linkage and IT investment at level 1, and set level 3 as the two-year target."
+      },
+      "note": "A maturity model for the architecture practice from the TOGAF series; outcomes matter more than the level reached.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:21.1.2",
       "term": "ACMM"
     },
@@ -1162,6 +1172,8 @@
         "architecture"
       ],
       "definition": "The planned combination of an acquired organization's capabilities, applications, data and people with the acquirer's, delivered in tranches towards an agreed end state.",
+      "note": "Each acquired capability is absorbed, kept or replaced by deliberate choice, delivered in tranches with transition architectures.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:19.3.3",
       "term": "Acquisition integration"
     },
@@ -1205,6 +1217,12 @@
         "governance-compliance"
       ],
       "definition": "The register of every AI system used or deployed by the enterprise, including embedded features and tools, with owner, purpose and risk tier.",
+      "example": {
+        "source": "book:EA:22.2.1",
+        "text": "The first inventory found 47 AI systems, including 19 embedded in purchased products and 9 employee tools used without approval."
+      },
+      "note": "Kept in the architecture repository and linked to applications, data and suppliers rather than as a separate list.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:22.2.1",
       "term": "AI inventory"
     },
@@ -1232,6 +1250,12 @@
         "governance-compliance"
       ],
       "definition": "A management system for the responsible development and use of AI, as specified by ISO/IEC 42001.",
+      "example": {
+        "source": "book:EA:22.3.2",
+        "text": "The retailer scoped an AI management system aligned with ISO/IEC 42001 on its existing ISO/IEC 27001 processes."
+      },
+      "note": "The management system that ISO/IEC 42001 specifies; it can be certified.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:22.3.2",
       "term": "AI management system (AIMS)"
     },
@@ -1240,6 +1264,12 @@
         "architecture"
       ],
       "definition": "An API managed as a product, with an owner, consumers, a roadmap, versioning and service levels.",
+      "example": {
+        "source": "book:EA:12.3.2",
+        "text": "The retailer defined 12 API products in its first year, among them Orders, Stock Availability, Products, Prices and Shipments."
+      },
+      "note": "An API with an owner, consumers and a lifecycle, managed for value rather than as a project interface.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:12.3.2",
       "term": "API product"
     },
@@ -1248,6 +1278,12 @@
         "architecture"
       ],
       "definition": "The authoritative list of applications with a defined set of mandatory attributes, used as the foundation of portfolio management.",
+      "example": {
+        "source": "book:EA:11.1.3",
+        "text": "The inventory held 150 applications under a definition that counted SaaS subscriptions and significant end-user tools but excluded infrastructure."
+      },
+      "note": "Its definition of what counts as an application decides every later count.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:11.1.3",
       "term": "Application inventory"
     },
@@ -1256,6 +1292,12 @@
         "architecture"
       ],
       "definition": "The continuous assessment of applications by business fit, technical fit, cost and risk to decide investment and retirement.",
+      "example": {
+        "source": "book:EA:11.2.3",
+        "text": "Among the four order capture applications, the checkout was classified as invest, the point-of-sale as tolerate and the other two as eliminate."
+      },
+      "note": "Assesses applications by business and technical fit and turns the assessment into dispositions and funding decisions.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:11.2.3",
       "term": "Application portfolio management"
     },
@@ -1264,6 +1306,12 @@
         "architecture"
       ],
       "definition": "The reduction of overlap and cost in the application portfolio through retirement, consolidation and replacement.",
+      "example": {
+        "source": "book:EA:11.3.1",
+        "text": "The plan targeted a reduction from 150 to about 118 applications in three years."
+      },
+      "note": "Reduces redundant, low-value and at-risk applications; benefits count only once systems are switched off.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:11.3.1",
       "term": "Rationalization"
     },
@@ -1272,6 +1320,12 @@
         "architecture"
       ],
       "definition": "APQC Process Classification Framework: a cross-industry taxonomy of business processes used as a reference for process architecture and benchmarking.",
+      "example": {
+        "source": "book:EA:4.7.1",
+        "text": "The reference retailer started its process map from the APQC retail PCF."
+      },
+      "note": "A reference model to start from and adapt, not a target structure to copy.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.7.1",
       "term": "APQC PCF"
     },
@@ -1294,6 +1348,15 @@
         "governance-compliance"
       ],
       "definition": "The senior body that sets architecture direction, approves principles and enterprise standards and decides escalated questions.",
+      "example": {
+        "source": "book:EA:18.1.2",
+        "text": "A single monthly review board became a quarterly enterprise architecture board, a weekly design authority and four domain councils."
+      },
+      "not_confused_with": [
+        "design-authority"
+      ],
+      "note": "Sets direction and decides significant exceptions; routine reviews belong lower down.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:18.1.2",
       "term": "Architecture board"
     },
@@ -1302,6 +1365,8 @@
         "architecture"
       ],
       "definition": "A temporary interface or component that lets old and new architectures coexist during a transition and is removed afterwards.",
+      "note": "A temporary interface between old and new during a transition; each bridge needs an owner and a removal date.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:16.4.3",
       "term": "Bridge"
     },
@@ -1310,6 +1375,12 @@
         "architecture"
       ],
       "definition": "A short document issued before design that gives an initiative its enterprise context, constraints, decisions already taken and escalation thresholds.",
+      "example": {
+        "source": "book:EA:2.4.2",
+        "text": "A template that pre-filled capabilities and principles from the repository cut the average brief lead time from seventeen to eight working days."
+      },
+      "note": "A short framing of an initiative from the enterprise view, handed to the solution architect.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:2.4.2",
       "term": "Architecture brief"
     },
@@ -1335,6 +1406,12 @@
         "governance-compliance"
       ],
       "definition": "A formally approved, time-limited exception to a principle, policy or standard, with risk and compensating controls recorded.",
+      "example": {
+        "source": "book:EA:6.5.1",
+        "text": "In its first year, the retailer approved 31 exceptions with a median duration of nine months."
+      },
+      "note": "A time-limited, recorded permission to deviate from a standard, with an expiry and a remediation plan.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:6.5.1",
       "term": "Dispensation"
     },
@@ -1390,6 +1467,12 @@
         "architecture"
       ],
       "definition": "Association for Retail Technology Standards: a set of retail data and process reference models.",
+      "example": {
+        "source": "book:EA:4.7.2",
+        "text": "The retailer started its information model from the ARTS data model."
+      },
+      "note": "Retail reference models and standards now maintained by the Object Management Group.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.7.2",
       "term": "ARTS"
     },
@@ -1418,6 +1501,8 @@
         "architecture"
       ],
       "definition": "Business Analysis Body of Knowledge: the IIBA guide to business analysis practice.",
+      "note": "The IIBA guide to business analysis; its capability and requirements work should use the enterprise capability map.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.6.2",
       "term": "BABOK"
     },
@@ -1426,6 +1511,11 @@
         "architecture"
       ],
       "definition": "A description of the existing architecture, used as the starting point for gap analysis.",
+      "not_confused_with": [
+        "target-architecture"
+      ],
+      "note": "Documented only as far as gap analysis needs; full baseline documentation rarely pays.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:16.1.1",
       "term": "Baseline architecture"
     },
@@ -1434,6 +1524,12 @@
         "architecture"
       ],
       "definition": "A diagram that links enablers and changes to the intermediate and end benefits they produce and to the objectives they serve.",
+      "example": {
+        "source": "book:EA:17.3.2",
+        "text": "For stock visibility, the data product and API (outputs) enabled single-stock promising (business change), which produced fewer cancellations (benefits)."
+      },
+      "note": "Links outputs to business changes, benefits and objectives, so that benefits can be owned and measured.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:17.3.2",
       "term": "Benefits map"
     },
@@ -1442,6 +1538,8 @@
         "architecture"
       ],
       "definition": "Banking Industry Architecture Network: a reference model of service domains for banking.",
+      "note": "The banking industry reference architecture; cited in the book as an example of an industry reference model.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.7.3",
       "term": "BIAN"
     },
@@ -1462,6 +1560,8 @@
         "architecture"
       ],
       "definition": "A reusable package of capability that can be combined with others to deliver architectures and solutions.",
+      "note": "A reusable component of business, IT or architectural capability, defined in TOGAF as architecture or solution building block.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:13.1.2",
       "term": "Building block"
     },
@@ -1471,6 +1571,12 @@
         "architecture"
       ],
       "definition": "In SABSA, a set of business-defined qualities, with measures, from which security requirements are derived.",
+      "example": {
+        "source": "book:EA:15.1.2",
+        "text": "The profile for online ordering selected availability, integrity of orders and prices, confidentiality of customer and payment data and auditability, each with a target."
+      },
+      "note": "A SABSA technique that states security needs in business terms before any control is chosen.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:15.1.2",
       "term": "Business attribute profile"
     },
@@ -1496,6 +1602,12 @@
         "architecture"
       ],
       "definition": "An internal or external condition that motivates an organization to define goals and make changes.",
+      "example": {
+        "source": "book:EA:7.2.3",
+        "text": "The retailer modelled six drivers, among them competitors faster delivery promises and the end of support for its ERP version."
+      },
+      "note": "An external or internal condition that motivates change; in the motivation model it leads to goals.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:7.2.3",
       "term": "Driver"
     },
@@ -1504,6 +1616,12 @@
         "architecture"
       ],
       "definition": "A one-page template that describes how an organization creates, delivers and captures value.",
+      "example": {
+        "source": "book:EA:7.3.1",
+        "text": "The canvas showed marketplaces in both the channels block and the competitor list."
+      },
+      "note": "Nine blocks on one page; it frames strategy for architecture but does not replace the capability map.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:7.3.1",
       "term": "Business Model Canvas"
     },
@@ -1512,6 +1630,12 @@
         "architecture"
       ],
       "definition": "A description of a business problem and its context, used to derive and test architecture requirements.",
+      "example": {
+        "source": "book:EA:7.5.2",
+        "text": "Click and collect, ship from store and return in store anchored a six-page architecture vision."
+      },
+      "note": "A described business situation used in TOGAF Phase A to derive requirements and test the vision.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:7.5.2",
       "term": "Business scenario"
     },
@@ -1520,6 +1644,12 @@
         "architecture"
       ],
       "definition": "Planning and prioritizing investment by the improvements needed in capabilities rather than by projects or departments.",
+      "example": {
+        "source": "book:EA:8.4.1",
+        "text": "For doubling online sales, Order Orchestration had to move from maturity 1 to 3 within 18 months, delivered in increments."
+      },
+      "note": "Plans change as increments of capability that combine process, data, technology, people and policy.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:8.4.1",
       "term": "Capability-based planning"
     },
@@ -1528,6 +1658,12 @@
         "architecture"
       ],
       "definition": "A capability map coloured by an assessment dimension, such as maturity, importance or investment.",
+      "example": {
+        "source": "book:EA:8.3.3",
+        "text": "The heat map showed Order Orchestration with high importance and maturity 1."
+      },
+      "note": "Colours capabilities by an assessment such as maturity, importance or cost.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:8.3.3",
       "term": "Heat map"
     },
@@ -1536,6 +1672,12 @@
         "architecture"
       ],
       "definition": "A structured, hierarchical model of an enterprise's capabilities, usually two or three levels deep.",
+      "example": {
+        "source": "book:EA:8.2.3",
+        "text": "The approved map had 12 level 1 and 64 level 2 capabilities, with identifiers such as CAP-ORD-02 Order Orchestration."
+      },
+      "note": "Each capability appears once, children fully describe their parent and siblings do not overlap.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:8.2.3",
       "term": "Capability map"
     },
@@ -1544,6 +1686,8 @@
         "cloud-infrastructure"
       ],
       "definition": "Running flexible workloads at times and in locations where electricity has a lower carbon intensity, within their deadlines and residency constraints.",
+      "note": "Shifting flexible work in time or place to when and where electricity is cleaner.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:23.2.9",
       "term": "Carbon-aware computing"
     },
@@ -1552,6 +1696,12 @@
         "architecture"
       ],
       "definition": "The separation of a business unit with its applications, data and people from the enterprise, often supported by transitional service agreements.",
+      "example": {
+        "source": "book:EA:19.3.4",
+        "text": "The retailer carved out a small wholesale unit under a nine-month transition service agreement for order processing and finance."
+      },
+      "note": "Separating a business for sale; the seller often keeps running services under a TSA for a period.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:19.3.4",
       "term": "Carve-out"
     },
@@ -1615,6 +1765,8 @@
         "architecture"
       ],
       "definition": "A voluntary group of practitioners who share knowledge and develop common practices across teams.",
+      "note": "A voluntary network of practitioners that spreads standards and know-how; it does not decide.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:13.2.5",
       "term": "Community of practice"
     },
@@ -1624,6 +1776,12 @@
         "governance-compliance"
       ],
       "definition": "The risk that dependence on one provider of a critical service creates unacceptable exposure for the enterprise or the sector.",
+      "example": {
+        "source": "book:EA:14.3.2",
+        "text": "After the data centre exit, 19 of the 23 important-service applications would depend on the primary provider."
+      },
+      "note": "A risk for the enterprise and, at sector level, for supervisors, as in DORA.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:14.3.2",
       "term": "Concentration risk"
     },
@@ -1646,6 +1804,12 @@
         "data"
       ],
       "definition": "A data element whose quality materially affects important decisions, services or regulatory obligations and is therefore governed with priority.",
+      "example": {
+        "source": "book:EA:10.5.2",
+        "text": "The data council set quality targets for 26 critical data elements."
+      },
+      "note": "The few data items whose errors would harm reporting, operations or customers; quality targets are set for them first.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:10.5.2",
       "term": "Critical data element"
     },
@@ -1654,6 +1818,12 @@
         "governance-compliance"
       ],
       "definition": "Corporate Sustainability Reporting Directive: the EU directive that requires in-scope companies to report on sustainability matters.",
+      "example": {
+        "source": "book:EA:23.1.3",
+        "text": "The retailer fell within the amended CSRD thresholds and prepared its first report covering financial year 2027."
+      },
+      "note": "Directive (EU) 2022/2464, narrowed by Omnibus I to undertakings above 1,000 employees and 450 million euros of turnover.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:23.1.3",
       "term": "CSRD"
     },
@@ -1662,6 +1832,8 @@
         "data"
       ],
       "definition": "The Data Management Body of Knowledge published by DAMA International.",
+      "note": "The DAMA body of knowledge for data management; the book uses it for data governance and architecture vocabulary.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.6.3",
       "term": "DAMA-DMBOK"
     },
@@ -1684,6 +1856,12 @@
         "data"
       ],
       "definition": "An approach to analytical data based on domain ownership, data as a product, a self-serve platform and federated computational governance.",
+      "example": {
+        "source": "book:EA:10.3.2",
+        "text": "The retailer adopted a hybrid: the Supply Chain and Commerce domains published data products, starting with stock availability."
+      },
+      "note": "Domain ownership, data as a product, a self-serve platform and federated governance; adopted partly in most enterprises.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:10.3.2",
       "term": "Data mesh"
     },
@@ -1703,6 +1881,12 @@
         "data"
       ],
       "definition": "An arrangement in which independent organizations share data under common rules, identities and contracts, each keeping control of its own data.",
+      "example": {
+        "source": "book:EA:12.6.5",
+        "text": "A logistics data space asked the retailer to share delivery forecasts with carriers."
+      },
+      "note": "Sharing under common rules and connectors while each party keeps control of its data.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:12.6.5",
       "term": "Data space"
     },
@@ -1712,6 +1896,12 @@
         "governance-compliance"
       ],
       "definition": "A table that states which body or role decides, is consulted on or is informed of each type of architecture decision.",
+      "example": {
+        "source": "book:EA:18.1.5",
+        "text": "A decision rights matrix with 14 decision types was published in the architecture portal."
+      },
+      "note": "States for each decision type who decides, who is consulted and who is informed.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:18.1.5",
       "term": "Decision rights matrix"
     },
@@ -1733,6 +1923,12 @@
         "governance-compliance"
       ],
       "definition": "Product data required by law, reachable through a data carrier on the product and kept available for its life.",
+      "example": {
+        "source": "book:EA:10.4.5",
+        "text": "The first passport is for batteries in February 2027; the architects added a regulatory data domain to the product master."
+      },
+      "note": "Created by the Ecodesign for Sustainable Products Regulation; delegated acts set the data per product group.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:10.4.5",
       "term": "Digital product passport"
     },
@@ -1742,6 +1938,8 @@
         "governance-compliance"
       ],
       "definition": "A forum that takes architecture decisions within one business domain under delegated authority.",
+      "note": "Takes domain decisions and tier 2 reviews within limits delegated by the design authority.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:18.1.4",
       "term": "Domain council"
     },
@@ -1750,6 +1948,8 @@
         "architecture"
       ],
       "definition": "The organizational unit and practice responsible for enterprise architecture.",
+      "note": "The organizational unit that holds the enterprise architecture mandate, services and decision rights.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:2.1.1",
       "term": "EA function"
     },
@@ -1758,6 +1958,8 @@
         "architecture"
       ],
       "definition": "A measure with an agreed threshold that signals a transformation drifting towards failure while there is still time to act.",
+      "note": "A signal that a transformation is going wrong, watched before the outcome measures show it.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:19.5.7",
       "term": "Early warning indicator"
     },
@@ -1765,7 +1967,12 @@
       "areas": [
         "architecture"
       ],
+      "broader": [
+        "team-topologies"
+      ],
       "definition": "A team that helps stream-aligned teams acquire missing capabilities, then steps back.",
+      "note": "Helps stream-aligned teams acquire a capability for a limited time, then steps back.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:20.3.2",
       "term": "Enabling team"
     },
@@ -1774,6 +1981,12 @@
         "architecture"
       ],
       "definition": "The discipline that describes and directs the structure of an enterprise, its business, information, applications and technology, so that change serves strategy.",
+      "example": {
+        "source": "book:EA:1.1.1",
+        "text": "The team kept one strategic view, three segment views and handed each funded initiative to a solution architect."
+      },
+      "note": "Spans the whole enterprise and its change over time; solution and software architecture work inside it.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:1.1.1",
       "term": "Enterprise architecture"
     },
@@ -1782,6 +1995,12 @@
         "data"
       ],
       "definition": "A conceptual model of the main business concepts of the enterprise, their definitions and relationships.",
+      "example": {
+        "source": "book:EA:10.1.1",
+        "text": "The model had 42 concepts in eight subject areas, among them Party, Product, Order and Inventory."
+      },
+      "note": "A conceptual model of the enterprise's main concepts and definitions, not a database design.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:10.1.1",
       "term": "Enterprise information model"
     },
@@ -1790,6 +2009,12 @@
         "architecture"
       ],
       "definition": "A governed streaming platform on which domains publish business events for other domains to consume.",
+      "example": {
+        "source": "book:EA:12.4.1",
+        "text": "Within a year, the backbone carried 23 event streams with an average of four consumers each."
+      },
+      "note": "A shared event streaming platform that domains publish to and consume from.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:12.4.1",
       "term": "Event backbone"
     },
@@ -1810,6 +2035,8 @@
         "architecture"
       ],
       "definition": "Federal Enterprise Architecture Framework: the United States federal government's enterprise architecture framework.",
+      "note": "The US federal enterprise architecture framework; the book uses its reference-model approach as an example.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:3.4.1",
       "term": "FEAF"
     },
@@ -1818,6 +2045,12 @@
         "architecture"
       ],
       "definition": "An operating model of the EA function in which a small core team sets shared methods and standards and domain architects work within business domains.",
+      "example": {
+        "source": "book:EA:2.2.2",
+        "text": "A core of three architects plus domain architects for Commerce, Merchandising and Supply Chain."
+      },
+      "note": "A small central core with architects embedded in domains, sharing one method and repository.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:2.2.2",
       "term": "Federated practice"
     },
@@ -1838,6 +2071,8 @@
         "architecture"
       ],
       "definition": "Measures of the movement of work through a value stream or delivery system, such as flow time, flow load and flow efficiency.",
+      "note": "Flow velocity, time, load, efficiency and distribution of work items, from the Flow Framework.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:9.2.2",
       "term": "Flow metrics"
     },
@@ -1846,6 +2081,12 @@
         "architecture"
       ],
       "definition": "A comparison of baseline and target architectures that identifies what must be added, changed or removed.",
+      "example": {
+        "source": "book:EA:16.2.1",
+        "text": "Comparing four order capture applications with a target of two surfaced 18 interfaces to retire and a change of system of record for returns."
+      },
+      "note": "Compares baseline and target per layer; the gaps become work packages.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:16.2.1",
       "term": "Gap analysis"
     },
@@ -1907,6 +2148,8 @@
         "architecture"
       ],
       "definition": "The temporary team that plans, coordinates and tracks the integration of an acquired business across functions until the end state is reached.",
+      "note": "The temporary office that runs an acquisition integration across functions.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:19.3.7",
       "term": "Integration management office"
     },
@@ -1916,6 +2159,8 @@
         "governance-compliance"
       ],
       "definition": "The international standard for the governance of IT for the organization.",
+      "note": "Principles for the governance of IT by the governing body: evaluate, direct and monitor.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.1.1",
       "term": "ISO/IEC 38500"
     },
@@ -1938,6 +2183,12 @@
         "governance-compliance"
       ],
       "definition": "An Open Group reference architecture for managing the business of IT as a value chain.",
+      "example": {
+        "source": "book:EA:4.3.1",
+        "text": "Mapping eleven technology management tools to IT4IT showed that the portfolio tool and team backlogs shared no identifier."
+      },
+      "note": "The Open Group reference architecture for managing the business of technology.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.3.1",
       "term": "IT4IT"
     },
@@ -1973,6 +2224,12 @@
         "architecture"
       ],
       "definition": "A portfolio approach that funds value streams, limits work in progress and decides with lightweight business cases.",
+      "example": {
+        "source": "book:EA:4.4.2",
+        "text": "The Order Orchestration improvement became an enabler epic with a lean business case in the commerce portfolio."
+      },
+      "note": "Funds value streams instead of projects and limits work in progress; architecture enters through enablers and guardrails.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.4.2",
       "term": "Lean portfolio management"
     },
@@ -2007,6 +2264,8 @@
         "architecture"
       ],
       "definition": "A model of drivers, assessments, goals, outcomes, principles and requirements that explains why the architecture changes.",
+      "note": "Drivers, assessments, goals, outcomes and requirements, linked so that each change traces to a reason.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:7.2.1",
       "term": "Motivation model"
     },
@@ -2015,6 +2274,12 @@
         "architecture"
       ],
       "definition": "Managing Successful Programmes: a programme management framework organized around tranches and benefits.",
+      "example": {
+        "source": "book:EA:4.5.3",
+        "text": "The acquisition integration ran as an MSP programme with three tranches, each matching a transition architecture."
+      },
+      "note": "Managing Successful Programmes, a programme management method with tranches, blueprints and benefits.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.5.3",
       "term": "MSP"
     },
@@ -2023,6 +2288,8 @@
         "architecture"
       ],
       "definition": "NATO Architecture Framework.",
+      "note": "The NATO architecture framework, a grid of viewpoints; cited as a defence example.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:3.4.2",
       "term": "NAF"
     },
@@ -2031,6 +2298,12 @@
         "architecture"
       ],
       "definition": "The way an enterprise organizes processes, data, technology and people to deliver value, including the degree of integration and standardization.",
+      "example": {
+        "source": "book:EA:7.3.3",
+        "text": "The operating model was coordination: shared customer and order data with local store processes."
+      },
+      "note": "In Ross, Weill and Robertson, the degree of business process integration and standardization.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:7.3.3",
       "term": "Operating model"
     },
@@ -2040,6 +2313,8 @@
         "governance-compliance"
       ],
       "definition": "The ability of an organization to prevent, adapt to, respond to, recover from and learn from operational disruption.",
+      "note": "Set by important business services and impact tolerances, and tested with severe but plausible scenarios.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:15.6.1",
       "term": "Operational resilience"
     },
@@ -2130,6 +2405,12 @@
         "architecture"
       ],
       "definition": "The analysis of event logs from information systems to discover and measure how processes actually run.",
+      "example": {
+        "source": "book:EA:9.3.4",
+        "text": "Process mining on order and ERP event logs found that 14% of online orders needed a manual sourcing correction."
+      },
+      "note": "Discovers and checks real process flows from event logs.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:9.3.4",
       "term": "Process mining"
     },
@@ -2138,6 +2419,12 @@
         "architecture"
       ],
       "definition": "Organizing and funding work around persistent products and teams rather than temporary projects.",
+      "example": {
+        "source": "book:EA:20.2.2",
+        "text": "The retailer moved three domains to a catalogue of 31 products linked to capabilities."
+      },
+      "note": "Long-lived teams own products and outcomes, funded continuously rather than by project.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:20.2.2",
       "term": "Product orientation"
     },
@@ -2146,6 +2433,8 @@
         "architecture"
       ],
       "definition": "A generic, reusable model of a domain, such as processes, data or technology, adapted by an enterprise as a starting point.",
+      "note": "A generic model of a domain that an enterprise adapts and maps, keeping the version it started from.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:4.7.4",
       "term": "Reference model"
     },
@@ -2176,6 +2465,12 @@
         "architecture"
       ],
       "definition": "The governance of software-as-a-service subscriptions, including onboarding, identity, data, cost and exit.",
+      "example": {
+        "source": "book:EA:11.5.1",
+        "text": "Discovery from single sign-on and expense data found 63 SaaS subscriptions not in the inventory."
+      },
+      "note": "Keeps SaaS in the inventory with owners, contracts, data and exit terms.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:11.5.1",
       "term": "SaaS management"
     },
@@ -2216,6 +2511,8 @@
         "security"
       ],
       "definition": "Technology acquired or built without the knowledge or approval of the IT function.",
+      "note": "Technology used without the knowledge of the technology function; discovered, then registered, replaced or cancelled.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:11.5.2",
       "term": "Shadow IT"
     },
@@ -2292,6 +2589,15 @@
         "architecture"
       ],
       "definition": "A description of the future state of the architecture that the enterprise intends to reach.",
+      "example": {
+        "source": "book:EA:16.1.2",
+        "text": "A three-year strategic target at application level, reviewed yearly, plus segment targets reviewed twice a year."
+      },
+      "not_confused_with": [
+        "baseline-architecture"
+      ],
+      "note": "The intended future state; held at different levels of detail and revised as strategy changes.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:16.1.2",
       "term": "Target architecture"
     },
@@ -2344,6 +2650,12 @@
         "architecture"
       ],
       "definition": "A visual catalogue of technologies classified in rings such as adopt, trial, assess and hold.",
+      "example": {
+        "source": "book:EA:13.2.2",
+        "text": "The first radar had 68 entries from two workshops with the engineering community and was republished every six months."
+      },
+      "note": "Shows technologies by ring (adopt, trial, assess, hold); it communicates the standards, it does not replace them.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:13.2.2",
       "term": "Technology radar"
     },
@@ -2352,6 +2664,12 @@
         "architecture"
       ],
       "definition": "A taxonomy of technology services and building blocks used to classify and govern technologies.",
+      "example": {
+        "source": "book:EA:13.1.1",
+        "text": "The TRM had eight top-level categories and 46 subcategories."
+      },
+      "note": "A taxonomy of technology services used to classify products and find overlaps.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:13.1.1",
       "term": "Technology reference model (TRM)"
     },
@@ -2360,6 +2678,12 @@
         "architecture"
       ],
       "definition": "A portfolio classification into tolerate, invest, migrate and eliminate, based on business and technical fit.",
+      "example": {
+        "source": "book:EA:11.2.3",
+        "text": "The TIME model gave 31 invest, 64 tolerate, 27 migrate and 28 eliminate."
+      },
+      "note": "Tolerate, invest, migrate, eliminate, set from business and technical fit.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:11.2.3",
       "term": "TIME"
     },
@@ -2392,6 +2716,8 @@
         "architecture"
       ],
       "definition": "Transitional service agreement: an agreement under which one party continues to provide services to another for a period after a divestiture.",
+      "note": "Transition service agreement; the seller runs services for a carved-out business for a limited period.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:19.3.4",
       "term": "TSA"
     },
@@ -2417,6 +2743,12 @@
         "architecture"
       ],
       "definition": "A lean technique for drawing the steps, delays and information flows of a value stream to find waste.",
+      "example": {
+        "source": "book:EA:9.2.1",
+        "text": "The ship-from-store order took about 52 hours of lead time for 21 minutes of process time."
+      },
+      "note": "Maps lead time, process time and quality (%C&A) along a flow to find waste.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:9.2.1",
       "term": "Value stream mapping"
     },
@@ -2425,6 +2757,12 @@
         "architecture"
       ],
       "definition": "A specification of the conventions for constructing and using a view to address particular stakeholder concerns.",
+      "example": {
+        "source": "book:EA:5.3.1",
+        "text": "Four core viewpoints were published on an internal portal, generated nightly from the repository."
+      },
+      "note": "The conventions for building views for a set of concerns (ISO/IEC/IEEE 42010); a view applies a viewpoint.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:5.3.1",
       "term": "Viewpoint"
     },
@@ -2433,6 +2771,12 @@
         "architecture"
       ],
       "definition": "A map of a value chain positioned by the evolution of each component, used to inform strategic choices.",
+      "example": {
+        "source": "book:EA:7.4.1",
+        "text": "The value chain for reliable delivery placed order orchestration and stock visibility in the custom-built stage."
+      },
+      "note": "Places components of a value chain on an evolution axis to decide what to build, buy or consume.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:7.4.1",
       "term": "Wardley map"
     },
@@ -2441,6 +2785,12 @@
         "architecture"
       ],
       "definition": "A set of related changes grouped for planning and delivery on a roadmap.",
+      "example": {
+        "source": "book:EA:16.3.1",
+        "text": "The 22 order management gaps were grouped into five work packages."
+      },
+      "note": "A set of actions that closes gaps; work packages are sequenced into transition architectures.",
+      "reviewed": "2026-12-29",
       "source": "book:EA:16.3.1",
       "term": "Work package"
     },
