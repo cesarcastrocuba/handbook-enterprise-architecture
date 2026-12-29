@@ -10,7 +10,7 @@ information, applications and technology and of the relationships between them. 
 can explain an idea, but only a model held in a repository can answer questions such as which
 applications support a capability, which business services depend on a data centre or what an
 initiative will change. This chapter explains how to define the metamodel that structures those
-models, how to use the ArchiMate language, how to communicate through viewpoints, how to build and
+models, how to use the [ArchiMate]{source=archimate-3-2} language, how to communicate through viewpoints, how to build and
 populate the repository, how to keep its data trustworthy and how to manage parts of the enterprise
 model as code. Choosing the framework that frames this work is the subject of Chapter 3.
 
@@ -61,9 +61,9 @@ are linked in a consistent way.
 ### 5.1.2 Published Content Frameworks
 
 **Definition.** Published content frameworks are reference metamodels and artifact sets from enterprise
-architecture frameworks and languages, such as the TOGAF Architecture Content Framework and its
-metamodel, the ArchiMate metamodel, and the metamodels of DoDAF, the NATO Architecture Framework and the
-Unified Architecture Framework.
+architecture frameworks and languages, such as the [TOGAF]{source=togaf-10-fundamental-content} Architecture Content Framework and its
+metamodel, the [ArchiMate]{source=archimate-3-2} metamodel, and the metamodels of [DoDAF]{source=dodaf-2-02}, the [NATO Architecture Framework]{source=nato-architecture-framework-4} and the
+[Unified Architecture Framework]{source=omg-uaf}.
 
 **Purpose.** They provide a tested starting point, a shared vocabulary with tool vendors and other
 enterprises, and a basis for training.
@@ -112,7 +112,7 @@ owner.
 **Why it is needed.** Uncontrolled metamodel changes leave half-populated attributes and broken reports.
 Controlled changes keep the repository coherent while it grows with the practice.
 
-**Example.** The reference retailer's metamodel started from the ArchiMate core concepts with
+**Example.** The reference retailer's metamodel started from the [ArchiMate]{source=archimate-3-2} core concepts with
 twelve element types in use and fourteen relationship types. Each application carried twelve mandatory
 attributes, including owner, lifecycle state, criticality, hosting and annual cost. When the
 operational-resilience regulation arrived, the metamodel was extended with an important business
@@ -132,13 +132,13 @@ Choose the starting point for the metamodel.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | ArchiMate core, tailored | Most enterprises using an ArchiMate tool | Shared language and tooling; must restrict to the concepts in use |
-| TOGAF content metamodel, tailored | Practices following the ADM closely | Close fit with ADM artifacts; less precise notation |
+| [TOGAF]{source=togaf-10-fundamental-content} content metamodel, tailored | Practices following the ADM closely | Close fit with ADM artifacts; less precise notation |
 | Own minimal metamodel | Small practice; inventory-focused tools | Fast and simple; harder to exchange models and train staff |
 :::
 
 ## 5.2 ArchiMate Modelling {#sec-archimate}
 
-ArchiMate is the open modelling language for enterprise architecture published by The Open Group. It
+[ArchiMate]{source=archimate-3-2} is the open modelling language for enterprise architecture published by The Open Group. It
 provides a uniform set of concepts and relationships for describing strategy, business, applications,
 technology and change, and a graphical notation that tools implement consistently.
 
@@ -146,7 +146,7 @@ technology and change, and a graphical notation that tools implement consistentl
 
 ### 5.2.1 Structure of the Language
 
-**Definition.** ArchiMate defines generic concepts — active structure elements that perform behaviour,
+**Definition.** [ArchiMate]{source=archimate-3-2} defines generic concepts — active structure elements that perform behaviour,
 behaviour elements, passive structure elements that are acted upon — and specializes them across
 strategy, business, application, technology and physical concerns, together with motivation and
 implementation and migration concepts.
@@ -168,7 +168,7 @@ architecture diagrams: boxes and lines whose meaning only the author knows.
 
 ### 5.2.2 ArchiMate 4
 
-**Definition.** ArchiMate 4 is the next major version of the specification, announced by The Open Group
+**Definition.** [ArchiMate 4]{source=archimate-4} is the next major version of the specification, announced by The Open Group
 in 2026. It simplifies the language, reducing it from about sixty concepts in version 3.2 to forty-two by
 generalizing concepts so that one idea can be applied consistently across domains, while keeping strong
 user-level compatibility.
@@ -182,7 +182,7 @@ specification itself, because early commentary was based on draft snapshots that
 publication.
 
 **Why it is needed.** Enterprises choosing or renewing a modelling tool should check its support for
-ArchiMate 4 and plan model conversion. Because most enterprises already use only a subset of version 3.2,
+[ArchiMate]{source=archimate-3-2} 4 and plan model conversion. Because most enterprises already use only a subset of version 3.2,
 the practical impact is usually smaller than the change in concept count suggests.
 
 ### 5.2.3 Modelling Conventions
@@ -214,7 +214,7 @@ model notations, and the C4 model for software structure.
 must connect to them without replacing them.
 
 **What it includes.** A rule for each notation: which kind of model it is used for, who owns it and how
-it links to the enterprise model — for example, a BPMN process model linked to the ArchiMate business
+it links to the enterprise model — for example, a BPMN process model linked to the [ArchiMate]{source=archimate-3-2} business
 process with the same identifier, or a C4 container diagram linked to the application component in the
 repository.
 
@@ -237,7 +237,7 @@ that depends on it. Gap analysis, which compares a baseline and a target plateau
 added, changed and removed. Coverage analysis, such as capabilities without supporting applications or
 applications without capabilities. Roll-up of cost, risk or technical debt from technology through
 applications to capabilities. Lankhorst's *Enterprise Architecture at Work* describes quantitative
-analysis techniques, such as performance and cost propagation, on ArchiMate models.
+analysis techniques, such as performance and cost propagation, on [ArchiMate]{source=archimate-3-2} models.
 
 **Why it is needed.** Executives value the architecture practice for the answers it gives, not for its
 diagrams. Each recurring question that becomes a query makes the repository more valuable and gives
@@ -278,7 +278,7 @@ executives and how to keep views generated from the model rather than drawn by h
 
 ### 5.3.1 Viewpoints and Views
 
-**Definition.** Following ISO/IEC/IEEE 42010, a viewpoint is a specification of the conventions for
+**Definition.** Following [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010}, a viewpoint is a specification of the conventions for
 constructing and using a view to address specific concerns of specific stakeholders; a view is an
 instance of a viewpoint for a particular subject.
 
@@ -287,7 +287,7 @@ relationships and visual conventions that answer a concern.
 
 **What it includes.** For each viewpoint: name, stakeholders, concerns, model kinds and elements
 included, notation and visual encoding, typical questions answered and the decisions it supports.
-ArchiMate offers a library of example viewpoints, and Chapter 3 describes how 42010 frames them.
+[ArchiMate]{source=archimate-3-2} offers a library of example viewpoints, and Chapter 3 describes how 42010 frames them.
 
 **Why it is needed.** Without defined viewpoints, every view is designed from scratch and stakeholders
 see different representations of the same facts in each meeting.
@@ -382,7 +382,7 @@ the architecture artifacts, standards, decisions and reference material of the p
 **Purpose.** It is the single place where the enterprise's architecture can be found, queried and
 trusted.
 
-**What it includes.** Following the TOGAF Standard, an architecture repository typically contains the
+**What it includes.** Following the [TOGAF Standard]{source=togaf-10-fundamental-content}, an architecture repository typically contains the
 architecture metamodel, the architecture capability (charter, processes, roles), the architecture
 landscape at strategic, segment and capability levels, the standards information base, reference
 libraries, the governance log of decisions and compliance assessments, and architecture requirements.
@@ -455,19 +455,19 @@ databases with architecture extensions, and model-as-code approaches.
 needs, at a cost and complexity the enterprise can sustain.
 
 **What it includes.** Evaluation criteria: metamodel flexibility; support for the modelling language and
-its versions, including ArchiMate 4; import and synchronization interfaces; query and reporting; view
+its versions, including [ArchiMate 4]{source=archimate-4}; import and synchronization interfaces; query and reporting; view
 generation and portal publication; access control; model exchange formats such as the Open Group
-ArchiMate Model Exchange File Format; and total cost. A proof of concept with the enterprise's own data
+[ArchiMate]{source=archimate-3-2} Model Exchange File Format; and total cost. A proof of concept with the enterprise's own data
 and questions.
 
 **Market examples (as of December 2026).**
 
 | Kind | Examples | Strength |
 | :--- | :--- | :--- |
-| Dedicated enterprise architecture management tools | Ardoq, Avolution ABACUS, Bizzdesign Horizzon, MEGA HOPEX, Orbus iServer, SAP LeanIX | Inventories, surveys, analysis and portals for many contributors |
-| General modelling tools | Archi (open source), Sparx Systems Enterprise Architect, Visual Paradigm | Rich ArchiMate and UML modelling at low cost |
+| Dedicated enterprise architecture management tools | [Ardoq]{product=ardoq}, [Avolution ABACUS]{product=avolution-abacus}, [Bizzdesign Horizzon]{product=bizzdesign-horizzon}, [MEGA HOPEX]{product=mega-hopex}, [Orbus iServer]{product=orbus-iserver}, [SAP LeanIX]{product=sap-leanix} | Inventories, surveys, analysis and portals for many contributors |
+| General modelling tools | [Archi]{product=archi} (open source), [Sparx Systems Enterprise Architect]{product=sparx-enterprise-architect}, [Visual Paradigm]{product=visual-paradigm} | Rich ArchiMate and UML modelling at low cost |
 | Configuration databases with architecture features | Service management platforms with application portfolio modules | Close to operational data; weak in modelling |
-| Models as code | Structurizr; ArchiMate exchange files in version control | Reviews and checks like software (Section 5.6) |
+| Models as code | [Structurizr]{product=structurizr}; ArchiMate exchange files in version control | Reviews and checks like software (Section 5.6) |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -790,7 +790,7 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 
 | Fact | Value |
 | :--- | :--- |
-| Metamodel | ArchiMate core, 12 element types in use, 14 relationship types, 21 concepts in conventions |
+| Metamodel | [ArchiMate]{source=archimate-3-2} core, 12 element types in use, 14 relationship types, 21 concepts in conventions |
 | Mandatory application attributes | 12 |
 | Applications with business and technical owners | 150 of 150 |
 | Interfaces harvested from catalogues | 412 (17 unresolved endpoints corrected) |
@@ -805,7 +805,7 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 - Every element type, attribute and relationship in the metamodel traces to a question or decision.
 - The metamodel has a version, a change log and an owner.
 - Modelling conventions define the concepts in use, naming, granularity and layout.
-- The impact of ArchiMate 4 on models and tools has been assessed.
+- The impact of [ArchiMate 4]{source=archimate-4} on models and tools has been assessed.
 - Links by identifier connect ArchiMate models to BPMN, data models and team descriptions.
 - Core viewpoints are defined with stakeholders, concerns and decisions supported.
 - Views for recurring decisions are generated from the repository, not drawn by hand.
@@ -824,7 +824,7 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 
 - A metamodel defines the element types, attributes and relationships the enterprise model may
   contain; it is the schema of the repository.
-- ArchiMate gives a uniform language for strategy, business, applications, technology and change;
+- [ArchiMate]{source=archimate-3-2} gives a uniform language for strategy, business, applications, technology and change;
   choose how formally to model it.
 - Stakeholders need many views of one model; viewpoints define what each view shows, for whom and
   why.
@@ -850,22 +850,31 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
 
 ## 5.9 Further Reading
 
-- The Open Group, *ArchiMate 3.2 Specification* (2022) and *ArchiMate 4 Specification* (2026): the
-  enterprise architecture modelling language.
-- Marc Lankhorst et al., *Enterprise Architecture at Work: Modelling, Communication and Analysis*, 4th
-  edition (2017): the foundations of ArchiMate and model-based analysis.
-- The Open Group, *The TOGAF Standard, 10th Edition* (2025): the Architecture Content Framework,
-  metamodel and architecture repository.
-- ISO/IEC/IEEE 42010:2022: viewpoints, views and architecture descriptions.
-- Paul Clements et al., *Documenting Software Architectures: Views and Beyond* (2002):
-  views and their documentation.
-- Cyrille Martraire, *Living Documentation* (2019): documentation generated from and kept with the
-  system it describes.
-- Gregor Hohpe, *The Software Architect Elevator* (2020): communicating architecture to executives.
-- *Solutions Architecture Handbook*,
-  [Chapter 5](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html):
+<!-- library:further-reading ch05 -->
+- The Open Group. *ArchiMate 3.2 Specification*. 2022. The enterprise architecture modelling
+  language.
+- The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026. The current version of the
+  modelling language.
+- Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
+  Springer, 4th edition, 2017. The foundations of ArchiMate and model-based analysis.
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025. The
+  Architecture Content Framework, metamodel and architecture repository.
+- ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
+  Viewpoints, views and architecture descriptions.
+- Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley, 2002.
+  Views and their documentation.
+- Martraire, C. *Living Documentation*. Addison-Wesley, 2019. Documentation generated from and kept
+  with the system it describes.
+- Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020. Communicating architecture to
+  executives.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  5](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html):
   views and documentation practice for a solution.
-- *Software Architecture Handbook*,
-  [Chapter 22](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html):
+- *Software Architecture Handbook*, [Chapter
+  22](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html):
   architecture as code within a system.
-- Section 5.5 in the data trilogy: *Data Governance Handbook*, [Section 7.2, Rules, Thresholds and Critical Data Elements]({DG:7.2}).
+- Section 5.5 in the data trilogy: *Data Governance Handbook*, [Section 7.2, Rules, Thresholds and
+  Critical Data Elements]({DG:7.2}).

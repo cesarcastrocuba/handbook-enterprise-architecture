@@ -1,0 +1,532 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: EA
+references:
+  groups:
+    enterprise-architecture-foundations-and-practice:
+    - bass-2021-software-architecture-practice
+    - hohpe-2020-software-architect-elevator
+    - kotusev-2021-practice-enterprise-architecture
+    - lapalme-2012-three-schools
+    - ross-2006-enterprise-architecture-as
+    - zachman-1987-framework-information-systems
+    - harmel-law-2024-facilitating-software-architecture
+    enterprise-architecture-frameworks-and-standards:
+    - iso-iec-ieee-42010
+    - iso-iec-ieee-42020
+    - iso-iec-ieee-42030
+    - nato-architecture-framework-4
+    - omg-uaf
+    - omb-2013-feaf-2
+    - togaf-10-fundamental-content
+    - togaf-10-series-guides
+    - dodaf-2-02
+    adjacent-frameworks-and-bodies-of-knowledge:
+    - axelos-itil-4
+    - axelos-2020-msp-5
+    - business-architecture-guild-business-architecture-body
+    - dama-international-2017-dama-dmbok-data
+    - iiba-2015-business-analysis-body
+    - isaca-2018-cobit-2019-introduction
+    - isaca-2018-cobit-2019-framework
+    - iso-iec-20000-1
+    - iso-iec-38500
+    - peoplecert-2026-itil-5
+    - peoplecert-2023-prince2-7
+    - pmi-2021-pmbok-guide-7
+    - pmi-2025-pmbok-guide-8
+    - safe-6-0
+    - it4it-3-0-1
+    - apqc-process-classification-framework
+    - omg-arts-retail-standards
+    - bian-banking-industry-architecture
+    - tm-forum-open-digital-architecture
+    modelling-repository-and-principles:
+    - clements-2002-documenting-software-architectures
+    - lankhorst-2017-enterprise-architecture-work
+    - martraire-2019-living-documentation
+    - ray-2024-policy-as-code
+    - archimate-3-2
+    - archimate-4
+    strategy-and-business-architecture:
+    - khononov-2022-learning-domain-driven
+    - object-management-group-business-motivation-model
+    - osterwalder-2010-business-model-generation
+    - rumelt-2011-good-strategy-bad
+    - the-open-group-togaf-business-capabilities
+    - the-open-group-togaf-value-streams
+    - ulrich-2010-business-architecture
+    - wardley-wardley-maps
+    value-streams-processes-and-flow:
+    - kersten-2018-project-product
+    - martin-2013-value-stream-mapping
+    - object-management-group-business-process-model
+    - object-management-group-decision-model-notation
+    - van-der-aalst-2016-process-mining
+    information-and-data-architecture:
+    - bellemare-2023-building-event-driven
+    - dehghani-2022-data-mesh-delivering
+    - iso-iec-27701
+    - reis-2022-fundamentals-data-engineering
+    - strengholt-2023-data-management-scale
+    - tranquillin-2023-architecting-data-machine
+    - kleppmann-2026-designing-data-intensive
+    - eu-digital-product-passport
+    - eu-regulation-2024-1781
+    - eu-regulation-2023-1542
+    applications-integration-and-technology:
+    - bellemare-2020-building-event-driven
+    - fernando-2023-solution-architecture-patterns
+    - hohpe-2003-enterprise-integration-patterns
+    - jacobson-2012-apis-strategy
+    - lemaire-2021-refactoring-scale
+    - winters-2020-software-engineering-google
+    - eclipse-dataspace-protocol-1-0
+    - dssc-data-spaces-blueprint
+    cloud-platforms-and-cost:
+    - briggs-2017-enterprise-cloud-strategy
+    - davis-2019-cloud-native-patterns
+    - finops-framework
+    - hohpe-2024-platform-strategy-innovation
+    - salatino-2024-platform-engineering-kubernetes
+    - storment-2023-cloud-finops
+    - fournier-2024-platform-engineering-technical
+    security-risk-and-resilience:
+    - cisa-zero-trust-maturity-model-2
+    - iso-22301
+    - iso-31000
+    - iso-iec-27001
+    - nist-csf-2
+    - nist-sp-800-207
+    - rais-2024-zero-trust-networks
+    - eu-regulation-2022-2554
+    - sherwood-2005-enterprise-security-architecture
+    - tarandach-2020-threat-modeling-practical
+    - togaf-guide-risk-security
+    planning-investment-and-governance:
+    - kaplan-1996-balanced-scorecard-translating
+    - newman-2019-monolith-microservices
+    - nord-2003-integrating-atam-cbam
+    transformation-organization-and-measurement:
+    - brooks-1975-mythical-man-month
+    - cohn-2009-succeeding-agile
+    - forsgren-2018-accelerate-science-lean
+    - hiatt-2006-adkar-model-change
+    - kotter-1996-leading-change
+    - skelton-2025-team-topologies-organizing
+    - westrum-2004-typology-cultures
+    - ciceri-2022-software-architecture-metrics
+    - dora-2025-state-ai-assisted
+    - tune-2024-architecture-modernization-socio
+    enterprise-ai:
+    - barrett-2025-responsible-software-engineering
+    - berryman-2025-prompt-engineering-llms
+    - etsi-en-304-223
+    - iso-iec-23894
+    - iso-iec-42001
+    - iso-iec-42005
+    - nist-2023-artificial-intelligence-risk
+    - nist-2024-artificial-intelligence-risk
+    - nist-2024-secure-software-development
+    - ogsp-2025-owasp-top-10
+    - ogsp-2026-owasp-top-10
+    - eu-regulation-2024-1689
+    - huyen-2025-ai-engineering-building
+    sustainability-ethics-and-accessibility:
+    - currie-2024-building-green-software
+    - eu-directive-2019-882
+    - eu-directive-2022-2464
+    - etsi-2026-en-301-549
+    - green-software-foundation-guidance
+    - iso-iec-21031
+    - w3c-2023-web-content-accessibility
+    - ghg-protocol-corporate-standard
+    documentation-for-the-market-examples:
+    - aws-cloud-adoption-framework
+    - aws-european-sovereign-cloud
+    - european-commission-cloud-sovereignty-framework
+    - google-cloud-adoption-framework
+    - google-sovereign-cloud-documentation
+    - microsoft-cloud-adoption-framework
+    - microsoft-sovereign-cloud
+    - anssi-secnumcloud
+    - market-ea-vendors
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        acmm: 21.1.2
+        acquisition-integration: 19.3.3, 16.7
+        adm: 3.1.2
+        ai-act: 22.3.3
+        ai-inventory: 22.2.1
+        aims: 22.3.2
+        ai-platform: 22.4.1
+        api-product: 12.3.2
+        application-inventory: 11.1.3
+        application-portfolio-management: 11.2.3
+        apqc-pcf: 4.7.1
+        archimate: 5.2.1
+        architecture-board: 18.1.2
+        architecture-brief: 2.4.2, 3.8
+        architecture-contract: 18.3.1
+        architecture-repository: 5.4.1
+        architecture-roadmap: 16.5.1
+        architecture-vision: 7.5.3
+        arts: 4.7.2
+        authoritative-source: 5.4.2, 10.2.2
+        babok: 4.6.2
+        baseline-architecture: 16.1.1
+        benefits-map: 17.3.2
+        bian: 4.7.3
+        bizbok-acronym: 4.6.1
+        architecture-bridge: 16.4.3
+        building-block: 13.1.2
+        business-attribute-profile: 15.1.2
+        business-capability: 8.1.1
+        business-model-canvas: 7.3.1
+        business-scenario: 7.5.2
+        capability-map: 8.2.3
+        capability-based-planning: 8.4.1
+        carbon-aware-computing: 23.2.9
+        carve-out: 19.3.4
+        cmdb-acronym: 4.2.4, 5.4.2
+        cobit-acronym: 4.1.2
+        cognitive-load: 20.3.3
+        common-control-framework: 15.5.2
+        community-of-practice: 13.2.5, 20.5.2
+        concentration-risk: 14.3.2
+        conway-s-law: 20.3.1
+        critical-data-element: 10.5.2
+        csrd: 23.1.3
+        dama-dmbok: 4.6.3
+        data-domain: 10.2.1
+        data-mesh: 10.3.2
+        data-product: 10.3.3
+        data-space: 12.6.5
+        decision-rights-matrix: 18.1.5
+        design-authority: 18.1.3
+        digital-product-passport: 10.4.5
+        architecture-dispensation: 6.5.1
+        domain-council: 18.1.4
+        business-driver: 7.2.3
+        ea-function: 2.1.1
+        early-warning-indicator: 19.5.7
+        enabling-team: 20.3.2
+        enterprise-architecture: 1.1.1
+        enterprise-information-model: 10.1.1
+        event-backbone: 12.4.1
+        exit-plan: 14.3.4
+        feaf: 3.4.1
+        federated-practice: 2.2.2
+        finops: 14.5.1
+        flow-metrics: 9.2.2, 21.3.2
+        gap-analysis: 16.2.1
+        guardrail: 6.4.1
+        capability-heat-map: 8.3.3
+        impact-tolerance: 15.6.1
+        important-business-service: 15.6.1
+        standards-catalogue: 13.2.1
+        integration-management-office: 19.3.7
+        iso-iec-38500: 4.1.1
+        iso-iec-ieee-42010: 3.5.1
+        it4it: 4.3.1
+        itil: 4.2.1
+        landing-zone: 14.2.2
+        lean-portfolio-management: 4.4.2, 17.5.3
+        mdm: 10.4.2
+        metamodel: 5.1.1
+        motivation-model: 7.2.1
+        msp: 4.5.3
+        naf: 3.4.2
+        operating-model: 7.3.3, 20.1.1
+        operational-resilience: 15.6.1
+        paved-road: 6.4.2
+        platform-as-a-product: 14.4.1
+        platform-team: 20.3.2
+        policy-as-code: 6.4.5
+        principle: 6.1.1
+        process-mining: 9.3.4
+        product-orientation: 20.2.2
+        application-rationalization: 11.3.1
+        reference-model: 4.7.4
+        risk-appetite: 15.2.2
+        saas-management: 11.5.1
+        sabsa: 15.1.1
+        safe: 4.4.1
+        shadow-it: 11.5.2
+        software-carbon-intensity: 23.2.2
+        standard: 6.1.3
+        strangler-fig: 19.2.2
+        stream-aligned-team: 20.3.2
+        target-architecture: 16.1.2
+        tco: 17.4.1
+        team-topologies: 20.3.2
+        technical-debt: 13.6.1
+        technology-radar: 13.2.2
+        technology-reference-model: 13.1.1
+        time-model: 11.2.3
+        togaf-acronym: 3.1.1
+        transition-architecture: 16.4.1
+        tsa: 19.3.4
+        value-stream: 9.1.1
+        value-stream-mapping: 9.2.1
+        viewpoint: 5.3.1
+        wardley-map: 7.4.1
+        work-package: 16.3.1
+        zachman-framework: 3.3.1
+        zero-trust: 15.3.1
+      caption: Glossary of terms and acronyms
+further_reading:
+  groups:
+    ch01:
+    - togaf-10-fundamental-content: The definition of enterprise architecture, the architecture domains
+        and the Architecture Development Method.
+    - ross-2006-enterprise-architecture-as: Operating models and the foundation for execution.
+    - kotusev-2021-practice-enterprise-architecture: An evidence-based account of how enterprise architecture
+        is practised in real organizations.
+    - lapalme-2012-three-schools: The IT architecting, integrating and ecological adaptation schools.
+    - zachman-1987-framework-information-systems: The origin of classification frameworks for architecture
+        descriptions.
+    - hohpe-2020-software-architect-elevator: The architect's role in connecting the executive suite with
+        the engine room.
+    - bass-2021-software-architecture-practice: Architecture and business goals, as seen from the system
+        level.
+    ch02:
+    - kotusev-2021-practice-enterprise-architecture: How enterprise architecture functions are organized
+        and engaged in practice.
+    - togaf-10-fundamental-content: The Preliminary Phase and the establishment of an architecture capability.
+    - hohpe-2020-software-architect-elevator: The architect's role between executives and engineers, and
+        the organizational side of architecture.
+    - skelton-2025-team-topologies-organizing: Team types and interaction modes, relevant to embedded
+        and enabling architecture roles.
+    - harmel-law-2024-facilitating-software-architecture: The advice process and decentralized architecture
+        decisions.
+    ch03:
+    - togaf-10-fundamental-content: The Architecture Development Method, its techniques and the architecture
+        content framework.
+    - togaf-10-series-guides: Guidance on business architecture, security, agile delivery and other topics.
+    - zachman-1987-framework-information-systems: The origin of the framework.
+    - omb-2013-feaf-2: Reference models and the Collaborative Planning Methodology.
+    - dodaf-2-02: Viewpoints and the DM2 metamodel.
+    - nato-architecture-framework-4: The NAF grid of viewpoints.
+    - omg-uaf: Domains, metamodel and modelling language.
+    - iso-iec-ieee-42010: Architecture description.
+    - iso-iec-ieee-42020: Architecture processes.
+    - iso-iec-ieee-42030: Architecture evaluation.
+    - kotusev-2021-practice-enterprise-architecture: The CSVLOD model of enterprise architecture artifacts.
+    ch04:
+    - iso-iec-38500: Principles and the governance model for the governing body.
+    - isaca-2018-cobit-2019-introduction: Design factors, the goals cascade and the governance system.
+    - isaca-2018-cobit-2019-framework: The 40 governance and management objectives.
+    - axelos-itil-4: The service value system and its practices.
+    - peoplecert-2026-itil-5: The product and service lifecycle and practice guidance.
+    - iso-iec-20000-1
+    - it4it-3-0-1: Value streams, functional components and the data metamodel for digital management.
+    - safe-6-0: Lean portfolio management, architectural runway and architecture roles.
+    - cohn-2009-succeeding-agile: Organizational patterns for scaling agile.
+    - pmi-2021-pmbok-guide-7: The principle-based edition.
+    - pmi-2025-pmbok-guide-8: The current edition.
+    - peoplecert-2023-prince2-7: 'Project management method: principles, practices and processes.'
+    - axelos-2020-msp-5: Programme management for transformational change.
+    - business-architecture-guild-business-architecture-body
+    - iiba-2015-business-analysis-body
+    - dama-international-2017-dama-dmbok-data
+    - apqc-process-classification-framework
+    - omg-arts-retail-standards: Retail reference data and process models.
+    - bian-banking-industry-architecture: The banking industry reference architecture.
+    - tm-forum-open-digital-architecture: The telecommunications reference architecture.
+    ch05:
+    - archimate-3-2: The enterprise architecture modelling language.
+    - archimate-4: The current version of the modelling language.
+    - lankhorst-2017-enterprise-architecture-work: The foundations of ArchiMate and model-based analysis.
+    - togaf-10-fundamental-content: The Architecture Content Framework, metamodel and architecture repository.
+    - iso-iec-ieee-42010: Viewpoints, views and architecture descriptions.
+    - clements-2002-documenting-software-architectures: Views and their documentation.
+    - martraire-2019-living-documentation: Documentation generated from and kept with the system it describes.
+    - hohpe-2020-software-architect-elevator: Communicating architecture to executives.
+    ch06:
+    - togaf-10-fundamental-content: Architecture principles, their components and the qualities of a good
+        set.
+    - kotusev-2021-practice-enterprise-architecture: Principles, policies and standards as artifacts and
+        their use in practice.
+    - hohpe-2020-software-architect-elevator: Standards, decisions and the architect's role in making
+        the right thing easy.
+    - ray-2024-policy-as-code: Writing and testing policies as code.
+    ch07:
+    - rumelt-2011-good-strategy-bad: The kernel of strategy.
+    - osterwalder-2010-business-model-generation: The Business Model Canvas.
+    - wardley-wardley-maps: Value chains, evolution, climatic patterns and doctrine.
+    - ross-2006-enterprise-architecture-as: Operating models and the foundation for execution.
+    - archimate-3-2: Motivation and strategy elements.
+    - object-management-group-business-motivation-model: Ends, means, influencers and assessments.
+    - togaf-10-fundamental-content: Phase A, stakeholder management and business scenarios.
+    - bass-2021-software-architecture-practice: Business goals and their influence on architecture.
+    ch08:
+    - business-architecture-guild-business-architecture-body: Capability mapping rules, tiers and the
+        relation between capabilities, value streams and information.
+    - togaf-10-series-guides: Business capabilities and business capability planning within the TOGAF
+        Architecture Development Method.
+    - ulrich-2010-business-architecture: Capability mapping as the basis of business transformation.
+    - kotusev-2021-practice-enterprise-architecture: Business capability models as one of the most widely
+        used artifacts in real EA practices.
+    - archimate-3-2: The capability element and its relationships to value streams, resources and behaviour.
+    - khononov-2022-learning-domain-driven: Subdomains and their relation to business strategy, the counterpart
+        of capabilities inside software design.
+    ch09:
+    - business-architecture-guild-business-architecture-body: Value streams, stages and cross-mapping
+        to capabilities.
+    - the-open-group-togaf-value-streams: Value streams in the context of the TOGAF Standard.
+    - martin-2013-value-stream-mapping: Mapping and improving the flow of work.
+    - kersten-2018-project-product: Flow metrics for technology value streams.
+    - van-der-aalst-2016-process-mining: Discovering and checking processes from event logs.
+    - apqc-process-classification-framework: Reference structure for process architecture.
+    - object-management-group-business-process-model: The process modelling notation.
+    - object-management-group-decision-model-notation: The decision modelling notation.
+    - archimate-3-2: Business processes, actors, roles and value streams.
+    ch10:
+    - dama-international-2017-dama-dmbok-data: Data governance, architecture, master data and quality.
+    - strengholt-2023-data-management-scale: Data distribution, domains and products in large enterprises.
+    - dehghani-2022-data-mesh-delivering: The four principles of data mesh.
+    - bellemare-2023-building-event-driven: Event streams as data products.
+    - reis-2022-fundamentals-data-engineering: The data engineering lifecycle.
+    - tranquillin-2023-architecting-data-machine: Platform patterns and trade-offs.
+    - iso-iec-27701: Requirements and guidance for managing personal data.
+    - kleppmann-2026-designing-data-intensive: Replication, partitioning and consistency in data systems.
+    ch11:
+    - kotusev-2021-practice-enterprise-architecture: Landscapes, inventories and their use in enterprise
+        architecture practice.
+    - togaf-10-fundamental-content: Application architecture, application portfolio catalogues and migration
+        planning.
+    - fernando-2023-solution-architecture-patterns: Patterns for enterprise application landscapes.
+    ch12:
+    - hohpe-2003-enterprise-integration-patterns: The pattern language of messaging and integration.
+    - jacobson-2012-apis-strategy: APIs as business assets.
+    - bellemare-2020-building-event-driven: Event streams as the enterprise's data communication layer.
+    - strengholt-2023-data-management-scale: Integration and data distribution patterns in large enterprises.
+    - fernando-2023-solution-architecture-patterns: Enterprise integration and API patterns.
+    ch13:
+    - togaf-10-fundamental-content: Technology architecture and building blocks.
+    - winters-2020-software-engineering-google: Large-scale change, dependency management and upgrades.
+    - lemaire-2021-refactoring-scale: Planning and executing cross-cutting remediation.
+    - fernando-2023-solution-architecture-patterns: Enterprise technology patterns.
+    ch14:
+    - briggs-2017-enterprise-cloud-strategy: Business framing of cloud adoption.
+    - storment-2023-cloud-finops: Cloud financial management practice.
+    - finops-framework: Principles, phases and capabilities.
+    - davis-2019-cloud-native-patterns: Designing applications that benefit from cloud.
+    - hohpe-2024-platform-strategy-innovation: Internal platforms and harmonization.
+    - salatino-2024-platform-engineering-kubernetes: Building internal platforms from open-source components.
+    - skelton-2025-team-topologies-organizing: Platform teams and interaction modes.
+    - wardley-wardley-maps: Evolution of components and when to consume utilities.
+    - aws-cloud-adoption-framework: A labelled example of a provider adoption framework.
+    - microsoft-cloud-adoption-framework: A labelled example of a provider adoption framework.
+    - google-cloud-adoption-framework: A labelled example of a provider adoption framework.
+    - fournier-2024-platform-engineering-technical: Building and running internal platforms as products.
+    ch15:
+    - sherwood-2005-enterprise-security-architecture: The SABSA framework.
+    - nist-csf-2: Govern, identify, protect, detect, respond and recover.
+    - nist-sp-800-207: Zero trust principles and deployment models.
+    - cisa-zero-trust-maturity-model-2
+    - iso-iec-27001: 'Information security management systems: requirements.'
+    - iso-31000
+    - iso-22301: 'Business continuity management systems: requirements.'
+    - eu-regulation-2022-2554: An example of resilience regulation for financial entities and their ICT
+        providers.
+    - rais-2024-zero-trust-networks: Designing networks and systems under zero trust.
+    - tarandach-2020-threat-modeling-practical: Threat modelling practice for development teams.
+    - togaf-guide-risk-security: Risk and security within the Architecture Development Method.
+    ch16:
+    - togaf-10-fundamental-content: Phases E and F, gap analysis and transition architectures.
+    - togaf-10-series-guides: Guidance on architecture roadmaps and planning.
+    - kotusev-2021-practice-enterprise-architecture: Outlines, landscapes and roadmaps as used in practice.
+    - axelos-2020-msp-5: Tranches, blueprints and benefits.
+    - pmi-2021-pmbok-guide-7: The principle-based edition.
+    - pmi-2025-pmbok-guide-8: The current edition.
+    - archimate-3-2: The implementation and migration layer (work packages, plateaus, gaps, deliverables).
+    - newman-2019-monolith-microservices: Incremental migration patterns such as the strangler fig.
+    ch17:
+    - kersten-2018-project-product: Flow metrics and the move from project to product funding.
+    - storment-2023-cloud-finops: Cloud financial management and unit economics.
+    - nord-2003-integrating-atam-cbam
+    - safe-6-0: Lean portfolio management, lean business cases and participatory budgeting.
+    - axelos-2020-msp-5: Benefits management and tranches.
+    - isaca-2018-cobit-2019-framework: Management objectives APO05 (Managed Portfolio) and APO06 (Managed
+        Budget and Costs).
+    - kotusev-2021-practice-enterprise-architecture: Enterprise architecture in investment and initiative
+        processes.
+    ch18:
+    - togaf-10-fundamental-content: Architecture governance, the architecture board, compliance and contracts.
+    - isaca-2018-cobit-2019-framework: APO03 (Managed Enterprise Architecture) and the governance system.
+    - iso-iec-38500
+    - axelos-itil-4: Change enablement and service configuration management.
+    - peoplecert-2026-itil-5: The current edition of the service management guidance.
+    - it4it-3-0-1: The value streams connecting strategy, delivery and operations.
+    - iso-iec-ieee-42020: Architecture processes.
+    - iso-iec-ieee-42030: Architecture evaluation.
+    - ray-2024-policy-as-code: Writing, testing and enforcing policies as code.
+    - kotusev-2021-practice-enterprise-architecture: How architecture decisions are governed in practice.
+    ch19:
+    - ulrich-2010-business-architecture: Capability-based transformation planning.
+    - newman-2019-monolith-microservices: Incremental decomposition patterns.
+    - lemaire-2021-refactoring-scale: Planning and running large code changes.
+    - brooks-1975-mythical-man-month: Coordination costs and the limits of adding people.
+    - briggs-2017-enterprise-cloud-strategy: Modernization as part of a cloud strategy.
+    - kotter-1996-leading-change: The eight-step process for leading organizational change.
+    - hiatt-2006-adkar-model-change: Awareness, desire, knowledge, ability and reinforcement in individual
+        change.
+    - axelos-2020-msp-5: Transformation programmes and tranches.
+    - tune-2024-architecture-modernization-socio: Aligning modernization with strategy, domains and teams.
+    ch20:
+    - ross-2006-enterprise-architecture-as: Operating models, the foundation for execution and architecture
+        maturity stages.
+    - skelton-2025-team-topologies-organizing: Team types, interaction modes and cognitive load.
+    - kersten-2018-project-product: Product orientation and flow.
+    - forsgren-2018-accelerate-science-lean: Delivery performance and culture.
+    - winters-2020-software-engineering-google: Engineering culture and practices at scale.
+    - cohn-2009-succeeding-agile: Organizational change for agile delivery.
+    - westrum-2004-typology-cultures: Pathological, bureaucratic and generative cultures.
+    ch21:
+    - forsgren-2018-accelerate-science-lean: Delivery performance measures and their relationship to architecture
+        and culture.
+    - kersten-2018-project-product: Flow metrics and the flow framework.
+    - togaf-10-series-guides: Architecture maturity models, including the Architecture Capability Maturity
+        Model.
+    - isaca-2018-cobit-2019-framework: Capability levels and APO03 (Managed Enterprise Architecture).
+    - kotusev-2021-practice-enterprise-architecture: What successful practices have in common and the
+        limits of maturity models.
+    - kaplan-1996-balanced-scorecard-translating: Balanced performance measurement.
+    - ciceri-2022-software-architecture-metrics: Measures and fitness functions for architecture.
+    - dora-2025-state-ai-assisted: Delivery performance and the effect of AI assistance on it.
+    ch22:
+    - nist-2023-artificial-intelligence-risk: Govern, map, measure and manage AI risks.
+    - nist-2024-artificial-intelligence-risk: Risks specific to generative AI and suggested actions.
+    - iso-iec-42001
+    - iso-iec-23894
+    - iso-iec-42005
+    - eu-regulation-2024-1689: The AI Act, as amended by the Digital Omnibus on AI.
+    - ogsp-2026-owasp-top-10: The main risks of applications built on large language models.
+    - ogsp-2025-owasp-top-10: The main risks of agentic applications.
+    - etsi-en-304-223: Baseline cyber security requirements for AI models and systems.
+    - nist-2024-secure-software-development: Secure development practices for generative AI and dual-use
+        foundation models.
+    - tranquillin-2023-architecting-data-machine: Data and machine learning platforms on public clouds.
+    - barrett-2025-responsible-software-engineering: Case studies of responsible engineering practice.
+    - berryman-2025-prompt-engineering-llms: Building applications on large language models.
+    - huyen-2025-ai-engineering-building: Building, evaluating and operating applications on foundation
+        models.
+    ch23:
+    - currie-2024-building-green-software: Principles and practices of green software.
+    - iso-iec-21031
+    - green-software-foundation-guidance
+    - ghg-protocol-corporate-standard: Corporate greenhouse gas accounting, with the Scope 2 and Scope
+        3 standards.
+    - eu-directive-2022-2464: Corporate sustainability reporting, as amended by Omnibus I, with the European
+        Sustainability Reporting Standards.
+    - w3c-2023-web-content-accessibility
+    - eu-directive-2019-882: The European Accessibility Act.
+    - etsi-2026-en-301-549: Accessibility requirements for ICT products and services.
+    - barrett-2025-responsible-software-engineering: Responsible engineering in practice.

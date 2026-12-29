@@ -40,7 +40,7 @@ can be analysed category by category.
 
 **Definition.** A technology reference model is a taxonomy of technology services and categories, from
 infrastructure through platforms to engineering and operations tools, against which the enterprise's
-technologies and standards are classified. Earlier versions of the TOGAF Standard published a generic
+technologies and standards are classified. Earlier versions of the [TOGAF Standard]{source=togaf-10-fundamental-content} published a generic
 TRM; enterprises now usually define their own, drawing on such references.
 
 **Purpose.** The TRM makes the estate comparable and complete: every technology has a place, overlaps in
@@ -67,7 +67,7 @@ specific products, which makes changing products easier.
 **What it includes.** A catalogue of technology services with their consumers, service levels and the
 building blocks that implement each. Standard configurations, such as an approved database
 configuration with backup and encryption. Links from applications to the technology services they use.
-The ArchiMate technology layer concepts as a modelling basis (Chapter 5).
+The [ArchiMate]{source=archimate-3-2} technology layer concepts as a modelling basis (Chapter 5).
 
 **Why it is needed.** When applications depend directly on products and versions, every product change
 touches every application. Service-based descriptions reveal which changes are local to a platform team
@@ -812,20 +812,28 @@ unsupported version and database incidents had fallen by about 40%.
 
 ## 13.9 Further Reading
 
-- The Open Group, *The TOGAF Standard, 10th Edition* (2025): technology architecture and building
-  blocks.
-- Titus Winters, Tom Manshreck and Hyrum Wright, *Software Engineering at Google* (2020): large-scale
-  change, dependency management and upgrades.
-- Maude Lemaire, *Refactoring at Scale* (2021): planning and executing cross-cutting remediation.
-- Chanaka Fernando, *Solution Architecture Patterns for Enterprise* (2023): enterprise technology
+<!-- library:further-reading ch13 -->
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
+  Technology architecture and building blocks.
+- Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
+  Large-scale change, dependency management and upgrades.
+- Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021. Planning and executing cross-cutting
+  remediation.
+- Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023. Enterprise technology
   patterns.
-- *Solutions Architecture Handbook*,
-  [Chapter 12](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html)
-  and
-  [Chapter 18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  12](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html)
+  and [Chapter
+  18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
   infrastructure choices and technical debt from the solution perspective.
-- *Software Architecture Handbook*,
-  [Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
+- *Software Architecture Handbook*, [Chapter
+  23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
   technical debt and large-scale change inside a system.
-- Section 13.1 in the security trilogy: *Detection and Incident Response Handbook*, [Section 5.4, SIEM, Data Lake and Federated Search]({DIR:5.4}) and [Section 11.2, Data and Tools for Hunting]({DIR:11.2}).
-- Section 13.7 in the data trilogy: *Data Governance Handbook*, [Section 18.6, Consolidation and Exit]({DG:18.6}); *Data Architecture Handbook*, [Section 23.1, Database Migration]({DA:23.1}).
+- Section 13.1 in the security trilogy: *Detection and Incident Response Handbook*, [Section 5.4,
+  SIEM, Data Lake and Federated Search]({DIR:5.4}) and [Section 11.2, Data and Tools for
+  Hunting]({DIR:11.2}).
+- Section 13.7 in the data trilogy: *Data Governance Handbook*, [Section 18.6, Consolidation and
+  Exit]({DG:18.6}); *Data Architecture Handbook*, [Section 23.1, Database Migration]({DA:23.1}).

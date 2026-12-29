@@ -870,22 +870,29 @@ working days.
 
 ## 19.8 Further Reading
 
-- William Ulrich and Neal McWhorter, *Business Architecture: The Art and Practice of Business
-  Transformation* (2010): capability-based transformation planning.
-- Sam Newman, *Monolith to Microservices* (2020): incremental decomposition patterns.
-- Maude Lemaire, *Refactoring at Scale* (2021): planning and running large code changes.
-- Frederick P. Brooks, Jr., *The Mythical Man-Month* (1975): coordination costs and the limits of adding
-  people.
-- Barry Briggs and Eduardo Kassner, *Enterprise Cloud Strategy*, 2nd edition (2017): modernization as part
-  of a cloud strategy.
-- John P. Kotter, *Leading Change* (1996): the eight-step process for leading organizational change.
-- Jeffrey M. Hiatt, *ADKAR: A Model for Change in Business, Government and Our Community* (2006).
-- AXELOS, *Managing Successful Programmes*, 5th edition (2020): transformation programmes and tranches.
-- Nick Tune and Jean-Georges Perrin, *Architecture Modernization* (2024): aligning modernization
-  with strategy, domains and teams.
-- *Solutions Architecture Handbook*,
-  [Chapter 18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
+<!-- library:further-reading ch19 -->
+- Ulrich, W. and McWhorter, N. *Business Architecture: The Art and Practice of Business
+  Transformation*. Meghan-Kiffer Press, 2010. Capability-based transformation planning.
+- Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019. Incremental decomposition patterns.
+- Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021. Planning and running large code changes.
+- Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley, 1975.
+  Coordination costs and the limits of adding people.
+- Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.
+  Modernization as part of a cloud strategy.
+- Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996. The eight-step process for
+  leading organizational change.
+- Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.
+  Awareness, desire, knowledge, ability and reinforcement in individual change.
+- AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Transformation programmes and
+  tranches.
+- Tune, N. and Perrin, J.-G. *Architecture Modernization: Socio-Technical Alignment of Software,
+  Strategy, and Structure*. Manning, 2024. Aligning modernization with strategy, domains and teams.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
   modernizing a legacy ERP order capability as a solution.
-- *Software Architecture Handbook*,
-  [Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
+- *Software Architecture Handbook*, [Chapter
+  23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
   evolving and refactoring a single system.

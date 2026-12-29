@@ -46,9 +46,9 @@ This catalogue lists the recurring enterprise architecture decisions from the De
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose how to relate the architecture practice to the governance framework. | Map the practice to APO03 and related objectives; Adopt COBIT as the governance system, with architecture inside it; Reference ISO/IEC 38500 only, at board level | 4.1 |
+| Choose how to relate the architecture practice to the governance framework. | Map the practice to APO03 and related objectives; Adopt COBIT as the governance system, with architecture inside it; Reference [ISO/IEC 38500]{source=iso-iec-38500} only, at board level | 4.1 |
 | Choose how architecture connects to change enablement. | Architecture review before normal changes above a risk threshold; Architecture representative on the change authority; No link; conformance checked only in projects | 4.2 |
-| Choose how to use IT4IT. | Reference for targeted integrations; Target architecture for a toolchain rationalization; Not used | 4.3 |
+| Choose how to use [IT4IT]{source=it4it-3-0-1}. | Reference for targeted integrations; Target architecture for a toolchain rationalization; Not used | 4.3 |
 | Choose how architecture enters the agile portfolio. | Guardrails and enabler epics inside LPM; Communities of practice and backlog items; Separate architecture approval of epics | 4.4 |
 | Choose where architecture assurance sits in projects. | Inside project assurance and stage boundaries; Architecture contract with design-authority review; Self-assessment against guardrails | 4.5 |
 | Choose where business architecture sits. | Inside the enterprise architecture practice; In the strategy or transformation office, linked to EA; Distributed among business analysts | 4.6 |
@@ -61,7 +61,7 @@ This catalogue lists the recurring enterprise architecture decisions from the De
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose the starting point for the metamodel. | ArchiMate core, tailored; TOGAF content metamodel, tailored; Own minimal metamodel | 5.1 |
+| Choose the starting point for the metamodel. | [ArchiMate]{source=archimate-3-2} core, tailored; [TOGAF]{source=togaf-10-fundamental-content} content metamodel, tailored; Own minimal metamodel | 5.1 |
 | Choose how formally to model. | ArchiMate in a repository tool, with conventions; ArchiMate notation in drawing tools; Informal diagrams with a legend | 5.2 |
 | Choose how views are produced. | Generated from the repository, published on a portal; Hand-drawn from the model for each audience; Exported diagrams from the modelling tool | 5.3 |
 | Choose how to populate the repository. | Integrated with authoritative sources; Manual entry with periodic attestation; Federated queries, no copy | 5.4 |
@@ -191,7 +191,7 @@ This catalogue lists the recurring enterprise architecture decisions from the De
 | Choose how to treat a significant technology risk. | Architectural change; Additional controls; Formal acceptance within appetite | 15.2 |
 | Choose where to start the zero trust journey. | Identity and remote access first; Segmentation of critical systems first; Data-centric protection first | 15.3 |
 | Choose how to organize identity services. | One identity platform with separate tenants per population; Separate platforms per population, common governance; Application-managed identities | 15.4 |
-| Choose the anchor for the common control framework. | ISO/IEC 27001 Annex A; NIST CSF 2.0; Sector framework (for example PCI DSS) | 15.5 |
+| Choose the anchor for the common control framework. | [ISO/IEC 27001]{source=iso-iec-27001} Annex A; [NIST CSF 2.0]{source=nist-csf-2}; Sector framework (for example PCI DSS) | 15.5 |
 | Choose how to meet an impact tolerance. | Technical redundancy (multi-zone, multi-region); Manual or degraded operation; Alternative supplier or channel | 15.6 |
 
 : Decisions from Chapter 15

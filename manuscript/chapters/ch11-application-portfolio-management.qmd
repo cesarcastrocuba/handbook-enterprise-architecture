@@ -792,14 +792,19 @@ redirected to the invest applications that supported the differentiating capabil
 
 ## 11.9 Further Reading
 
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): landscapes,
-  inventories and their use in enterprise architecture practice.
-- The Open Group, *The TOGAF Standard, 10th Edition* (2025): application architecture, application
-  portfolio catalogues and migration planning.
-- Chanaka Fernando, *Solution Architecture Patterns for Enterprise* (2023): patterns for enterprise
-  application landscapes.
-- *Solutions Architecture Handbook*,
-  [Chapter 11](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch11-application-architecture.html)
-  and
-  [Chapter 18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
+<!-- library:further-reading ch11 -->
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. Landscapes, inventories and their use in enterprise
+  architecture practice.
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
+  Application architecture, application portfolio catalogues and migration planning.
+- Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023. Patterns for
+  enterprise application landscapes.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  11](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch11-application-architecture.html)
+  and [Chapter
+  18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
   the architecture of an individual application and its modernization.

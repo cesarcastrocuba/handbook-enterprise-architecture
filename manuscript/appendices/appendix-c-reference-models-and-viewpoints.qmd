@@ -4,7 +4,7 @@ This appendix collects the reference models and viewpoints that the chapters use
 
 ## C.1 A Minimal Enterprise Metamodel
 
-A metamodel defines the element types and relationships the repository holds (Section 5.1). The minimal metamodel in Table C.1 is enough for the decisions described in this book; it maps to ArchiMate concepts so that the repository can be drawn in a standard notation.
+A metamodel defines the element types and relationships the repository holds (Section 5.1). The minimal metamodel in Table C.1 is enough for the decisions described in this book; it maps to [ArchiMate]{source=archimate-3-2} concepts so that the repository can be drawn in a standard notation.
 
 | Element type | Meaning | Main relationships | ArchiMate concept |
 | :--- | :--- | :--- | :--- |
@@ -111,8 +111,8 @@ Industry reference models provide starting points for capabilities, processes, i
 
 | Reference model | Maintained by | What it provides | Typical use |
 | :--- | :--- | :--- | :--- |
-| Process Classification Framework (PCF) | APQC | Cross-industry and industry-specific process hierarchies | Seeding the process architecture; benchmarking |
-| ARTS retail standards | Object Management Group | Retail data model and interface standards | Retail information models and integration |
+| [Process Classification Framework]{source=apqc-process-classification-framework} (PCF) | APQC | Cross-industry and industry-specific process hierarchies | Seeding the process architecture; benchmarking |
+| [ARTS]{source=omg-arts-retail-standards} retail standards | Object Management Group | Retail data model and interface standards | Retail information models and integration |
 | BIAN Service Landscape | Banking Industry Architecture Network | Service domains and APIs for banking | Banking capability and service models |
 | Open Digital Architecture and Open APIs | TM Forum | Reference architecture and APIs for telecommunications | Telecom capability, process and API models |
 | Federal Enterprise Architecture reference models | US Office of Management and Budget | Business, data, application, infrastructure, security and performance reference models | Government portfolios and reporting |
@@ -126,7 +126,7 @@ Reference models accelerate the first version of a model and support comparison 
 
 The enterprise architecture practice interacts with several frameworks. Table C.7 and Table C.8 show, for the main EA activities, where each framework contributes; the first covers the architecture, governance and IT management frameworks, the second the agile, programme and architecture standards. It is a summary of Chapters 3 and 4, intended for practices that must explain to auditors or partners how their methods relate.
 
-| EA activity | TOGAF ADM | COBIT 2019 | ITIL | IT4IT |
+| EA activity | [TOGAF]{source=togaf-10-fundamental-content} ADM | COBIT 2019 | ITIL | [IT4IT]{source=it4it-3-0-1} |
 | :--- | :--- | :--- | :--- | :--- |
 | Practice and governance | Preliminary phase; architecture governance | APO03; EDM01 | — | Strategy to portfolio |
 | Strategy and vision | Phase A | APO02 | — | Strategy to portfolio |
@@ -138,7 +138,7 @@ The enterprise architecture practice interacts with several frameworks. Table C.
 
 : Crosswalk between EA activities and architecture, governance and IT management frameworks
 
-| EA activity | SAFe | MSP / PMBOK | ISO/IEC/IEEE 42010, 42020, 42030 |
+| EA activity | SAFe | MSP / [PMBOK]{source=pmi-2025-pmbok-guide-8} | [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010}, 42020, 42030 |
 | :--- | :--- | :--- | :--- |
 | Practice and governance | Enterprise architect role | — | 42020 governance and management |
 | Strategy and vision | Strategic themes | Programme vision | 42010 concerns |

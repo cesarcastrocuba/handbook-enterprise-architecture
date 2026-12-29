@@ -165,7 +165,7 @@ roadmaps are drawn directly from a list of projects.
 
 **Definition.** A gap matrix is a table with the building blocks of the baseline in rows and those of the
 target in columns, in which each cell records whether a building block is kept, changed, replaced, added or
-removed. It is the technique described in Phases B to D of the TOGAF ADM.
+removed. It is the technique described in Phases B to D of the [TOGAF]{source=togaf-10-fundamental-content} ADM.
 
 **Purpose.** It makes every difference between baseline and target explicit, including the ones that are
 easy to forget, such as building blocks that are intentionally removed or new ones with no predecessor.
@@ -337,7 +337,7 @@ determines the earliest completion date.
 programme.
 
 **What it includes.** Techniques from project and programme management, such as the critical path method
-described in the PMBOK Guide. Consideration of business calendars, such as peak trading periods. Capacity
+described in the [PMBOK Guide]{source=pmi-2025-pmbok-guide-8}. Consideration of business calendars, such as peak trading periods. Capacity
 limits of shared teams and platforms. Early packages chosen to reduce risk or to unlock later packages, such
 as an integration layer that decouples applications before they are replaced.
 
@@ -397,7 +397,7 @@ its own right.
 ### 16.4.1 What a Transition Architecture Is
 
 **Definition.** A transition architecture is a formally described intermediate state of the enterprise
-architecture that the enterprise will reach and operate for a period on the way to the target. TOGAF
+architecture that the enterprise will reach and operate for a period on the way to the target. [TOGAF]{source=togaf-10-fundamental-content}
 describes transition architectures in Phases E and F of the ADM.
 
 **Purpose.** It breaks a long transformation into steps that can each be planned, funded, delivered and
@@ -414,7 +414,7 @@ safe to operate.
 
 ### 16.4.2 Choosing Plateaus
 
-**Definition.** A plateau is a stable state of the architecture during a period of time; ArchiMate models
+**Definition.** A plateau is a stable state of the architecture during a period of time; [ArchiMate]{source=archimate-3-2} models
 plateaus as elements of its implementation and migration layer, connected by gaps and realized by work
 packages.
 
@@ -864,22 +864,31 @@ the end of tranche 3.
 
 ## 16.9 Further Reading
 
-- The Open Group, *TOGAF Standard, 10th Edition: Fundamental Content* (2025): Phases E and F, gap
-  analysis and transition architectures.
-- The Open Group, *TOGAF Standard, 10th Edition: Series Guides* (2025): guidance on architecture roadmaps
-  and planning.
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): outlines, landscapes
-  and roadmaps as used in practice.
-- AXELOS, *Managing Successful Programmes*, 5th edition (2020): tranches, blueprints and benefits.
-- Project Management Institute, *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
-  seventh (2021) and eighth (2025) editions.
-- The Open Group, *ArchiMate Specification*: the implementation and migration layer (work packages,
-  plateaus, gaps, deliverables).
-- Sam Newman, *Monolith to Microservices* (2020): incremental migration patterns such as the strangler fig.
-- *Solutions Architecture Handbook*,
-  [Chapter 18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
+<!-- library:further-reading ch16 -->
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
+  Phases E and F, gap analysis and transition architectures.
+- The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025. Guidance
+  on architecture roadmaps and planning.
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. Outlines, landscapes and roadmaps as used in
+  practice.
+- AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Tranches, blueprints and benefits.
+- Project Management Institute. *The Standard for Project Management and A Guide to the Project
+  Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021. The principle-based edition.
+- Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
+  8th ed. PMI, 2025. The current edition.
+- The Open Group. *ArchiMate 3.2 Specification*. 2022. The implementation and migration layer (work
+  packages, plateaus, gaps, deliverables).
+- Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019. Incremental migration patterns such
+  as the strangler fig.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
   modernization, economics and roadmaps for a solution.
-- *Software Architecture Handbook*,
-  [Chapter 23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
+- *Software Architecture Handbook*, [Chapter
+  23](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html):
   evolving a single system through incremental change.
-- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 19, Third-Party and Ecosystem Security]({SEC:19}).
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 19, Third-Party
+  and Ecosystem Security]({SEC:19}).

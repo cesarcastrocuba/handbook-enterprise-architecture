@@ -8,7 +8,7 @@ profile: standard
 An enterprise architecture framework is a reusable structure for doing architecture: a method, a
 classification of descriptions, a content model, or a combination of them. Frameworks save an
 organization from inventing its own vocabulary and process, but none fits an enterprise without
-tailoring. This chapter explains the main frameworks in depth — the TOGAF Standard and its
+tailoring. This chapter explains the main frameworks in depth — the [TOGAF Standard]{source=togaf-10-fundamental-content} and its
 Architecture Development Method, the Zachman Framework, government and defence frameworks, and the
 ISO/IEC/IEEE architecture standards — together with lightweight and agile approaches, and shows how to
 select and combine them. Frameworks for IT governance, service management, portfolio and delivery that
@@ -30,7 +30,7 @@ own; the published ones are sources.
 
 ## 3.1 The TOGAF Standard and the ADM in Practice {#sec-togaf-adm}
 
-The TOGAF Standard, published by The Open Group, is the most widely used enterprise architecture
+The [TOGAF Standard]{source=togaf-10-fundamental-content}, published by The Open Group, is the most widely used enterprise architecture
 framework. Its 10th Edition separates a stable Fundamental Content from Series Guides that give
 detailed guidance on specific topics. Its core is the Architecture Development Method (ADM), an
 iterative cycle for developing and governing architecture. This section explains the structure of the
@@ -40,7 +40,7 @@ standard, the ADM phases and what each phase produces in practice.
 
 ### 3.1.1 Structure of the Standard
 
-**Definition.** The TOGAF Standard, 10th Edition, consists of the Fundamental Content — core concepts,
+**Definition.** The [TOGAF Standard, 10th Edition]{source=togaf-10-fundamental-content}, consists of the Fundamental Content — core concepts,
 the ADM, ADM techniques, guidance on applying the ADM, architecture content and the enterprise
 architecture capability and governance — and a set of Series Guides on topics such as business
 architecture, security, agile delivery and digital transformation.
@@ -132,7 +132,7 @@ Choose how closely to follow the ADM.
 
 ## 3.2 Tailoring and Iterating the ADM {#sec-tailoring-adm}
 
-The TOGAF Standard expects to be tailored: it describes the ADM as a generic method that each
+The [TOGAF Standard]{source=togaf-10-fundamental-content} expects to be tailored: it describes the ADM as a generic method that each
 organization adapts to its context, and it describes several ways to iterate within and across cycles.
 This section explains the main tailoring decisions, iteration patterns, architecture levels and how to
 record the tailoring so that it is applied consistently.
@@ -160,7 +160,7 @@ expects.
 
 ### 3.2.2 Iteration Cycles
 
-**Definition.** The TOGAF Standard describes iteration at several scales: around the whole ADM, between
+**Definition.** The [TOGAF Standard]{source=togaf-10-fundamental-content} describes iteration at several scales: around the whole ADM, between
 adjacent phases, and within a phase. It groups phases into four iteration cycles: architecture
 capability, architecture development, transition planning and architecture governance.
 
@@ -299,7 +299,7 @@ to move from current to target. Weak relationships: the cells are independent, w
 enterprise architecture's value lies in relationships between, for example, capabilities and
 applications. Volume: filling all 36 cells for a whole enterprise is impractical. These limitations are
 why most organizations combine Zachman with a method such as the ADM and a relationship-rich metamodel
-such as ArchiMate (Chapter 5).
+such as [ArchiMate]{source=archimate-3-2} (Chapter 5).
 
 **Why it is needed.** Practices that adopt Zachman as their sole framework often spend years populating
 cells without influencing decisions. Using it as a complementary checklist avoids that.
@@ -337,7 +337,7 @@ tools. This section introduces the main frameworks and when an enterprise is lik
 
 ### 3.4.1 Federal Enterprise Architecture Framework
 
-**Definition.** The Federal Enterprise Architecture Framework (FEAF), version 2, published by the
+**Definition.** The [Federal Enterprise Architecture Framework]{source=omb-2013-feaf-2} (FEAF), version 2, published by the
 United States Office of Management and Budget in 2013, provides a common approach for the enterprise
 architecture of US federal agencies.
 
@@ -357,8 +357,8 @@ own portfolio classification (Chapter 11).
 
 ### 3.4.2 DoDAF and NAF
 
-**Definition.** The Department of Defense Architecture Framework (DoDAF), version 2.02, and the NATO
-Architecture Framework (NAF), version 4, define viewpoints and metamodels for describing defence
+**Definition.** The Department of Defense Architecture Framework ([DoDAF]{source=dodaf-2-02}), version 2.02, and the NATO
+Architecture Framework ([NAF]{source=nato-architecture-framework-4}), version 4, define viewpoints and metamodels for describing defence
 capabilities, operations, systems and services.
 
 **Purpose.** Defence programmes involve many organizations building interoperable systems over decades.
@@ -377,8 +377,8 @@ and their emphasis on exchangeable, model-based descriptions.
 
 ### 3.4.3 Unified Architecture Framework
 
-**Definition.** The Unified Architecture Framework (UAF), published by the Object Management Group,
-unifies concepts from DoDAF, the former UK MODAF and NAF in one domain-oriented grid with a modelling
+**Definition.** The [Unified Architecture Framework]{source=omg-uaf} (UAF), published by the Object Management Group,
+unifies concepts from [DoDAF]{source=dodaf-2-02}, the former UK MODAF and [NAF]{source=nato-architecture-framework-4} in one domain-oriented grid with a modelling
 language based on SysML.
 
 **Purpose.** UAF supports model-based systems engineering of complex systems of systems, in defence and
@@ -393,13 +393,13 @@ The government and defence frameworks share an emphasis on common taxonomies and
 
 | Framework | Publisher | Organizing structure | Idea worth borrowing elsewhere |
 | :--- | :--- | :--- | :--- |
-| FEAF version 2 | United States Office of Management and Budget (2013) | Six reference models and the Collaborative Planning Methodology | A common taxonomy to tag investments and find duplication |
+| [FEAF]{source=omb-2013-feaf-2} version 2 | United States Office of Management and Budget (2013) | Six reference models and the Collaborative Planning Methodology | A common taxonomy to tag investments and find duplication |
 | DoDAF 2.02 | United States Department of Defense | Eight viewpoints over the DM2 metamodel | Capabilities and operational needs described before systems |
 | NAF version 4 | NATO | A grid of concerns and aspects with a choice of metamodel | Viewpoints selected by concern |
 | UAF | Object Management Group | A grid of domains against model kinds, with a modelling language | One metamodel shared by tools that support SysML |
 
 **Why it is needed.** Enterprises with large engineering programmes increasingly connect enterprise
-architecture with model-based systems engineering. UAF provides the bridge when ArchiMate's level of
+architecture with model-based systems engineering. UAF provides the bridge when [ArchiMate]{source=archimate-3-2}'s level of
 abstraction is not enough for engineering analysis.
 
 **Example.** The reference retailer is not a government or defence organization, but it used one idea
@@ -428,17 +428,17 @@ Choose how to use government and defence frameworks.
 ## 3.5 ISO/IEC/IEEE 42010, 42020 and 42030 {#sec-iso-architecture-standards}
 
 Three international standards define what an architecture description is, which processes produce and
-govern architecture, and how architecture is evaluated. They are not frameworks in the sense of TOGAF,
+govern architecture, and how architecture is evaluated. They are not frameworks in the sense of [TOGAF]{source=togaf-10-fundamental-content},
 but they provide a neutral basis against which frameworks and practices can be checked. This section
 explains what each standard contributes.
 
 ![Figure 3.5 — Core concepts of architecture description in ISO/IEC/IEEE 42010](../../assets/diagrams/rendered/ch03-42010.png){#fig-3-5 width="100%"}
 
-The ISO/IEC/IEEE 42010 concepts of stakeholders, concerns, viewpoints and views apply at every level of the trilogy. At solution level, they shape the view set of one architecture description, which the *Solutions Architecture Handbook* covers in [Section 5.1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html#sec_5_1).
+The [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} concepts of stakeholders, concerns, viewpoints and views apply at every level of the trilogy. At solution level, they shape the view set of one architecture description, which the *Solutions Architecture Handbook* covers in [Section 5.1](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html#sec_5_1).
 
 ### 3.5.1 ISO/IEC/IEEE 42010: Architecture Description
 
-**Definition.** ISO/IEC/IEEE 42010:2022 specifies requirements for architecture descriptions,
+**Definition.** [ISO/IEC/IEEE 42010:2022]{source=iso-iec-ieee-42010} specifies requirements for architecture descriptions,
 architecture description frameworks and architecture description languages, for software, systems and
 enterprises.
 
@@ -460,7 +460,7 @@ stakeholders and concerns.
 
 ### 3.5.2 ISO/IEC/IEEE 42020: Architecture Processes
 
-**Definition.** ISO/IEC/IEEE 42020:2019 defines a set of processes for architecting: architecture
+**Definition.** [ISO/IEC/IEEE 42020:2019]{source=iso-iec-ieee-42020} defines a set of processes for architecting: architecture
 governance, architecture management, architecture conceptualization, architecture evaluation,
 architecture elaboration and architecture enablement.
 
@@ -479,7 +479,7 @@ in Chapter 21.
 
 ### 3.5.3 ISO/IEC/IEEE 42030: Architecture Evaluation
 
-**Definition.** ISO/IEC/IEEE 42030:2019 specifies a framework for architecture evaluation: its
+**Definition.** [ISO/IEC/IEEE 42030:2019]{source=iso-iec-ieee-42030} specifies a framework for architecture evaluation: its
 objectives, the factors to consider, the methods to use and the results to produce.
 
 **Purpose.** Evaluation happens at every level, from a single solution to the enterprise portfolio. The
@@ -562,7 +562,7 @@ updates of models.
 **Purpose.** They keep the enterprise view current and relevant when most change is delivered by
 autonomous teams in short increments.
 
-**What it includes.** The Open Group's Open Agile Architecture standard and the TOGAF Series Guide on
+**What it includes.** The Open Group's Open Agile Architecture standard and the [TOGAF]{source=togaf-10-fundamental-content} Series Guide on
 agile delivery describe how architecture works with agile methods. Scaled agile frameworks include
 architecture roles and the architectural runway (Chapter 4). Common practices: architecture as part of
 planning events; minimum viable architecture for new initiatives; decision records written by teams;
@@ -646,9 +646,9 @@ fits that purpose.
 **Purpose.** Different frameworks are strong in different areas. A combination chosen by purpose uses
 each where it is strongest.
 
-**What it includes.** Figure 3.7 shows a typical combination: a method (the TOGAF ADM, tailored, or a
-lightweight cycle); a description and language layer (ISO/IEC/IEEE 42010 concepts, ArchiMate notation,
-Zachman as a completeness check); and domain frameworks where they apply (FEAF, DoDAF, NAF, UAF or
+**What it includes.** Figure 3.7 shows a typical combination: a method (the [TOGAF]{source=togaf-10-fundamental-content} ADM, tailored, or a
+lightweight cycle); a description and language layer ([ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} concepts, [ArchiMate]{source=archimate-3-2} notation,
+Zachman as a completeness check); and domain frameworks where they apply ([FEAF]{source=omb-2013-feaf-2}, [DoDAF]{source=dodaf-2-02}, [NAF]{source=nato-architecture-framework-4}, [UAF]{source=omg-uaf} or
 industry reference models). Adjacent frameworks for governance, service management and delivery are
 mapped separately in Chapter 4. The result is the enterprise's own tailored framework.
 
@@ -671,8 +671,8 @@ tailored framework who approves changes.
 **Why it is needed.** Without explicit coherence, every new architect brings a different interpretation,
 and the practice gradually fragments.
 
-**Example.** The reference retailer's tailored framework combined the TOGAF ADM for strategic and segment
-cycles, CSVLOD-style artifact selection, ArchiMate for models, ISO/IEC/IEEE 42010 for viewpoint
+**Example.** The reference retailer's tailored framework combined the [TOGAF]{source=togaf-10-fundamental-content} ADM for strategic and segment
+cycles, CSVLOD-style artifact selection, [ArchiMate]{source=archimate-3-2} for models, [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} for viewpoint
 definitions and Zachman as a yearly completeness check. A mapping table in the repository showed which
 source each element came from, and the chief architect owned changes to it.
 
@@ -700,7 +700,7 @@ architecture team that had used a different approach: a Zachman-based repository
 documents classified by cell, and no method for planning change. The two teams had to agree on one
 framework within three months, before the integration roadmap was developed.
 
-**Context and constraints.** The retailer's own practice used a tailored ADM with ArchiMate models and a
+**Context and constraints.** The retailer's own practice used a tailored ADM with [ArchiMate]{source=archimate-3-2} models and a
 decision-driven artifact set (Chapter 1). The acquired team had good documentation of its company's
 systems, in a different tool. The integration programme needed a common capability map, a common
 application landscape and a roadmap. No external mandate required a particular framework.
@@ -712,7 +712,7 @@ while the retailer's were in business and portfolio views.
 **Step 2 — Selection by purpose.** The teams agreed to keep the tailored ADM as the method, ArchiMate as
 the modelling language and the retailer's repository as the single store. Zachman was kept as the
 completeness check and as the classification for legacy documents imported from the acquired company.
-ISO/IEC/IEEE 42010 was used to redefine the four core viewpoints with stakeholders from both companies.
+[ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} was used to redefine the four core viewpoints with stakeholders from both companies.
 
 **Step 3 — Metamodel mapping.** The data architect mapped the acquired company's document classes to
 the retailer's metamodel. Of 412 legacy documents, 96 were converted into model elements (applications,
@@ -736,7 +736,7 @@ roadmap described in Chapter 19 was built on this basis.
 
 | Fact | Value |
 | :--- | :--- |
-| Method | TOGAF ADM, tailored, three levels |
+| Method | [TOGAF]{source=togaf-10-fundamental-content} ADM, tailored, three levels |
 | Modelling language | ArchiMate |
 | Completeness check | Zachman, yearly |
 | Viewpoint definitions | ISO/IEC/IEEE 42010, 4 core viewpoints |
@@ -752,7 +752,7 @@ roadmap described in Chapter 19 was built on this basis.
 - The Zachman Framework, if used, serves as a checklist or classification, not as a work plan.
 - Government or defence frameworks are used where mandated, or specific ideas are borrowed deliberately.
 - Every viewpoint has named stakeholders and concerns, consistent with ISO/IEC/IEEE 42010.
-- The practice has been checked against the six processes of ISO/IEC/IEEE 42020.
+- The practice has been checked against the six processes of [ISO/IEC/IEEE 42020]{source=iso-iec-ieee-42020}.
 - Target states and roadmaps are evaluated against strategic objectives before major investment.
 - The artifact set is limited to types that support identified decisions.
 - Lightweight and agile practices are used where they fit, without abandoning enterprise-wide models.
@@ -764,13 +764,13 @@ roadmap described in Chapter 19 was built on this basis.
 
 ### 3.9.1 Key Takeaways
 
-- The TOGAF Standard is the most widely used framework; its ADM is a generic method that each
+- The [TOGAF Standard]{source=togaf-10-fundamental-content} is the most widely used framework; its ADM is a generic method that each
   organization tailors and iterates.
 - The Zachman Framework is an ontology, not a method: a classification of descriptive
   representations by perspective and question, useful as a completeness check.
 - Government and defence frameworks contribute reference models, viewpoints and federation ideas
   that other sectors can borrow.
-- ISO/IEC/IEEE 42010, 42020 and 42030 give a neutral reference for architecture descriptions,
+- [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010}, 42020 and 42030 give a neutral reference for architecture descriptions,
   processes and evaluation.
 - Lightweight and agile approaches focus on a small set of artifacts and continuous, collaborative
   practice.
@@ -784,29 +784,38 @@ roadmap described in Chapter 19 was built on this basis.
 2. When is a baseline-first, a target-first or a decision-scoped iteration the right choice
    (Section 3.2)?
 3. What role can the Zachman Framework play in a practice that uses another method (Section 3.3)?
-4. How do ISO/IEC/IEEE 42010, 42020 and 42030 differ from a framework such as TOGAF (Section 3.5)?
+4. How do [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010}, 42020 and 42030 differ from a framework such as [TOGAF]{source=togaf-10-fundamental-content} (Section 3.5)?
 5. In the acquisition example, how did the two teams combine their frameworks, and what went wrong
    in the first workshop with the word "capability" (Section 3.8)?
 
 ## 3.10 Further Reading
 
-- The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the Architecture
-  Development Method, its techniques and the architecture content framework.
-- The Open Group, *The TOGAF Standard, 10th Edition — Series Guides* (2025): guidance on business
-  architecture, security, agile delivery and other topics.
-- John A. Zachman, "A Framework for Information Systems Architecture", *IBM Systems Journal* 26(3),
-  1987: the origin of the framework.
-- Office of Management and Budget, *Federal Enterprise Architecture Framework*, version 2 (2013): reference
-  models and the Collaborative Planning Methodology.
-- US Department of Defense, *DoDAF Architecture Framework*, version 2.02: viewpoints and the DM2
-  metamodel.
-- NATO, *NATO Architecture Framework*, version 4: the NAF grid of viewpoints.
-- Object Management Group, *Unified Architecture Framework (UAF)*: domains, metamodel and modelling
+<!-- library:further-reading ch03 -->
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025. The
+  Architecture Development Method, its techniques and the architecture content framework.
+- The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025. Guidance
+  on business architecture, security, agile delivery and other topics.
+- Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal* 26(3),
+  1987, pp. 276–292. The origin of the framework.
+- Office of Management and Budget. *Federal Enterprise Architecture Framework*, version 2, 2013.
+  Reference models and the Collaborative Planning Methodology.
+- US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02. Viewpoints and the
+  DM2 metamodel.
+- NATO. *NATO Architecture Framework*, version 4. The NAF grid of viewpoints.
+- Object Management Group. *Unified Architecture Framework (UAF)*. Domains, metamodel and modelling
   language.
-- ISO/IEC/IEEE 42010:2022, 42020:2019 and 42030:2019: architecture description, processes and
-  evaluation.
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): the CSVLOD model of
-  enterprise architecture artifacts.
-- *Solutions Architecture Handbook*,
-  [Chapter 8](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch08-architecture-frameworks-methods-and-standards.html):
+- ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
+  Architecture description.
+- ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*. Architecture
+  processes.
+- ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.
+  Architecture evaluation.
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. The CSVLOD model of enterprise architecture
+  artifacts.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  8](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch08-architecture-frameworks-methods-and-standards.html):
   frameworks, methods and standards from the solution perspective.

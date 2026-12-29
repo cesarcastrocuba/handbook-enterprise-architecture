@@ -40,7 +40,7 @@ that compliance cannot be checked. This section defines each level and how they 
 ### 6.1.1 Principles
 
 **Definition.** An architecture principle is a general rule, derived from the enterprise's strategy and
-values, that guides architecture decisions over a long period. The TOGAF Standard describes each
+values, that guides architecture decisions over a long period. The [TOGAF Standard]{source=togaf-10-fundamental-content} describes each
 principle with a name, a statement, a rationale and implications.
 
 **Purpose.** Principles make the enterprise's priorities explicit so that decisions taken by many people
@@ -166,7 +166,7 @@ principles that work and how to cascade them to domains and solutions.
 ### 6.2.1 Qualities of a Good Principle
 
 **Definition.** A good principle is one that is understandable, robust, complete as a set, consistent
-with the others and stable over time — the criteria given in the TOGAF Standard — and, in practice, one
+with the others and stable over time — the criteria given in the [TOGAF Standard]{source=togaf-10-fundamental-content} — and, in practice, one
 whose opposite would be a reasonable choice for some other enterprise.
 
 **Purpose.** The criteria filter out platitudes. "Systems should be secure" has no reasonable opposite
@@ -381,7 +381,7 @@ process personal data or support important business services. Changes to the nor
 effective dates. Initiatives on the roadmap for changes the architecture needs. Evidence requirements
 agreed with compliance.
 
-The EU AI Act shows why the watch must continue after a regulation is adopted. Regulation (EU) 2024/1689
+The EU AI Act shows why the watch must continue after a regulation is adopted. [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}
 applies in phases, and Regulation (EU) 2026/1744, the Digital Omnibus on AI, moved the main obligations
 for high-risk systems to December 2027 for the areas listed in Annex III and to August 2028 for AI in
 regulated products. Enterprises that had written the original dates into standards and roadmap initiatives
@@ -771,17 +771,27 @@ business had reached 55%.
 
 ## 6.8 Further Reading
 
-- The Open Group, *The TOGAF Standard, 10th Edition* (2025): architecture principles, their components
-  and the qualities of a good set.
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): principles, policies
-  and standards as artifacts and their use in practice.
-- Gregor Hohpe, *The Software Architect Elevator* (2020): standards, decisions and the architect's role
-  in making the right thing easy.
-- Jimmy Ray, *Policy as Code* (2024): writing and testing policies as code.
-- *Solutions Architecture Handbook*,
-  [Chapter 2](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch02-architecture-principles.html)
-  and
-  [Chapter 4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html):
+<!-- library:further-reading ch06 -->
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
+  Architecture principles, their components and the qualities of a good set.
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. Principles, policies and standards as artifacts and
+  their use in practice.
+- Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020. Standards, decisions and the
+  architect's role in making the right thing easy.
+- Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024. Writing and testing
+  policies as code.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  2](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch02-architecture-principles.html)
+  and [Chapter
+  4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html):
   principles, standards, guardrails and exceptions for a solution.
-- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 22, Security Governance, Compliance and Regulation]({SEC:22}).
-- Section 6.4 in the security trilogy: *Security Architecture Handbook*, [Section 2.3, Engagement Models with Delivery Teams]({SEC:2.3}); *Secure Software Delivery Handbook*, [Section 1.4, Secure by Design and by Default]({SSD:1.4}), [Section 2.4, Building the Programme Roadmap]({SSD:2.4}) and [Section 23.3, Paved Roads and the Platform Team]({SSD:23.3}).
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 22, Security
+  Governance, Compliance and Regulation]({SEC:22}).
+- Section 6.4 in the security trilogy: *Security Architecture Handbook*, [Section 2.3, Engagement
+  Models with Delivery Teams]({SEC:2.3}); *Secure Software Delivery Handbook*, [Section 1.4, Secure
+  by Design and by Default]({SSD:1.4}), [Section 2.4, Building the Programme Roadmap]({SSD:2.4}) and
+  [Section 23.3, Paved Roads and the Platform Team]({SSD:23.3}).

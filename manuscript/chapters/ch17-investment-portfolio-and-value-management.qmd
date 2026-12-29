@@ -762,17 +762,26 @@ The realized benefits were recorded as reference data for future stock and fulfi
 
 ## 17.8 Further Reading
 
-- Mik Kersten, *Project to Product* (2018): flow metrics and the move from project to product funding.
-- J. R. Storment and Mike Fuller, *Cloud FinOps*, 2nd edition (2023): cloud financial management and unit economics.
-- Robert L. Nord and others, *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost
-  Benefit Analysis Method (CBAM)*, Software Engineering Institute (2003).
-- Scaled Agile, Inc., *SAFe 6.0 Framework*: lean portfolio management, lean business cases and
+<!-- library:further-reading ch17 -->
+- Kersten, M. *Project to Product*. IT Revolution, 2018. Flow metrics and the move from project to
+  product funding.
+- Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023. Cloud financial
+  management and unit economics.
+- Nord, R. L., Barbacci, M. R., Clements, P., Kazman, R., Klein, M., O’Brien, L. and Tomayko, J. E.
+  *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
+  Method (CBAM)*. Technical Note CMU/SEI-2003-TN-038. Software Engineering Institute, Carnegie
+  Mellon University, 2003.
+- Scaled Agile, Inc. *SAFe 6.0 Framework*. Lean portfolio management, lean business cases and
   participatory budgeting.
-- AXELOS, *Managing Successful Programmes*, 5th edition (2020): benefits management and tranches.
-- ISACA, *COBIT 2019 Framework*: management objectives APO05 (Managed Portfolio) and APO06 (Managed Budget
-  and Costs).
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): enterprise
-  architecture in investment and initiative processes.
-- *Solutions Architecture Handbook*,
-  [Chapter 18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
+- AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Benefits management and tranches.
+- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. Management objectives
+  APO05 (Managed Portfolio) and APO06 (Managed Budget and Costs).
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. Enterprise architecture in investment and initiative
+  processes.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  18](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html):
   economics, sourcing and cost comparison for a solution.

@@ -49,7 +49,7 @@ protects the rest of the organization from a function that expands its authority
 **What it includes.** Figure 2.1 shows the structure: an executive sponsor approves the charter, and
 the charter separates what the function owns (core models, principles, standards, roadmap), what it
 informs (portfolio, sourcing and design decisions) and what it does not own (strategy, budgets,
-solution designs). The TOGAF Standard treats the establishment of the architecture capability as the
+solution designs). The [TOGAF Standard]{source=togaf-10-fundamental-content} treats the establishment of the architecture capability as the
 Preliminary Phase of its method; the charter is the main output of that work.
 
 **Why it is needed.** Without a charter, every conflict about architecture becomes a conflict about
@@ -742,18 +742,26 @@ joined the federated model as part of the integration described in Chapter 19.
 
 ## 2.8 Further Reading
 
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): how enterprise
-  architecture functions are organized and engaged in practice.
-- The Open Group, *The TOGAF Standard, 10th Edition — Fundamental Content* (2025): the Preliminary Phase
-  and the establishment of an architecture capability.
-- Gregor Hohpe, *The Software Architect Elevator* (2020): the architect's role between executives and
-  engineers, and the organizational side of architecture.
-- Matthew Skelton and Manuel Pais, *Team Topologies*, 2nd edition (2025): team types and interaction modes, relevant to
-  embedded and enabling architecture roles.
-- Andrew Harmel-Law, *Facilitating Software Architecture* (2024): the advice process and
+<!-- library:further-reading ch02 -->
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. How enterprise architecture functions are organized
+  and engaged in practice.
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025. The
+  Preliminary Phase and the establishment of an architecture capability.
+- Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020. The architect's role between
+  executives and engineers, and the organizational side of architecture.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025. Team types and interaction modes, relevant to embedded and
+  enabling architecture roles.
+- Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024. The advice process and
   decentralized architecture decisions.
-- *Solutions Architecture Handbook*,
-  [The Solutions Architect Role](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/front-matter/solutions-architect-role.html):
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [The Solutions Architect
+  Role](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/front-matter/solutions-architect-role.html):
   the engagement lifecycle and RACI from the solution perspective.
-- Section 2.2 in the security trilogy: *Security Architecture Handbook*, [Section 2.2, Roles and Federation]({SEC:2.2}).
-- Section 2.4 in the security trilogy: *Security Architecture Handbook*, [Section 2.1, Mandate, Charter and Services]({SEC:2.1}).
+- Section 2.2 in the security trilogy: *Security Architecture Handbook*, [Section 2.2, Roles and
+  Federation]({SEC:2.2}).
+- Section 2.4 in the security trilogy: *Security Architecture Handbook*, [Section 2.1, Mandate,
+  Charter and Services]({SEC:2.1}).

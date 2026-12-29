@@ -41,7 +41,7 @@ decisions are taken close to the work and only a few reach enterprise forums.
 ### 18.1.1 Architecture Governance Defined
 
 **Definition.** Architecture governance is the practice by which enterprise architectures and other
-architectures are managed and controlled at enterprise level, as described in the TOGAF Standard. It
+architectures are managed and controlled at enterprise level, as described in the [TOGAF Standard]{source=togaf-10-fundamental-content}. It
 operates within corporate and IT governance and covers the decision rights, processes and controls that
 ensure architecture is followed and kept current.
 
@@ -58,7 +58,7 @@ the two failure modes an enterprise falls into.
 
 ### 18.1.2 The Enterprise Architecture Board
 
-**Definition.** The enterprise architecture board, called the Architecture Board in TOGAF, is the senior
+**Definition.** The enterprise architecture board, called the Architecture Board in [TOGAF]{source=togaf-10-fundamental-content}, is the senior
 forum that owns architecture direction: principles, the strategic target, standards with enterprise impact
 and significant exceptions.
 
@@ -203,7 +203,7 @@ paved roads with lighter reviews.
 ### 18.2.3 Conformance Levels and Outcomes
 
 **Definition.** Conformance levels describe the degree to which a solution matches the architecture
-specification. TOGAF defines levels such as irrelevant, consistent, compliant, conformant, fully
+specification. [TOGAF]{source=togaf-10-fundamental-content} defines levels such as irrelevant, consistent, compliant, conformant, fully
 conformant and non-conformant.
 
 **Purpose.** They give reviews a precise and consistent vocabulary for their outcomes.
@@ -283,7 +283,7 @@ obligations that can be checked.
 ### 18.3.1 What an Architecture Contract Is
 
 **Definition.** An architecture contract is a joint agreement between development partners and sponsors on
-the deliverables, quality and fitness for purpose of an architecture, as described in the TOGAF Standard.
+the deliverables, quality and fitness for purpose of an architecture, as described in the [TOGAF Standard]{source=togaf-10-fundamental-content}.
 It is used both between the architecture function and implementers and between the architecture function
 and the business.
 
@@ -494,7 +494,7 @@ architecture part of how the enterprise already decides.
 ### 18.5.1 EA Governance Within IT Governance
 
 **Definition.** IT governance is the system by which the current and future use of information technology
-is directed and controlled, as defined in ISO/IEC 38500. COBIT 2019 provides governance and management
+is directed and controlled, as defined in [ISO/IEC 38500]{source=iso-iec-38500}. COBIT 2019 provides governance and management
 objectives, including APO03 (Managed Enterprise Architecture).
 
 **Purpose.** Positioning EA governance within IT governance gives it a mandate from the governing body and
@@ -567,8 +567,8 @@ of each review.
 
 ### 18.5.5 Process Standards for Architecture Governance
 
-**Definition.** ISO/IEC/IEEE 42020 defines architecture processes, including architecture governance and
-architecture management, and ISO/IEC/IEEE 42030 defines architecture evaluation.
+**Definition.** [ISO/IEC/IEEE 42020]{source=iso-iec-ieee-42020} defines architecture processes, including architecture governance and
+architecture management, and [ISO/IEC/IEEE 42030]{source=iso-iec-ieee-42030} defines architecture evaluation.
 
 **Purpose.** They provide a reference against which an enterprise can check the completeness of its
 governance processes.
@@ -775,7 +775,7 @@ conformance and conditions, which closed the audit finding.
 - Guardrails and paved roads replace gates for routine change by product teams.
 - Policies as code are introduced progressively and have a fast exception path.
 - Team decision records are visible and reviewed by domain architects.
-- EA governance is anchored in IT governance and mapped to COBIT and ISO/IEC 38500.
+- EA governance is anchored in IT governance and mapped to COBIT and [ISO/IEC 38500]{source=iso-iec-38500}.
 - Architecture, security, risk and change processes share identifiers and checkpoints.
 - Governance is measured by lead time, outcomes, conformance and satisfaction, and is reviewed yearly.
 :::
@@ -808,22 +808,36 @@ conformance and conditions, which closed the audit finding.
 
 ## 18.9 Further Reading
 
-- The Open Group, *TOGAF Standard, 10th Edition: Fundamental Content* (2025): architecture governance,
-  the architecture board, compliance and contracts.
-- ISACA, *COBIT 2019 Framework: Introduction and Methodology* and *Governance and Management Objectives*:
-  APO03 and the governance system.
-- ISO/IEC 38500:2024, *Information technology — Governance of IT for the organization*.
-- AXELOS, *ITIL Foundation: ITIL 4 Edition* (2019), and PeopleCert, *ITIL (Version 5)* (2026): change
-  enablement and service configuration management.
-- The Open Group, *The IT4IT Standard, Version 3.0.1*: the value streams connecting strategy, delivery
-  and operations.
-- ISO/IEC/IEEE 42020:2019 and 42030:2019: architecture processes and architecture evaluation.
-- Jimmy Ray, *Policy as Code* (2024): writing, testing and enforcing policies as code.
-- Svyatoslav Kotusev, *The Practice of Enterprise Architecture*, 2nd edition (2021): how architecture
-  decisions are governed in practice.
-- *Solutions Architecture Handbook*,
-  [Chapter 4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html):
+<!-- library:further-reading ch18 -->
+- The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
+  Architecture governance, the architecture board, compliance and contracts.
+- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. APO03 (Managed
+  Enterprise Architecture) and the governance system.
+- ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
+- AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019. Change enablement and service
+  configuration management.
+- PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026. The current edition of the service management
+  guidance.
+- The Open Group. *The IT4IT Standard*, version 3.0.1. The value streams connecting strategy,
+  delivery and operations.
+- ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*. Architecture
+  processes.
+- ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.
+  Architecture evaluation.
+- Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024. Writing, testing and
+  enforcing policies as code.
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021. How architecture decisions are governed in practice.
+
+<!-- /library -->
+
+- *Solutions Architecture Handbook*, [Chapter
+  4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html):
   governance, review and exceptions for solutions.
-- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 22, Security Governance, Compliance and Regulation]({SEC:22}).
-- Section 18.1 in the security trilogy: *Security Architecture Handbook*, [Section 2.4, Security Design Authority and Reviews]({SEC:2.4}).
-- Section 18.4 in the security trilogy: *Secure Software Delivery Handbook*, [Chapter 16, Infrastructure as Code Security]({SSD:16}) and [Chapter 17, Policy as Code and Guardrails]({SSD:17}).
+- This chapter in the security trilogy: *Security Architecture Handbook*, [Chapter 22, Security
+  Governance, Compliance and Regulation]({SEC:22}).
+- Section 18.1 in the security trilogy: *Security Architecture Handbook*, [Section 2.4, Security
+  Design Authority and Reviews]({SEC:2.4}).
+- Section 18.4 in the security trilogy: *Secure Software Delivery Handbook*, [Chapter 16,
+  Infrastructure as Code Security]({SSD:16}) and [Chapter 17, Policy as Code and
+  Guardrails]({SSD:17}).
