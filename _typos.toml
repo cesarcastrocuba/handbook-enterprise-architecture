@@ -17,6 +17,7 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+caf = "caf"
 
 # Book diagram node ids, author and publisher names.
 wil = "wil"
