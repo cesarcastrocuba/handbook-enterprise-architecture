@@ -845,3 +845,4 @@ an owner.
   and
   [Chapter 14](https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch14-messaging-events.html):
   API design and messaging inside a system.
+- Section 12.4 in the data trilogy: *Data Architecture Handbook*, [Section 14.3, Event Streaming Platforms]({DA:14.3}).
