@@ -29,7 +29,8 @@
         "vtt": 2202,
         "mp3": 961958
       },
-      "published": "2026-12-27T00:46:41+00:00"
+      "published": "2026-12-27T00:46:41+00:00",
+      "youtube": "https://www.youtube.com/watch?v=6TldZSgPqXc"
     },
     {
       "id": "en/ch02-enterprise-architecture-practice",
@@ -59,7 +60,8 @@
         "vtt": 2056,
         "mp3": 941583
       },
-      "published": "2026-12-27T00:46:49+00:00"
+      "published": "2026-12-27T00:46:49+00:00",
+      "youtube": "https://www.youtube.com/watch?v=yMdn4e78bkE"
     },
     {
       "id": "en/ch03-enterprise-architecture-frameworks",
@@ -89,7 +91,8 @@
         "vtt": 2060,
         "mp3": 912742
       },
-      "published": "2026-12-27T00:46:55+00:00"
+      "published": "2026-12-27T00:46:55+00:00",
+      "youtube": "https://www.youtube.com/watch?v=u--2Fs9qefU"
     },
     {
       "id": "en/ch04-adjacent-frameworks-and-bodies-of-knowledge",
@@ -718,7 +721,8 @@
         "vtt": 2691,
         "mp3": 1240907
       },
-      "published": "2026-12-27T00:50:53+00:00"
+      "published": "2026-12-27T00:50:53+00:00",
+      "youtube": "https://www.youtube.com/watch?v=-32KBgIuK3o"
     }
   ],
   "links": {
