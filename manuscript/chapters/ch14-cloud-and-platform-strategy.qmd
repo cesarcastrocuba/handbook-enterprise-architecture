@@ -717,7 +717,8 @@ platform were asked to plan and deliver the first migration wave.
 
 **Context and constraints.** The landing zone and guardrails existed (Section 14.2). The seven
 applications included the order management system, the stock ledger interfaces of the ERP, the store
-replenishment service and the payment reconciliation service. The ERP itself would stay until its
+replenishment service and the payment reconciliation service. The rest of the replenishment group,
+the hardest in dependencies, was left for a later wave. The ERP itself would stay until its
 replacement. Peak season, when no major change was allowed, was seven months away.
 
 **Step 1 — Dispositions and approaches.** Each application's disposition (Chapter 11) set the approach:

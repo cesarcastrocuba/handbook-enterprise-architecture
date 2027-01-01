@@ -1,8 +1,10 @@
 digraph G {
- rankdir=LR;
- prob [label="Problem or\nopportunity\n(outcome gap)"];
- opts [label="Options\nincluding\ndo minimum"];
- bc [class="focal", label="Business case\ncosts, benefits,\nrisks, architecture fit"];
- dec [label="Investment\ndecision"];
- prob->opts->bc->dec;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ prob [class="titled", label="Outcome gap\n(Chapter 7)"];
+ opts [class="titled", label="Options\nthree to five, always\nincluding do minimum"];
+ bc [class="focal titled", label="Business case\none-page architecture section: capabilities,\noptions, principles applied or excepted,\ncost of ownership over five years, dependencies"];
+ dec [class="titled", label="Investment committee\narchitect advises,\ndoes not decide"];
+ s1 [class="titled", label="Integration platform, stage 1\njustified by twelve API products\ncommitted in year 1"];
+ s2 [class="titled", label="Stage 2\nreleased when event streams\naverage four consumers each"];
+ prob -> opts -> bc -> dec; dec -> s1 [label=" staged"]; s1 -> s2 [style=dashed, label=" adoption"];
 }

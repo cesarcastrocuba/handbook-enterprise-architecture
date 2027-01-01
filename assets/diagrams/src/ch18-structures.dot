@@ -1,9 +1,11 @@
 digraph G {
- rankdir=TB;
- board [label="Executive board and\ntechnology committee"];
- arb [class="focal", label="Enterprise architecture\nboard (direction,\nprinciples, exceptions)"];
- da [label="Design authority\n(cross-domain\ndecisions)"];
- dc [label="Domain councils\nCommerce, Merchandising,\nSupply Chain, Finance"];
- teams [label="Product and\nproject teams"];
- board->arb->da->dc->teams;
+ rankdir=TB; nodesep=0.35; ranksep=0.35;
+ arb [class="titled", label="Enterprise architecture board\nquarterly, chaired by the CIO:\nprinciples, targets, exceptions above a risk threshold"];
+ da [class="focal titled", label="Design authority\nweekly: tier 1 reviews,\ncross-domain decision records"];
+ dc [class="titled", label="Domain councils\ncommerce, merchandising, supply chain, finance:\ntier 2 reviews, dispositions, data products"];
+ teams [class="titled", label="Product and project teams"];
+ drm [shape=note, label="Decision rights matrix\n14 decision types\nin the architecture portal"];
+ arb -> da -> dc -> teams [dir=back, style=dashed, label=" escalate"];
+ {rank=same; da; drm;}
+ drm -> da [style=invis];
 }

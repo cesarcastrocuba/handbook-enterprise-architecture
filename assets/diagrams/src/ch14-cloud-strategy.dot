@@ -1,9 +1,15 @@
 digraph G {
- rankdir=LR;
- goals [label="Business goals\nspeed, resilience,\ncost, reach"];
- strat [class="focal", label="Cloud strategy\nwhy, what, where,\nhow, who"];
- place [label="Placement\nprinciples"];
- op [label="Operating model\nand skills"];
- road [label="Migration and\nmodernization\nroadmap"];
- goals->strat; strat->place; strat->op; strat->road;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ o1 [class="titled", label="Elastic capacity\nfor seasonal peaks\nin online sales"];
+ o2 [class="titled", label="Recovery of important\nservices within their\nimpact tolerances"];
+ o3 [class="titled", label="Faster environments\nfor product teams"];
+ strat [class="focal titled", label="Cloud strategy\nabout 35% of workloads in cloud at the start;\ntarget 75% within three years"];
+ place [class="titled", label="Placement by disposition\nof the 150 applications"];
+ op [class="titled", label="Operating model\nplatform team, landing zones,\nteams own their workloads"];
+ el [class="titled", label="Eliminate: 28\nnot migrated"];
+ inv [class="titled", label="Invest\nmay be refactored"];
+ tol [class="titled", label="Tolerate\noften rehosted"];
+ o1 -> strat; o2 -> strat; o3 -> strat;
+ strat -> place; strat -> op;
+ place -> el; place -> inv; place -> tol;
 }

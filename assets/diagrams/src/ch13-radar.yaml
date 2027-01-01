@@ -1,0 +1,9 @@
+type: bands
+title: Technology radar rings and the database category
+alt: Four rings aligned with catalogue lifecycle states. In the database category, two relational and one document database in adopt, a time-series database in trial for store sensor data, and five database products in hold. The first radar had 68 entries and is republished every six months.
+across: "First radar: 68 entries from two workshops; republished every six months"
+items:
+  - {label: Adopt, text: "default choice; databases: two relational, one document", highlight: true}
+  - {label: Trial, text: "named pilots; time-series database for store sensors"}
+  - {label: Assess, text: worth exploring}
+  - {label: Hold, text: "no new use; five database products"}

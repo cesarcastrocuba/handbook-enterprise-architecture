@@ -1,8 +1,9 @@
 digraph G {
- rankdir=LR;
- goals [label="Enterprise\nsustainability\ngoals"];
- scopes [label="Emissions\nscopes 1, 2, 3"];
- data [class="focal", label="Sustainability\ndata architecture"];
- rep [label="Reporting and\nassurance"];
- goals->scopes->data->rep;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ goals [class="titled", label="Amended CSRD thresholds met\nfirst report for financial year 2027"];
+ mat [class="titled", label="Material topics\nclimate change, packaging waste,\nsupply-chain working conditions"];
+ src [class="titled", label="Sources\nenergy data from 220 stores, fleet and\ncarrier data, procurement, cloud\nprovider emissions reports"];
+ dp [class="focal titled", label="Sustainability data product\nowned by finance"];
+ rep [class="titled", label="Reporting\nand assurance"];
+ goals -> mat -> dp; src -> dp; dp -> rep;
 }

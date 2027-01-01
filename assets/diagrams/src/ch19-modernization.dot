@@ -1,9 +1,13 @@
 digraph G {
- rankdir=LR;
- assess [label="Assess\nbusiness value,\ntechnical health,\nrisk"];
- disp [label="Choose\ndisposition\nper slice"];
- dec [class="focal", label="Decouple\nbehind stable\ninterfaces"];
- move [label="Move slices\nincrementally"];
- off [label="Switch off\nlegacy"];
- assess->disp->dec->move->off;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ erp [class="titled", label="Legacy ERP\nthree slices"];
+ dec [class="focal titled", label="Decouple first\nconsumers moved behind the Orders, Stock\nAvailability and finance APIs"];
+ s1 [class="titled", label="Order and stock\ndifferentiating"];
+ s2 [class="titled", label="Finance and\nprocurement\nparity"];
+ s3 [class="titled", label="Merchandise\nplanning"];
+ t1 [class="titled", label="Custom order orchestration\nand the stock data product"];
+ t2 [class="titled", label="SaaS ERP"];
+ t3 [class="titled", label="SaaS planning\nproduct"];
+ erp -> dec; dec -> s1; dec -> s2; dec -> s3;
+ s1 -> t1 [label=" build"]; s2 -> t2 [label=" buy"]; s3 -> t3 [label=" buy"];
 }

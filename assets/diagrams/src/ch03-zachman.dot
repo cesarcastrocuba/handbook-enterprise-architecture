@@ -1,12 +1,17 @@
 digraph G {
- rankdir=TB;
- node [shape=box];
- h [shape=note, label="Columns in every row: What, How,\nWhere, Who, When, Why"];
- r1 [label="Executive perspective\nscope contexts"];
- r2 [label="Business management perspective\nbusiness concepts"];
- r3 [class="focal", label="Architect perspective\nsystem logic"];
- r4 [label="Engineer perspective\ntechnology physics"];
- r5 [label="Technician perspective\ncomponent assemblies"];
- r6 [label="Enterprise perspective\noperations instances"];
- h->r1 [style=invis]; r1->r2; r2->r3; r3->r4; r4->r5; r5->r6;
+ rankdir=LR; newrank=true; nodesep=0.12; ranksep=0.5;
+ subgraph cluster_rows { label="Perspectives (rows); each answers What, How, Where, Who, When, Why";
+  r1 [class="titled", label="Executive\nscope contexts"];
+  r2 [class="titled", label="Business management\nbusiness concepts"];
+  r3 [class="titled", label="Architect\nsystem logic"];
+  r4 [class="titled", label="Engineer\ntechnology physics"];
+  r5 [class="titled", label="Technician\ncomponent assemblies"];
+  r6 [class="titled", label="Enterprise\noperations instances"];
+ }
+ gap [class="focal titled", label="Why column: almost nothing\nabove the Architect perspective\nmotivation model added (Chapter 7)"];
+ full [class="titled", label="What and How columns:\nmany artifacts\nserver inventories,\ninterface specifications"];
+ {rank=same; r1; r2; r3; r4; r5; r6;}
+ r6 -> r5 -> r4 -> r3 -> r2 -> r1 [style=invis];
+ r1 -> gap [style=dashed, arrowhead=none]; r2 -> gap [style=dashed, arrowhead=none];
+ r4 -> full [style=dashed, arrowhead=none]; r5 -> full [style=dashed, arrowhead=none];
 }

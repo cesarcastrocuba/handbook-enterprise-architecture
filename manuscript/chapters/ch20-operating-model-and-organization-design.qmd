@@ -564,7 +564,7 @@ Culture determines whether architecture is practised or only documented. The sam
 different results in an organization where information flows freely and one where it is hidden. Enterprise
 architects influence culture through how they work, and they depend on it for their effectiveness.
 
-![Figure 20.5 — Organizational culture types](../../assets/diagrams/rendered/ch20-culture.png){#fig-20-5 width="100%"}
+![Figure 20.5 — Organizational culture types and what changed at the reference retailer in two years](../../assets/diagrams/rendered/ch20-culture.png){#fig-20-5 width="100%"}
 
 ### 20.5.1 Culture and Delivery Performance
 

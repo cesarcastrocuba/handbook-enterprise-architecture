@@ -1,7 +1,10 @@
 digraph G {
- rankdir=LR;
- repo [label="Architecture\nrepository"];
- ai [class="focal", label="AI assistance\nharvesting, analysis,\ndrafting"];
- arch [label="Architect\nreview and\ndecision"];
- repo->ai->arch; arch->repo [style=dashed];
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ team [class="titled", label="Team repositories"];
+ repo [class="titled", label="Architecture repository\nprinciples, standards,\ndecision records"];
+ prop [class="titled", label="AI proposes\nrepository updates\nowners confirm weekly"];
+ asst [class="focal titled", label="Architecture assistant\ngrounded in the repository\nabout 600 questions in its first quarter"];
+ esc [class="titled", label="9 percent escalated\nto architects"];
+ gap [class="titled", label="Most frequent unanswered\ntopics: two new\npaved road guides"];
+ team -> prop -> repo; repo -> asst; asst -> esc; asst -> gap; gap -> repo [style=dashed, constraint=false];
 }

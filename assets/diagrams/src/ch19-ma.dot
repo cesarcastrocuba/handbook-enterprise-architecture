@@ -1,9 +1,12 @@
 digraph G {
- rankdir=LR;
- dd [label="Due diligence\narchitecture\nassessment"];
- d1 [label="Day 1\nstability"];
- integ [class="focal", label="Integration\nor separation\nstrategy"];
- tsa [label="Transition\nservice\nagreements"];
- end [label="End state\nand synergies"];
- dd->d1->integ->end; integ->tsa->end;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ dd [class="titled", label="Due diligence\narchitecture assessment"];
+ d1 [class="titled", label="Day 1\nstability"];
+ integ [class="focal titled", label="Integration: best of breed\ncommerce, finance and stores absorbed\ninto the retailer's platforms"];
+ keep [class="titled", label="Kept from the acquired\nbusiness: supplier\ncollaboration portal"];
+ div [class="titled", label="A year later: divestiture\nsmall wholesale unit\ncarved out and sold"];
+ tsa [class="titled", label="Transition service agreement\nnine months: order processing\nand finance; monthly exit review"];
+ end [class="titled", label="End state\nand synergies"];
+ dd -> d1 -> integ -> end; integ -> keep [style=dashed];
+ integ -> div; div -> tsa -> end;
 }

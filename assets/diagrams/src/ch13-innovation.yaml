@@ -1,0 +1,7 @@
+type: funnel
+title: The route from idea to catalogue in the retailer's first year
+alt: A quarterly technology council considered 18 ideas, ran six time-boxed experiments and adopted two technologies, computer vision for shelf availability checks and a time-series database for store sensor data.
+items:
+  - {label: Ideas considered, value: "18", text: "from communities, vendors, analysts, peers; selected by strategic fit"}
+  - {label: Experiments run, value: six, text: "hypothesis, time box, sandbox; adopt, extend or stop"}
+  - {label: Technologies adopted, value: two, text: "shelf checks by computer vision; time-series database for store sensors", highlight: true}

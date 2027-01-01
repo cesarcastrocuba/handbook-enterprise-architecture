@@ -1,0 +1,7 @@
+type: funnel
+title: From AI use-case intake to scale or stop in the first year
+alt: The first inventory found 47 AI systems, 19 embedded in purchased products and 9 employee tools used without approval. Of 31 proposed use cases, 12 were funded, among them the customer service assistant, demand forecasting improvements and generated product descriptions; 6 were stopped after experiments failed their quality criteria.
+items:
+  - {label: Proposed use cases, value: "31", text: "intake, value, feasibility and risk tier; inventory of 47 systems"}
+  - {label: Funded, value: "12", text: "customer service assistant, demand forecasting, product descriptions", highlight: true}
+  - {label: Stopped after experiments, value: "6", text: failed their quality criteria}

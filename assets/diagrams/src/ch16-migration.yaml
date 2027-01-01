@@ -1,0 +1,8 @@
+type: steps
+title: A migration factory for the acquired stores
+alt: The acquired stores moved to the standard point-of-sale and store edge profile in waves of eight, with coexistence rules, a rehearsed rollback for each wave, no migrations in the peak trading freeze, and decommissioning of the acquired chain's store servers and support contracts.
+items:
+  - {label: Strategy, text: "waves of eight stores to the standard point-of-sale and store edge profile"}
+  - {label: Coexistence and data, text: "one system of record per business object; reconciliation after each step"}
+  - {label: Cutover and rollback, text: "rollback rehearsed for each wave; none in the peak trading freeze", highlight: true}
+  - {label: Decommissioning, text: "acquired store servers switched off; support contracts ended"}

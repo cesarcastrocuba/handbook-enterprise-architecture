@@ -1,9 +1,11 @@
 digraph G {
- rankdir=TB;
- app [label="Application platforms\nruntimes, frameworks,\nintegration, data"];
- dev [label="Engineering\ntoolchain\nsource, build, test"];
- ops [label="Operations\nobservability,\nautomation"];
- sec [label="Security\nidentity, keys,\nprotection"];
- inf [class="focal", label="Infrastructure\ncompute, storage,\nnetwork, end-user,\nstore and edge"];
- app->inf; dev->inf [style=dashed]; ops->inf [style=dashed]; sec->inf [style=dashed];
+ rankdir=TB; nodesep=0.25; ranksep=0.35;
+ subgraph cluster_trm { label="Eight top-level categories, 46 subcategories";
+  a [label="Application\nplatforms"]; d [class="focal titled", label="Data platforms\nnine database products\nin 23 versions"]; i [label="Integration"]; s [label="Security"];
+  t [label="Engineering\ntoolchain"]; o [class="titled", label="Operations\nfour overlapping\nobservability tools"]; e [label="End-user\ncomputing"]; inf [label="Infrastructure"];
+  {rank=same; a; d; i; s;} {rank=same; t; o; e; inf;}
+  a -> t [style=invis]; d -> o [style=invis]; i -> e [style=invis]; s -> inf [style=invis];
+ }
+ inv [class="titled", label="Technology inventory\nabout 1,900 product-version instances\nfrom configuration database and cloud accounts"];
+ o -> inv [dir=back, style=dashed, label=" classified"]; 
 }

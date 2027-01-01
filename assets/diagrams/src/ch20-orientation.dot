@@ -1,7 +1,10 @@
 digraph G {
- rankdir=LR;
- proj [label="Project\norientation\ntemporary teams,\nfixed scope"];
- hyb [label="Hybrid\nprojects for\nbounded change"];
- prod [class="focal", label="Product\norientation\npersistent teams,\noutcomes"];
- proj->hyb->prod;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ cat [class="focal titled", label="Product catalogue\n31 products linked to capabilities\ncommerce, merchandising, supply chain"];
+ p1 [class="titled", label="Customer-facing\nstorefront,\nstore app"];
+ p2 [class="titled", label="Capability products\norder orchestration,\npricing"];
+ p3 [class="titled", label="Platform products\nfour platforms"];
+ pr [class="titled", label="Projects\ndata centre exit,\nERP retirement"];
+ cat -> p1; cat -> p2; cat -> p3;
+ pr -> p2 [style=dashed, label=" deliver into"]; pr -> p3 [style=dashed];
 }

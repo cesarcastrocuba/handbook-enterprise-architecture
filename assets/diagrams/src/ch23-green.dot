@@ -1,8 +1,8 @@
 digraph G {
- rankdir=LR;
- eff [label="Energy\nefficiency"];
- hw [label="Hardware\nefficiency"];
- aware [label="Carbon\nawareness"];
- sci [class="focal", label="Software Carbon\nIntensity\n(per functional unit)"];
- eff->sci; hw->sci; aware->sci;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ fp [class="titled", label="First technology footprint\nstore and office devices about half;\ndata centres about a third; cloud the rest"];
+ l1 [class="titled", label="Hardware efficiency\nstore handheld refresh\nfrom four to five years"];
+ l2 [class="titled", label="Hosting choices\ncarbon in the data centre\nexit business case"];
+ sci [class="focal titled", label="Software Carbon Intensity\nper online order, for the\ncheckout and order services"];
+ fp -> l1; fp -> l2; fp -> sci;
 }

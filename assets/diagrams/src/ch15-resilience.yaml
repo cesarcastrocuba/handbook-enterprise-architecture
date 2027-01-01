@@ -1,0 +1,8 @@
+type: cycle
+title: The operational resilience cycle at the reference retailer
+alt: Six important business services agreed by the board, with tolerances such as four hours for online ordering and two hours for store sales; their dependencies mapped from the repository; scenario tests found nine vulnerabilities; each goes to a dated remediation on the roadmap, and the services are reviewed again.
+items:
+  - {label: Important business services, text: "six agreed by the board; online ordering four hours, store sales two hours", highlight: true}
+  - {label: Map dependencies, text: "processes, applications, infrastructure, suppliers"}
+  - {label: Scenario testing, text: "severe but plausible; nine vulnerabilities found"}
+  - {label: Remediation, text: "roadmap initiative with a date and an owner"}

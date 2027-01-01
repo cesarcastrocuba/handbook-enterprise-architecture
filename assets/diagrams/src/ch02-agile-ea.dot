@@ -1,8 +1,18 @@
 digraph G {
- rankdir=LR;
- intent [class="focal", label="Architectural intent\nprinciples, target state,\nguardrails"];
- runway [label="Architectural runway\nplatforms, shared\nservices, standards"];
- teams [label="Product teams\ndecide within\nguardrails"];
- fb [label="Feedback\nmetrics, ADRs,\nexceptions"];
- intent->runway; runway->teams; teams->fb; fb->intent [style=dashed];
+ rankdir=TB; nodesep=0.35;
+ intent [class="focal titled", label="Architectural intent\nprinciples, target direction,\nguardrails as checks"];
+ runway [class="titled", label="Architectural runway\nplatforms, shared\nservices, standards"];
+ teams [class="titled", label="Product teams\ndecide locally\ninside the guardrails"];
+ forum [class="titled", label="Advice process\naffected teams and\ndomain architect"];
+ da [class="titled", label="Design authority\nwhen no agreement"];
+ adr [class="titled", label="Decision records\nharvested into\nthe repository"];
+ sync [class="titled", label="Architecture sync\nand quarterly review\nof target direction"];
+ intent -> runway [label=" funds enabler work"];
+ intent -> teams [label=" guardrails"];
+ runway -> teams [label=" makes the right\n thing easy"];
+ teams -> forum [label=" cross-team\n decisions"];
+ forum -> da [style=dashed, label=" escalate"];
+ teams -> adr; forum -> adr;
+ adr -> sync;
+ sync -> intent [style=dashed, constraint=false, label=" updates"];
 }

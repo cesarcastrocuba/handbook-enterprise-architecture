@@ -456,7 +456,7 @@ Systems deliver no value until people use them as intended. Change management is
 helps individuals and organizations move from the old way of working to the new one. Enterprise architects
 are not change managers, but their models and plans shape how much change people must absorb.
 
-![Figure 19.4 — Stages of individual change adoption](../../assets/diagrams/rendered/ch19-adoption.png){#fig-19-4 width="100%"}
+![Figure 19.4 — Stages of individual change adoption and the store managers' change load](../../assets/diagrams/rendered/ch19-adoption.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Organizational Change Management
 

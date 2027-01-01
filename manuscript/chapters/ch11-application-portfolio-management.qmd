@@ -142,7 +142,7 @@ Assessment gives each application a position in the portfolio: how well it serve
 sound it is technically. Combined with cost and risk, the assessment points to a disposition for each
 application.
 
-![Figure 11.2 — Dispositions from business and technical fit (TIME model)](../../assets/diagrams/rendered/ch11-time.png){#fig-11-2 width="100%"}
+![Figure 11.2 — Dispositions from business and technical fit (TIME model) for the reference retailer's 150 applications](../../assets/diagrams/rendered/ch11-time.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Business Fit
 
@@ -396,7 +396,7 @@ Every application and every technology it depends on has a lifecycle. Managing t
 knowing where each is in that lifecycle and planning transitions before they are forced by end of
 support, vendor decisions or incidents.
 
-![Figure 11.4 — Application lifecycle states](../../assets/diagrams/rendered/ch11-lifecycle.png){#fig-11-4 width="100%"}
+![Figure 11.4 — Application lifecycle states and the forward view of obsolescence](../../assets/diagrams/rendered/ch11-lifecycle.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 Application Lifecycle States
 

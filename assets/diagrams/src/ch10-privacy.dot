@@ -1,14 +1,14 @@
-digraph G  {
- rankdir=TB; newrank=true;
- {rank=same; inv; assess; ethics;}
- {rank=same; design; monitor;}
- inv -> design [style=invis, weight=50];
-
- 
- inv [label="Inventory of\npersonal data\nand purposes"];
- assess [label="Impact\nassessment"];
- design [class="focal", label="Controls by design\nminimization, consent,\nretention, access"];
- ethics [label="Ethics review\nfor sensitive uses"];
- monitor [label="Monitoring\nand rights\nrequests"];
- inv -> assess; assess -> design; design -> monitor; assess -> ethics [style=dashed]; ethics -> design [style=dashed, constraint=false];
+digraph G {
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ inv [class="titled", label="Record of processing\n38 activities linked to\napplications and data products"];
+ brief [class="titled", label="Architecture brief\npersonal data at scale\nor in new ways?"];
+ dpia [class="titled", label="Data protection\nimpact assessment"];
+ design [class="focal titled", label="Controls by design\nminimization, consent service,\nretention and deletion,\npseudonymization, access"];
+ ethics [class="titled", label="Ethics review\nprofiling, pricing, monitoring,\nautomated decisions"];
+ dec [class="titled", label="Example decision\npersonalized promotions allowed,\npersonalized prices not"];
+ rights [class="titled", label="Rights requests\naccess and erasure\nrouted to the systems"];
+ {rank=same; dpia; ethics;}
+ inv -> brief; brief -> dpia [label=" yes"]; brief -> ethics [label=" sensitive use"];
+ dpia -> design; ethics -> dec; dec -> design [style=dashed];
+ inv -> rights [style=dashed, constraint=false]; design -> rights;
 }

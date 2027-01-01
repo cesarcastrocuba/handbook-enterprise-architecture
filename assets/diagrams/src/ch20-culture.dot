@@ -1,7 +1,13 @@
 digraph G {
- rankdir=LR;
- path [label="Pathological\npower-oriented"];
- bur [label="Bureaucratic\nrule-oriented"];
- gen [class="focal", label="Generative\nperformance-oriented"];
- path->bur->gen;
+ rankdir=TB; newrank=true; nodesep=0.3; ranksep=0.45;
+ path [class="titled", label="Pathological\npower-oriented"];
+ bur [class="titled", label="Bureaucratic\nrule-oriented"];
+ gen [class="focal titled", label="Generative\nperformance-oriented"];
+ {rank=same; path; bur; gen;}
+ path -> bur -> gen;
+ r1 [class="titled", label="Teams reporting generative\ntraits: 38 to 61 percent\nin two years"];
+ r2 [class="titled", label="Commerce teams\nweekly to daily\ndeployments"];
+ r3 [class="titled", label="Architecture community\nfrom the eight architects to\nmore than 70 participants"];
+ {rank=same; r1; r2; r3;}
+ gen -> r1 [style=dashed]; gen -> r2 [style=dashed]; gen -> r3 [style=dashed];
 }

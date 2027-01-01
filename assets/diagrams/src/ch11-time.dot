@@ -1,11 +1,13 @@
 digraph G {
- rankdir=TB;
- node [width=2.6];
- inv [class="focal", label="Invest\nhigh business fit,\nhigh technical fit"];
- mig [label="Migrate\nhigh business fit,\nlow technical fit"];
- tol [label="Tolerate\nlow business fit,\nhigh technical fit"];
- eli [label="Eliminate\nlow business fit,\nlow technical fit"];
+ rankdir=TB; nodesep=0.3; ranksep=0.3;
+ node [width=2.5];
+ mig [class="titled", label="Migrate: 27\nhigh business fit,\nlow technical fit\nmove to a better platform"];
+ inv [class="focal titled", label="Invest: 31\nhigh business fit,\nhigh technical fit\ne.g. the checkout"];
+ eli [class="titled", label="Eliminate: 28\nlow business fit,\nlow technical fit\ne.g. marketplace connector,\ncall-centre tool"];
+ tol [class="titled", label="Tolerate: 64\nlow business fit,\nhigh technical fit\ne.g. store point-of-sale"];
  {rank=same; mig; inv;}
  {rank=same; eli; tol;}
  mig->inv [style=invis]; eli->tol [style=invis]; mig->eli [style=invis]; inv->tol [style=invis];
+ note [shape=note, label="150 applications scored by business and technical owners,\ncalibrated across four domains; adjusted for cost, risk and contract dates"];
+ eli -> note [style=invis]; tol -> note [style=invis];
 }

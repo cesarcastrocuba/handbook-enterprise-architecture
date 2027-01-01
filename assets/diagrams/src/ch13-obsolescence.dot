@@ -1,9 +1,10 @@
 digraph G {
- rankdir=LR;
- cat [label="Catalogue with\nsupport dates"];
- inst [label="Instances from\nconfiguration data"];
- fw [class="focal", label="Forward view\nwhat expires,\nwhere, when"];
- plan [label="Upgrade, migrate\nor retire plans"];
- fund [label="Roadmap and\nfunding"];
- cat->fw; inst->fw; fw->plan->fund;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ cat [class="titled", label="Catalogue\nsupport dates from vendor\nlifecycle publications"];
+ inst [class="titled", label="Technology inventory\ninstances by environment\nand location"];
+ fw [class="focal titled", label="Forward view\n41 database instances for 12 applications\non two versions losing support\nwithin 18 months"];
+ man [class="titled", label="Thirty moved to the\nmanaged database service\nplatform team handles upgrades"];
+ up [class="titled", label="The remaining 11\nupgraded in place\nby their teams"];
+ res [class="titled", label="On the end-of-support date\nnone unsupported"];
+ cat -> fw; inst -> fw; fw -> man; fw -> up; man -> res; up -> res;
 }

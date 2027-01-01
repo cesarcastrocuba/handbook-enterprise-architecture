@@ -1,7 +1,13 @@
 digraph G {
- rankdir=LR;
- proj [label="Project\nfunding\n(fixed scope)"];
- prod [label="Product\nfunding\n(persistent teams)"];
- lpm [class="focal", label="Lean portfolio\nfunding\n(value-stream budgets)"];
- proj->prod->lpm;
+ rankdir=TB; newrank=true; nodesep=0.3; ranksep=0.4;
+ proj [class="titled", label="Project funding\nfixed scope, stage gates,\ntemporary teams"];
+ prod [class="titled", label="Product funding\nyearly budget per product,\npersistent teams"];
+ lpm [class="focal titled", label="Lean portfolio\nvalue-stream budgets,\nportfolio kanban"];
+ e1 [class="titled", label="Data centre exit\nERP replacement"];
+ e2 [class="titled", label="Developer, data,\nintegration and store\nedge platforms"];
+ e3 [class="titled", label="Commerce division\ntwo release trains;\n15 percent for enablers and debt"];
+ {rank=same; proj; prod; lpm;}
+ {rank=same; e1; e2; e3;}
+ proj -> prod -> lpm;
+ proj -> e1 [style=dashed]; prod -> e2 [style=dashed]; lpm -> e3 [style=dashed];
 }

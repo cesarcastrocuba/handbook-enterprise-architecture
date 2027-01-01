@@ -644,7 +644,7 @@ Enterprises accumulate analytics and data platforms: warehouses, lakes, reportin
 environments and streaming platforms, often several of each. The enterprise architect manages this as a
 portfolio, deciding what to keep, consolidate, extend or retire.
 
-![Figure 10.7 — Components of the analytics and data platform portfolio](../../assets/diagrams/rendered/ch10-platform-portfolio.png){#fig-10-7 width="100%"}
+![Figure 10.7 — The reference retailer's analytics and data platforms and the chosen direction](../../assets/diagrams/rendered/ch10-platform-portfolio.png){#fig-10-7 width="100%"}
 
 ### 10.7.1 The Data Platform Landscape
 

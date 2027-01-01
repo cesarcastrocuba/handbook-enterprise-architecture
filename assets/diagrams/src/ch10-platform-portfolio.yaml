@@ -1,0 +1,15 @@
+type: before-after
+title: The retailer's analytics and data platforms and the chosen direction
+alt: Before, an on-premises data warehouse, a cloud data lake started by the online division and three reporting tools. After two years, a single cloud lakehouse with one reporting tool, and stock availability served as an operational data product from the event streaming platform.
+before:
+  label: "Today: several platforms"
+  items:
+    - {label: On-premises data warehouse}
+    - {label: Cloud data lake, text: started by the online division}
+    - {label: Three reporting tools}
+after:
+  label: "Direction, over two years"
+  items:
+    - {label: Single cloud lakehouse, text: "warehouse retired", highlight: true}
+    - {label: One reporting tool, text: two retired}
+    - {label: Event streaming platform, text: "serves stock availability, an operational data product"}

@@ -1,8 +1,13 @@
 digraph G {
- rankdir=LR;
- cons [label="Consolidated\ngaps"];
- wp [class="focal", label="Work packages\n(coherent units\nof change)"];
- dep [label="Dependency\nanalysis"];
- seq [label="Sequenced\nand costed\npackages"];
- cons->wp->dep->seq;
+ rankdir=TB; nodesep=0.25; ranksep=0.45;
+ gaps [class="titled", label="22 order management gaps"];
+ api [class="focal titled", label="Orders and Stock Availability\nAPIs over the ERP\ncritical path: funded first"];
+ am [class="titled", label="Checkout assisted\nmode for the\ncall centre"];
+ mc [class="titled", label="Retire the\nmarketplace\nconnector"];
+ rt [class="titled", label="Returns system\nof record change"];
+ oo [class="titled", label="Order orchestration\nimprovements"];
+ fr [shape=note, label="No cutover in the\npeak trading freeze"];
+ gaps -> api;
+ api -> am; api -> mc; api -> rt; api -> oo;
+ am -> fr [style=invis]; mc -> fr [style=invis];
 }

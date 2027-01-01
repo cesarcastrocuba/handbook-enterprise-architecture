@@ -1,9 +1,13 @@
 digraph G {
- rankdir=LR;
- own [label="Domain team\nowner"];
- prod [class="focal", label="API product\ncontract, docs,\nSLOs, lifecycle"];
- gw [label="API management\ngateway, portal,\nkeys, analytics"];
- int [label="Internal\nconsumers"];
- par [label="Partners"];
- own->prod->gw; gw->int; gw->par;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ map [class="titled", label="Target API map\n12 API products in the first year: Orders, Stock\nAvailability, Products, Prices, Customers, Stores, Shipments"];
+ own [class="titled", label="Owning domain team\nroadmap from\nconsumer feedback"];
+ dp [class="titled", label="Stock availability\ndata product\n(Chapter 10)"];
+ prod [class="focal titled", label="API product: Stock Availability\ncontract, docs and examples, SLOs for\navailability and latency, versioning, rate limits"];
+ gw [class="titled", label="Gateway\nsecurity, routing,\nrate limiting, analytics"];
+ portal [class="titled", label="Developer portal\ncatalogue, test environments,\nself-service access"];
+ c1 [label="Storefront"]; c2 [label="App"]; c3 [label="Partners"];
+ map -> prod [style=dashed]; own -> prod; dp -> prod;
+ prod -> gw; prod -> portal [style=dashed, label=" published"];
+ gw -> c1; gw -> c2; gw -> c3;
 }

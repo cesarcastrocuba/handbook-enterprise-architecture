@@ -1,8 +1,12 @@
 digraph G {
- rankdir=LR;
- arch [label="Architecture\nfunction"];
- con [class="focal", label="Architecture\ncontract"];
- dev [label="Implementation\nteam or supplier"];
- biz [label="Business\nsponsor"];
- arch->con; dev->con; biz->con;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ arch [class="titled", label="Architecture\nfunction"];
+ biz [class="titled", label="Business\nsponsor"];
+ dev [class="titled", label="Implementation team\nor supplier"];
+ con [class="focal titled", label="Architecture contract\nscope, standards, agreed exceptions with dates,\nquality targets, review points, acceptance"];
+ f1 [class="titled", label="Formal contracts\ntwelve strategic initiatives,\ne.g. data centre exit, ERP"];
+ f2 [class="titled", label="Procurement clauses\ndata portability, API conformance,\nrepository updates, exit assistance"];
+ f3 [class="titled", label="Standing agreements\nproduct teams on\npaved roads"];
+ arch -> con; biz -> con; dev -> con;
+ con -> f1; con -> f2; con -> f3;
 }

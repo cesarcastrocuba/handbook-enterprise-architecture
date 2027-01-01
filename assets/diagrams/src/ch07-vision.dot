@@ -1,9 +1,13 @@
 digraph G {
- rankdir=TB;
- st [label="Stakeholder map\ninterests, influence"];
- sc [label="Business scenarios\nand drivers"];
- vis [class="focal", label="Architecture vision\ntarget sketch, value,\nscope, risks"];
- br [label="Architecture brief\nscope, plan,\ngovernance"];
- ap [label="Sponsor approval"];
- st->vis; sc->vis; vis->br->ap;
+ rankdir=TB; nodesep=0.3;
+ st [class="titled", label="Stakeholder map\n34 stakeholders on an\ninterest-influence grid"];
+ sc [class="titled", label="Business scenarios\ncollect in store, ship from\nstore, return in store"];
+ co [class="titled", label="Constraints, assumptions\nand principles"];
+ vis [class="focal titled", label="Architecture vision\none-page summary, target\nsketch, value, scope, risks"];
+ rev [class="titled", label="Review with each\nkey stakeholder"];
+ ap [class="titled", label="Sponsor approval\nrecorded in the\ndecision log"];
+ br [class="titled", label="Architecture brief\nplan and governance"];
+ st -> vis; sc -> vis; co -> vis;
+ vis -> rev -> ap -> br;
+ br -> vis [style=dashed, constraint=false, label=" scope or target change:\n reapproved by the sponsor"];
 }

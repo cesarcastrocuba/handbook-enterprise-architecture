@@ -1,9 +1,12 @@
 digraph G {
- rankdir=LR;
- inp [label="Inputs\nfunding,\narchitects"];
- act [label="Activities\nbriefs, reviews,\nmodels"];
- outp [label="Outputs\ndecisions,\nroadmaps"];
- use [class="focal", label="Use and\ninfluence\ndecisions followed"];
- res [label="Outcomes\nenterprise\nresults"];
- inp->act->outp->use->res;
+ rankdir=TB; newrank=true; nodesep=0.15; ranksep=0.4;
+ inp [label="Inputs"]; act [label="Activities"]; outp [label="Outputs"]; use [class="focal", label="Use and\ninfluence"]; res [label="Outcomes"];
+ {rank=same; inp; act; outp; use; res;}
+ inp -> act -> outp -> use -> res;
+ m1 [class="titled", label="Brief lead time\nten, later eight\nworking days"];
+ m2 [class="titled", label="Coverage\n92 percent of\ninitiatives\nwith a brief"];
+ m3 [class="titled", label="Use\nsatisfaction\n4.2 out of 5;\nabout 140\nreaders a month"];
+ m4 [class="titled", label="Results\napplications\nretired,\ncost per order"];
+ m5 [class="titled", label="Repository\ncompleteness\n93 percent"];
+ act -> m1 [style=dashed, arrowhead=none]; outp -> m2 [style=dashed, arrowhead=none]; use -> m3 [style=dashed, arrowhead=none]; res -> m4 [style=dashed, arrowhead=none]; inp -> m5 [style=dashed, arrowhead=none];
 }

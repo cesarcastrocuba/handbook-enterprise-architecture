@@ -1,9 +1,14 @@
 digraph G {
- rankdir=LR;
- src [label="Source systems\nERP, POS,\nwarehouse"];
- dp [class="focal", label="Data product\nowner, contract,\nquality objectives,\ndiscoverable"];
- c1 [label="Order\norchestration"];
- c2 [label="Storefront\nand app"];
- c3 [label="Analytics and\nforecasting"];
- src->dp; dp->c1; dp->c2; dp->c3;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ gov [class="titled", label="Federated governance\nglobal rules: identifiers, interoperability,\nsecurity, privacy; automated in the platform"];
+ sc [class="titled", label="Supply Chain domain\npublishes its own\ndata products"];
+ com [class="titled", label="Commerce domain\npublishes order events"];
+ cen [class="titled", label="Central data team\nserves Merchandising\nand Finance"];
+ dp [class="focal titled", label="Data product: stock availability\nowner, contract (schema, freshness,\ncompleteness), published quality, access rules"];
+ cat [class="titled", label="Catalogue\nfourteen data products\nafter the first year"];
+ c1 [label="Order\norchestration"]; c2 [label="Storefront\nand app"]; c3 [label="Analytics and\nforecasting"];
+ gov -> sc [style=dashed]; gov -> com [style=dashed]; gov -> cen [style=dashed];
+ sc -> dp; dp -> cat [style=dashed, label=" registered"];
+ dp -> c1; dp -> c2; dp -> c3;
+ com -> cat [style=dashed]; cen -> cat [style=dashed];
 }

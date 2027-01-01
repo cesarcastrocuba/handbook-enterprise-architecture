@@ -148,7 +148,7 @@ The standards catalogue states which technologies the enterprise prefers, permit
 category; the technology radar communicates where technologies stand and where they are moving.
 Chapter 6 described the lifecycle of standards in general; this section applies it to technology.
 
-![Figure 13.2 — Technology radar rings](../../assets/diagrams/rendered/ch13-radar.png){#fig-13-2 width="100%"}
+![Figure 13.2 — Technology radar rings and the reference retailer's database category](../../assets/diagrams/rendered/ch13-radar.png){#fig-13-2 width="100%"}
 
 ### 13.2.1 The Technology Standards Catalogue
 
@@ -386,7 +386,7 @@ Standards reduce variety; innovation needs some. An enterprise that only standar
 one that adopts everything fragments. This section describes how to give new technologies a structured
 route from idea to adoption.
 
-![Figure 13.4 — The route from idea to catalogue](../../assets/diagrams/rendered/ch13-innovation.png){#fig-13-4 width="100%"}
+![Figure 13.4 — The route from idea to catalogue in the reference retailer's first year](../../assets/diagrams/rendered/ch13-innovation.png){#fig-13-4 width="100%"}
 
 ### 13.4.1 Scanning and Selecting
 

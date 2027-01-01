@@ -1,9 +1,12 @@
 digraph G {
- rankdir=TB;
- pol [label="AI policy and\nrisk appetite"];
- board [class="focal", label="AI governance\nboard"];
- tier [label="Risk tiering\nprohibited, high,\nelevated, minimal"];
- ctrl [label="Controls\nimpact assessment,\nevaluation, oversight"];
- mon [label="Monitoring\nand incidents"];
- pol->board->tier->ctrl->mon;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ board [class="titled", label="AI governance board\nchief risk officer (chair), chief architect,\nhead of data, legal, customer operations"];
+ tier [class="titled", label="Risk tiering\n47 inventoried systems"];
+ t0 [class="titled", label="Prohibited\nnone"];
+ t1 [class="focal titled", label="High-risk: 2, as deployer\ncandidate screening (HR suite);\nshift allocation and performance\n(workforce management suite)"];
+ t2 [class="titled", label="Elevated\n21"];
+ t3 [class="titled", label="Minimal\n24"];
+ ctrl [class="titled", label="Controls by tier\nimpact assessment, evaluation,\nhuman oversight, monitoring and incidents"];
+ board -> tier; tier -> t0; tier -> t1; tier -> t2; tier -> t3;
+ t1 -> ctrl; t2 -> ctrl;
 }

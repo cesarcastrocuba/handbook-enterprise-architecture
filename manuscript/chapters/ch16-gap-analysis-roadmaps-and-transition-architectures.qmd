@@ -637,7 +637,7 @@ Every transition architecture is reached through migrations: of users, data, int
 workloads. Migration planning determines how each move is made, how old and new coexist, how cutover is
 controlled and how the old is finally switched off.
 
-![Figure 16.6 — From migration plan to decommissioning](../../assets/diagrams/rendered/ch16-migration.png){#fig-16-6 width="100%"}
+![Figure 16.6 — A migration factory for the acquired stores](../../assets/diagrams/rendered/ch16-migration.png){#fig-16-6 width="100%"}
 
 ### 16.6.1 Migration Strategies
 

@@ -583,7 +583,7 @@ Every measure changes behaviour. Measures that become targets invite optimizatio
 of the work. Architects who design measurement systems must anticipate these effects and design against
 them.
 
-![Figure 21.5 — How measures are gamed and how to respond](../../assets/diagrams/rendered/ch21-gaming.png){#fig-21-5 width="100%"}
+![Figure 21.5 — Paired measures that keep architecture measures from being gamed](../../assets/diagrams/rendered/ch21-gaming.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 Goodhart's and Campbell's Laws
 

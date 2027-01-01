@@ -1,8 +1,11 @@
 digraph G {
- rankdir=LR;
- req [label="Obligations\nlaws, standards,\ncontracts"];
- ctl [class="focal", label="Common control\nframework\none control, many\nrequirements"];
- impl [label="Implementations\nguardrails, platforms,\nprocesses"];
- ev [label="Evidence\ncontinuous,\nautomated"];
- req->ctl->impl->ev;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ o1 [label="ISO/IEC 27001"]; o2 [label="PCI DSS"]; o3 [label="Data protection\nlaws"]; o4 [label="NIS2"];
+ ctl [class="focal titled", label="Common control framework\n142 controls, each mapped to\nevery obligation it meets"];
+ impl [class="titled", label="Implementations\nguardrails, platforms, processes"];
+ scope [class="titled", label="Scope reduction\ncard tokenization at the payment provider:\nPCI DSS scope = store terminals and\nthe tokenization interface"];
+ ev [class="titled", label="Evidence\n61% of controls collected\nautomatically"];
+ {rank=same; o1; o2; o3; o4;}
+ o1 -> ctl; o2 -> ctl; o3 -> ctl; o4 -> ctl;
+ ctl -> impl -> ev; o2 -> scope [style=dashed]; scope -> impl [style=dashed];
 }

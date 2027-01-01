@@ -235,7 +235,7 @@ Technology consumes energy and materials throughout its life: manufacture of dev
 for data centres and networks, and disposal. Green IT reduces these effects through decisions about hosting,
 hardware, software and data.
 
-![Figure 23.2 — Levers of software carbon intensity](../../assets/diagrams/rendered/ch23-green.png){#fig-23-2 width="100%"}
+![Figure 23.2 — The reference retailer's technology footprint and the levers it used](../../assets/diagrams/rendered/ch23-green.png){#fig-23-2 width="100%"}
 
 ### 23.2.1 The Footprint of Technology
 

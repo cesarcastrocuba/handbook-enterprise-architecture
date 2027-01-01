@@ -1,9 +1,10 @@
 digraph G {
- rankdir=LR;
- dem [label="Demand\nproposals and\narchitecture gaps"];
- score [label="Scoring\nvalue, risk,\nfit, urgency"];
- bal [class="focal", label="Portfolio\nbalancing\nrun / grow / transform"];
- cap [label="Capacity and\nfunding limits"];
- fund [label="Funded\nportfolio"];
- dem->score->bal->fund; cap->bal;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ dem [class="titled", label="Demand\n64 proposals in the\nyearly cycle"];
+ man [class="titled", label="Mandatory items\nend of support,\nNIS2 continuity duties"];
+ score [class="titled", label="Scoring\nbusiness owners score value;\narchitects score architecture\ncriteria: 20 percent of the score"];
+ bal [class="focal titled", label="Portfolio balancing\nrun / grow / transform: 62 / 25 / 13 percent\ntoward 55 / 28 / 17 over three years"];
+ wip [class="titled", label="Limit on active\ninitiatives per\nvalue stream"];
+ fund [class="titled", label="Funded portfolio\n28 proposals plus\nmandatory items"];
+ dem -> score -> bal -> fund; man -> fund [label=" outside\n the ranking"]; wip -> bal [style=dashed];
 }

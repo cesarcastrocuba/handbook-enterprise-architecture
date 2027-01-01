@@ -301,7 +301,7 @@ AI introduces risks that existing governance does not fully cover: opaque decisi
 output, misuse, intellectual property questions and new regulatory obligations. AI governance extends
 enterprise governance to address them, using recognized frameworks and standards.
 
-![Figure 22.3 — Elements of AI governance](../../assets/diagrams/rendered/ch22-governance.png){#fig-22-3 width="100%"}
+![Figure 22.3 — Elements of AI governance and the reference retailer's risk tiers](../../assets/diagrams/rendered/ch22-governance.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Frameworks for AI Risk Management
 

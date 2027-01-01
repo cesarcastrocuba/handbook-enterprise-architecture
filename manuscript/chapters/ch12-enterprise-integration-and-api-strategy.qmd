@@ -37,7 +37,7 @@ Before setting an integration strategy, the enterprise needs to know what it has
 how to discover and classify the integration landscape and how to analyse it for problems and
 opportunities.
 
-![Figure 12.1 — Steps of an integration landscape assessment](../../assets/diagrams/rendered/ch12-landscape.png){#fig-12-1 width="100%"}
+![Figure 12.1 — The reference retailer's 469 interfaces by style, from the integration landscape assessment](../../assets/diagrams/rendered/ch12-landscape.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Discovering Interfaces
 
