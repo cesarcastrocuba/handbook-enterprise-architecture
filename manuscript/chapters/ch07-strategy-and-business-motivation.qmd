@@ -385,8 +385,7 @@ and the *Enterprise AI Governance Handbook* governs in {AIG:19.4.6}.
 
 The architecture consequences are concrete. Product data becomes a channel asset: complete,
 structured and machine-readable, with prices and stock that agree everywhere. A crawler policy
-decides which AI crawlers may read which content, and whether content is licensed; the *Security
-Architecture Handbook* treats the bot side in {SEC:8.2.3}. Measurement needs new signals, since a
+decides which AI crawlers may read which content, and whether content is licensed; the *Security Architecture Handbook* treats the bot side in {SEC:8.2.3}. Measurement needs new signals, since a
 sale prepared by an assistant may arrive without a click. Customer relationships change, because the
 assistant, not the retailer, holds the conversation.
 
