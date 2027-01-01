@@ -122,7 +122,8 @@
         "vtt": 2141,
         "mp3": 956323
       },
-      "published": "2026-12-27T00:47:03+00:00"
+      "published": "2026-12-27T00:47:03+00:00",
+      "youtube": "https://www.youtube.com/watch?v=SMuihjiCJNU"
     },
     {
       "id": "en/ch05-modelling-and-architecture-repository",
@@ -152,7 +153,8 @@
         "vtt": 2167,
         "mp3": 984847
       },
-      "published": "2026-12-27T00:47:22+00:00"
+      "published": "2026-12-27T00:47:22+00:00",
+      "youtube": "https://www.youtube.com/watch?v=2UeARDMfQcI"
     },
     {
       "id": "en/ch06-enterprise-principles-policies-and-standards",
@@ -182,7 +184,8 @@
         "vtt": 2097,
         "mp3": 944413
       },
-      "published": "2026-12-27T00:47:40+00:00"
+      "published": "2026-12-27T00:47:40+00:00",
+      "youtube": "https://www.youtube.com/watch?v=DEEeJrqs5p0"
     },
     {
       "id": "en/ch07-strategy-and-business-motivation",
@@ -212,7 +215,8 @@
         "vtt": 2278,
         "mp3": 1000825
       },
-      "published": "2026-12-27T00:47:47+00:00"
+      "published": "2026-12-27T00:47:47+00:00",
+      "youtube": "https://www.youtube.com/watch?v=cVXmih_g10k"
     },
     {
       "id": "en/ch08-business-capability-modelling",
@@ -242,7 +246,8 @@
         "vtt": 2067,
         "mp3": 951921
       },
-      "published": "2026-12-27T00:47:54+00:00"
+      "published": "2026-12-27T00:47:54+00:00",
+      "youtube": "https://www.youtube.com/watch?v=5t26-rA38Us"
     },
     {
       "id": "en/ch09-value-streams-processes-and-organization",
@@ -272,7 +277,8 @@
         "vtt": 2168,
         "mp3": 948171
       },
-      "published": "2026-12-27T00:48:00+00:00"
+      "published": "2026-12-27T00:48:00+00:00",
+      "youtube": "https://www.youtube.com/watch?v=Ez9O5xhBuHw"
     },
     {
       "id": "en/ch10-enterprise-information-and-data-architecture",
@@ -302,7 +308,8 @@
         "vtt": 2190,
         "mp3": 970745
       },
-      "published": "2026-12-27T00:48:23+00:00"
+      "published": "2026-12-27T00:48:23+00:00",
+      "youtube": "https://www.youtube.com/watch?v=6opClYLlATI"
     },
     {
       "id": "en/ch11-application-portfolio-management",
@@ -332,7 +339,8 @@
         "vtt": 2148,
         "mp3": 990481
       },
-      "published": "2026-12-27T00:48:30+00:00"
+      "published": "2026-12-27T00:48:30+00:00",
+      "youtube": "https://www.youtube.com/watch?v=fngagz_epYI"
     },
     {
       "id": "en/ch12-enterprise-integration-and-api-strategy",
@@ -362,7 +370,8 @@
         "vtt": 2250,
         "mp3": 983279
       },
-      "published": "2026-12-27T00:48:49+00:00"
+      "published": "2026-12-27T00:48:49+00:00",
+      "youtube": "https://www.youtube.com/watch?v=S4bC3SkeXl8"
     },
     {
       "id": "en/ch13-technology-architecture-and-standards",
@@ -392,7 +401,8 @@
         "vtt": 2179,
         "mp3": 984844
       },
-      "published": "2026-12-27T00:48:57+00:00"
+      "published": "2026-12-27T00:48:57+00:00",
+      "youtube": "https://www.youtube.com/watch?v=xVduPeFb_CM"
     },
     {
       "id": "en/ch14-cloud-and-platform-strategy",
