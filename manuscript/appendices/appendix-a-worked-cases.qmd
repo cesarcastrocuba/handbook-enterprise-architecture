@@ -124,7 +124,7 @@ This case applies the handbook's checklists to a new proposal: opening the retai
 
 ## A.7 Canonical Facts and Case Index
 
-The chapters share the facts in Table A.1. New examples that use the reference retailer should remain consistent with them.
+The chapters share the facts in Table A.3. New examples that use the reference retailer should remain consistent with them.
 
 | Area | Fact | Value | Section |
 | :--- | :--- | :--- | :--- |
