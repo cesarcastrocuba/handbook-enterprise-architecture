@@ -131,7 +131,7 @@ Choose the starting point for the metamodel.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| ArchiMate core, tailored | Most enterprises using an ArchiMate tool | Shared language and tooling; must restrict to the concepts in use |
+| [ArchiMate]{source=archimate-3-2} core, tailored | Most enterprises using an ArchiMate tool | Shared language and tooling; must restrict to the concepts in use |
 | [TOGAF]{source=togaf-10-fundamental-content} content metamodel, tailored | Practices following the ADM closely | Close fit with ADM artifacts; less precise notation |
 | Own minimal metamodel | Small practice; inventory-focused tools | Fast and simple; harder to exchange models and train staff |
 :::

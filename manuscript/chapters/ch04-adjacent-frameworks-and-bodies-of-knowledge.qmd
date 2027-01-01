@@ -349,7 +349,7 @@ that hurt decisions, and use IT4IT to make each fix consistent with the next.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how to use IT4IT.
+Choose how to use [IT4IT]{source=it4it-3-0-1}.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |

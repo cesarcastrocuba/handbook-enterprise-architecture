@@ -592,7 +592,7 @@ Choose the anchor for the common control framework.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| ISO/IEC 27001 Annex A | Certification is required or valued | Recognized internationally; management system overhead |
+| [ISO/IEC 27001]{source=iso-iec-27001} Annex A | Certification is required or valued | Recognized internationally; management system overhead |
 | [NIST CSF 2.0]{source=nist-csf-2} | Outcome-oriented programme; board reporting | Clear structure for governance; less prescriptive |
 | Sector framework (for example PCI DSS) | One dominant sector obligation | Direct compliance; may not cover the wider estate |
 :::
