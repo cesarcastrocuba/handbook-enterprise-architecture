@@ -1,5 +1,5 @@
 {
-  "commit": "7e5fb919c9ea552240da6e21eb283d45d3eb512e",
+  "commit": "ab7f23822aa7c31a468f4a3bca86b235f97f5118",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
@@ -30,6 +30,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service (GA Jan 2026)",
       "name": "AWS European Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty/"
     },
@@ -55,6 +56,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "IONOS Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.ionos.com/"
     },
@@ -73,6 +75,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Microsoft Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/industry/sovereignty/cloud"
     },
@@ -91,6 +94,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "OVHcloud",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.ovhcloud.com/"
     },
@@ -98,6 +102,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "S3NS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.s3ns.io/"
     },
@@ -113,6 +118,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "Scaleway",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.scaleway.com/"
     },
@@ -128,8 +134,9 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "STACKIT",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.stackit.de/en/"
+      "url": "https://stackit.com/"
     },
     "structurizr": {
       "aliases": [
