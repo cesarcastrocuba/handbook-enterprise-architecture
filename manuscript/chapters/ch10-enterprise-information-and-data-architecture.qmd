@@ -207,7 +207,7 @@ The solution-level practice of data ownership, contracts and trusted data is cov
 
 A data strategy states how the enterprise will use data to achieve its business strategy and what it must
 build, change and govern to do so. Data products are one of the main ways to implement it: shared data
-treated as a product, with owners, consumers and quality commitments. Figure 10.3 shows a data product between its sources and its consumers.
+treated as a product, with owners, consumers and quality commitments. Figure 10.3 shows a data product between its sources and its consumers, using the stock availability product of Section 10.8.
 
 ![Figure 10.3 — A data product between its sources and its consumers](../../assets/diagrams/rendered/ch10-data-products.png){#fig-10-3 width="100%"}
 

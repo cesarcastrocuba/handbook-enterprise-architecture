@@ -6,6 +6,6 @@ digraph G {
   c [label="Returns Management\nimportance: medium\nmaturity: 3 of 5"];
   d [label="Customer Order Service\nimportance: high\nmaturity: 3 of 5"];
   e [label="Order Payment Handling\nimportance: high\nmaturity: 4 of 5"]; }
- legend [shape=note, label="Gap = importance\nminus maturity;\nlargest gaps first"];
+ legend [shape=note, label="Gap = target maturity\nminus current maturity,\nweighted by importance;\nOrder Orchestration:\nfrom 1 to 3, the largest gap"];
  a->b [style=invis]; c->d [style=invis];
 }

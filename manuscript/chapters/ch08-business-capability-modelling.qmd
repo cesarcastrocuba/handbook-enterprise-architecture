@@ -318,7 +318,7 @@ it is to the strategy, how well the enterprise performs it today and what it cos
 present those assessments on the map so that executives can see where attention and investment
 belong. This section covers the assessment dimensions, the method and the presentation.
 
-![Figure 8.4 — Heat map of Order Management at level 2 in the reference retailer](../../assets/diagrams/rendered/ch08-heat-map.png){#fig-8-4 width="70%"}
+![Figure 8.4 — Ratings behind the heat map of Order Management at level 2 in the reference retailer](../../assets/diagrams/rendered/ch08-heat-map.png){#fig-8-4 width="70%"}
 
 ### 8.3.1 Assessment Dimensions
 
