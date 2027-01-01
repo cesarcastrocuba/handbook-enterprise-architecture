@@ -367,6 +367,8 @@ Each separation option for an application or service trades speed against cost a
 | Rebuild | The buyer or the unit implements a new system | Neither copy nor transfer is possible or desirable | Time and cost before separation |
 | Provide as a service | The seller runs the service under a transition service agreement | Separation cannot be ready on Day 1 | An exit plan before the agreement ends |
 
+: Separation options for an application or service
+
 **Why it is needed.** Carve-outs are often harder than integrations, because shared systems must be split
 and data entangled for years must be separated. Poorly planned TSAs extend for years and tie the remaining
 enterprise to the divested one.

@@ -543,6 +543,8 @@ The three journeys the reference retailer mapped illustrate what each omnichanne
 | Ship from store | Store stock, order allocation, delivery promise | Stores act as small fulfilment centres | Stock sold in store before picking |
 | Return in store | Online order, payment, customer identity | The point of sale handles online orders | Manual refunds without the online order |
 
+: Omnichannel patterns and what they need from shared services
+
 **Why it is needed.** Omnichannel patterns launched channel by channel, each with its own integration,
 multiply the problems they are meant to solve. Seen together, they reveal the shared foundations that
 should be built first.

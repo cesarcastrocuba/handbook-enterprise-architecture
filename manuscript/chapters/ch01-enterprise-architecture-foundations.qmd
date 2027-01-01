@@ -439,6 +439,8 @@ The three levels differ less in technique than in scope, horizon and the decisio
 | Solutions architecture | One solution or initiative | Months to two years (the life of the initiative) | Requirements, quality attribute scenarios, high-level designs, interface agreements | Solution design and its alignment with enterprise standards |
 | Software architecture | One system | Releases of the system | Styles, modules, domain models, code structure, tests | Internal structure of the system |
 
+: The three levels of architecture compared
+
 **Why it is needed.** When the scopes are confused, enterprise architects review interface details
 they cannot judge, and solutions architects make enterprise-wide technology choices for the sake of
 one project. Each mistake produces either delay or inconsistency.

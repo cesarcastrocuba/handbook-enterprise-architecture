@@ -167,13 +167,13 @@ worked for others.
 security and operations. Readiness assessments. Reference landing zone designs. Migration and
 modernization guidance. Governance and management practices.
 
-**Market examples (as of December 2026).**
-
 | Provider | Framework | How it is organized |
 | :--- | :--- | :--- |
-| Amazon Web Services | AWS Cloud Adoption Framework | Six perspectives: business, people, governance, platform, security, operations |
-| Google Cloud | Google Cloud Adoption Framework | Four themes (learn, lead, scale, secure) across three phases of maturity (tactical, strategic, transformational) |
-| Microsoft | Microsoft Cloud Adoption Framework for Azure | Methodologies along a journey: strategy, plan, ready, adopt, govern, secure, manage |
+| Amazon Web Services | [AWS Cloud Adoption Framework]{source=aws-cloud-adoption-framework} | Six perspectives: business, people, governance, platform, security, operations |
+| Google Cloud | [Google Cloud Adoption Framework]{source=google-cloud-adoption-framework} | Four themes (learn, lead, scale, secure) across three phases of maturity (tactical, strategic, transformational) |
+| Microsoft | [Microsoft Cloud Adoption Framework]{source=microsoft-cloud-adoption-framework} for Azure | Methodologies along a journey: strategy, plan, ready, adopt, govern, secure, manage |
+
+: Market examples of provider cloud adoption frameworks (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -347,14 +347,14 @@ change providers.
 Sovereign offerings answer different parts of the question. The table groups them by what they
 change: who operates the service, which law the operator is under, and where data and keys stay.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What changes |
 | :--- | :--- | :--- |
 | Separate sovereign partition of a global provider | [AWS European Sovereign Cloud]{product=aws-european-sovereign-cloud} (in operation since January 2026); [Microsoft Sovereign Cloud]{product=microsoft-sovereign-cloud} offerings; Google Cloud sovereign and air-gapped offerings | Operation and support by staff resident in the region; separate control planes to different degrees |
 | Global technology operated by a local partner | [Delos Cloud]{product=delos-cloud} (Germany), [S3NS]{product=s3ns} (France) | A European company operates and holds the contract |
 | European providers | [IONOS]{product=ionos-cloud}, [OVHcloud]{product=ovhcloud}, [Scaleway]{product=scaleway}, [STACKIT]{product=stackit} | Provider under European law; smaller service catalogue |
 | Assessment schemes | [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework} for public procurement; [SecNumCloud]{source=anssi-secnumcloud} (France) | Criteria to compare offers, not offers themselves |
+
+: Market examples of sovereign cloud offers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -393,6 +393,8 @@ Each exit scenario has a different trigger and calls for different preparation, 
 | Unacceptable price change | Contract renewal or pricing change | Containers and open data formats for critical services |
 | Regulatory requirement | A regulator or law demands a change of provider or location | Data location mapped by classification and jurisdiction |
 | Strategic change | A new sourcing or partnership strategy | Abstraction over provider-specific services where justified |
+
+: Cloud exit scenarios and their preparation
 
 **Why it is needed.** Exit plans written only to satisfy auditors are rarely executable. Plans tested in
 part, such as by restoring data in an alternative environment, give real assurance.

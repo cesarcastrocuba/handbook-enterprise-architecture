@@ -537,6 +537,8 @@ The three methods work at different levels and give architecture different entry
 | PRINCE2 | PeopleCert, seventh edition (2023) | Project | Seven principles, seven practices, seven processes | Project assurance at stage boundaries |
 | MSP | AXELOS, now PeopleCert, fifth edition (2020) | Programme | Principles, governance themes, transformational flow | Programme design and tranches as transition architectures |
 
+: Three methods and where architecture enters them
+
 **Why it is needed.** MSP's programme design and tranches correspond closely to the target state and the
 transition architectures of enterprise architecture (Chapter 16). Programmes run without that
 correspondence often redesign the target state in parallel with the architecture team.

@@ -111,6 +111,8 @@ The three layers of forums differ in membership, cadence and the decisions they 
 | Design authority | Lead architects from domains, platforms, security and data | Weekly or fortnightly | Tier 1 reviews and cross-domain decisions | Enterprise architecture board |
 | Domain council | Domain architect as facilitator, with domain participants | Set by the domain | Domain targets, application dispositions, tier 2 reviews | Design authority |
 
+: The three layers of architecture forums
+
 **Why it is needed.** In a federated practice (Chapter 2), most decisions belong to domains. Domain councils
 make that delegation explicit and give domain architects a forum with authority, rather than leaving
 decisions to informal conversations.

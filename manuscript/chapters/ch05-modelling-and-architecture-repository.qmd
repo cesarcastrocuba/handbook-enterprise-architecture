@@ -418,6 +418,8 @@ A source map for a typical enterprise looks like the table below: architects mai
 | Organization units | Human resources system | Periodic import |
 | Capabilities, target states, cross-layer relationships | Architects, in the repository | Maintained directly |
 
+: Source map of a typical enterprise repository
+
 **Why it is needed.** Repositories maintained by manual entry decay quickly. Chapter 4 describes how the
 reference retailer agreed that the repository is master for applications and their capabilities and the
 configuration database for deployed instances; that agreement is implemented here.
@@ -460,14 +462,14 @@ generation and portal publication; access control; model exchange formats such a
 [ArchiMate]{source=archimate-3-2} Model Exchange File Format; and total cost. A proof of concept with the enterprise's own data
 and questions.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | Strength |
 | :--- | :--- | :--- |
 | Dedicated enterprise architecture management tools | [Ardoq]{product=ardoq}, [Avolution ABACUS]{product=avolution-abacus}, [Bizzdesign Horizzon]{product=bizzdesign-horizzon}, [MEGA HOPEX]{product=mega-hopex}, [Orbus iServer]{product=orbus-iserver}, [SAP LeanIX]{product=sap-leanix} | Inventories, surveys, analysis and portals for many contributors |
 | General modelling tools | [Archi]{product=archi} (open source), [Sparx Systems Enterprise Architect]{product=sparx-enterprise-architect}, [Visual Paradigm]{product=visual-paradigm} | Rich ArchiMate and UML modelling at low cost |
 | Configuration databases with architecture features | Service management platforms with application portfolio modules | Close to operational data; weak in modelling |
 | Models as code | [Structurizr]{product=structurizr}; ArchiMate exchange files in version control | Reviews and checks like software (Section 5.6) |
+
+: Market examples of architecture modelling and repository tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 

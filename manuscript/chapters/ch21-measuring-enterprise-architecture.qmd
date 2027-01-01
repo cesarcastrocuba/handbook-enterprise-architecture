@@ -90,6 +90,8 @@ The two public models used most often in architecture practice differ in what th
 | Architecture Capability Maturity Model (ACMM) | The architecture practice, through characteristics such as business linkage and governance | Levels for each characteristic, reported as a profile | Improving the practice characteristic by characteristic |
 | COBIT capability levels | The capability of processes such as APO03, APO05 and APO12 | From incomplete to optimizing | Aligning architecture with the enterprise's IT governance |
 
+: Architecture maturity models compared
+
 **Why it is needed.** Internal audit and boards often already use COBIT. Expressing architecture maturity
 in COBIT terms makes it visible in the governance reporting they read and connects architecture improvement
 to other governance improvements.

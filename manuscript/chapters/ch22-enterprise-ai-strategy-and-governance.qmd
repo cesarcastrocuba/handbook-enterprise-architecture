@@ -354,6 +354,8 @@ The main AI frameworks and regulations play different roles in one governance sy
 | [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} and for Agentic Applications | Community risk catalogues | Application and agent risks that controls must address |
 | [ETSI EN 304 223]{source=etsi-en-304-223} | European standard | Baseline cyber security requirements for AI models and systems |
 
+: AI frameworks and regulations in one governance system
+
 **Why it is needed.** A management system makes AI governance repeatable and auditable instead of dependent
 on individuals. Enterprises that already run ISO/IEC 27001 can extend familiar processes rather than build
 new ones.

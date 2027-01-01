@@ -112,6 +112,8 @@ The forms of normative content differ in generality, authority and how complianc
 | Guideline | Recommended practice | Advisory | Deviation explained, not approved |
 | Pattern or reference architecture | Proven solution for a type of problem | Labelled mandatory or advisory | Design reviews compare against it |
 
+: Forms of normative content compared
+
 **Why it is needed.** When guidance and obligation are mixed in one document, teams either treat
 everything as mandatory, which slows them down, or everything as optional, which removes control.
 Labelling the level of each statement avoids both.

@@ -165,6 +165,8 @@ The styles differ in coupling, latency and typical use, which is why enterprise 
 | Batch and files | Schedule and format | Hours or a day | Bulk exchanges, legacy and partner systems |
 | Shared database | Deepest: shared schema | Immediate | Generally avoided between domains |
 
+: Integration styles compared
+
 **Why it is needed.** The style chosen for an interface determines how the connected applications can
 evolve and fail. Choosing deliberately, interface by interface, is the job of solution architects;
 setting the enterprise's preferred styles and their rules is the job of enterprise architecture.

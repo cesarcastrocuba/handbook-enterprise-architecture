@@ -431,6 +431,8 @@ The components of total cost of ownership differ in where they are recorded and 
 | Business-side | User time, training, manual workarounds, data corrections | Not recorded | Almost always |
 | Exit | Data migration, contract termination, decommissioning | Not recorded until needed | Almost always |
 
+: Components of total cost of ownership
+
 **Why it is needed.** Decisions based on acquisition cost favour options that are cheap to buy and
 expensive to keep. A TCO view over five or more years often reverses the ranking of options.
 

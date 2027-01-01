@@ -507,6 +507,8 @@ The main frameworks differ in purpose and structure, which is why a common contr
 | CIS Critical Security Controls | Center for Internet Security | Prioritized technical safeguards | Sequencing technical controls |
 | PCI DSS version 4.0 | PCI Security Standards Council | Requirements for environments that handle card data | Card payment scope, such as store terminals |
 
+: Security frameworks compared
+
 **Why it is needed.** Most enterprises must align with several of these at once. Knowing their structure
 lets architects design controls that satisfy many at the same time.
 

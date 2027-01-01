@@ -190,6 +190,8 @@ Each radar ring corresponds to a lifecycle state of the standards catalogue (Cha
 | Assess | Proposed | Worth exploring; not for production |
 | Hold | Contained | Existing use tolerated; no new use |
 
+: Technology radar rings and catalogue lifecycle states
+
 **Why it is needed.** Catalogues tell teams what is allowed; radars tell them what is changing and why. A
 radar built with engineers is also one of the most effective ways for architects to stay connected with
 the people who use technology every day.

@@ -288,6 +288,8 @@ Each analysis uses a different source and points to a different kind of change, 
 | Risk | Technology lifecycle and security posture | Unsupported technology or weak security | Upgrade, migrate or retire |
 | Contract | Supplier and licence inventory | A renewal date approaching | Decide before the renewal window closes |
 
+: Portfolio analyses, their sources and actions
+
 **Why it is needed.** Rationalization driven by anecdotes targets the applications that are most
 complained about, which are not always those with the largest benefit. Systematic analysis finds the
 opportunities that matter.

@@ -398,6 +398,8 @@ The government and defence frameworks share an emphasis on common taxonomies and
 | NAF version 4 | NATO | A grid of concerns and aspects with a choice of metamodel | Viewpoints selected by concern |
 | UAF | Object Management Group | A grid of domains against model kinds, with a modelling language | One metamodel shared by tools that support SysML |
 
+: Government and defence frameworks compared
+
 **Why it is needed.** Enterprises with large engineering programmes increasingly connect enterprise
 architecture with model-based systems engineering. UAF provides the bridge when [ArchiMate]{source=archimate-3-2}'s level of
 abstraction is not enough for engineering analysis.

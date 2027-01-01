@@ -506,6 +506,8 @@ Each classic technique answers a different question, and architects use them for
 | Wardley map | How evolved is each component that meets a user need? | Sourcing and method choices per component |
 | Scenario planning | How do strategies hold up in different plausible futures? | Testing targets and roadmaps against uncertainty |
 
+: Classic strategy techniques and their use in architecture
+
 **Why it is needed.** Executives and strategy teams already use these techniques. Architects who build on
 them avoid introducing new vocabulary, and those who connect business goals to quality priorities give
 solution architects a firm basis for their trade-offs.

@@ -207,6 +207,8 @@ The two orientations differ across funding, teams, governance and measures, as t
 | After delivery | Handover to support teams | The same team runs and evolves the product |
 | Measures | Delivery against plan | Outcome measures and flow metrics |
 
+: Project and product orientation compared
+
 **Why it is needed.** Digital products are never finished. Persistent teams learn their domain, improve
 their architecture over time and respond to change without the overhead of starting new projects.
 
