@@ -283,8 +283,8 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.
 - Microsoft. Documentation of Microsoft Sovereign Cloud.
 - ANSSI. *SecNumCloud* qualification scheme.
-- Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
-  Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway,
+- Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign Hopex,
+  Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway,
   Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.
 
 <!-- /library -->

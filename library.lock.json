@@ -1,11 +1,12 @@
 {
-  "commit": "ade54f2e9d189bb76b250c4d96b32360edc3534a",
+  "commit": "7e5fb919c9ea552240da6e21eb283d45d3eb512e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
       "category": "ea-modelling-tools",
       "licence": "open source; licence file not read from this environment",
       "name": "Archi",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.archimatetool.com/"
     },
@@ -13,6 +14,7 @@
       "category": "ea-management-tools",
       "licence": "proprietary subscription",
       "name": "Ardoq",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.ardoq.com/"
     },
@@ -20,6 +22,7 @@
       "category": "ea-management-tools",
       "licence": "proprietary",
       "name": "Avolution ABACUS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.avolutionsoftware.com/"
     },
@@ -34,6 +37,7 @@
       "category": "ea-management-tools",
       "licence": "proprietary subscription",
       "name": "Bizzdesign Horizzon",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://bizzdesign.com/"
     },
@@ -55,11 +59,15 @@
       "url": "https://cloud.ionos.com/"
     },
     "mega-hopex": {
+      "aliases": [
+        "MEGA HOPEX"
+      ],
       "category": "ea-management-tools",
       "licence": "proprietary",
-      "name": "MEGA HOPEX",
+      "name": "Bizzdesign Hopex",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.mega.com/"
+      "url": "https://bizzdesign.com/"
     },
     "microsoft-sovereign-cloud": {
       "category": "sovereign-offerings-with-hyperscaler-technology",
@@ -69,9 +77,13 @@
       "url": "https://www.microsoft.com/en-us/industry/sovereignty/cloud"
     },
     "orbus-iserver": {
+      "aliases": [
+        "Orbus iServer"
+      ],
       "category": "ea-management-tools",
       "licence": "proprietary subscription",
-      "name": "Orbus iServer",
+      "name": "OrbusInfinity",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.orbussoftware.com/"
     },
@@ -93,6 +105,7 @@
       "category": "ea-management-tools",
       "licence": "proprietary subscription",
       "name": "SAP LeanIX",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.leanix.net/"
     },
@@ -107,6 +120,7 @@
       "category": "ea-modelling-tools",
       "licence": "proprietary",
       "name": "Sparx Systems Enterprise Architect",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://sparxsystems.com/"
     },
@@ -124,6 +138,7 @@
       "category": "diagrams-as-code",
       "licence": "Apache-2.0 tooling; hosted service is commercial",
       "name": "Structurizr",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://structurizr.com/"
     },
@@ -131,6 +146,7 @@
       "category": "ea-modelling-tools",
       "licence": "proprietary; free community edition for non-commercial use",
       "name": "Visual Paradigm",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.visual-paradigm.com/"
     }
@@ -859,7 +875,7 @@
       "year": 2021
     },
     "market-ea-vendors": {
-      "citation": "Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.",
+      "citation": "Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign Hopex, Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.",
       "kind": "documentation"
     },
     "martin-2013-value-stream-mapping": {
