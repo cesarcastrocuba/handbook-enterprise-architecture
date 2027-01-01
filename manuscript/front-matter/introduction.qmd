@@ -127,7 +127,7 @@ Rows are ordered by the handbook's reading sequence.
 
 **Regulation.** Regulations are cited to show their architectural consequences, with the version in force when the text was written. Readers should confirm current requirements with their legal and compliance functions.
 
-**Cross-references.** References such as "Section 8.2", "Figure 8.1" or "Table 8.1" point within this handbook and, in the digital editions, are links to that place. References to the companion books name them explicitly, as in "the *Solutions Architecture Handbook*, [Section 4.4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_4)"; in the digital editions they link to the published companion books. Each reference to a companion book follows the enterprise-level content it complements.
+**Cross-references.** References such as "Section 8.2", "Figure 8.1" or "Table 8.2" point within this handbook and, in the digital editions, are links to that place. References to the companion books name them explicitly, as in "the *Solutions Architecture Handbook*, [Section 4.4](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_4)"; in the digital editions they link to the published companion books. Each reference to a companion book follows the enterprise-level content it complements.
 
 **Sources.** Each chapter's further reading lists the sources it draws on, including standards and public frameworks beyond the author's own library.
 

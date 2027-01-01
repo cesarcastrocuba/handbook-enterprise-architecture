@@ -807,7 +807,7 @@ decision point where they meet.
 gaps and duplications visible.
 
 **What it includes.** One row per framework or function, with columns for provides to architecture,
-receives from architecture, shared artifact, shared identifier, decision point and owner (Table 4.1).
+receives from architecture, shared artifact, shared identifier, decision point and owner (Table 4.2).
 
 | Framework or function | Provides to EA | Receives from EA | Shared artifact or decision point |
 | :--- | :--- | :--- | :--- |
@@ -898,7 +898,7 @@ staff were available, and the audit was due in four months.
 from idea to production. They found 14 points where the initiative interacted with a framework, of which
 five checked architecture conformance in some form.
 
-**Step 2 — Interface map.** The team built the interface map of Table 4.1 with the owners of each
+**Step 2 — Interface map.** The team built the interface map of Table 4.2 with the owners of each
 function. Each row named a shared artifact and a shared identifier. The application identifier from the
 architecture repository was adopted in the configuration database, and the initiative identifier was
 carried from the architecture brief to the portfolio item and its epics.
