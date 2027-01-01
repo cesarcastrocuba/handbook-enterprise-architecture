@@ -1,5 +1,5 @@
 {
-  "commit": "c559c6c0650e3314fd97f66ce1edd0bf01c5715b",
+  "commit": "ade54f2e9d189bb76b250c4d96b32360edc3534a",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
@@ -189,6 +189,7 @@
       ],
       "citation": "Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2026-12-19",
       "title": "AWS Cloud Adoption Framework (AWS CAF)",
       "url": "https://aws.amazon.com/cloud-adoption-framework/",
       "year": 2026
@@ -404,6 +405,7 @@
       "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
       "kind": "law",
       "label": "Directive (EU) 2019/882",
+      "reviewed": "2026-10-13",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
       "year": 2019
     },
@@ -497,6 +499,7 @@
       "citation": "European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign requirements for sustainable products*. 2024.",
       "kind": "law",
       "label": "Ecodesign for Sustainable Products Regulation",
+      "reviewed": "2026-10-19",
       "title": "Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign requirements for sustainable products",
       "year": 2024
     },
@@ -521,6 +524,7 @@
       "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
       "kind": "framework",
       "label": "FinOps Framework",
+      "reviewed": "2027-01-01",
       "title": "FinOps Framework",
       "url": "https://www.finops.org/framework/",
       "year": 2026
@@ -545,6 +549,7 @@
       ],
       "citation": "World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.",
       "kind": "standard",
+      "reviewed": "2027-01-01",
       "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard",
       "url": "https://ghgprotocol.org/corporate-standard",
       "year": 2004
@@ -555,6 +560,7 @@
       ],
       "citation": "Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2026-10-25",
       "title": "Google Cloud Adoption Framework",
       "url": "https://cloud.google.com/adoption-framework",
       "year": 2026
@@ -645,6 +651,7 @@
       "edition": "2018",
       "kind": "standard",
       "label": "ISO 31000:2018",
+      "reviewed": "2027-01-01",
       "title": "Risk Management — Guidelines",
       "url": "https://www.iso.org/standard/31000",
       "year": 2018
@@ -656,6 +663,7 @@
       "citation": "ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.",
       "kind": "standard",
       "label": "ISO/IEC 20000-1:2018",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Service Management — Part 1: Service Management System Requirements",
       "url": "https://www.iso.org/standard/70636.html",
       "year": 2018
@@ -667,6 +675,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -679,6 +688,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 23894:2023",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Artificial Intelligence — Guidance on Risk Management",
       "year": 2023
     },
@@ -715,6 +725,7 @@
       "edition": "2024",
       "kind": "standard",
       "label": "ISO/IEC 38500:2024",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Governance of IT for the Organization",
       "year": 2024
     },
@@ -751,6 +762,7 @@
       "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42010",
+      "reviewed": "2027-01-01",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
       "year": 2022
@@ -762,6 +774,7 @@
       "citation": "ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42020:2019",
+      "reviewed": "2026-12-30",
       "title": "Software, systems and enterprise — Architecture processes",
       "year": 2019
     },
@@ -772,6 +785,7 @@
       "citation": "ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42030:2019",
+      "reviewed": "2026-12-30",
       "title": "Software, systems and enterprise — Architecture evaluation framework",
       "year": 2019
     },
@@ -866,6 +880,7 @@
       ],
       "citation": "Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Cloud Adoption Framework for Azure",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/",
       "year": 2026
@@ -1251,6 +1266,7 @@
       "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
       "kind": "guideline",
       "label": "WCAG 2.2",
+      "reviewed": "2027-01-01",
       "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
       "url": "https://www.w3.org/TR/WCAG22/",
       "year": 2023
@@ -1684,6 +1700,7 @@
       },
       "definition": "Business Architecture Body of Knowledge",
       "full_name": "Business Architecture Body of Knowledge",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:7.8",
       "term": "BIZBOK"
     },
@@ -1846,6 +1863,7 @@
       },
       "definition": "Configuration management database",
       "full_name": "Configuration management database",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.4.1",
       "term": "CMDB"
     },
@@ -1857,6 +1875,7 @@
         "EA": "A framework of governance and management objectives for enterprise information and technology, published by ISACA."
       },
       "definition": "Governance framework of ISACA for information and technology",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:9.8",
       "term": "COBIT"
     },
@@ -2013,6 +2032,7 @@
         "EA": "A data set published by a domain for others to use, with an owner, a contract, documentation and service levels."
       },
       "definition": "A maintained set of data with an owner, a description and a promise to its users.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:17.2.1",
       "term": "Data product"
     },
@@ -2061,6 +2081,7 @@
         "EA": "A standing forum that takes architecture decisions on initiatives and cross-domain questions within delegated limits."
       },
       "definition": "The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:1.5.3",
       "term": "Design authority"
     },
@@ -2174,6 +2195,7 @@
         "EA": "A tested plan for moving a service away from a provider within an acceptable time and cost."
       },
       "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:18.4.4",
       "term": "Exit plan"
     },
@@ -2211,6 +2233,7 @@
         "SA": "The practice that links cloud consumption to accountable teams and business value through cost allocation, optimization and forecasting."
       },
       "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:4.5",
       "term": "FinOps"
     },
@@ -2408,6 +2431,7 @@
       },
       "definition": "The elements of a practice and the relations between them.",
       "note": "Used in the appendix to relate the practices of the book to each other.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:C.1",
       "term": "Metamodel"
     },
@@ -2517,6 +2541,7 @@
         "EA": "A team that provides internal services that reduce the cognitive load of stream-aligned teams."
       },
       "definition": "A team that builds and runs shared foundations, such as landing zones, networks and identity integration, as products for other teams.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.1.3",
       "term": "Platform team"
     },
@@ -2678,6 +2703,7 @@
         "EA": "A Green Software Foundation specification that expresses software emissions as a rate per functional unit."
       },
       "definition": "The emissions of software expressed per unit of work, such as per order or per request (SCI).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:23.3.2",
       "term": "Software carbon intensity"
     },
@@ -2703,6 +2729,7 @@
         "EA": "The published list of technology and practice standards with their lifecycle status."
       },
       "definition": "The list of approved infrastructure technologies, each with its lifecycle state, owner and dates.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.1.1",
       "term": "Infrastructure standards catalogue"
     },
@@ -2850,6 +2877,7 @@
       },
       "definition": "The Open Group Architecture Framework",
       "full_name": "The Open Group Architecture Framework",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:15.1.1",
       "term": "TOGAF"
     },
@@ -2861,6 +2889,7 @@
         "EA": "A stable, valuable intermediate state between baseline and target architectures."
       },
       "definition": "A stable state on the way to a target that brings benefit by itself.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:23.2.3",
       "term": "Transition architecture"
     },
