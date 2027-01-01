@@ -849,8 +849,9 @@ within the four-hour tolerance.
   Security Management Systems — Requirements*. Information security management systems:
   requirements.
 - ISO 31000:2018. *Risk Management — Guidelines*.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
-  Business continuity management systems: requirements.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes). Business continuity management systems:
+  requirements.
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). An
   example of resilience regulation for financial entities and their ICT providers.
 - Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in

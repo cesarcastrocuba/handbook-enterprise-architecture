@@ -1,5 +1,5 @@
 {
-  "commit": "0da3835b790206ed7b9d73185fda000716e40091",
+  "commit": "c559c6c0650e3314fd97f66ce1edd0bf01c5715b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
@@ -261,6 +261,11 @@
       "title": "The Mythical Man-Month: Essays on Software Engineering",
       "year": 1975
     },
+    "brown-c4-model-visualising": {
+      "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
+      "kind": "framework",
+      "title": "The C4 Model for Visualising Software Architecture"
+    },
     "business-architecture-guild-business-architecture-body": {
       "citation": "Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*.",
       "kind": "web",
@@ -276,6 +281,7 @@
       "citation": "Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.",
       "kind": "framework",
       "label": "Zero Trust Maturity Model",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Maturity Model",
       "year": 2023
     },
@@ -306,6 +312,7 @@
     "dama-international-2017-dama-dmbok-data": {
       "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd edition, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "DAMA-DMBOK: Data Management Body of Knowledge",
       "year": 2017
     },
@@ -337,6 +344,9 @@
       "year": 2025
     },
     "dora-research-program": {
+      "aliases": [
+        "DORA research programme"
+      ],
       "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
       "kind": "web",
       "label": "DORA",
@@ -375,6 +385,7 @@
       "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
       "kind": "standard",
       "label": "ETSI EN 304 223",
+      "reviewed": "2027-01-01",
       "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
       "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
       "year": 2025
@@ -415,8 +426,20 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
+    },
+    "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "year": 2016
     },
     "eu-regulation-2022-2554": {
       "aliases": [
@@ -426,6 +449,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -439,6 +463,18 @@
       "title": "Regulation (EU) 2023/1542 concerning batteries and waste batteries",
       "year": 2023
     },
+    "eu-regulation-2023-2854": {
+      "aliases": [
+        "Data Act"
+      ],
+      "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
+      "kind": "law",
+      "label": "Regulation (EU) 2023/2854",
+      "reviewed": "2026-12-31",
+      "title": "Data Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+      "year": 2023
+    },
     "eu-regulation-2024-1689": {
       "aliases": [
         "EU AI Act",
@@ -448,6 +484,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -497,6 +534,7 @@
     "fournier-2024-platform-engineering-technical": {
       "citation": "Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly Media, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Platform Engineering: A Guide for Technical, Product, and People Leaders",
       "year": 2024
     },
@@ -550,6 +588,7 @@
     "hohpe-2020-software-architect-elevator": {
       "citation": "Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Software Architect Elevator",
       "year": 2020
     },
@@ -562,6 +601,7 @@
     "huyen-2025-ai-engineering-building": {
       "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Engineering: Building Applications with Foundation Models",
       "year": 2025
     },
@@ -588,15 +628,19 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
     },
     "iso-31000": {
+      "aliases": [
+        "ISO 31000"
+      ],
       "citation": "ISO 31000:2018. *Risk Management — Guidelines*.",
       "edition": "2018",
       "kind": "standard",
@@ -606,6 +650,9 @@
       "year": 2018
     },
     "iso-iec-20000-1": {
+      "aliases": [
+        "ISO/IEC 20000-1"
+      ],
       "citation": "ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.",
       "kind": "standard",
       "label": "ISO/IEC 20000-1:2018",
@@ -643,15 +690,20 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
       "url": "https://www.iso.org/standard/27001",
       "year": 2022
     },
     "iso-iec-27701": {
+      "aliases": [
+        "ISO/IEC 27701"
+      ],
       "citation": "ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.",
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 27701:2025",
+      "reviewed": "2027-01-01",
       "title": "Privacy Information Management Systems — Requirements and Guidance",
       "year": 2025
     },
@@ -674,6 +726,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 42001:2023",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — Management System",
       "url": "https://www.iso.org/standard/42001",
       "year": 2023
@@ -686,6 +739,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 42005:2025",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
       "url": "https://www.iso.org/standard/42005",
       "year": 2025
@@ -844,6 +898,7 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.",
       "kind": "framework",
       "label": "NIST AI RMF",
+      "reviewed": "2026-12-31",
       "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "year": 2023
@@ -855,6 +910,7 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
       "kind": "framework",
       "label": "NIST AI 600-1",
+      "reviewed": "2027-01-01",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
     },
@@ -877,6 +933,7 @@
       "citation": "National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.",
       "kind": "framework",
       "label": "NIST Cybersecurity Framework 2.0",
+      "reviewed": "2026-12-31",
       "title": "The NIST Cybersecurity Framework (CSF) 2.0",
       "year": 2024
     },
@@ -884,6 +941,7 @@
       "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-207",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Architecture",
       "url": "https://doi.org/10.6028/NIST.SP.800-207",
       "year": 2020
@@ -893,6 +951,12 @@
       "kind": "article",
       "title": "Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis Method (CBAM)",
       "year": 2003
+    },
+    "nygard-2011-documenting-architecture-decisions": {
+      "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
+      "kind": "article",
+      "title": "Documenting Architecture Decisions",
+      "year": 2011
     },
     "object-management-group-business-motivation-model": {
       "citation": "Object Management Group. *Business Motivation Model (BMM)*.",
@@ -917,6 +981,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10 for Agentic Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
@@ -927,6 +992,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
@@ -970,6 +1036,18 @@
       "title": "Business Model Generation",
       "year": 2010
     },
+    "pci-dss-4-0-1": {
+      "aliases": [
+        "PCI DSS 4.0.1",
+        "Payment Card Industry Data Security Standard"
+      ],
+      "citation": "PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1*. PCI SSC, 2024.",
+      "kind": "standard",
+      "label": "PCI DSS",
+      "reviewed": "2027-01-01",
+      "title": "Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1",
+      "year": 2024
+    },
     "peoplecert-2023-prince2-7": {
       "aliases": [
         "PRINCE2 7"
@@ -1011,12 +1089,14 @@
     "rais-2024-zero-trust-networks": {
       "citation": "Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in Untrusted Networks*, 2nd ed. O'Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Networks: Building Secure Systems in Untrusted Networks",
       "year": 2024
     },
     "ray-2024-policy-as-code": {
       "citation": "Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Policy as Code: Improving Cloud Native Security",
       "year": 2024
     },
@@ -1060,12 +1140,14 @@
     "sherwood-2005-enterprise-security-architecture": {
       "citation": "Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*. CRC Press, 2005.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Security Architecture: A Business-Driven Approach",
       "year": 2005
     },
     "skelton-2025-team-topologies-organizing": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
       "year": 2025
     },
@@ -1087,6 +1169,7 @@
     "tarandach-2020-threat-modeling-practical": {
       "citation": "Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Threat Modeling: A Practical Guide for Development Teams",
       "year": 2020
     },
@@ -1099,6 +1182,12 @@
       "citation": "The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.",
       "kind": "web",
       "title": "TOGAF Series Guide: Value Streams"
+    },
+    "thoughtworks-2026-technology-radar": {
+      "citation": "Thoughtworks. *Technology Radar*, Volume 34. April 2026.",
+      "kind": "web",
+      "title": "Technology Radar",
+      "year": 2026
     },
     "tm-forum-open-digital-architecture": {
       "citation": "TM Forum. *Open Digital Architecture (ODA)* and *Open APIs*. tmforum.org.",
@@ -1132,6 +1221,7 @@
     "tranquillin-2023-architecting-data-machine": {
       "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Architecting Data and Machine Learning Platforms",
       "year": 2023
     },
@@ -1187,6 +1277,11 @@
       "kind": "article",
       "title": "IBM Systems Journal",
       "year": 1987
+    },
+    "zachman-zachman-framework-enterprise": {
+      "citation": "Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.",
+      "kind": "framework",
+      "title": "The Zachman Framework for Enterprise Architecture"
     }
   },
   "terms": {
@@ -2180,6 +2275,7 @@
         "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
       },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.1.1",
       "term": "Impact tolerance"
     },
@@ -2193,6 +2289,7 @@
       },
       "definition": "A service whose disruption would cause intolerable harm to customers, the market or the organization.",
       "note": "Each has an impact tolerance that recovery is designed and tested against.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:1.6",
       "term": "Important business service"
     },
@@ -2269,6 +2366,7 @@
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
     },
@@ -2434,6 +2532,7 @@
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
       "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.4",
       "term": "Policy as code"
     },
