@@ -31,7 +31,7 @@ plans for critical services, and manage cloud cost as unit economics owned by th
 ## 14.1 Enterprise Cloud Strategy {#sec-enterprise-cloud-strategy}
 
 A cloud strategy states why and how the enterprise will use cloud services to achieve its goals. Without
-one, cloud adoption is a series of project decisions that add up to an estate nobody designed.
+one, cloud adoption is a series of project decisions that add up to an estate nobody designed. Figure 14.1 shows the elements of an enterprise cloud strategy.
 
 ![Figure 14.1 — Elements of an enterprise cloud strategy](../../assets/diagrams/rendered/ch14-cloud-strategy.png){#fig-14-1 width="100%"}
 
@@ -149,7 +149,7 @@ Choose the overall cloud posture.
 
 Cloud providers publish adoption frameworks that describe the organizational and technical steps of
 adopting cloud; landing zones are the governed foundations into which workloads are deployed. Together
-they turn cloud from a set of accounts into an enterprise platform.
+they turn cloud from a set of accounts into an enterprise platform. Figure 14.2 shows the landing zone as the foundation for platforms and workloads.
 
 ![Figure 14.2 — Landing zone as the foundation for platforms and workloads](../../assets/diagrams/rendered/ch14-landing-zone.png){#fig-14-2 width="100%"}
 
@@ -287,7 +287,7 @@ The cloud foundations of a single solution — placement, networking and recover
 
 Dependence on a cloud provider is a strategic risk that boards and regulators increasingly ask about.
 The enterprise must decide how many providers to use, how to meet data sovereignty requirements and how
-it would leave a provider if it had to.
+it would leave a provider if it had to. Figure 14.3 shows the spectrum of multi-cloud postures.
 
 ![Figure 14.3 — The spectrum of multi-cloud postures](../../assets/diagrams/rendered/ch14-multicloud.png){#fig-14-3 width="100%"}
 
@@ -460,7 +460,7 @@ Choose the multi-cloud posture.
 
 On top of cloud and infrastructure, enterprises build internal platforms: developer platforms, data
 platforms, integration platforms and edge platforms. Managed as a portfolio, they reduce duplication and
-cognitive load for product teams; unmanaged, they proliferate like applications did.
+cognitive load for product teams; unmanaged, they proliferate like applications did. Figure 14.4 shows the reference retailer's platform portfolio.
 
 ![Figure 14.4 — The reference retailer's platform portfolio](../../assets/diagrams/rendered/ch14-platforms.png){#fig-14-4 width="100%"}
 
@@ -578,7 +578,7 @@ The design, interfaces, tenancy and economics of one internal platform are devel
 
 In cloud, every team can spend money with a configuration change, and costs vary with use. Cloud
 financial management, often called FinOps, brings financial accountability to this variable spending
-model. At enterprise scale, it connects cloud costs to products, capabilities and business volumes.
+model. At enterprise scale, it connects cloud costs to products, capabilities and business volumes. Figure 14.5 shows the FinOps cycle.
 
 ![Figure 14.5 — The FinOps cycle](../../assets/diagrams/rendered/ch14-finops.png){#fig-14-5 width="100%"}
 

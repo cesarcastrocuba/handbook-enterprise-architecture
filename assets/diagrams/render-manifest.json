@@ -261,9 +261,9 @@
       "styled_source_sha256": "fae8c00fa816fc42f024b733a4b0bfbcfae107257f6dd6bed8c377a70d9bd105"
     },
     "ch09-value-stream": {
-      "png_sha256": "73234cb8ee689f52a6be5c8165c9a6fbf182a66fcaea9215be8e09824f1f867a",
-      "source_sha256": "5630ec8c9f44f1b3f48d42aff621b03adb8783886dc746fa7dc7f837e907dc74",
-      "styled_source_sha256": "3cbcce8b0db6d74e0774e3fcb0cd05e5d79bfe4f06760b8965269b88793bf502"
+      "png_sha256": "4634bbb1eb7d1f8c529c0e6473b971c6aa3ce38971c1db5d7bac6defc3fb6012",
+      "source_sha256": "d0c9b956ff38929f66792b36e88a77650ce893db30630758e35449adeb725f6b",
+      "styled_source_sha256": "3c11c6cdedeaaa8125a8bca78e1104b6c3e4f004af2d679a4baeee070973efdb"
     },
     "ch09-vsm": {
       "png_sha256": "e07375da17d54ccd38343218148b190fad793c1649e00d75666839531e0ea2b6",
@@ -351,9 +351,9 @@
       "styled_source_sha256": "a1893a6ff14e6465d8f71ed1589e778f08b3e4ac895fc53f81ea654287d76c96"
     },
     "ch12-landscape": {
-      "png_sha256": "07b7be31dc9228077c7fd233a87d6f9b564722fd717164c6ed9e21ab86688d2c",
-      "source_sha256": "4a4f1fee60dcc6478770fe04696b5a03f0583489e1b4d4ff3c7ea025e03751e5",
-      "styled_source_sha256": "58211d2f689b9350c08f9cdde3ad815c0a5d73694510407de28fca94060da458"
+      "png_sha256": "765cb981f6e7cdf72979b015f14b9456bfc52703f98c21c6da2fa6e4dfa5d7ac",
+      "source_sha256": "6912db332a936e1ad3e1f5cc76db980e5d750dba3bc6f040b23b5a732510d7fc",
+      "styled_source_sha256": "e0a190439dd83b80e2ab899c1fbc156f2746580ebd2a44605d0cb933c0988953"
     },
     "ch12-partners": {
       "png_sha256": "d2003593dc00dc72ae5767c06247b5bb81388cfd69ec2f04f6723c23a13d9ba4",
@@ -621,9 +621,9 @@
       "styled_source_sha256": "cab32ca8a0318ae57102ebb82679257a71c7466116969178801dba91fec142d9"
     },
     "ch22-portfolio": {
-      "png_sha256": "09c2ea05f002f7d7767da78829401c8a7e7e4754def84fa45a00a84e56aa22ff",
-      "source_sha256": "5e28c105bcf08a6329ea0b03decdb02e3a2ce8055f1274178b250a77ac050c40",
-      "styled_source_sha256": "c3fe0512d6c7a22f835c2baf4610ed63e39f1acf74c72e744f6242592e0c9364"
+      "png_sha256": "8c9661c0af4b32d26ba8d41f59f05d76f08011c9f5a0ee0274657a930d13a4be",
+      "source_sha256": "6c9ccea280c8d095124e0e1e98710a1c68016ca1d5d2441e6a0cb5f45e897676",
+      "styled_source_sha256": "fee8654483b3bd37cb6af9be3272aedff4d471c193c4b1bda970527cb9b37c28"
     },
     "ch22-practice": {
       "png_sha256": "0a39fe3d601f3168f0192fabd1c24aea163529a92062b8eef614ca6b5750284b",

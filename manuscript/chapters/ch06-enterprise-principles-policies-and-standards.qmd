@@ -33,7 +33,7 @@ special, and both should be decided explicitly and revisited.
 
 Normative architecture content comes in several forms that differ in generality, authority and
 enforceability. Confusing them produces principles that read like product lists and standards so vague
-that compliance cannot be checked. This section defines each level and how they relate.
+that compliance cannot be checked. This section defines each level and how they relate. Figure 6.1 shows the hierarchy from strategy to guardrails.
 
 ![Figure 6.1 — The hierarchy from strategy to guardrails](../../assets/diagrams/rendered/ch06-hierarchy.png){#fig-6-1 width="100%"}
 
@@ -161,7 +161,7 @@ Choose how to structure normative content.
 
 Good principles are few, specific to the enterprise and argued; they change behaviour because they
 sometimes say no. Most published principle sets fail on these tests. This section explains how to write
-principles that work and how to cascade them to domains and solutions.
+principles that work and how to cascade them to domains and solutions. Figure 6.2 shows enterprise principles cascading to domains and solutions.
 
 ![Figure 6.2 — Cascading enterprise principles to domains and solutions](../../assets/diagrams/rendered/ch06-cascade.png){#fig-6-2 width="100%"}
 
@@ -301,7 +301,7 @@ integration by contract and security by design — are developed in the
 
 Policies and standards age. Technologies reach end of support, regulations change and new options
 appear. Without a lifecycle, a standards catalogue fills with obsolete entries and teams stop consulting
-it. This section explains how to manage each policy and standard from proposal to retirement.
+it. This section explains how to manage each policy and standard from proposal to retirement. Figure 6.3 shows the lifecycle states of a standard.
 
 ![Figure 6.3 — The lifecycle states of a standard](../../assets/diagrams/rendered/ch06-lifecycle.png){#fig-6-3 width="100%"}
 
@@ -420,7 +420,7 @@ Choose how standards are approved.
 Reviews do not scale; automation and convenience do. A guardrail checks or enforces a standard
 automatically. A paved road — also called a golden path — provides a ready-made, supported way to build
 that complies by default. Together they move most compliance from review boards into platforms and
-pipelines.
+pipelines. Figure 6.4 shows standards implemented as paved roads and guardrails.
 
 ![Figure 6.4 — Standards implemented as paved roads and guardrails](../../assets/diagrams/rendered/ch06-guardrails.png){#fig-6-4 width="100%"}
 
@@ -540,7 +540,7 @@ Guardrails and fitness functions at solution level are described in the
 
 No set of standards fits every case. An exception, or dispensation, is a recorded, approved, time-bound
 permission to deviate. Handled well, exceptions protect delivery and reveal standards that need to change.
-Handled badly, they become a permanent second rulebook.
+Handled badly, they become a permanent second rulebook. Figure 6.5 shows the exception process.
 
 ![Figure 6.5 — The exception process](../../assets/diagrams/rendered/ch06-exceptions.png){#fig-6-5 width="100%"}
 

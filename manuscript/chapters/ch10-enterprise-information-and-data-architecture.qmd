@@ -38,7 +38,7 @@ agreements; technology follows.
 
 The enterprise information model defines the business concepts the enterprise needs information about and
 the relationships between them, independently of any system. It is the shared vocabulary that makes
-integration, reporting and governance possible.
+integration, reporting and governance possible. Figure 10.1 shows the core concepts of the reference retailer's information model.
 
 ![Figure 10.1 — Core concepts of the reference retailer's information model](../../assets/diagrams/rendered/ch10-info-model.png){#fig-10-1 width="100%"}
 
@@ -123,7 +123,7 @@ Choose the scope of the enterprise information model.
 
 Data at enterprise scale cannot be managed by one team. It must be divided into domains, each with an
 accountable business owner and a team that maintains it. This section explains how to define data
-domains, assign ownership and handle the boundaries between them.
+domains, assign ownership and handle the boundaries between them. Figure 10.2 shows data domains aligned with business domains and a shared platform.
 
 ![Figure 10.2 — Data domains aligned with business domains and a shared platform](../../assets/diagrams/rendered/ch10-domains.png){#fig-10-2 width="100%"}
 
@@ -207,7 +207,7 @@ The solution-level practice of data ownership, contracts and trusted data is cov
 
 A data strategy states how the enterprise will use data to achieve its business strategy and what it must
 build, change and govern to do so. Data products are one of the main ways to implement it: shared data
-treated as a product, with owners, consumers and quality commitments.
+treated as a product, with owners, consumers and quality commitments. Figure 10.3 shows a data product between its sources and its consumers.
 
 ![Figure 10.3 — A data product between its sources and its consumers](../../assets/diagrams/rendered/ch10-data-products.png){#fig-10-3 width="100%"}
 
@@ -309,7 +309,7 @@ Choose the data organization model.
 
 Master data describes the core entities the enterprise does business with and about — customers,
 products, suppliers, locations, employees — and reference data provides the code sets that classify
-other data. Both are shared by many processes and systems, and errors in them spread everywhere.
+other data. Both are shared by many processes and systems, and errors in them spread everywhere. Figure 10.4 shows the master data management implementation styles.
 
 ![Figure 10.4 — Master data management implementation styles](../../assets/diagrams/rendered/ch10-mdm.png){#fig-10-4 width="100%"}
 
@@ -464,7 +464,7 @@ Choose the MDM style for a master data domain.
 Data governance is the exercise of authority and control over the management of data assets: who decides
 about definitions, quality, access and use, and how those decisions are enforced. This section explains
 the governance organization, its relationship with enterprise architecture and how to make governance
-effective without bureaucracy.
+effective without bureaucracy. Figure 10.5 shows the data governance roles and the link to enterprise architecture.
 
 ![Figure 10.5 — Data governance roles and the link to enterprise architecture](../../assets/diagrams/rendered/ch10-governance.png){#fig-10-5 width="100%"}
 
@@ -560,7 +560,7 @@ Choose the governance model.
 
 Personal data is subject to data protection laws in most jurisdictions, and its use raises ethical
 questions beyond what the law requires. Enterprise architecture contributes the inventory, the design
-controls and the traceability that make privacy and ethics manageable at enterprise scale.
+controls and the traceability that make privacy and ethics manageable at enterprise scale. Figure 10.6 shows the enterprise privacy and data ethics process.
 
 ![Figure 10.6 — Enterprise privacy and data ethics process](../../assets/diagrams/rendered/ch10-privacy.png){#fig-10-6 width="100%"}
 
@@ -642,7 +642,7 @@ Choose where privacy controls are implemented.
 
 Enterprises accumulate analytics and data platforms: warehouses, lakes, reporting tools, data science
 environments and streaming platforms, often several of each. The enterprise architect manages this as a
-portfolio, deciding what to keep, consolidate, extend or retire.
+portfolio, deciding what to keep, consolidate, extend or retire. Figure 10.7 shows the reference retailer's analytics and data platforms and the chosen direction.
 
 ![Figure 10.7 — The reference retailer's analytics and data platforms and the chosen direction](../../assets/diagrams/rendered/ch10-platform-portfolio.png){#fig-10-7 width="100%"}
 

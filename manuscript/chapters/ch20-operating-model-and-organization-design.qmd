@@ -33,7 +33,7 @@ culture in which information flows and architecture is a shared responsibility.
 
 An operating model describes how an enterprise delivers value through its organization, processes,
 information and technology. At enterprise level, its most consequential choices are how far business
-processes are standardized and how far data is integrated across business units.
+processes are standardized and how far data is integrated across business units. Figure 20.1 shows the four operating models by integration and standardization.
 
 ![Figure 20.1 — Four operating models by integration and standardization](../../assets/diagrams/rendered/ch20-operating-models.png){#fig-20-1 width="100%"}
 
@@ -167,7 +167,7 @@ Choose an operating model for a business area.
 
 The way an enterprise organizes delivery, around temporary projects or persistent products, affects its
 architecture as much as any technology choice. Product orientation changes funding, team design and
-governance, and it requires architects to define product boundaries that make sense.
+governance, and it requires architects to define product boundaries that make sense. Figure 20.2 traces the path from project to product orientation.
 
 ![Figure 20.2 — From project to product orientation](../../assets/diagrams/rendered/ch20-orientation.png){#fig-20-2 width="100%"}
 
@@ -302,7 +302,7 @@ Choose how to define product boundaries.
 
 Conway's law observes that systems tend to mirror the communication structures of the organizations that
 build them. At enterprise scale, team structures determine which architectures are feasible. Architects and
-organization designers must design them together.
+organization designers must design them together. Figure 20.3 shows the team types and interaction modes.
 
 ![Figure 20.3 — Team types and interaction modes](../../assets/diagrams/rendered/ch20-teams.png){#fig-20-3 width="100%"}
 
@@ -434,7 +434,7 @@ system in
 
 No enterprise builds everything itself. Decisions about what to build, buy, outsource or obtain from
 partners shape the architecture and determine which knowledge the enterprise keeps. Enterprise architects
-contribute the capability view that makes sourcing decisions coherent.
+contribute the capability view that makes sourcing decisions coherent. Figure 20.4 shows sourcing by capability classification.
 
 ![Figure 20.4 — Sourcing by capability classification](../../assets/diagrams/rendered/ch20-sourcing.png){#fig-20-4 width="100%"}
 
@@ -562,7 +562,7 @@ The *Solutions Architecture Handbook* describes build, buy and managed services 
 
 Culture determines whether architecture is practised or only documented. The same principles produce
 different results in an organization where information flows freely and one where it is hidden. Enterprise
-architects influence culture through how they work, and they depend on it for their effectiveness.
+architects influence culture through how they work, and they depend on it for their effectiveness. Figure 20.5 shows the organizational culture types and what changed at the reference retailer in two years.
 
 ![Figure 20.5 — Organizational culture types and what changed at the reference retailer in two years](../../assets/diagrams/rendered/ch20-culture.png){#fig-20-5 width="100%"}
 

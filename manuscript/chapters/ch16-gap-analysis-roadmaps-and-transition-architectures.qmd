@@ -33,7 +33,7 @@ cutover, rollback and decommissioning, not just as a go-live date.
 
 Every plan for change starts from two descriptions: where the enterprise is and where it intends to be.
 The quality of the roadmap depends on how well these descriptions are scoped, how current they are and how
-clearly the target follows from strategy.
+clearly the target follows from strategy. Figure 16.1 shows the baseline, target and long-range vision.
 
 ![Figure 16.1 — Baseline, target and long-range vision](../../assets/diagrams/rendered/ch16-baseline-target.png){#fig-16-1 width="100%"}
 
@@ -157,7 +157,7 @@ The *Solutions Architecture Handbook* describes the as-is and to-be views of a s
 
 Gap analysis compares the baseline with the target and lists what must be added, changed or removed. It is
 the bridge between architecture description and planning, and it is the step most often skipped when
-roadmaps are drawn directly from a list of projects.
+roadmaps are drawn directly from a list of projects. Figure 16.2 traces the path from baseline and target to a consolidated gap list.
 
 ![Figure 16.2 — From baseline and target to a consolidated gap list](../../assets/diagrams/rendered/ch16-gap.png){#fig-16-2 width="100%"}
 
@@ -272,7 +272,7 @@ Choose how to run gap analysis.
 
 Gaps describe what is different. Work packages describe how the difference will be closed: coherent units of
 change that can be funded, staffed and delivered. Their dependencies determine the order in which they can
-run.
+run. Figure 16.3 traces the path from gaps to sequenced work packages.
 
 ![Figure 16.3 — From gaps to sequenced work packages](../../assets/diagrams/rendered/ch16-workpackages.png){#fig-16-3 width="100%"}
 
@@ -390,7 +390,7 @@ Choose how to group gaps into work packages.
 
 Large changes cannot happen in one step. Transition architectures describe the stable intermediate states
 through which the enterprise moves from baseline to target, each one operable, supportable and valuable in
-its own right.
+its own right. Figure 16.4 shows the transition architectures between baseline and target.
 
 ![Figure 16.4 — Transition architectures between baseline and target](../../assets/diagrams/rendered/ch16-transitions.png){#fig-16-4 width="100%"}
 
@@ -509,7 +509,7 @@ fitness functions in
 
 A roadmap is the most visible product of enterprise architecture and the one most often misunderstood. The
 same plan must speak to the board, to the portfolio office and to delivery teams, each of which needs a
-different level of detail and a different horizon.
+different level of detail and a different horizon. Figure 16.5 shows one enterprise roadmap presented in several views.
 
 ![Figure 16.5 — One enterprise roadmap, several views](../../assets/diagrams/rendered/ch16-roadmap.png){#fig-16-5 width="100%"}
 
@@ -635,7 +635,7 @@ The *Solutions Architecture Handbook* describes roadmaps for a single solution i
 
 Every transition architecture is reached through migrations: of users, data, interfaces, processes and
 workloads. Migration planning determines how each move is made, how old and new coexist, how cutover is
-controlled and how the old is finally switched off.
+controlled and how the old is finally switched off. Figure 16.6 shows a migration factory for the acquired stores.
 
 ![Figure 16.6 — A migration factory for the acquired stores](../../assets/diagrams/rendered/ch16-migration.png){#fig-16-6 width="100%"}
 

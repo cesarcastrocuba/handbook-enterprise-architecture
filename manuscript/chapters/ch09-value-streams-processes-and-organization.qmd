@@ -31,7 +31,7 @@ so that a problem found in the flow leads directly to what must change and who m
 
 A value stream is an end-to-end collection of stages that creates a result of value for a customer or
 another stakeholder. It is the bridge between the capability map, which is stable and abstract, and the
-operational reality of processes and journeys.
+operational reality of processes and journeys. Figure 9.1 shows the stages of the reference retailer's "Fulfil order" value stream.
 
 ![Figure 9.1 — The stages of the reference retailer's "Fulfil order" value stream](../../assets/diagrams/rendered/ch09-value-stream.png){#fig-9-1 width="100%"}
 
@@ -257,7 +257,7 @@ Choose which value streams to map in detail.
 Processes describe how work is performed: the sequence of activities, decisions, roles and systems that
 produce an output. Enterprise architecture does not model every process in detail; it provides the
 process architecture — the structure, ownership and relationships of processes — and connects it to
-capabilities, value streams and applications.
+capabilities, value streams and applications. Figure 9.3 shows the levels of the process architecture and their links.
 
 ![Figure 9.3 — Levels of the process architecture and their links](../../assets/diagrams/rendered/ch09-process-architecture.png){#fig-9-3 width="100%"}
 
@@ -380,7 +380,7 @@ Choose how process architecture is maintained.
 
 Organization mapping shows who owns and performs capabilities and processes, where they are located and
 how decision rights are distributed. It is essential for impact analysis, for organizational design and
-for any change that moves work between units.
+for any change that moves work between units. Figure 9.4 shows the organization mapping and its links to capabilities and value streams.
 
 ![Figure 9.4 — Organization mapping and its links to capabilities and value streams](../../assets/diagrams/rendered/ch09-org-mapping.png){#fig-9-4 width="100%"}
 
@@ -500,7 +500,7 @@ Choose the ownership of cross-unit capabilities.
 Customer journeys show the enterprise from the outside: the sequence of interactions through which a
 customer pursues a goal, across channels and over time. In omnichannel businesses, journeys cross the
 boundaries of channels, divisions and systems, which makes them a powerful test of whether the
-architecture serves the customer.
+architecture serves the customer. Figure 9.5 shows an omnichannel journey and its links to value stream stages.
 
 ![Figure 9.5 — An omnichannel journey and its links to value stream stages](../../assets/diagrams/rendered/ch09-journey.png){#fig-9-5 width="100%"}
 

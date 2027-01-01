@@ -37,7 +37,7 @@ architecture practice as an assistant whose output architects verify.
 
 An enterprise AI strategy states where AI will create value, what the enterprise must build or acquire to
 realize it and how it will manage the risks. It is not a technology plan; it is part of business strategy,
-expressed through capabilities.
+expressed through capabilities. Figure 22.1 traces the path from goals to AI-enabled capabilities and use cases.
 
 ![Figure 22.1 — From goals to AI-enabled capabilities and use cases](../../assets/diagrams/rendered/ch22-strategy.png){#fig-22-1 width="100%"}
 
@@ -169,9 +169,9 @@ The *Solutions Architecture Handbook* describes AI architecture fundamentals for
 
 AI use cases compete for the same funding, data and skills as other investments, and they carry distinctive
 risks. Managing them as a portfolio, with explicit value, feasibility and risk, keeps AI investment
-focused.
+focused. Figure 22.2 shows the first year of the use-case portfolio.
 
-![Figure 22.2 — From intake to scale or stop](../../assets/diagrams/rendered/ch22-portfolio.png){#fig-22-2 width="100%"}
+![Figure 22.2 — AI use cases in the first year: proposed, funded and stopped after experiments](../../assets/diagrams/rendered/ch22-portfolio.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 AI Inventory
 
@@ -276,7 +276,8 @@ abandonment.
 **Example.** The reference retailer's first inventory found 47 AI systems, including 19 embedded in
 purchased products and 9 employee tools used without approval. Of 31 proposed use cases, 12 were funded,
 including the customer service assistant, demand forecasting improvements and generated product
-descriptions; 6 were stopped after experiments failed their quality criteria.
+descriptions; 6 were stopped after experiments failed their quality criteria. Intake was federated to
+the domains, with central risk tiering; minimal-risk uses on the shared platform were self-service.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Forgetting embedded AI. The AI inventory lists only systems built in-house, while AI features in purchased HR,
@@ -299,7 +300,7 @@ Choose how to manage AI use-case intake.
 
 AI introduces risks that existing governance does not fully cover: opaque decisions, bias, hallucinated
 output, misuse, intellectual property questions and new regulatory obligations. AI governance extends
-enterprise governance to address them, using recognized frameworks and standards.
+enterprise governance to address them, using recognized frameworks and standards. Figure 22.3 shows the elements of AI governance and the reference retailer's risk tiers.
 
 ![Figure 22.3 — Elements of AI governance and the reference retailer's risk tiers](../../assets/diagrams/rendered/ch22-governance.png){#fig-22-3 width="100%"}
 
@@ -468,7 +469,7 @@ The *Solutions Architecture Handbook* describes AI security, privacy and governa
 
 Each AI use case needs access to models, data, knowledge, evaluation and monitoring. When every team builds
 these alone, the enterprise pays many times for the same capabilities and cannot apply consistent controls.
-Shared platforms solve both problems.
+Shared platforms solve both problems. Figure 22.4 shows a shared AI platform on governed data foundations.
 
 ![Figure 22.4 — A shared AI platform on governed data foundations](../../assets/diagrams/rendered/ch22-platform.png){#fig-22-4 width="100%"}
 
@@ -594,7 +595,7 @@ The *Software Architecture Handbook* describes model-backed components inside a 
 
 AI also changes how enterprise architects work. It can harvest and analyse the estate, draft models and
 documents, and answer questions about the architecture. Used well, it extends the reach of a small practice;
-used carelessly, it produces plausible but wrong architecture.
+used carelessly, it produces plausible but wrong architecture. Figure 22.5 shows where AI assists the architecture practice.
 
 ![Figure 22.5 — AI assistance in the architecture practice](../../assets/diagrams/rendered/ch22-practice.png){#fig-22-5 width="100%"}
 

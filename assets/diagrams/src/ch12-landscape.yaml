@@ -1,9 +1,10 @@
 type: bars
-title: The retailer's 469 interfaces by style
-alt: Of 469 interfaces, 412 harvested for the repository and 57 file transfers found later, about 38% were batch files, 27% direct point-to-point APIs, 21% flows on the integration platform and 14% events. The ERP was the largest hotspot, with 96 interfaces, most of them nightly batches.
+title: The retailer's 469 interfaces by style and platform
+alt: Of 469 interfaces, 412 harvested for the repository and 57 file transfers found later, about 38% were batch files, 27% direct point-to-point APIs, 21% flows on the integration platform and 14% events.
 unit: "%"
+scale: 40
 bars:
-  - {label: Batch files, text: "the ERP alone: 96 interfaces, mostly nightly batches", value: 38, highlight: true}
+  - {label: Batch files, value: 38, highlight: true}
   - {label: Direct point-to-point APIs, value: 27}
   - {label: Integration platform flows, value: 21}
   - {label: Events, value: 14}

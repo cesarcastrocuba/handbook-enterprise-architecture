@@ -33,7 +33,7 @@ them openly and change them when they start to be gamed.
 
 Maturity models describe the stages through which an architecture practice develops. Used well, they give a
 shared picture of where the practice is and what to improve next. Used badly, they become a scoring exercise
-detached from results.
+detached from results. Figure 21.1 shows the levels of an architecture capability maturity model.
 
 ![Figure 21.1 — Levels of an architecture capability maturity model](../../assets/diagrams/rendered/ch21-maturity.png){#fig-21-1 width="100%"}
 
@@ -186,7 +186,7 @@ Choose a maturity assessment approach.
 
 Performance indicators measure how well the architecture practice delivers its services and how much it
 influences decisions. The most useful indicators are those that show the use of architecture, not its
-production.
+production. Figure 21.2 shows where to measure, from inputs to outcomes.
 
 ![Figure 21.2 — From inputs to outcomes: where to measure](../../assets/diagrams/rendered/ch21-kpis.png){#fig-21-2 width="100%"}
 
@@ -321,7 +321,7 @@ Choose the focus of EA indicators.
 ## 21.3 Delivery and Flow Measures at Enterprise Level {#sec-delivery-flow-measures}
 
 Architecture affects how fast and how safely the enterprise can change. Delivery and flow measures, collected
-across teams and value streams, show whether the architecture enables or constrains that change.
+across teams and value streams, show whether the architecture enables or constrains that change. Figure 21.3 shows the flow from approval to realized value.
 
 ![Figure 21.3 — Flow from approval to realized value](../../assets/diagrams/rendered/ch21-flow.png){#fig-21-3 width="100%"}
 
@@ -445,7 +445,7 @@ The *Software Architecture Handbook* relates delivery performance to the archite
 ## 21.4 Portfolio Health Measures {#sec-portfolio-health}
 
 The state of the estate is the most direct long-term evidence of enterprise architecture's effect. Portfolio
-health measures track whether the estate is becoming simpler, more current, cheaper to run and less risky.
+health measures track whether the estate is becoming simpler, more current, cheaper to run and less risky. Figure 21.4 shows the dimensions of portfolio health.
 
 ![Figure 21.4 — Dimensions of portfolio health](../../assets/diagrams/rendered/ch21-portfolio.png){#fig-21-4 width="100%"}
 
@@ -581,7 +581,7 @@ The *Solutions Architecture Handbook* describes how to measure an internal platf
 
 Every measure changes behaviour. Measures that become targets invite optimization of the number rather than
 of the work. Architects who design measurement systems must anticipate these effects and design against
-them.
+them. Figure 21.5 shows the paired measures that keep architecture measures from being gamed.
 
 ![Figure 21.5 — Paired measures that keep architecture measures from being gamed](../../assets/diagrams/rendered/ch21-gaming.png){#fig-21-5 width="100%"}
 

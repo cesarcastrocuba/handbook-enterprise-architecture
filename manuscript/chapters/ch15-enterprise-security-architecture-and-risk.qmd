@@ -34,7 +34,7 @@ impact tolerances.
 
 Security architecture frameworks give structure to the design of enterprise security, connecting
 business requirements to the security services and mechanisms that meet them. SABSA is the most widely
-used framework built specifically for this purpose.
+used framework built specifically for this purpose. Figure 15.1 shows the layers of the SABSA architecture.
 
 ![Figure 15.1 — The layers of the SABSA architecture](../../assets/diagrams/rendered/ch15-sabsa.png){#fig-15-1 width="100%"}
 
@@ -149,7 +149,7 @@ Choose how to structure security architecture.
 
 Enterprise risk management (ERM) is how the enterprise identifies, assesses and treats the risks that
 could affect its objectives. Architecture contributes in two directions: it provides the structure that
-shows where risks sit, and it is itself a major means of treating them.
+shows where risks sit, and it is itself a major means of treating them. Figure 15.2 traces the path from risk appetite to architecture treatment.
 
 ![Figure 15.2 — From risk appetite to architecture treatment](../../assets/diagrams/rendered/ch15-risk.png){#fig-15-2 width="100%"}
 
@@ -258,7 +258,7 @@ Choose how to treat a significant technology risk.
 
 Zero trust replaces the assumption that anything inside the network is trustworthy with continuous
 verification of every access request based on identity, device and context. At enterprise level, it is a
-multi-year strategy that touches identity, networks, devices, applications and data.
+multi-year strategy that touches identity, networks, devices, applications and data. Figure 15.3 shows the zero trust pillars and the policy decision.
 
 ![Figure 15.3 — Zero trust pillars and the policy decision](../../assets/diagrams/rendered/ch15-zero-trust.png){#fig-15-3 width="100%"}
 
@@ -366,7 +366,7 @@ Choose where to start the zero trust journey.
 
 Identity is the foundation of zero trust, of access control and of customer experience. At enterprise
 level, it must be treated as one capability covering employees, customers, partners and machines, with
-shared services, governance and data.
+shared services, governance and data. Figure 15.4 shows the identity populations and the enterprise identity capability.
 
 ![Figure 15.4 — Identity populations and the enterprise identity capability](../../assets/diagrams/rendered/ch15-identity.png){#fig-15-4 width="100%"}
 
@@ -480,7 +480,7 @@ the
 
 Enterprises face many overlapping security and compliance obligations: international standards, national
 regulations, sector rules and customer contracts. Mapping them to one common set of controls, with
-automated evidence, is how architecture keeps compliance manageable.
+automated evidence, is how architecture keeps compliance manageable. Figure 15.5 shows the obligations mapped to common controls and evidence.
 
 ![Figure 15.5 — Obligations mapped to common controls and evidence](../../assets/diagrams/rendered/ch15-controls.png){#fig-15-5 width="100%"}
 
@@ -605,7 +605,7 @@ The regulatory and compliance landscape from the solution perspective is summari
 Operational resilience is the ability of the enterprise to prevent, adapt to, respond to, recover from and
 learn from operational disruption, keeping important business services within tolerable limits. It
 combines business continuity, disaster recovery, cyber resilience and third-party management, and it is
-increasingly a regulatory obligation.
+increasingly a regulatory obligation. Figure 15.6 shows the operational resilience cycle.
 
 ![Figure 15.6 — The operational resilience cycle](../../assets/diagrams/rendered/ch15-resilience.png){#fig-15-6 width="100%"}
 

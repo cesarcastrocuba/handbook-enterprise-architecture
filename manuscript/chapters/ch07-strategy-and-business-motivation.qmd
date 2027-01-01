@@ -33,7 +33,7 @@ and turn them into an architecture vision that a sponsor approves and that later
 Strategy and architecture are connected by a chain of translation: from the diagnosis of the situation,
 through the choices made, to objectives, capabilities, target states and investments. This section
 explains what good strategy contains, the architect's role in the chain and the most common ways the
-chain breaks.
+chain breaks. Figure 7.1 shows the chain from strategic diagnosis to roadmap.
 
 ![Figure 7.1 — The chain from strategic diagnosis to roadmap](../../assets/diagrams/rendered/ch07-strategy-to-architecture.png){#fig-7-1 width="100%"}
 
@@ -157,7 +157,7 @@ Choose how involved architecture is in strategy formation.
 Motivation modelling makes the reasons for change explicit and traceable. It records who cares about
 what, which forces drive change, what the enterprise wants to achieve and how it will know it has. This
 section explains the concepts, how to model them and how to connect them to the rest of the enterprise
-model.
+model. Figure 7.2 shows the motivation concepts and their relationships.
 
 ![Figure 7.2 — Motivation concepts and their relationships](../../assets/diagrams/rendered/ch07-motivation.png){#fig-7-2 width="100%"}
 
@@ -263,7 +263,7 @@ the
 Strategy is pursued through a business model — how the enterprise creates, delivers and captures value —
 in an ecosystem of customers, partners, suppliers and competitors. Architects who understand both can see
 which parts of the enterprise create value and which only support it, and where partners rather than
-internal systems should do the work.
+internal systems should do the work. Figure 7.3 shows the reference retailer's ecosystem.
 
 ![Figure 7.3 — The reference retailer's ecosystem](../../assets/diagrams/rendered/ch07-ecosystem.png){#fig-7-3 width="100%"}
 
@@ -561,7 +561,7 @@ Choose how to decide sourcing for a component.
 The architecture vision is the bridge between strategy and the detailed architecture work: a short,
 high-level description of the target, its value and its scope, agreed with the sponsor before detailed
 work begins. It corresponds to Phase A of the [TOGAF]{source=togaf-10-fundamental-content} Architecture Development Method. This section
-explains how to identify and manage stakeholders, write the vision and obtain agreement.
+explains how to identify and manage stakeholders, write the vision and obtain agreement. Figure 7.5 shows the inputs and outputs of the architecture vision.
 
 ![Figure 7.5 — Inputs and outputs of the architecture vision](../../assets/diagrams/rendered/ch07-vision.png){#fig-7-5 width="100%"}
 
