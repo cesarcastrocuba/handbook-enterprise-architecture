@@ -1,5 +1,10 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; ev; ex; in; de;}
+ {rank=same; re; co; op;}
+ ev -> re [style=invis, weight=50];
+
+ 
  ev [class="focal", label="Evaluate\nportfolio and\narchitecture roadmap"];
  ex [label="Explore\nproduct backlog\nand roadmap"];
  in [label="Integrate\nbuild and test\nrelease"];
@@ -7,6 +12,6 @@ digraph G {
  re [label="Release\npublish\nservice offers"];
  co [label="Consume\nsubscribe and\nget support"];
  op [label="Operate\nmonitor and\nmaintain"];
- ev->ex->in->de->re->co->op;
- op->ev [style=dashed, label="performance\nand cost"];
+ ev -> ex; ex -> in; in -> de; de -> re [constraint=false]; re -> co; co -> op;
+ op -> ev [style=dashed, label="performance\nand cost"];
 }

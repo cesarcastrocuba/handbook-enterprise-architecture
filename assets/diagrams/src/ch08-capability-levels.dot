@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB; ordering=out;
+ rankdir=LR; ordering=out;
  l1 [label="Level 1: Order Management\nwhat the enterprise must be able to do"];
  l2a [label="Level 2\nOrder Capture"]; l2b [class="focal", label="Level 2\nOrder Orchestration"]; l2c [label="Level 2\nReturns Management"];
  l3a [label="Level 3\nOrder Validation"]; l3b [label="Level 3\nSourcing Decision"]; l3c [label="Level 3\nOrder Status Tracking"];

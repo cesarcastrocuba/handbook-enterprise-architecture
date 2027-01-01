@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  cap [label="Architecture capability\niteration\nPreliminary, A"];
  dev [class="focal", label="Architecture development\niteration\nB, C, D"];
  tp [label="Transition planning\niteration\nE, F"];

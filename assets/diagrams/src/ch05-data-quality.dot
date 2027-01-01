@@ -1,9 +1,14 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; def; load; att;}
+ {rank=same; meas; use;}
+ def -> meas [style=invis, weight=50];
+
+ 
  def [label="Define\nmandatory attributes\nand owners"];
  load [label="Load\nfrom authoritative\nsources"];
  att [class="focal", label="Attest\nowners confirm\nperiodically"];
  meas [label="Measure\ncompleteness,\nfreshness, accuracy"];
  use [label="Use\nin decisions\nand reports"];
- def->load->att->meas->use; use->def [style=dashed, label="feedback"];
+ def -> load; load -> att; att -> meas [constraint=false]; meas -> use; use -> def [style=dashed, label="feedback"];
 }

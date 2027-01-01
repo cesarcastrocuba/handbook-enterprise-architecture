@@ -1,9 +1,14 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; inv; assess; ethics;}
+ {rank=same; design; monitor;}
+ inv -> design [style=invis, weight=50];
+
+ 
  inv [label="Inventory of\npersonal data\nand purposes"];
  assess [label="Impact\nassessment"];
  design [class="focal", label="Controls by design\nminimization, consent,\nretention, access"];
  ethics [label="Ethics review\nfor sensitive uses"];
  monitor [label="Monitoring\nand rights\nrequests"];
- inv->assess->design->monitor; assess->ethics [style=dashed]; ethics->design [style=dashed];
+ inv -> assess; assess -> design; design -> monitor; assess -> ethics [style=dashed]; ethics -> design [style=dashed, constraint=false];
 }

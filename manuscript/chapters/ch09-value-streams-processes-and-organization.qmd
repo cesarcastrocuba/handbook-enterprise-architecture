@@ -230,7 +230,8 @@ way to show the effect of their work in operational terms.
 
 **Example.** The reference retailer mapped a ship-from-store online order (Figure 9.2). The total lead
 time was about 52 hours, of which process time was 21 minutes. The largest wait, nine hours, came from a
-nightly batch that sent online orders from the e-commerce platform to the ERP for sourcing; the sourcing
+nightly batch that sent online orders from the e-commerce platform to the ERP for sourcing. Picking in
+store took 12 minutes of work within 18 hours, and handing the order to the carrier 5 minutes within 20 hours. The sourcing
 stage received orders with correct and complete stock data only 72% of the time, because store stock was
 updated once a day. The future state used the orchestration service and the 60-second stock data product
 of the Order Orchestration increment (Chapter 8), with a target lead time of 24 hours.

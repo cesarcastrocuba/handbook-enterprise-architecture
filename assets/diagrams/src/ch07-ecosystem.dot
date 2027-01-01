@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  sup [label="Suppliers and\nbrands"];
  mkt [label="Marketplaces"];
  ret [class="focal", label="Reference retailer\nstores, web, app,\ncall centre"];

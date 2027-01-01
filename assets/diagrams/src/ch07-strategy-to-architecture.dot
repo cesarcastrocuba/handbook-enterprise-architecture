@@ -1,9 +1,14 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; diag; pol; obj;}
+ {rank=same; cap; road;}
+ diag -> cap [style=invis, weight=50];
+
+ 
  diag [label="Diagnosis\nchallenge and\ndrivers"];
  pol [label="Guiding policy\nstrategic choices"];
  obj [label="Objectives and\nmeasures"];
  cap [class="focal", label="Capabilities and\ntarget state"];
  road [label="Roadmap and\ninvestments"];
- diag->pol->obj->cap->road; road->diag [style=dashed, label="results and\nnew facts"];
+ diag -> pol; pol -> obj; obj -> cap [constraint=false]; cap -> road; road -> diag [style=dashed, label="results and\nnew facts"];
 }

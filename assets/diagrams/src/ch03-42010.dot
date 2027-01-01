@@ -1,10 +1,15 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; ent; sh; con;}
+ {rank=same; vp; v; ad;}
+ ent -> vp [style=invis, weight=50];
+
+ 
  ent [label="Entity of interest\nenterprise, system,\nsoftware"];
  sh [label="Stakeholders"];
  con [label="Concerns"];
  vp [class="focal", label="Viewpoint\nconventions for\naddressing concerns"];
  v [label="View"];
  ad [label="Architecture\ndescription"];
- ent->sh [label="has"]; sh->con [label="have"]; con->vp [label="framed by"]; vp->v [label="governs"]; v->ad [label="part of"];
+ ent -> sh [label="has"]; sh -> con [label="have"]; con -> vp [label="framed by", constraint=false]; vp -> v [label="governs"]; v -> ad [label="part of"];
 }
