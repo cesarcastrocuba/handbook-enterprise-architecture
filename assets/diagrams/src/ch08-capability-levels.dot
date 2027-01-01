@@ -1,15 +1,15 @@
 digraph G {
- rankdir=TB; ordering=out; nodesep=0.25; ranksep=0.45;
+ rankdir=TB; ordering=out; nodesep=0.12; ranksep=0.45;
  l1 [class="titled", label="Level 1: Order Management\nwhat the enterprise\nmust be able to do"];
- l2a [class="titled", label="Level 2\nOrder Capture"]; l2b [class="focal titled", label="Level 2\nOrder Orchestration"]; l2c [class="titled", label="Level 2\nReturns Management"];
- l3a [class="titled", label="Level 3\nOrder Validation"]; l3b [class="titled", label="Level 3\nSourcing Decision"]; l3c [class="titled", label="Level 3\nOrder Status\nTracking"];
- vs [shape=note, label="Value stage\n\"Fulfil order\""];
- app [shape=note, label="Applications\ncheckout, store\nsystem, ERP"];
+ l2a [label="Order\nCapture"]; l2b [class="focal titled", label="Order Orchestration\nlevel 2"]; l2c [label="Returns\nManagement"]; l2d [label="Order\nPayment\nHandling"]; l2e [label="Customer\nOrder\nService"];
+ l3 [class="titled", label="Level 3 only here\nsourcing decisions,\nmoving out\nof the ERP"];
+ vs [shape=note, label="Value stream stage\n\"Promise and source\""];
+ app [shape=note, label="Application\nERP, with\nsourcing\ncoded inside"];
  info [shape=note, label="Information\nconcept\nOrder"];
- l1->l2a; l1->l2b; l1->l2c;
- l2b->l3a; l2b->l3b; l2b->l3c;
+ l1->l2a; l1->l2b; l1->l2c; l1->l2d; l1->l2e;
+ l2b->l3;
  vs->l2b [style=dashed, label=" enabled by"];
  l2b->app [style=dashed, label=" realized by"];
  l2b->info [style=dashed, label=" uses"];
- {rank=same; l2a; l2b; l2c;} {rank=same; l1; vs;}
+ {rank=same; l2a; l2b; l2c; l2d; l2e;} {rank=same; l1; vs;} {rank=same; l3; app; info;}
 }

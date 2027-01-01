@@ -15,5 +15,5 @@ digraph G {
  {rank=same; f; d;}
  pre->a; a->b; b->c; c->d; d->e; e->f; f->g; g->h; h->a [style=dashed, label="next cycle"];
  h->rm [style=invis]; rm->f [style=invis]; g->rm [style=invis, weight=10]; rm->c [style=invis, weight=10];
- rm->b [style=dotted, dir=both, constraint=false]; rm->e [style=dotted, dir=both, constraint=false]; rm->h [style=dotted, dir=both, constraint=false];
+ edge [style=dotted, dir=both, constraint=false, arrowsize=0.6]; rm->a; rm->b; rm->c; rm->d; rm->e; rm->f; rm->g; rm->h;
 }

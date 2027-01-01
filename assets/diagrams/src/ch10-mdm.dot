@@ -1,13 +1,10 @@
 digraph G  {
- rankdir=TB; newrank=true;
- {rank=same; reg; cons;}
- {rank=same; coex; cent;}
- reg -> coex [style=invis, weight=50];
-
- 
- reg [label="Registry\nindex of\nsource records"];
+ rankdir=LR;
+ subgraph cluster_a { label="More control over master data, and more change to the source systems, from left to right"; labeljust="l";
+ reg [label="Registry\nindex of\nsource records\n(retailer: customer)"];
  cons [label="Consolidation\ngolden record\nfor analytics"];
- coex [class="focal", label="Coexistence\ngolden record\nsynchronized back"];
+ coex [class="focal", label="Coexistence\ngolden record\nsynchronized back\n(retailer: product)"];
  cent [label="Centralized\nauthoring in\nthe hub"];
- reg -> cons [label="more control,\nmore change"]; cons -> coex [label="more control,\nmore change", constraint=false]; coex -> cent [label="more control,\nmore change"];
+ reg -> cons -> coex -> cent;
+ }
 }

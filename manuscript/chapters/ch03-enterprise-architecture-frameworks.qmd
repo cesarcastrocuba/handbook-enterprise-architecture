@@ -531,7 +531,7 @@ focus on a small set of artifacts and on continuous, collaborative practice. Som
 are based on studies of how successful practices actually work; others adapt enterprise architecture to
 agile delivery. This section describes the main ideas and how they relate to the classic frameworks.
 
-![Figure 3.6 — Six general types of enterprise architecture artifacts (CSVLOD)](../../assets/diagrams/rendered/ch03-csvlod.png){#fig-3-6 width="100%"}
+![Figure 3.6 — Six general types of enterprise architecture artifacts (CSVLOD) and the reference retailer's gap](../../assets/diagrams/rendered/ch03-csvlod.png){#fig-3-6 width="100%"}
 
 ### 3.6.1 Evidence-Based Artifact Models
 
