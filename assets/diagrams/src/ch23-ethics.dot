@@ -4,7 +4,7 @@ digraph G {
  rev [class="focal titled", label="Ethics review panel\nmonthly; workforce scheduling\nfeature before deployment"];
  s1 [class="titled", label="Employees see why\nshifts were allocated"];
  s2 [class="titled", label="Employees can request\nhuman review"];
- s3 [class="titled", label="No dismissal decision from\nperformance data without\na manager's assessment"];
- mon [class="titled", label="Monitoring and\naccountability"];
+ s3 [class="titled", label="No dismissal decision\nfrom performance data without\na manager's assessment"];
+ mon [class="titled", label="Monitoring and accountability"];
  val -> rev; rev -> s1; rev -> s2; rev -> s3; s1 -> mon; s2 -> mon; s3 -> mon;
 }

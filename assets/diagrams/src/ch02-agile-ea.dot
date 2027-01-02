@@ -6,7 +6,7 @@ digraph G {
  forum [class="titled", label="Advice process\naffected teams and\ndomain architect"];
  da [class="titled", label="Design authority\nwhen no agreement"];
  adr [class="titled", label="Decision records\nharvested into\nthe repository"];
- sync [class="titled", label="Architecture sync\nand quarterly review\nof target direction"];
+ sync [class="titled", label="Architecture sync and quarterly review\nof target direction"];
  intent -> runway [label=" funds enabler work"];
  intent -> teams [label=" guardrails"];
  runway -> teams [label=" makes the right\n thing easy"];

@@ -813,15 +813,15 @@ conformance and conditions, which closed the audit finding.
 <!-- library:further-reading ch18 -->
 - The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
   Architecture governance, the architecture board, compliance and contracts.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. APO03 (Managed
-  Enterprise Architecture) and the governance system.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
+  APO03 (Managed Enterprise Architecture) and the governance system.
 - ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
 - AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019. Change enablement and service
   configuration management.
 - PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026. The current edition of the service management
   guidance.
-- The Open Group. *The IT4IT Standard*, version 3.0.1. The value streams connecting strategy,
-  delivery and operations.
+- The Open Group. *The IT4IT Standard*, version 3.0.1 (C24A). October 2024. The value streams
+  connecting strategy, delivery and operations.
 - ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*. Architecture
   processes.
 - ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.

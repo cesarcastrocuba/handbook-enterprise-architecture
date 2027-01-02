@@ -2,7 +2,7 @@ digraph G {
  rankdir=TB; nodesep=0.3;
  st [class="titled", label="Stakeholder map\n34 stakeholders on an\ninterest-influence grid"];
  sc [class="titled", label="Business scenarios\ncollect in store, ship from\nstore, return in store"];
- co [class="titled", label="Constraints, assumptions\nand principles"];
+ co [class="titled", label="Constraints, assumptions and principles"];
  vis [class="focal titled", label="Architecture vision\none-page summary, target\nsketch, value, scope, risks"];
  rev [class="titled", label="Review with each\nkey stakeholder"];
  ap [class="titled", label="Sponsor approval\nrecorded in the\ndecision log"];

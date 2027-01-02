@@ -14,7 +14,7 @@ references:
     - iso-iec-ieee-42010
     - iso-iec-ieee-42020
     - iso-iec-ieee-42030
-    - nato-architecture-framework-4
+    - nato-architecture-framework-4-1
     - omg-uaf
     - omb-2013-feaf-2
     - togaf-10-fundamental-content
@@ -27,13 +27,11 @@ references:
     - business-architecture-guild-business-architecture-body
     - dama-international-2017-dama-dmbok-data
     - iiba-2015-business-analysis-body
-    - isaca-2018-cobit-2019-introduction
-    - isaca-2018-cobit-2019-framework
+    - isaca-2026-cobit-7-framework
     - iso-iec-20000-1
     - iso-iec-38500
     - peoplecert-2026-itil-5
     - peoplecert-2023-prince2-7
-    - pmi-2021-pmbok-guide-7
     - pmi-2025-pmbok-guide-8
     - safe-ai-native
     - it4it-3-0-1
@@ -42,7 +40,7 @@ references:
     - bian-banking-industry-architecture
     - tm-forum-open-digital-architecture
     modelling-repository-and-principles:
-    - clements-2002-documenting-software-architectures
+    - clements-2010-documenting-software-architectures
     - lankhorst-2017-enterprise-architecture-work
     - martraire-2019-living-documentation
     - ray-2024-policy-as-code
@@ -78,7 +76,7 @@ references:
     - eu-regulation-2023-1542
     - eu-regulation-2023-2854
     applications-integration-and-technology:
-    - bellemare-2020-building-event-driven
+    - bellemare-2025-building-event-driven
     - fernando-2023-solution-architecture-patterns
     - hohpe-2003-enterprise-integration-patterns
     - jacobson-2012-apis-strategy
@@ -118,7 +116,7 @@ references:
     - newman-2019-monolith-microservices
     - nord-2003-integrating-atam-cbam
     transformation-organization-and-measurement:
-    - brooks-1975-mythical-man-month
+    - brooks-1995-mythical-man-month
     - cohn-2009-succeeding-agile
     - forsgren-2018-accelerate-science-lean
     - hiatt-2006-adkar-model-change
@@ -323,7 +321,7 @@ further_reading:
     - zachman-1987-framework-information-systems: The origin of the framework.
     - omb-2013-feaf-2: Reference models and the Collaborative Planning Methodology.
     - dodaf-2-02: Viewpoints and the DM2 metamodel.
-    - nato-architecture-framework-4: The NAF grid of viewpoints.
+    - nato-architecture-framework-4-1: The NAF grid of viewpoints.
     - omg-uaf: Domains, metamodel and modelling language.
     - iso-iec-ieee-42010: Architecture description.
     - iso-iec-ieee-42020: Architecture processes.
@@ -331,15 +329,13 @@ further_reading:
     - kotusev-2021-practice-enterprise-architecture: The CSVLOD model of enterprise architecture artifacts.
     ch04:
     - iso-iec-38500: Principles and the governance model for the governing body.
-    - isaca-2018-cobit-2019-introduction: Design factors, the goals cascade and the governance system.
-    - isaca-2018-cobit-2019-framework: The 40 governance and management objectives.
+    - isaca-2026-cobit-7-framework: The 40 governance and management objectives.
     - axelos-itil-4: The service value system and its practices.
     - peoplecert-2026-itil-5: The product and service lifecycle and practice guidance.
     - iso-iec-20000-1
     - it4it-3-0-1: Value streams, functional components and the data metamodel for digital management.
     - safe-ai-native: Lean portfolio management, architectural runway and architecture roles.
     - cohn-2009-succeeding-agile: Organizational patterns for scaling agile.
-    - pmi-2021-pmbok-guide-7: The principle-based edition.
     - pmi-2025-pmbok-guide-8: The current edition.
     - peoplecert-2023-prince2-7: 'Project management method: principles, practices and processes.'
     - axelos-2020-msp-5: Programme management for transformational change.
@@ -356,7 +352,7 @@ further_reading:
     - lankhorst-2017-enterprise-architecture-work: The foundations of ArchiMate and model-based analysis.
     - togaf-10-fundamental-content: The Architecture Content Framework, metamodel and architecture repository.
     - iso-iec-ieee-42010: Viewpoints, views and architecture descriptions.
-    - clements-2002-documenting-software-architectures: Views and their documentation.
+    - clements-2010-documenting-software-architectures: Views and their documentation.
     - martraire-2019-living-documentation: Documentation generated from and kept with the system it describes.
     - hohpe-2020-software-architect-elevator: Communicating architecture to executives.
     ch06:
@@ -416,7 +412,7 @@ further_reading:
     ch12:
     - hohpe-2003-enterprise-integration-patterns: The pattern language of messaging and integration.
     - jacobson-2012-apis-strategy: APIs as business assets.
-    - bellemare-2020-building-event-driven: Event streams as the enterprise's data communication layer.
+    - bellemare-2025-building-event-driven: Event streams as the enterprise's data communication layer.
     - strengholt-2023-data-management-scale: Integration and data distribution patterns in large enterprises.
     - fernando-2023-solution-architecture-patterns: Enterprise integration and API patterns.
     ch13:
@@ -455,7 +451,6 @@ further_reading:
     - togaf-10-series-guides: Guidance on architecture roadmaps and planning.
     - kotusev-2021-practice-enterprise-architecture: Outlines, landscapes and roadmaps as used in practice.
     - axelos-2020-msp-5: Tranches, blueprints and benefits.
-    - pmi-2021-pmbok-guide-7: The principle-based edition.
     - pmi-2025-pmbok-guide-8: The current edition.
     - archimate-3-2: The implementation and migration layer (work packages, plateaus, gaps, deliverables).
     - newman-2019-monolith-microservices: Incremental migration patterns such as the strangler fig.
@@ -465,13 +460,13 @@ further_reading:
     - nord-2003-integrating-atam-cbam
     - safe-ai-native: Lean portfolio management, lean business cases and participatory budgeting.
     - axelos-2020-msp-5: Benefits management and tranches.
-    - isaca-2018-cobit-2019-framework: Management objectives APO05 (Managed Portfolio) and APO06 (Managed
+    - isaca-2026-cobit-7-framework: Management objectives APO05 (Managed Portfolio) and APO06 (Managed
         Budget and Costs).
     - kotusev-2021-practice-enterprise-architecture: Enterprise architecture in investment and initiative
         processes.
     ch18:
     - togaf-10-fundamental-content: Architecture governance, the architecture board, compliance and contracts.
-    - isaca-2018-cobit-2019-framework: APO03 (Managed Enterprise Architecture) and the governance system.
+    - isaca-2026-cobit-7-framework: APO03 (Managed Enterprise Architecture) and the governance system.
     - iso-iec-38500
     - axelos-itil-4: Change enablement and service configuration management.
     - peoplecert-2026-itil-5: The current edition of the service management guidance.
@@ -484,7 +479,7 @@ further_reading:
     - ulrich-2010-business-architecture: Capability-based transformation planning.
     - newman-2019-monolith-microservices: Incremental decomposition patterns.
     - lemaire-2021-refactoring-scale: Planning and running large code changes.
-    - brooks-1975-mythical-man-month: Coordination costs and the limits of adding people.
+    - brooks-1995-mythical-man-month: Coordination costs and the limits of adding people.
     - briggs-2017-enterprise-cloud-strategy: Modernization as part of a cloud strategy.
     - kotter-1996-leading-change: The eight-step process for leading organizational change.
     - hiatt-2006-adkar-model-change: Awareness, desire, knowledge, ability and reinforcement in individual
@@ -506,7 +501,7 @@ further_reading:
     - kersten-2018-project-product: Flow metrics and the flow framework.
     - togaf-10-series-guides: Architecture maturity models, including the Architecture Capability Maturity
         Model.
-    - isaca-2018-cobit-2019-framework: Capability levels and APO03 (Managed Enterprise Architecture).
+    - isaca-2026-cobit-7-framework: APO03 (Managed Enterprise Architecture) and its assessment.
     - kotusev-2021-practice-enterprise-architecture: What successful practices have in common and the
         limits of maturity models.
     - kaplan-1996-balanced-scorecard-translating: Balanced performance measurement.

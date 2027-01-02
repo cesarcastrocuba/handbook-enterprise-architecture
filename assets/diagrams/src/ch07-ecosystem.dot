@@ -6,5 +6,5 @@ digraph G {
  cust [label="Customers"];
  log [label="Carriers and\nlast-mile partners"];
  pay [label="Payment and\nfinancing providers"];
- sup->ret [label="products,\ndata"]; ret->cust [label="orders,\nservice"]; mkt->cust; ret->mkt [label="listings"]; log->cust [label="delivery"]; ret->log; pay->ret [style=dashed];
+ sup->ret [label="products,\ndata"]; ret->cust [label="orders,\nservice"]; mkt->cust; ret->mkt [label="listings"]; mkt->ret [label="marketplace\norders"]; log->cust [label="delivery"]; ret->log [label="orders by three\nchannels"]; pay->ret [label="payments"];
 }

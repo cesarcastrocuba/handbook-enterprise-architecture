@@ -4,6 +4,6 @@ digraph G {
  mat [class="titled", label="Material topics\nclimate change, packaging waste,\nsupply-chain working conditions"];
  src [class="titled", label="Sources\nenergy data from 220 stores, fleet and\ncarrier data, procurement, cloud\nprovider emissions reports"];
  dp [class="focal titled", label="Sustainability data product\nowned by finance"];
- rep [class="titled", label="Reporting\nand assurance"];
+ rep [class="titled", label="Reporting and assurance"];
  goals -> mat -> dp; src -> dp; dp -> rep;
 }

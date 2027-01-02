@@ -1,8 +1,8 @@
 digraph G {
  rankdir=LR; nodesep=0.2; ranksep=0.5;
- goals [class="titled", label="Business goals\nand outcomes"];
+ goals [class="titled", label="Business goals and outcomes"];
  c1 [class="focal titled", label="Customer order service\ngenerative assistants for\ncustomers and agents"];
- c2 [class="titled", label="Demand forecasting\nand replenishment\nprediction"];
+ c2 [class="titled", label="Demand forecasting and replenishment\nprediction"];
  c3 [class="titled", label="Product content\ngenerated descriptions\nin the PIM"];
  par [class="titled", label="Parity capabilities\nfinance, workforce scheduling:\nAI features in SaaS accepted,\nsubject to governance"];
  found [class="titled", label="Foundations\ndata readiness, platforms,\nskills, governance"];

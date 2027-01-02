@@ -4,7 +4,7 @@ digraph G {
  rev [class="focal titled", label="Yearly governance review\nmeasures, health signs, feedback\nfrom teams, audit and regulators"];
  a1 [class="titled", label="Nine checklist items\nremoved: no problem\nfound in a year"];
  a2 [class="titled", label="Six standards moved\nfrom review to\npolicy as code"];
- a3 [class="titled", label="Tighter triage for\nimportant business\nservices"];
+ a3 [class="titled", label="Tighter triage\nfor important business services"];
  res [class="titled", label="After two years\nteam satisfaction 2.9 to 4.0 out of 5;\noverdue exceptions fell by half"];
  meas -> rev; rev -> a1; rev -> a2; rev -> a3; a1 -> res; a2 -> res; a3 -> res;
  res -> meas [style=dashed, constraint=false];

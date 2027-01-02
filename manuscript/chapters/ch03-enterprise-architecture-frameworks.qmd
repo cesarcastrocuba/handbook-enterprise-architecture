@@ -358,7 +358,7 @@ own portfolio classification (Chapter 11).
 ### 3.4.2 DoDAF and NAF
 
 **Definition.** The Department of Defense Architecture Framework ([DoDAF]{source=dodaf-2-02}), version 2.02, and the NATO
-Architecture Framework ([NAF]{source=nato-architecture-framework-4}), version 4, define viewpoints and metamodels for describing defence
+Architecture Framework ([NAF]{source=nato-architecture-framework-4-1}), version 4.1 (March 2026), define viewpoints and metamodels for describing defence
 capabilities, operations, systems and services.
 
 **Purpose.** Defence programmes involve many organizations building interoperable systems over decades.
@@ -367,7 +367,7 @@ analysed.
 
 **What it includes.** DoDAF 2.02 organizes models into eight viewpoints — All, Capability, Data and
 Information, Operational, Project, Services, Standards and Systems — over a data-centric metamodel
-called DM2. NAF version 4 organizes viewpoints in a grid of concerns and aspects and lets organizations
+called DM2. NAF version 4.1 organizes viewpoints in a grid of concerns and aspects and lets organizations
 choose a supporting metamodel. Both place capabilities and operational needs before systems, an idea
 that matches capability-based planning in civil enterprises (Chapter 8).
 
@@ -378,7 +378,7 @@ and their emphasis on exchangeable, model-based descriptions.
 ### 3.4.3 Unified Architecture Framework
 
 **Definition.** The [Unified Architecture Framework]{source=omg-uaf} (UAF), published by the Object Management Group,
-unifies concepts from [DoDAF]{source=dodaf-2-02}, the former UK MODAF and [NAF]{source=nato-architecture-framework-4} in one domain-oriented grid with a modelling
+unifies concepts from [DoDAF]{source=dodaf-2-02}, the former UK MODAF and [NAF]{source=nato-architecture-framework-4-1} in one domain-oriented grid with a modelling
 language based on SysML.
 
 **Purpose.** UAF supports model-based systems engineering of complex systems of systems, in defence and
@@ -395,7 +395,7 @@ The government and defence frameworks share an emphasis on common taxonomies and
 | :--- | :--- | :--- | :--- |
 | [FEAF]{source=omb-2013-feaf-2} version 2 | United States Office of Management and Budget (2013) | Six reference models and the Collaborative Planning Methodology | A common taxonomy to tag investments and find duplication |
 | DoDAF 2.02 | United States Department of Defense | Eight viewpoints over the DM2 metamodel | Capabilities and operational needs described before systems |
-| NAF version 4 | NATO | A grid of concerns and aspects with a choice of metamodel | Viewpoints selected by concern |
+| NAF version 4.1 | NATO | A grid of concerns and aspects with a choice of metamodel | Viewpoints selected by concern |
 | UAF | Object Management Group | A grid of domains against model kinds, with a modelling language | One metamodel shared by tools that support SysML |
 
 : Government and defence frameworks compared
@@ -650,7 +650,7 @@ each where it is strongest.
 
 **What it includes.** Figure 3.7 shows a typical combination: a method (the [TOGAF]{source=togaf-10-fundamental-content} ADM, tailored, or a
 lightweight cycle); a description and language layer ([ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} concepts, [ArchiMate]{source=archimate-3-2} notation,
-Zachman as a completeness check); and domain frameworks where they apply ([FEAF]{source=omb-2013-feaf-2}, [DoDAF]{source=dodaf-2-02}, [NAF]{source=nato-architecture-framework-4}, [UAF]{source=omg-uaf} or
+Zachman as a completeness check); and domain frameworks where they apply ([FEAF]{source=omb-2013-feaf-2}, [DoDAF]{source=dodaf-2-02}, [NAF]{source=nato-architecture-framework-4-1}, [UAF]{source=omg-uaf} or
 industry reference models). Adjacent frameworks for governance, service management and delivery are
 mapped separately in Chapter 4. The result is the enterprise's own tailored framework.
 
@@ -717,7 +717,7 @@ completeness check and as the classification for legacy documents imported from 
 [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} was used to redefine the four core viewpoints with stakeholders from both companies.
 
 **Step 3 — Metamodel mapping.** The data architect mapped the acquired company's document classes to
-the retailer's metamodel. Of 412 legacy documents, 96 were converted into model elements (applications,
+the retailer's metamodel. Of 380 legacy documents, 88 were converted into model elements (applications,
 interfaces, data stores), 140 were attached as references to those elements and the rest were archived.
 
 **Step 4 — Recording the combined framework.** The eight-page framework document was updated with a
@@ -803,7 +803,8 @@ roadmap described in Chapter 19 was built on this basis.
   Reference models and the Collaborative Planning Methodology.
 - US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02. Viewpoints and the
   DM2 metamodel.
-- NATO. *NATO Architecture Framework*, version 4. The NAF grid of viewpoints.
+- NATO. *NATO Architecture Framework*, version 4.1 (document version 2026.03). NATO, 2026. The NAF
+  grid of viewpoints.
 - Object Management Group. *Unified Architecture Framework (UAF)*. Domains, metamodel and modelling
   language.
 - ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.

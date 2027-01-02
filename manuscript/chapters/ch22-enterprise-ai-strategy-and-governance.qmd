@@ -368,11 +368,13 @@ providers and deployers.
 **Purpose.** It sets legally binding requirements for AI systems placed on the market or used in the
 European Union.
 
-**What it includes.** Prohibited practices, applying since February 2025. Obligations for general-purpose
+**What it includes.** Prohibited practices, applying since February 2025; the Digital Omnibus on AI added bans on generating
+child sexual abuse material and non-consensual intimate images, applicable from 2 December 2026, and
+reworded the AI literacy duty of Article 4 as a duty to take measures that support AI literacy. Obligations for general-purpose
 AI model providers, applying since August 2025. Transparency obligations, such as informing people that
 they are interacting with an AI system and marking generated content. Transparency obligations under
-Article 50 have applied since 2 August 2026. Systems placed on the market before that date must mark
-generated content by 2 December 2026. High-risk obligations, such as risk
+Article 50 have applied since 2 August 2026. Systems placed on the market before that date had until
+2 December 2026 to mark generated content. High-risk obligations, such as risk
 management, data governance, documentation, human oversight and post-market monitoring for systems in areas
 such as employment and access to essential services. The Digital Omnibus on AI, Regulation (EU) 2026/1744,
 postponed the main high-risk obligations to December 2027 for the areas listed in Annex III and to August

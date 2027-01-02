@@ -463,7 +463,7 @@ how tightly domains are coupled.
 
 **What it includes.** Choreography for loosely coupled reactions, such as notifying customers when an
 order ships. Orchestration for processes with business rules, deadlines and compensation that a business
-owner must see and change, such as order sourcing and fulfilment. Ownership of each orchestrator by the
+owner must see and change, such as order sourcing, owned by Commerce, which calls Supply Chain APIs. Ownership of each orchestrator by the
 domain accountable for the process. Monitoring of end-to-end process state across events, so that a
 choreographed process is still observable.
 
@@ -836,9 +836,9 @@ an owner.
 <!-- library:further-reading ch12 -->
 - Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003. The pattern
   language of messaging and integration.
-- Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012. APIs as business
+- Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2011. APIs as business
   assets.
-- Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020. Event streams as the
+- Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025. Event streams as the
   enterprise's data communication layer.
 - Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023. Integration and data
   distribution patterns in large enterprises.

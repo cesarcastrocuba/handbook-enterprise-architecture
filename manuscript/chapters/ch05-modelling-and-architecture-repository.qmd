@@ -62,7 +62,7 @@ are linked in a consistent way.
 
 **Definition.** Published content frameworks are reference metamodels and artifact sets from enterprise
 architecture frameworks and languages, such as the [TOGAF]{source=togaf-10-fundamental-content} Architecture Content Framework and its
-metamodel, the [ArchiMate]{source=archimate-3-2} metamodel, and the metamodels of [DoDAF]{source=dodaf-2-02}, the [NATO Architecture Framework]{source=nato-architecture-framework-4} and the
+metamodel, the [ArchiMate]{source=archimate-3-2} metamodel, and the metamodels of [DoDAF]{source=dodaf-2-02}, the [NATO Architecture Framework]{source=nato-architecture-framework-4-1} and the
 [Unified Architecture Framework]{source=omg-uaf}.
 
 **Purpose.** They provide a tested starting point, a shared vocabulary with tool vendors and other
@@ -863,8 +863,8 @@ users, mostly architects, to about 140 monthly readers, mostly owners, risk and 
   Architecture Content Framework, metamodel and architecture repository.
 - ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
   Viewpoints, views and architecture descriptions.
-- Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley, 2002.
-  Views and their documentation.
+- Clements, P. et al. *Documenting Software Architectures: Views and Beyond*, 2nd ed.
+  Addison-Wesley, 2010. Views and their documentation.
 - Martraire, C. *Living Documentation*. Addison-Wesley, 2019. Documentation generated from and kept
   with the system it describes.
 - Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020. Communicating architecture to

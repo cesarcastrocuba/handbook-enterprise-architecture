@@ -877,8 +877,8 @@ working days.
   Transformation*. Meghan-Kiffer Press, 2010. Capability-based transformation planning.
 - Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019. Incremental decomposition patterns.
 - Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021. Planning and running large code changes.
-- Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley, 1975.
-  Coordination costs and the limits of adding people.
+- Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995. Coordination costs
+  and the limits of adding people.
 - Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.
   Modernization as part of a cloud strategy.
 - Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996. The eight-step process for

@@ -95,7 +95,7 @@ reasoning, the decision table and the worked example. Try each question before r
    it, or as background knowledge only (Section 3.5).
 5. They kept the tailored ADM as the method, [ArchiMate]{source=archimate-3-2} as the language and the retailer's repository
    as the single store, used Zachman as the completeness check and classification for legacy
-   documents, and used 42010 to redefine the four core viewpoints; of 412 legacy documents, 96 were
+   documents, and used 42010 to redefine the four core viewpoints; of 380 legacy documents, 88 were
    converted, 140 referenced and the rest archived. In the first workshop the acquired team meant an
    application function by "capability", so the draft mapped applications to applications; the teams
    adopted the definition in Chapter 8 and redid the mapping in two days (Section 3.8).
