@@ -875,8 +875,6 @@ the end of tranche 3.
   Alignment*. SK Publishing, 2nd edition, 2021. Outlines, landscapes and roadmaps as used in
   practice.
 - AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Tranches, blueprints and benefits.
-- Project Management Institute. *The Standard for Project Management and A Guide to the Project
-  Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021. The principle-based edition.
 - Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
   8th ed. PMI, 2025. The current edition.
 - The Open Group. *ArchiMate 3.2 Specification*. 2022. The implementation and migration layer (work

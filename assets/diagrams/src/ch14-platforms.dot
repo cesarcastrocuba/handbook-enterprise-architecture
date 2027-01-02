@@ -5,7 +5,7 @@ digraph G {
  data [class="titled", label="Data platform\n(Chapter 10)"];
  int [class="titled", label="Integration\nplatforms\n(Chapter 12)"];
  edgep [class="titled", label="Store edge platform\nstore servers managed\nfrom the cloud"];
- lz [class="titled", label="Cloud landing zones\nand infrastructure"];
+ lz [class="titled", label="Cloud landing zones and infrastructure"];
  st [class="titled", label="Stores\n180, then 220 after the\nacquired stores joined in 2026"];
  council -> idp [style=dashed, arrowhead=none]; council -> data [style=dashed, arrowhead=none]; council -> int [style=dashed, arrowhead=none]; council -> edgep [style=dashed, arrowhead=none];
  idp -> lz; data -> lz; int -> lz; edgep -> lz; edgep -> st;

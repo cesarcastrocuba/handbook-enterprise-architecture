@@ -776,8 +776,8 @@ The realized benefits were recorded as reference data for future stock and fulfi
 - Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026. Lean portfolio management, lean business
   cases and participatory budgeting.
 - AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Benefits management and tranches.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. Management objectives
-  APO05 (Managed Portfolio) and APO06 (Managed Budget and Costs).
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
+  Management objectives APO05 (Managed Portfolio) and APO06 (Managed Budget and Costs).
 - Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
   Alignment*. SK Publishing, 2nd edition, 2021. Enterprise architecture in investment and initiative
   processes.

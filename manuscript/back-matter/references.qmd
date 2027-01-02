@@ -26,7 +26,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
 - ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*.
 - ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.
-- NATO. *NATO Architecture Framework*, version 4.
+- NATO. *NATO Architecture Framework*, version 4.1 (document version 2026.03). NATO, 2026.
 - Object Management Group. *Unified Architecture Framework (UAF)*.
 - Office of Management and Budget. *Federal Enterprise Architecture Framework*, version 2, 2013.
 - The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
@@ -47,19 +47,16 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   edition, 2017.
 - International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge
   (BABOK Guide)*, version 3. 2015.
-- ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management
   System Requirements*.
 - ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
 - PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026.
-- PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023.
-- Project Management Institute. *The Standard for Project Management and A Guide to the Project
-  Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021.
+- PeopleCert. *PRINCE2 7: Managing Successful Projects*. PeopleCert, 2023.
 - Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
   8th ed. PMI, 2025.
 - Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.
-- The Open Group. *The IT4IT Standard*, version 3.0.1.
+- The Open Group. *The IT4IT Standard*, version 3.0.1 (C24A). October 2024.
 - APQC. *Process Classification Framework*, cross-industry and retail versions.
 - Object Management Group. *ARTS* retail standards.
 - BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.
@@ -70,7 +67,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 ## Modelling, Repository and Principles
 
 <!-- library:references modelling-repository-and-principles -->
-- Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley, 2002.
+- Clements, P. et al. *Documenting Software Architectures: Views and Beyond*, 2nd ed.
+  Addison-Wesley, 2010.
 - Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
   Springer, 4th edition, 2017.
 - Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
@@ -131,14 +129,14 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 ## Applications, Integration and Technology
 
 <!-- library:references applications-integration-and-technology -->
-- Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.
+- Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025.
 - Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.
 - Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
-- Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.
+- Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2011.
 - Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
 - Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.
-- Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.
+- Data Spaces Support Centre. *Data Spaces Blueprint*, version 3.0. 2026.
 - OpenAPI Initiative. *OpenAPI Specification*, version 3.1.
 - AsyncAPI Initiative. *AsyncAPI Specification*. asyncapi.com.
 - CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.
@@ -206,7 +204,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 ## Transformation, Organization and Measurement
 
 <!-- library:references transformation-organization-and-measurement -->
-- Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley, 1975.
+- Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
 - Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
   Revolution, 2018.
@@ -257,7 +255,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Directive (EU) 2019/882 on the accessibility requirements for products and services (European
   Accessibility Act).
 - Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as
-  regards corporate sustainability reporting (CSRD).
+  regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published
+  on 26 February 2026.
 - ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and
   Services*. 2026.
 - Green Software Foundation. Guidance and patterns on software carbon intensity.

@@ -1,6 +1,6 @@
 digraph G {
  rankdir=TB; nodesep=0.3;
- apqc [class="titled", label="APQC PCF\ncross-industry\nprocess hierarchy,\nstable ids"];
+ apqc [class="titled", label="APQC PCF\nretail version\nprocess hierarchy,\nstable ids"];
  arts [class="titled", label="ARTS (OMG)\nretail data model,\nPOS interface\nstandards"];
  bian [class="titled", label="BIAN\nbanking service\ndomains,\nsemantic APIs"];
  tmf [class="titled", label="TM Forum ODA\nprocess, information,\napplication\nframeworks"];

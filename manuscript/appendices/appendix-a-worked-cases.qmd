@@ -76,7 +76,7 @@ This case assembles the acquisition from due diligence to the end state, drawing
 
 **Plan (Section 16.7).** Gap analysis produced 74 gaps grouped into 19 work packages and three transition architectures mapped to MSP tranches over 24 months. Identity and finance consolidation were on the critical path.
 
-**Documentation and exceptions (Sections 3.8 and 6.6).** The acquired business's 412 legacy documents were triaged into 96 converted, 140 referenced and 176 archived within ten weeks; 41 architecture exceptions were tied to tranches.
+**Documentation and exceptions (Sections 3.8 and 6.6).** The acquired business's 380 legacy documents were triaged into 88 converted, 140 referenced and 152 archived within ten weeks; 41 architecture exceptions were tied to tranches.
 
 **Data (Section 10.8).** About 38,000 acquired product items, with roughly 11,000 duplicates, were consolidated into the PIM before the commerce migration. Customer accounts that shared an email address with an existing account required a matching and consent process.
 

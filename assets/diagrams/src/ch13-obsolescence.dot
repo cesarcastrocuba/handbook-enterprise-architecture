@@ -3,7 +3,7 @@ digraph G {
  cat [class="titled", label="Catalogue\nsupport dates from vendor\nlifecycle publications"];
  inst [class="titled", label="Technology inventory\ninstances by environment\nand location"];
  fw [class="focal titled", label="Forward view\n41 database instances for 12 applications\non two versions losing support\nwithin 18 months"];
- man [class="titled", label="Thirty moved to the\nmanaged database service\nplatform team handles upgrades"];
+ man [class="titled", label="Managed database service\nthirty moved to it;\nplatform team handles upgrades"];
  up [class="titled", label="The remaining 11\nupgraded in place\nby their teams"];
  res [class="titled", label="On the end-of-support date\nnone unsupported"];
  cat -> fw; inst -> fw; fw -> man; fw -> up; man -> res; up -> res;

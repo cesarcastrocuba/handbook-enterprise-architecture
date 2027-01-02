@@ -882,8 +882,9 @@ readiness review.
   Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004. Corporate
   greenhouse gas accounting, with the Scope 2 and Scope 3 standards.
 - Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as
-  regards corporate sustainability reporting (CSRD). Corporate sustainability reporting, as amended
-  by Omnibus I, with the European Sustainability Reporting Standards.
+  regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published
+  on 26 February 2026. Corporate sustainability reporting, as amended by Omnibus I, with the
+  European Sustainability Reporting Standards.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
 - Directive (EU) 2019/882 on the accessibility requirements for products and services (European
   Accessibility Act). The European Accessibility Act.

@@ -81,7 +81,10 @@ information; culture, ethics and behaviour; people, skills and competencies; and
 infrastructure and applications. Design factors — such as enterprise strategy, risk profile, threat
 landscape and the role of information technology — that set the priority of each objective. A goals
 cascade that links stakeholder needs to enterprise goals and to alignment goals. Capability levels from
-0 to 5, used to assess processes.
+0 to 5, used to assess processes. ISACA published [COBIT 7]{source=isaca-2026-cobit-7-framework} on 19 November 2026. It
+keeps the 40 objectives with their names and identifiers, including APO03, adds two design factors
+(organizational health context, and information and data management strategies), shortens the design
+workflow from four steps to three, and adds a performance management and assessment module.
 
 **Why it is needed.** COBIT is the framework most internal and external auditors use to assess
 information technology. An architecture practice that ignores it will be assessed against it anyway,
@@ -992,27 +995,23 @@ removed.
 <!-- library:further-reading ch04 -->
 - ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*. Principles
   and the governance model for the governing body.
-- ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018. Design factors, the
-  goals cascade and the governance system.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. The 40 governance and
-  management objectives.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
+  The 40 governance and management objectives.
 - AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019. The service value system and its
   practices.
 - PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026. The product and service lifecycle and practice
   guidance.
 - ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management
   System Requirements*.
-- The Open Group. *The IT4IT Standard*, version 3.0.1. Value streams, functional components and the
-  data metamodel for digital management.
+- The Open Group. *The IT4IT Standard*, version 3.0.1 (C24A). October 2024. Value streams,
+  functional components and the data metamodel for digital management.
 - Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026. Lean portfolio management, architectural
   runway and architecture roles.
 - Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009. Organizational patterns for scaling agile.
-- Project Management Institute. *The Standard for Project Management and A Guide to the Project
-  Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021. The principle-based edition.
 - Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*,
   8th ed. PMI, 2025. The current edition.
-- PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023. Project
-  management method: principles, practices and processes.
+- PeopleCert. *PRINCE2 7: Managing Successful Projects*. PeopleCert, 2023. Project management
+  method: principles, practices and processes.
 - AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020. Programme management for
   transformational change.
 - Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK

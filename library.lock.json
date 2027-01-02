@@ -1,5 +1,5 @@
 {
-  "commit": "ab7f23822aa7c31a468f4a3bca86b235f97f5118",
+  "commit": "7e1cca6847cbbe286b23725a1812d372ecec8935",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "archi": {
@@ -46,6 +46,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Delos Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.deloscloud.de/"
     },
@@ -164,6 +165,7 @@
       "citation": "ANSSI. *SecNumCloud* qualification scheme.",
       "kind": "framework",
       "label": "SecNumCloud",
+      "reviewed": "2027-01-02",
       "title": "SecNumCloud"
     },
     "apqc-process-classification-framework": {
@@ -174,6 +176,7 @@
       "citation": "APQC. *Process Classification Framework*, cross-industry and retail versions.",
       "kind": "framework",
       "label": "APQC PCF",
+      "reviewed": "2027-01-01",
       "title": "Process Classification Framework"
     },
     "archimate-3-2": {
@@ -183,16 +186,21 @@
       "citation": "The Open Group. *ArchiMate 3.2 Specification*. 2022.",
       "kind": "standard",
       "label": "ArchiMate 3.2",
+      "reviewed": "2027-01-01",
+      "status": "superseded",
+      "superseded_by": "archimate-4",
       "title": "ArchiMate 3.2 Specification",
       "year": 2022
     },
     "archimate-4": {
       "aliases": [
+        "ArchiMate",
         "ArchiMate 4 Specification"
       ],
       "citation": "The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026.",
       "kind": "standard",
       "label": "ArchiMate 4",
+      "reviewed": "2027-01-01",
       "title": "ArchiMate 4 Specification",
       "year": 2026
     },
@@ -203,6 +211,7 @@
       "citation": "AsyncAPI Initiative. *AsyncAPI Specification*. asyncapi.com.",
       "kind": "standard",
       "label": "AsyncAPI",
+      "reviewed": "2027-01-01",
       "title": "AsyncAPI Specification"
     },
     "aws-cloud-adoption-framework": {
@@ -220,6 +229,7 @@
     "aws-european-sovereign-cloud": {
       "citation": "Amazon Web Services. *AWS European Sovereign Cloud* documentation.",
       "kind": "documentation",
+      "reviewed": "2026-12-31",
       "title": "AWS European Sovereign Cloud"
     },
     "axelos-2020-msp-5": {
@@ -229,6 +239,7 @@
       "citation": "AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020.",
       "kind": "book",
       "label": "MSP",
+      "reviewed": "2027-01-02",
       "title": "Managing Successful Programmes",
       "year": 2020
     },
@@ -238,36 +249,43 @@
       ],
       "citation": "AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "ITIL 4: Foundation",
       "year": 2019
     },
     "barrett-2025-responsible-software-engineering": {
       "citation": "Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Responsible Software Engineering",
       "year": 2025
     },
     "bass-2021-software-architecture-practice": {
       "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Software Architecture in Practice",
+      "url": "https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/",
       "year": 2021
-    },
-    "bellemare-2020-building-event-driven": {
-      "citation": "Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.",
-      "kind": "web",
-      "title": "Building Event-Driven Microservices",
-      "year": 2020
     },
     "bellemare-2023-building-event-driven": {
       "citation": "Bellemare, A. *Building an Event-Driven Data Mesh*. O’Reilly, 2023.",
       "kind": "book",
+      "reviewed": "2026-12-22",
       "title": "Building an Event-Driven Data Mesh",
       "year": 2023
+    },
+    "bellemare-2025-building-event-driven": {
+      "citation": "Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025.",
+      "kind": "book",
+      "reviewed": "2026-12-30",
+      "title": "Building Event-Driven Microservices",
+      "year": 2025
     },
     "bian-banking-industry-architecture": {
       "citation": "BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Banking Industry Architecture Network Service Landscape"
     },
     "briggs-2017-enterprise-cloud-strategy": {
@@ -276,28 +294,33 @@
       ],
       "citation": "Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Enterprise Cloud Strategy",
       "year": 2017
     },
-    "brooks-1975-mythical-man-month": {
-      "citation": "Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley, 1975.",
+    "brooks-1995-mythical-man-month": {
+      "citation": "Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.",
       "kind": "book",
-      "title": "The Mythical Man-Month: Essays on Software Engineering",
-      "year": 1975
+      "reviewed": "2027-01-01",
+      "title": "The Mythical Man-Month",
+      "year": 1995
     },
     "brown-c4-model-visualising": {
       "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "The C4 Model for Visualising Software Architecture"
     },
     "business-architecture-guild-business-architecture-body": {
       "citation": "Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)"
     },
     "ciceri-2022-software-architecture-metrics": {
       "citation": "Ciceri, C., Farley, D., Ford, N., Harmel-Law, A., Keeling, M., Lilienthal, C., Rosa, J., von Zitzewitz, A., Weiss, R. and Woods, E. *Software Architecture Metrics*. O’Reilly, 2022.",
       "kind": "web",
+      "reviewed": "2026-12-23",
       "title": "Software Architecture Metrics",
       "year": 2022
     },
@@ -309,27 +332,31 @@
       "title": "Zero Trust Maturity Model",
       "year": 2023
     },
-    "clements-2002-documenting-software-architectures": {
-      "citation": "Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley, 2002.",
+    "clements-2010-documenting-software-architectures": {
+      "citation": "Clements, P. et al. *Documenting Software Architectures: Views and Beyond*, 2nd ed. Addison-Wesley, 2010.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Documenting Software Architectures: Views and Beyond",
-      "year": 2002
+      "year": 2010
     },
     "cloudevents-cloudevents-specification": {
       "citation": "CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.",
       "kind": "specification",
       "label": "CloudEvents",
+      "reviewed": "2027-01-01",
       "title": "CloudEvents Specification"
     },
     "cohn-2009-succeeding-agile": {
       "citation": "Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Succeeding with Agile",
       "year": 2009
     },
     "currie-2024-building-green-software": {
       "citation": "Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2026-11-17",
       "title": "Building Green Software",
       "year": 2024
     },
@@ -343,13 +370,16 @@
     "davis-2019-cloud-native-patterns": {
       "citation": "Davis, C. *Cloud Native Patterns*. Manning, 2019.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Cloud Native Patterns",
       "year": 2019
     },
     "dehghani-2022-data-mesh-delivering": {
       "citation": "Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Mesh: Delivering Data-Driven Value at Scale",
+      "url": "https://www.oreilly.com/library/view/data-mesh/9781492092384/",
       "year": 2022
     },
     "dodaf-2-02": {
@@ -359,11 +389,13 @@
       "citation": "US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02.",
       "kind": "framework",
       "label": "DoDAF",
+      "reviewed": "2027-01-02",
       "title": "DoD Architecture Framework (DoDAF)"
     },
     "dora-2025-state-ai-assisted": {
       "citation": "DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "State of AI-assisted Software Development",
       "year": 2025
     },
@@ -374,14 +406,16 @@
       "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
       "kind": "web",
       "label": "DORA",
+      "reviewed": "2027-01-02",
       "title": "DORA Research Program and Software Delivery Performance Metrics",
       "url": "https://dora.dev/",
       "year": 2026
     },
     "dssc-data-spaces-blueprint": {
-      "citation": "Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.",
+      "citation": "Data Spaces Support Centre. *Data Spaces Blueprint*, version 3.0. 2026.",
       "kind": "guideline",
       "label": "Data Spaces Blueprint",
+      "reviewed": "2027-01-02",
       "title": "Data Spaces Blueprint"
     },
     "eclipse-dataspace-protocol-1-0": {
@@ -392,7 +426,10 @@
       "citation": "Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.",
       "kind": "standard",
       "label": "Dataspace Protocol 1.0",
+      "notes": "The Eclipse Dataspace Working Group is taking the protocol toward ISO/IEC standardisation.",
+      "reviewed": "2027-01-02",
       "title": "Eclipse Dataspace Protocol",
+      "url": "https://projects.eclipse.org/projects/technology.dataspace-protocol-base",
       "year": 2025
     },
     "etsi-2026-en-301-549": {
@@ -402,6 +439,7 @@
       "citation": "ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services*. 2026.",
       "kind": "standard",
       "label": "EN 301 549",
+      "reviewed": "2027-01-01",
       "title": "EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services",
       "year": 2026
     },
@@ -418,6 +456,7 @@
       "citation": "European Commission. *Digital Product Passport*. Single Market and Economy, 2026.",
       "kind": "web",
       "label": "Digital Product Passport",
+      "reviewed": "2026-12-25",
       "title": "Digital Product Passport",
       "year": 2026
     },
@@ -428,7 +467,7 @@
       "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
       "kind": "law",
       "label": "Directive (EU) 2019/882",
-      "reviewed": "2026-10-13",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
       "year": 2019
     },
@@ -437,9 +476,11 @@
         "Corporate Sustainability Reporting Directive",
         "CSRD"
       ],
-      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).",
+      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published on 26 February 2026.",
       "kind": "law",
       "label": "Directive (EU) 2022/2464",
+      "notes": "Amended by Directive (EU) 2026/470 (Omnibus I), which narrowed its scope.",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
       "year": 2022
     },
@@ -485,7 +526,10 @@
       "citation": "European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.",
       "kind": "law",
       "label": "Batteries Regulation",
+      "notes": "Due diligence obligations postponed by Regulation (EU) 2025/1561; battery passport dates unchanged.",
+      "reviewed": "2027-01-02",
       "title": "Regulation (EU) 2023/1542 concerning batteries and waste batteries",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
       "year": 2023
     },
     "eu-regulation-2023-2854": {
@@ -533,6 +577,7 @@
       ],
       "citation": "European Commission. *Cloud Sovereignty Framework*. Directorate-General for Digital Services, 2025-2026 (used in the Cloud III dynamic purchasing system).",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Cloud Sovereignty Framework",
       "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
       "year": 2025
@@ -540,6 +585,7 @@
     "fernando-2023-solution-architecture-patterns": {
       "citation": "Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.",
       "kind": "book",
+      "reviewed": "2026-12-19",
       "title": "Solution Architecture Patterns for Enterprise",
       "year": 2023
     },
@@ -555,7 +601,9 @@
     "forsgren-2018-accelerate-science-lean": {
       "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Accelerate: The Science of Lean Software and DevOps",
+      "url": "https://www.oreilly.com/library/view/accelerate/9781457191435/",
       "year": 2018
     },
     "fournier-2024-platform-engineering-technical": {
@@ -590,28 +638,34 @@
     },
     "google-sovereign-cloud-documentation": {
       "citation": "Google Cloud. Documentation of sovereign cloud offerings.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2026-10-26"
     },
     "green-software-foundation-guidance": {
       "citation": "Green Software Foundation. Guidance and patterns on software carbon intensity.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-02"
     },
     "harmel-law-2024-facilitating-software-architecture": {
       "citation": "Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Facilitating Software Architecture",
       "year": 2024
     },
     "hiatt-2006-adkar-model-change": {
       "citation": "Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "ADKAR: A Model for Change in Business, Government and Our Community",
       "year": 2006
     },
     "hohpe-2003-enterprise-integration-patterns": {
       "citation": "Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Enterprise Integration Patterns",
+      "url": "https://martinfowler.com/books/eip.html",
       "year": 2003
     },
     "hohpe-2020-software-architect-elevator": {
@@ -623,7 +677,8 @@
     },
     "hohpe-2024-platform-strategy-innovation": {
       "citation": "Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.",
-      "kind": "web",
+      "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Platform Strategy: Innovation Through Harmonization",
       "year": 2024
     },
@@ -637,21 +692,20 @@
     "iiba-2015-business-analysis-body": {
       "citation": "International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, version 3. 2015.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide)",
       "year": 2015
     },
-    "isaca-2018-cobit-2019-framework": {
-      "citation": "ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.",
+    "isaca-2026-cobit-7-framework": {
+      "aliases": [
+        "COBIT"
+      ],
+      "citation": "ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.",
       "kind": "framework",
-      "title": "COBIT 2019 Framework: Governance and Management Objectives",
-      "year": 2018
-    },
-    "isaca-2018-cobit-2019-introduction": {
-      "citation": "ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018.",
-      "kind": "framework",
-      "label": "COBIT 2019: Introduction and Methodology",
-      "title": "COBIT 2019 Framework: Introduction and Methodology",
-      "year": 2018
+      "label": "COBIT 7",
+      "reviewed": "2027-01-01",
+      "title": "COBIT 7: Governance and Management Objectives",
+      "year": 2026
     },
     "iso-22301": {
       "aliases": [
@@ -748,7 +802,7 @@
       "edition": "2024",
       "kind": "standard",
       "label": "ISO/IEC 38500:2024",
-      "reviewed": "2026-12-31",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Governance of IT for the Organization",
       "year": 2024
     },
@@ -816,84 +870,98 @@
       "aliases": [
         "IT4IT Standard"
       ],
-      "citation": "The Open Group. *The IT4IT Standard*, version 3.0.1.",
+      "citation": "The Open Group. *The IT4IT Standard*, version 3.0.1 (C24A). October 2024.",
       "kind": "standard",
       "label": "IT4IT",
+      "reviewed": "2027-01-02",
       "title": "The IT4IT Standard"
     },
     "jacobson-2012-apis-strategy": {
-      "citation": "Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.",
+      "citation": "Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2011.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "APIs: A Strategy Guide",
-      "year": 2012
+      "year": 2011
     },
     "kaplan-1996-balanced-scorecard-translating": {
       "citation": "Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*. Harvard Business School Press, 1996.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Balanced Scorecard: Translating Strategy into Action",
       "year": 1996
     },
     "kersten-2018-project-product": {
       "citation": "Kersten, M. *Project to Product*. IT Revolution, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Project to Product",
       "year": 2018
     },
     "khononov-2022-learning-domain-driven": {
       "citation": "Khononov, V. *Learning Domain-Driven Design*. O’Reilly, 2022.",
       "kind": "book",
+      "reviewed": "2026-12-11",
       "title": "Learning Domain-Driven Design",
       "year": 2022
     },
     "kleppmann-2026-designing-data-intensive": {
       "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Designing Data-Intensive Applications",
       "year": 2026
     },
     "kotter-1996-leading-change": {
       "citation": "Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Leading Change",
       "year": 1996
     },
     "kotusev-2021-practice-enterprise-architecture": {
       "citation": "Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment*. SK Publishing, 2nd edition, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment",
       "year": 2021
     },
     "lankhorst-2017-enterprise-architecture-work": {
       "citation": "Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*. Springer, 4th edition, 2017.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Architecture at Work: Modelling, Communication and Analysis",
       "year": 2017
     },
     "lapalme-2012-three-schools": {
       "citation": "Lapalme, J. “Three Schools of Thought on Enterprise Architecture.” *IT Professional* 14(6), 2012, pp. 37–43.",
       "kind": "article",
+      "reviewed": "2026-11-07",
       "title": "IT Professional",
       "year": 2012
     },
     "lemaire-2021-refactoring-scale": {
       "citation": "Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Refactoring at Scale",
       "year": 2021
     },
     "market-ea-vendors": {
       "citation": "Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign Hopex, Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2026-12-31"
     },
     "martin-2013-value-stream-mapping": {
       "citation": "Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.",
-      "kind": "web",
+      "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Value Stream Mapping",
       "year": 2013
     },
     "martraire-2019-living-documentation": {
       "citation": "Martraire, C. *Living Documentation*. Addison-Wesley, 2019.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Living Documentation",
       "year": 2019
     },
@@ -910,21 +978,28 @@
     },
     "microsoft-sovereign-cloud": {
       "citation": "Microsoft. Documentation of Microsoft Sovereign Cloud.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2026-12-26"
     },
-    "nato-architecture-framework-4": {
+    "nato-architecture-framework-4-1": {
       "aliases": [
-        "NATO Architecture Framework"
+        "NATO Architecture Framework",
+        "NAF"
       ],
-      "citation": "NATO. *NATO Architecture Framework*, version 4.",
+      "citation": "NATO. *NATO Architecture Framework*, version 4.1 (document version 2026.03). NATO, 2026.",
       "kind": "framework",
-      "label": "NAF",
-      "title": "NATO Architecture Framework"
+      "label": "NAF 4.1",
+      "reviewed": "2026-12-31",
+      "title": "NATO Architecture Framework",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+      "year": 2026
     },
     "newman-2019-monolith-microservices": {
       "citation": "Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Monolith to Microservices",
+      "url": "https://www.oreilly.com/library/view/monolith-to-microservices/9781492047834/",
       "year": 2019
     },
     "nist-2023-artificial-intelligence-risk": {
@@ -959,6 +1034,7 @@
       "citation": "National Institute of Standards and Technology. *Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.",
       "kind": "guideline",
       "label": "NIST SP 800-218A",
+      "reviewed": "2026-12-18",
       "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
       "year": 2024
     },
@@ -987,29 +1063,35 @@
     "nord-2003-integrating-atam-cbam": {
       "citation": "Nord, R. L., Barbacci, M. R., Clements, P., Kazman, R., Klein, M., O’Brien, L. and Tomayko, J. E. *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis Method (CBAM)*. Technical Note CMU/SEI-2003-TN-038. Software Engineering Institute, Carnegie Mellon University, 2003.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis Method (CBAM)",
       "year": 2003
     },
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Documenting Architecture Decisions",
+      "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
       "year": 2011
     },
     "object-management-group-business-motivation-model": {
       "citation": "Object Management Group. *Business Motivation Model (BMM)*.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Business Motivation Model (BMM)"
     },
     "object-management-group-business-process-model": {
       "citation": "Object Management Group. *Business Process Model and Notation (BPMN)*.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Business Process Model and Notation (BPMN)",
       "url": "https://www.omg.org/spec/BPMN/"
     },
     "object-management-group-decision-model-notation": {
       "citation": "Object Management Group. *Decision Model and Notation (DMN)*.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Decision Model and Notation (DMN)"
     },
     "ogsp-2025-owasp-top-10": {
@@ -1041,6 +1123,7 @@
       "citation": "Office of Management and Budget. *Federal Enterprise Architecture Framework*, version 2, 2013.",
       "kind": "framework",
       "label": "FEAF",
+      "reviewed": "2026-12-29",
       "title": "Federal Enterprise Architecture Framework",
       "year": 2013
     },
@@ -1048,6 +1131,7 @@
       "citation": "Object Management Group. *ARTS* retail standards.",
       "kind": "standard",
       "label": "ARTS",
+      "reviewed": "2027-01-02",
       "title": "ARTS"
     },
     "omg-uaf": {
@@ -1057,6 +1141,7 @@
       "citation": "Object Management Group. *Unified Architecture Framework (UAF)*.",
       "kind": "framework",
       "label": "UAF",
+      "reviewed": "2027-01-02",
       "title": "Unified Architecture Framework (UAF)"
     },
     "openapi-initiative-openapi-specification": {
@@ -1066,11 +1151,13 @@
       "citation": "OpenAPI Initiative. *OpenAPI Specification*, version 3.1.",
       "kind": "specification",
       "label": "OpenAPI Specification",
+      "reviewed": "2027-01-01",
       "title": "OpenAPI Specification"
     },
     "osterwalder-2010-business-model-generation": {
       "citation": "Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Business Model Generation",
       "year": 2010
     },
@@ -1090,10 +1177,11 @@
       "aliases": [
         "PRINCE2 7"
       ],
-      "citation": "PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023.",
+      "citation": "PeopleCert. *PRINCE2 7: Managing Successful Projects*. PeopleCert, 2023.",
       "kind": "book",
       "label": "PRINCE2",
-      "title": "Managing Successful Projects with PRINCE2",
+      "reviewed": "2026-11-14",
+      "title": "PRINCE2 7: Managing Successful Projects",
       "year": 2023
     },
     "peoplecert-2026-itil-5": {
@@ -1103,15 +1191,9 @@
       "citation": "PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026.",
       "kind": "framework",
       "label": "ITIL (Version 5)",
+      "reviewed": "2027-01-02",
       "title": "ITIL (Version 5)",
       "year": 2026
-    },
-    "pmi-2021-pmbok-guide-7": {
-      "citation": "Project Management Institute. *The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021.",
-      "kind": "guideline",
-      "label": "PMBOK Guide, 7th edition",
-      "title": "The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
-      "year": 2021
     },
     "pmi-2025-pmbok-guide-8": {
       "aliases": [
@@ -1121,6 +1203,7 @@
       "citation": "Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*, 8th ed. PMI, 2025.",
       "kind": "guideline",
       "label": "PMBOK Guide",
+      "reviewed": "2027-01-02",
       "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
       "year": 2025
     },
@@ -1141,12 +1224,14 @@
     "reis-2022-fundamentals-data-engineering": {
       "citation": "Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Fundamentals of Data Engineering",
       "year": 2022
     },
     "ross-2006-enterprise-architecture-as": {
       "citation": "Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard Business School Press, 2006.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Architecture as Strategy",
       "year": 2006
     },
@@ -1155,7 +1240,8 @@
         "Richard Rumelt's"
       ],
       "citation": "Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.",
-      "kind": "web",
+      "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Good Strategy/Bad Strategy: The Difference and Why It Matters",
       "year": 2011
     },
@@ -1166,12 +1252,14 @@
       "citation": "Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.",
       "kind": "framework",
       "label": "AI-Native SAFe",
+      "reviewed": "2027-01-02",
       "title": "AI-Native SAFe",
       "year": 2026
     },
     "salatino-2024-platform-engineering-kubernetes": {
       "citation": "Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Platform Engineering on Kubernetes",
       "year": 2024
     },
@@ -1195,13 +1283,16 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Cloud FinOps",
       "year": 2023
     },
     "strengholt-2023-data-management-scale": {
       "citation": "Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Management at Scale",
+      "url": "https://www.oreilly.com/library/view/data-management-at/9781098138851/",
       "year": 2023
     },
     "tarandach-2020-threat-modeling-practical": {
@@ -1214,22 +1305,26 @@
     "the-open-group-togaf-business-capabilities": {
       "citation": "The Open Group. *TOGAF Series Guide: Business Capabilities*. The TOGAF Standard, 10th Edition.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "TOGAF Series Guide: Business Capabilities"
     },
     "the-open-group-togaf-value-streams": {
       "citation": "The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "TOGAF Series Guide: Value Streams"
     },
     "thoughtworks-2026-technology-radar": {
       "citation": "Thoughtworks. *Technology Radar*, Volume 34. April 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Technology Radar",
       "year": 2026
     },
     "tm-forum-open-digital-architecture": {
       "citation": "TM Forum. *Open Digital Architecture (ODA)* and *Open APIs*. tmforum.org.",
       "kind": "web",
+      "reviewed": "2026-11-08",
       "title": "Open Digital Architecture (ODA)"
     },
     "togaf-10-fundamental-content": {
@@ -1240,6 +1335,7 @@
       "citation": "The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.",
       "kind": "framework",
       "label": "TOGAF Standard",
+      "reviewed": "2027-01-01",
       "title": "The TOGAF Standard, 10th Edition: Fundamental Content",
       "year": 2025
     },
@@ -1247,6 +1343,7 @@
       "citation": "The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.",
       "kind": "framework",
       "label": "TOGAF Series Guides",
+      "reviewed": "2027-01-01",
       "title": "The TOGAF Standard, 10th Edition: Series Guides",
       "year": 2025
     },
@@ -1254,6 +1351,7 @@
       "citation": "The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture*.",
       "kind": "guideline",
       "label": "TOGAF Series Guide: Integrating Risk and Security",
+      "reviewed": "2027-01-02",
       "title": "TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture"
     },
     "tranquillin-2023-architecting-data-machine": {
@@ -1266,18 +1364,21 @@
     "tune-2024-architecture-modernization-socio": {
       "citation": "Tune, N. and Perrin, J.-G. *Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure*. Manning, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure",
       "year": 2024
     },
     "ulrich-2010-business-architecture": {
       "citation": "Ulrich, W. and McWhorter, N. *Business Architecture: The Art and Practice of Business Transformation*. Meghan-Kiffer Press, 2010.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Business Architecture: The Art and Practice of Business Transformation",
       "year": 2010
     },
     "van-der-aalst-2016-process-mining": {
       "citation": "van der Aalst, W. M. P. *Process Mining: Data Science in Action*, 2nd ed. Springer, 2016.",
       "kind": "book",
+      "reviewed": "2026-12-12",
       "title": "Process Mining: Data Science in Action",
       "year": 2016
     },
@@ -1297,29 +1398,34 @@
     "wardley-wardley-maps": {
       "citation": "Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Wardley Maps"
     },
     "westrum-2004-typology-cultures": {
       "citation": "Westrum, R. “A Typology of Organisational Cultures.” *Quality and Safety in Health Care* 13(Suppl II), 2004, pp. ii22–ii27.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Quality and Safety in Health Care",
       "year": 2004
     },
     "winters-2020-software-engineering-google": {
       "citation": "Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Engineering at Google",
       "year": 2020
     },
     "zachman-1987-framework-information-systems": {
       "citation": "Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal* 26(3), 1987, pp. 276–292.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "IBM Systems Journal",
       "year": 1987
     },
     "zachman-zachman-framework-enterprise": {
       "citation": "Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.",
       "kind": "framework",
+      "reviewed": "2027-01-02",
       "title": "The Zachman Framework for Enterprise Architecture"
     }
   },

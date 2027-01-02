@@ -6,5 +6,5 @@ digraph G {
  app [label="Application\ncomponents, services,\ninterfaces, data objects"];
  tec [label="Technology and physical\nnodes, system software,\nnetworks, equipment"];
  imp [label="Implementation and migration\nwork packages, deliverables,\nplateaus"];
- mot->str->bus->app->tec; imp->bus [style=dashed, label="changes"];
+ mot->str->bus; bus->app [dir=back, label=" serves"]; app->tec [dir=back, label=" serves"]; imp->bus [style=dashed, label="changes every layer"];
 }

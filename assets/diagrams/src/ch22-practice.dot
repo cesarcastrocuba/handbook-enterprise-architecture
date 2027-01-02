@@ -4,7 +4,7 @@ digraph G {
  repo [class="titled", label="Architecture repository\nprinciples, standards,\ndecision records"];
  prop [class="titled", label="AI proposes\nrepository updates\nowners confirm weekly"];
  asst [class="focal titled", label="Architecture assistant\ngrounded in the repository\nabout 600 questions in its first quarter"];
- esc [class="titled", label="9 percent escalated\nto architects"];
+ esc [class="titled", label="9 percent escalated to architects"];
  gap [class="titled", label="Most frequent unanswered\ntopics: two new\npaved road guides"];
  team -> prop -> repo; repo -> asst; asst -> esc; asst -> gap; gap -> repo [style=dashed, constraint=false];
 }

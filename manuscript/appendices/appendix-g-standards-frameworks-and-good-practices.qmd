@@ -13,7 +13,7 @@ This appendix brings together, in one place, the frameworks, standards, bodies o
 | [TOGAF Standard]{source=togaf-10-fundamental-content} | The Open Group, 10th Edition (Fundamental Content and Series Guides) | Method (ADM), content framework and guidance for building and running an EA capability | Sections 3.1 and 3.2 |
 | [Zachman Framework]{source=zachman-zachman-framework-enterprise} | John A. Zachman, ontology published since 1987 | Classification of enterprise descriptions by perspective and interrogative; completeness check for the repository | Section 3.3 |
 | [FEAF]{source=omb-2013-feaf-2} | US Office of Management and Budget, version 2 | Government EA framework with consolidated reference models | Section 3.4 |
-| [DoDAF]{source=dodaf-2-02} and [NAF]{source=nato-architecture-framework-4} | US Department of Defense, DoDAF 2.02; NATO, NAF version 4 | Viewpoint-based frameworks for defence and complex capability programmes | Section 3.4 |
+| [DoDAF]{source=dodaf-2-02} and [NAF]{source=nato-architecture-framework-4-1} | US Department of Defense, DoDAF 2.02; NATO, NAF version 4.1 | Viewpoint-based frameworks for defence and complex capability programmes | Section 3.4 |
 | UAF | Object Management Group, [Unified Architecture Framework]{source=omg-uaf} | Model-based framework that unifies defence and industry viewpoints | Section 3.4 |
 | [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} | ISO/IEC/IEEE, 2022 | Architecture description: stakeholders, concerns, viewpoints, views and correspondences | Sections 3.5 and 5.3 |
 | [ISO/IEC/IEEE 42020]{source=iso-iec-ieee-42020} | ISO/IEC/IEEE, 2019 | Architecture processes: governance, management, conceptualization, evaluation and elaboration | Section 3.5 |
@@ -28,7 +28,7 @@ This appendix brings together, in one place, the frameworks, standards, bodies o
 | Reference | Issuer and edition | Use in enterprise architecture | See |
 | :--- | :--- | :--- | :--- |
 | [ISO/IEC 38500]{source=iso-iec-38500} | ISO/IEC, 2024 | Principles for the governance of IT by the governing body; frames the board's role in architecture decisions | Section 4.1 |
-| [COBIT]{source=isaca-2018-cobit-2019-framework} | ISACA, COBIT 2019 | Governance and management objectives; APO03 *Managed Enterprise Architecture* and capability levels | Sections 4.1 and 21.1 |
+| [COBIT]{source=isaca-2026-cobit-7-framework} | ISACA, COBIT 2019 and COBIT 7 (2026) | Governance and management objectives; APO03 *Managed Enterprise Architecture* and capability levels | Sections 4.1 and 21.1 |
 | ITIL | AXELOS/PeopleCert, [ITIL 4]{source=axelos-itil-4} and [ITIL (Version 5)]{source=peoplecert-2026-itil-5} | Service value system and practices; architecture management practice; link to change and configuration | Sections 4.2 and 18.5 |
 | [ISO/IEC 20000-1]{source=iso-iec-20000-1} | ISO/IEC, 2018 | Certifiable service management system requirements | Section 4.2 |
 | [IT4IT]{source=it4it-3-0-1} | The Open Group, version 3.0.1 | Reference architecture for the IT value chain and its tools | Section 4.3 |

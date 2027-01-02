@@ -807,8 +807,8 @@ dimensions, and the practice's budget was renewed with one additional architect 
 - Kersten, M. *Project to Product*. IT Revolution, 2018. Flow metrics and the flow framework.
 - The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.
   Architecture maturity models, including the Architecture Capability Maturity Model.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018. Capability levels and
-  APO03 (Managed Enterprise Architecture).
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
+  APO03 (Managed Enterprise Architecture) and its assessment.
 - Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
   Alignment*. SK Publishing, 2nd edition, 2021. What successful practices have in common and the
   limits of maturity models.
