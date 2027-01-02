@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  ch [label="Channels\nweb, app, 180 stores,\ncall centre, marketplace"];
  com [label="Commerce domain\ncheckout, order\norchestration, CRM"];
  mer [label="Merchandising domain\nPIM, pricing,\nplanning"];

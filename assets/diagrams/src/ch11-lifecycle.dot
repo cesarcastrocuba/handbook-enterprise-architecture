@@ -1,9 +1,19 @@
 digraph G {
- rankdir=LR;
- plan [label="Planned"];
- dev [label="In\ndevelopment"];
- prod [class="focal", label="In production\nstrategic or\ntolerated"];
- sun [label="Sunset\nno new use"];
- ret [label="Retired and\ndecommissioned"];
- plan->dev->prod->sun->ret;
+ rankdir=TB; newrank=true; nodesep=0.18; ranksep=0.45;
+ plan [class="titled", label="Planned\nentry criteria,\nplanned dates"];
+ dev [class="titled", label="In\ndevelopment"];
+ prod [class="titled", label="In production\ninvest, tolerate\nor migrate"];
+ sun [class="titled", label="Sunset\nno new\ninterfaces"];
+ ret [class="titled", label="Retired\ndecommissioned"];
+ {rank=same; plan; dev; prod; sun; ret;}
+ plan -> dev -> prod -> sun -> ret;
+ fv [class="focal titled", label="Forward view of obsolescence\n19 applications on technologies\nreaching end of support\nwithin three years"];
+ el [class="titled", label="Six classified eliminate\nretired before the date"];
+ wp [class="titled", label="13 others\nupgrade or migration\nwork packages on the roadmap"];
+ erp [class="titled", label="ERP version\nloses support in four years:\nreplacement in the second\nand third transitions"];
+ prod -> fv [style=dashed];
+ fv -> el; fv -> wp;
+ el -> ret [style=dashed, constraint=false];
+ {rank=same; el; wp; erp;}
+ fv -> erp [style=dashed, label=" besides\n the 19"];
 }

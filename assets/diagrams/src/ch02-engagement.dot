@@ -1,9 +1,14 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; idea; brief; sol;}
+ {rank=same; rev; upd;}
+ idea -> rev [style=invis, weight=50];
+
+ 
  idea [label="Idea or\ndemand"];
  brief [class="focal", label="Architecture brief\ncapabilities, principles,\ntarget state, constraints"];
  sol [label="Solution design\n(solutions architect)"];
  rev [label="Light alignment\nreview"];
  upd [label="Repository and\nroadmap update"];
- idea->brief [label="triage"]; brief->sol; sol->rev; rev->upd; upd->brief [style=dashed, label="next\ninitiative"];
+ idea -> brief [label="triage"]; brief -> sol; sol -> rev [constraint=false]; rev -> upd; upd -> brief [style=dashed, label="next\ninitiative"];
 }

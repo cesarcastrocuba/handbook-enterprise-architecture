@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  cap [label="Capability map\nenterprise view,\nyears"];
  dom [class="focal", label="Business domain\ngroup of related\ncapabilities"];
  sub [label="Subdomain\ncore, supporting,\ngeneric"];

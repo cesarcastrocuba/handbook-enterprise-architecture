@@ -111,6 +111,8 @@ The concepts describe the same business from different angles, answer different 
 | Organization unit | Who is accountable for the work? | The enterprise reorganizes | The logistics department |
 | Application | Which system supports the work? | Systems are replaced or consolidated | The order management system |
 
+: Capability and related concepts compared
+
 **Why it is needed.** Without explicit relationships, the map is a picture. With them, it answers
 questions that nothing else in the enterprise answers cheaply: which capabilities have no system
 support, which are realized by four overlapping applications, which are performed by three units in
@@ -316,7 +318,7 @@ it is to the strategy, how well the enterprise performs it today and what it cos
 present those assessments on the map so that executives can see where attention and investment
 belong. This section covers the assessment dimensions, the method and the presentation.
 
-![Figure 8.4 — Heat map of Order Management at level 2 in the reference retailer](../../assets/diagrams/rendered/ch08-heat-map.png){#fig-8-4 width="70%"}
+![Figure 8.4 — Ratings behind the heat map of Order Management at level 2 in the reference retailer](../../assets/diagrams/rendered/ch08-heat-map.png){#fig-8-4 width="70%"}
 
 ### 8.3.1 Assessment Dimensions
 

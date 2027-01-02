@@ -1,9 +1,11 @@
 digraph G {
- rankdir=LR;
- app [label="Risk appetite\nboard"];
- reg [label="Enterprise risk\nregister"];
- arch [class="focal", label="Architecture\nrisk views\nservices, apps,\nsuppliers"];
- treat [label="Treatment\ncontrols, design,\nroadmap"];
- mon [label="Monitoring\nand reporting"];
- app->reg->arch->treat->mon; mon->reg [style=dashed];
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ app [class="titled", label="Risk appetite\nboard statements: cyber, technology\nresilience, third-party risk"];
+ reg [class="titled", label="Enterprise risk register\n61 technology risks"];
+ arch [class="focal titled", label="Architecture risk view\neach risk linked to\nrepository elements"];
+ f1 [class="titled", label="Three of the top ten risks\nconcern the ERP\nand its interfaces"];
+ f2 [class="titled", label="Two critical suppliers\nsupport four important\nbusiness services each"];
+ treat [class="titled", label="Treatment\nroadmap items, risk reduction in\nbusiness cases, residual risk accepted"];
+ app -> reg -> arch; arch -> f1; arch -> f2; f1 -> treat; f2 -> treat;
+ treat -> reg [style=dashed, constraint=false, label=" monitoring"];
 }

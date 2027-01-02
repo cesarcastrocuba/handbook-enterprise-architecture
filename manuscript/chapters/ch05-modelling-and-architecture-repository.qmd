@@ -34,7 +34,7 @@ A metamodel defines the types of element an enterprise model may contain, the at
 carries and the relationships allowed between types. It is the schema of the repository. A content
 framework adds the artifacts — catalogues, matrices and diagrams — that the metamodel supports. This
 section explains how to design a metamodel that is complete enough for the enterprise's decisions and
-small enough to maintain.
+small enough to maintain. Figure 5.1 shows a minimal enterprise metamodel centred on business capabilities.
 
 ![Figure 5.1 — A minimal enterprise metamodel centred on business capabilities](../../assets/diagrams/rendered/ch05-metamodel.png){#fig-5-1 width="100%"}
 
@@ -131,7 +131,7 @@ Choose the starting point for the metamodel.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| ArchiMate core, tailored | Most enterprises using an ArchiMate tool | Shared language and tooling; must restrict to the concepts in use |
+| [ArchiMate]{source=archimate-3-2} core, tailored | Most enterprises using an ArchiMate tool | Shared language and tooling; must restrict to the concepts in use |
 | [TOGAF]{source=togaf-10-fundamental-content} content metamodel, tailored | Practices following the ADM closely | Close fit with ADM artifacts; less precise notation |
 | Own minimal metamodel | Small practice; inventory-focused tools | Fast and simple; harder to exchange models and train staff |
 :::
@@ -140,7 +140,7 @@ Choose the starting point for the metamodel.
 
 [ArchiMate]{source=archimate-3-2} is the open modelling language for enterprise architecture published by The Open Group. It
 provides a uniform set of concepts and relationships for describing strategy, business, applications,
-technology and change, and a graphical notation that tools implement consistently.
+technology and change, and a graphical notation that tools implement consistently. Figure 5.2 shows the main groups of ArchiMate concepts and how they relate.
 
 ![Figure 5.2 — The main groups of ArchiMate concepts and how they relate](../../assets/diagrams/rendered/ch05-archimate.png){#fig-5-2 width="100%"}
 
@@ -272,7 +272,7 @@ The solution-level practice of views, documentation and right-sized descriptions
 
 A repository holds one model; stakeholders need many views of it. Viewpoints define what each view shows,
 for whom and why. This section explains how to define the enterprise's core viewpoints, design views for
-executives and how to keep views generated from the model rather than drawn by hand.
+executives and how to keep views generated from the model rather than drawn by hand. Figure 5.3 shows one model serving several viewpoints and views.
 
 ![Figure 5.3 — One model, several viewpoints, several views](../../assets/diagrams/rendered/ch05-viewpoints.png){#fig-5-3 width="100%"}
 
@@ -370,7 +370,7 @@ Choose how views are produced.
 The architecture repository stores the enterprise model and the artifacts built on it. Much of its
 content already exists elsewhere — in the configuration database, the integration catalogue, finance
 systems and the portfolio tool. This section explains what the repository should hold, which sources
-should feed it and how to integrate them.
+should feed it and how to integrate them. Figure 5.4 shows the sources that feed the architecture repository.
 
 ![Figure 5.4 — Sources that feed the architecture repository](../../assets/diagrams/rendered/ch05-repository-sources.png){#fig-5-4 width="100%"}
 
@@ -418,6 +418,8 @@ A source map for a typical enterprise looks like the table below: architects mai
 | Organization units | Human resources system | Periodic import |
 | Capabilities, target states, cross-layer relationships | Architects, in the repository | Maintained directly |
 
+: Source map of a typical enterprise repository
+
 **Why it is needed.** Repositories maintained by manual entry decay quickly. Chapter 4 describes how the
 reference retailer agreed that the repository is master for applications and their capabilities and the
 configuration database for deployed instances; that agreement is implemented here.
@@ -460,14 +462,14 @@ generation and portal publication; access control; model exchange formats such a
 [ArchiMate]{source=archimate-3-2} Model Exchange File Format; and total cost. A proof of concept with the enterprise's own data
 and questions.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | Strength |
 | :--- | :--- | :--- |
-| Dedicated enterprise architecture management tools | [Ardoq]{product=ardoq}, [Avolution ABACUS]{product=avolution-abacus}, [Bizzdesign Horizzon]{product=bizzdesign-horizzon}, [MEGA HOPEX]{product=mega-hopex}, [Orbus iServer]{product=orbus-iserver}, [SAP LeanIX]{product=sap-leanix} | Inventories, surveys, analysis and portals for many contributors |
+| Dedicated enterprise architecture management tools | [Ardoq]{product=ardoq}, [Avolution ABACUS]{product=avolution-abacus}, [Bizzdesign Hopex]{product=mega-hopex}, [Bizzdesign Horizzon]{product=bizzdesign-horizzon}, [OrbusInfinity]{product=orbus-iserver}, [SAP LeanIX]{product=sap-leanix} | Inventories, surveys, analysis and portals for many contributors |
 | General modelling tools | [Archi]{product=archi} (open source), [Sparx Systems Enterprise Architect]{product=sparx-enterprise-architect}, [Visual Paradigm]{product=visual-paradigm} | Rich ArchiMate and UML modelling at low cost |
 | Configuration databases with architecture features | Service management platforms with application portfolio modules | Close to operational data; weak in modelling |
 | Models as code | [Structurizr]{product=structurizr}; ArchiMate exchange files in version control | Reviews and checks like software (Section 5.6) |
+
+: Market examples of architecture modelling and repository tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -529,7 +531,7 @@ Choose how to populate the repository.
 
 A repository is useful only if its data is trusted. Trust comes from defined ownership, measured quality
 and visible use. This section explains how to assign ownership, measure quality, attest data and build a
-routine that keeps the repository current.
+routine that keeps the repository current. Figure 5.5 shows the repository data quality cycle.
 
 ![Figure 5.5 — The repository data quality cycle](../../assets/diagrams/rendered/ch05-data-quality.png){#fig-5-5 width="100%"}
 
@@ -643,7 +645,7 @@ Choose who maintains repository data.
 Software teams increasingly keep architecture descriptions as code: diagrams generated from text,
 decision records in version control and architecture rules tested in pipelines. Parts of the enterprise
 model can be managed the same way, and the enterprise view must connect to the code-level descriptions
-teams maintain.
+teams maintain. Figure 5.6 shows how enterprise models are managed as code.
 
 ![Figure 5.6 — Managing enterprise models as code](../../assets/diagrams/rendered/ch05-models-as-code.png){#fig-5-6 width="100%"}
 

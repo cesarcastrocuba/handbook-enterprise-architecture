@@ -1,10 +1,15 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; goal; cap; gap;}
+ {rank=same; inc; pkg; meas;}
+ goal -> inc [style=invis, weight=50];
+
+ 
  goal [label="Strategic goal\ndouble online sales"];
  cap [label="Target capability\nincrements"];
  gap [class="focal", label="Capability gaps\nimportance minus\nmaturity"];
  inc [label="Increments across\npeople, process,\ninformation, technology"];
  pkg [label="Work packages\nand transition\narchitectures"];
  meas [label="Capability\nmeasures"];
- goal->cap; cap->gap; gap->inc; inc->pkg; pkg->meas; meas->gap [style=dashed, label="reassess"];
+ goal -> cap; cap -> gap; gap -> inc [constraint=false]; inc -> pkg; pkg -> meas; meas -> gap [style=dashed, label="reassess"];
 }

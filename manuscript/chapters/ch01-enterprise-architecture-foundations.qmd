@@ -439,6 +439,8 @@ The three levels differ less in technique than in scope, horizon and the decisio
 | Solutions architecture | One solution or initiative | Months to two years (the life of the initiative) | Requirements, quality attribute scenarios, high-level designs, interface agreements | Solution design and its alignment with enterprise standards |
 | Software architecture | One system | Releases of the system | Styles, modules, domain models, code structure, tests | Internal structure of the system |
 
+: The three levels of architecture compared
+
 **Why it is needed.** When the scopes are confused, enterprise architects review interface details
 they cannot judge, and solutions architects make enterprise-wide technology choices for the sake of
 one project. Each mistake produces either delay or inconsistency.
@@ -648,7 +650,7 @@ Choose the balance between planning and decision support.
 ## 1.6 Worked Example — Framing Enterprise Architecture for the Reference Retailer {#sec-foundations-worked-example}
 
 *In practice:* The reference retailer — a mid-size omnichannel retailer that sells through stores, its
-web storefront and marketplaces — appointed a chief architect when its board approved a three-year
+web storefront, third-party marketplaces and its own marketplace for partner sellers — appointed a chief architect when its board approved a three-year
 strategy: double online sales, unify the customer experience across channels and reduce IT cost per
 order. The previous architecture team had been a group of technology specialists who maintained a
 standards list and reviewed projects at a late gate.
@@ -662,7 +664,7 @@ and a mandate from the CIO and the chief operating officer.
 **Step 1 — Questions first.** In interviews with eight executives, the chief architect collected the
 questions they could not answer: where would online growth need investment; which of the 150
 applications could be retired; what the acquisition would mean for systems and data; and which
-services needed a board impact tolerance under NIS2. These four questions became the function's first-year
+business services NIS2 continuity duties made most critical. These four questions became the function's first-year
 agenda.
 
 **Step 2 — Scope and approach.** The team chose an enterprise integrating scope and a decision-driven
@@ -692,7 +694,7 @@ the models domain by domain.
 
 **Failure scenario.** In the fourth month, a business unit bought a SaaS order management tool for its
 marketplace business without consulting the architecture team. It became a fifth order capture
-application beside the four already identified. The team did not block the purchase after the fact; it recorded the decision, made the
+application beside the four already identified (the checkout, the store point-of-sale, a marketplace connector and a call-centre tool; Chapter 8). The team did not block the purchase after the fact; it recorded the decision, made the
 case for a principle on shared order capture, and secured a rule in the portfolio process that any
 application purchase above a threshold required an architecture brief. The marketplace tool was later
 included in the order capture consolidation.

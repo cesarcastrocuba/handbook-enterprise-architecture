@@ -1,0 +1,9 @@
+type: steps
+title: "Fulfil order: from the customer's order to the goods received"
+alt: Five stages of the reference retailer's Fulfil order value stream, triggered by a customer order and ending when the customer has the goods. Capture order, promise and source, pick and pack, deliver or hand over, confirm and settle.
+items:
+  - {label: Capture order}
+  - {label: Promise and source, highlight: true}
+  - {label: Pick and pack}
+  - {label: Deliver or hand over}
+  - {label: Confirm and settle}

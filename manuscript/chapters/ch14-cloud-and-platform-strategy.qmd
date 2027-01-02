@@ -31,7 +31,7 @@ plans for critical services, and manage cloud cost as unit economics owned by th
 ## 14.1 Enterprise Cloud Strategy {#sec-enterprise-cloud-strategy}
 
 A cloud strategy states why and how the enterprise will use cloud services to achieve its goals. Without
-one, cloud adoption is a series of project decisions that add up to an estate nobody designed.
+one, cloud adoption is a series of project decisions that add up to an estate nobody designed. Figure 14.1 shows the elements of an enterprise cloud strategy.
 
 ![Figure 14.1 — Elements of an enterprise cloud strategy](../../assets/diagrams/rendered/ch14-cloud-strategy.png){#fig-14-1 width="100%"}
 
@@ -149,7 +149,7 @@ Choose the overall cloud posture.
 
 Cloud providers publish adoption frameworks that describe the organizational and technical steps of
 adopting cloud; landing zones are the governed foundations into which workloads are deployed. Together
-they turn cloud from a set of accounts into an enterprise platform.
+they turn cloud from a set of accounts into an enterprise platform. Figure 14.2 shows the landing zone as the foundation for platforms and workloads.
 
 ![Figure 14.2 — Landing zone as the foundation for platforms and workloads](../../assets/diagrams/rendered/ch14-landing-zone.png){#fig-14-2 width="100%"}
 
@@ -167,13 +167,13 @@ worked for others.
 security and operations. Readiness assessments. Reference landing zone designs. Migration and
 modernization guidance. Governance and management practices.
 
-**Market examples (as of December 2026).**
-
 | Provider | Framework | How it is organized |
 | :--- | :--- | :--- |
-| Amazon Web Services | AWS Cloud Adoption Framework | Six perspectives: business, people, governance, platform, security, operations |
-| Google Cloud | Google Cloud Adoption Framework | Four themes (learn, lead, scale, secure) across three phases of maturity (tactical, strategic, transformational) |
-| Microsoft | Microsoft Cloud Adoption Framework for Azure | Methodologies along a journey: strategy, plan, ready, adopt, govern, secure, manage |
+| Amazon Web Services | [AWS Cloud Adoption Framework]{source=aws-cloud-adoption-framework} | Six perspectives: business, people, governance, platform, security, operations |
+| Google Cloud | [Google Cloud Adoption Framework]{source=google-cloud-adoption-framework} | Four themes (learn, lead, scale, secure) across three phases of maturity (tactical, strategic, transformational) |
+| Microsoft | [Microsoft Cloud Adoption Framework]{source=microsoft-cloud-adoption-framework} for Azure | Methodologies along a journey: strategy, plan, ready, adopt, govern, secure, manage |
+
+: Market examples of provider cloud adoption frameworks (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -287,7 +287,7 @@ The cloud foundations of a single solution — placement, networking and recover
 
 Dependence on a cloud provider is a strategic risk that boards and regulators increasingly ask about.
 The enterprise must decide how many providers to use, how to meet data sovereignty requirements and how
-it would leave a provider if it had to.
+it would leave a provider if it had to. Figure 14.3 shows the spectrum of multi-cloud postures.
 
 ![Figure 14.3 — The spectrum of multi-cloud postures](../../assets/diagrams/rendered/ch14-multicloud.png){#fig-14-3 width="100%"}
 
@@ -347,14 +347,14 @@ change providers.
 Sovereign offerings answer different parts of the question. The table groups them by what they
 change: who operates the service, which law the operator is under, and where data and keys stay.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What changes |
 | :--- | :--- | :--- |
 | Separate sovereign partition of a global provider | [AWS European Sovereign Cloud]{product=aws-european-sovereign-cloud} (in operation since January 2026); [Microsoft Sovereign Cloud]{product=microsoft-sovereign-cloud} offerings; Google Cloud sovereign and air-gapped offerings | Operation and support by staff resident in the region; separate control planes to different degrees |
 | Global technology operated by a local partner | [Delos Cloud]{product=delos-cloud} (Germany), [S3NS]{product=s3ns} (France) | A European company operates and holds the contract |
 | European providers | [IONOS]{product=ionos-cloud}, [OVHcloud]{product=ovhcloud}, [Scaleway]{product=scaleway}, [STACKIT]{product=stackit} | Provider under European law; smaller service catalogue |
 | Assessment schemes | [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework} for public procurement; [SecNumCloud]{source=anssi-secnumcloud} (France) | Criteria to compare offers, not offers themselves |
+
+: Market examples of sovereign cloud offers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -393,6 +393,8 @@ Each exit scenario has a different trigger and calls for different preparation, 
 | Unacceptable price change | Contract renewal or pricing change | Containers and open data formats for critical services |
 | Regulatory requirement | A regulator or law demands a change of provider or location | Data location mapped by classification and jurisdiction |
 | Strategic change | A new sourcing or partnership strategy | Abstraction over provider-specific services where justified |
+
+: Cloud exit scenarios and their preparation
 
 **Why it is needed.** Exit plans written only to satisfy auditors are rarely executable. Plans tested in
 part, such as by restoring data in an alternative environment, give real assurance.
@@ -458,7 +460,7 @@ Choose the multi-cloud posture.
 
 On top of cloud and infrastructure, enterprises build internal platforms: developer platforms, data
 platforms, integration platforms and edge platforms. Managed as a portfolio, they reduce duplication and
-cognitive load for product teams; unmanaged, they proliferate like applications did.
+cognitive load for product teams; unmanaged, they proliferate like applications did. Figure 14.4 shows the reference retailer's platform portfolio.
 
 ![Figure 14.4 — The reference retailer's platform portfolio](../../assets/diagrams/rendered/ch14-platforms.png){#fig-14-4 width="100%"}
 
@@ -576,7 +578,7 @@ The design, interfaces, tenancy and economics of one internal platform are devel
 
 In cloud, every team can spend money with a configuration change, and costs vary with use. Cloud
 financial management, often called FinOps, brings financial accountability to this variable spending
-model. At enterprise scale, it connects cloud costs to products, capabilities and business volumes.
+model. At enterprise scale, it connects cloud costs to products, capabilities and business volumes. Figure 14.5 shows the FinOps cycle.
 
 ![Figure 14.5 — The FinOps cycle](../../assets/diagrams/rendered/ch14-finops.png){#fig-14-5 width="100%"}
 
@@ -715,7 +717,8 @@ platform were asked to plan and deliver the first migration wave.
 
 **Context and constraints.** The landing zone and guardrails existed (Section 14.2). The seven
 applications included the order management system, the stock ledger interfaces of the ERP, the store
-replenishment service and the payment reconciliation service. The ERP itself would stay until its
+replenishment service and the payment reconciliation service. The rest of the replenishment group,
+the hardest in dependencies, was left for a later wave. The ERP itself would stay until its
 replacement. Peak season, when no major change was allowed, was seven months away.
 
 **Step 1 — Dispositions and approaches.** Each application's disposition (Chapter 11) set the approach:

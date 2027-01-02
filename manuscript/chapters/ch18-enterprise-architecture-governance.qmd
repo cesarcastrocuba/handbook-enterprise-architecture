@@ -34,7 +34,7 @@ the speed and quality of the decisions it produces.
 
 Governance structures decide who takes which architecture decisions, in which forum and with which
 escalation path. The aim is not to create committees, but to make decision rights explicit so that most
-decisions are taken close to the work and only a few reach enterprise forums.
+decisions are taken close to the work and only a few reach enterprise forums. Figure 18.1 shows the layers of enterprise architecture governance.
 
 ![Figure 18.1 — Layers of enterprise architecture governance](../../assets/diagrams/rendered/ch18-structures.png){#fig-18-1 width="100%"}
 
@@ -111,6 +111,8 @@ The three layers of forums differ in membership, cadence and the decisions they 
 | Design authority | Lead architects from domains, platforms, security and data | Weekly or fortnightly | Tier 1 reviews and cross-domain decisions | Enterprise architecture board |
 | Domain council | Domain architect as facilitator, with domain participants | Set by the domain | Domain targets, application dispositions, tier 2 reviews | Design authority |
 
+: The three layers of architecture forums
+
 **Why it is needed.** In a federated practice (Chapter 2), most decisions belong to domains. Domain councils
 make that delegation explicit and give domain architects a forum with authority, rather than leaving
 decisions to informal conversations.
@@ -161,7 +163,7 @@ solutions in
 
 Compliance reviews check that solutions and changes conform to the enterprise architecture. The challenge
 is proportionality: reviewing everything in depth is slow and expensive, and reviewing nothing lets the
-estate drift.
+estate drift. Figure 18.2 shows the tiered architecture compliance reviews.
 
 ![Figure 18.2 — Tiered architecture compliance reviews](../../assets/diagrams/rendered/ch18-reviews.png){#fig-18-2 width="100%"}
 
@@ -276,7 +278,7 @@ The *Solutions Architecture Handbook* describes architecture review and assuranc
 
 An architecture contract records the commitments between the architecture function, the teams or
 suppliers who implement a change and the business sponsor. It turns architecture guidance into agreed
-obligations that can be checked.
+obligations that can be checked. Figure 18.3 shows the parties to an architecture contract.
 
 ![Figure 18.3 — Parties to an architecture contract](../../assets/diagrams/rendered/ch18-contracts.png){#fig-18-3 width="100%"}
 
@@ -390,7 +392,7 @@ Choose the form of architecture contract.
 
 Product teams, continuous delivery and federated architecture practices change what governance can be.
 Central approval of every design is incompatible with teams that deploy many times a day. Governance must
-move from gates to guardrails, from documents to code and from approval to transparency.
+move from gates to guardrails, from documents to code and from approval to transparency. Figure 18.4 shows federated governance with automated guardrails.
 
 ![Figure 18.4 — Federated governance with automated guardrails](../../assets/diagrams/rendered/ch18-federated.png){#fig-18-4 width="100%"}
 
@@ -487,7 +489,7 @@ The *Software Architecture Handbook* describes architecture fitness functions in
 
 EA governance does not stand alone. It sits within corporate and IT governance and interacts with portfolio
 management, service management, risk and security. Integration avoids duplicate controls and makes
-architecture part of how the enterprise already decides.
+architecture part of how the enterprise already decides. Figure 18.5 shows EA governance and the adjacent governance processes.
 
 ![Figure 18.5 — EA governance and adjacent governance processes](../../assets/diagrams/rendered/ch18-integration.png){#fig-18-5 width="100%"}
 
@@ -609,7 +611,7 @@ The *Solutions Architecture Handbook* describes exceptions and risk acceptance f
 
 Governance is itself a system that must be designed, measured and improved. Its success is not the number
 of reviews held but the quality and speed of the decisions it produces and the direction in which it moves
-the estate.
+the estate. Figure 18.6 shows how governance is measured and improved.
 
 ![Figure 18.6 — Measuring and improving governance](../../assets/diagrams/rendered/ch18-effectiveness.png){#fig-18-6 width="100%"}
 

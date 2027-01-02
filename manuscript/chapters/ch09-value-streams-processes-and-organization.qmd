@@ -31,7 +31,7 @@ so that a problem found in the flow leads directly to what must change and who m
 
 A value stream is an end-to-end collection of stages that creates a result of value for a customer or
 another stakeholder. It is the bridge between the capability map, which is stable and abstract, and the
-operational reality of processes and journeys.
+operational reality of processes and journeys. Figure 9.1 shows the stages of the reference retailer's "Fulfil order" value stream.
 
 ![Figure 9.1 — The stages of the reference retailer's "Fulfil order" value stream](../../assets/diagrams/rendered/ch09-value-stream.png){#fig-9-1 width="100%"}
 
@@ -230,7 +230,8 @@ way to show the effect of their work in operational terms.
 
 **Example.** The reference retailer mapped a ship-from-store online order (Figure 9.2). The total lead
 time was about 52 hours, of which process time was 21 minutes. The largest wait, nine hours, came from a
-nightly batch that sent online orders from the e-commerce platform to the ERP for sourcing; the sourcing
+nightly batch that sent online orders from the e-commerce platform to the ERP for sourcing. Picking in
+store took 12 minutes of work within 18 hours, and handing the order to the carrier 5 minutes within 20 hours. The sourcing
 stage received orders with correct and complete stock data only 72% of the time, because store stock was
 updated once a day. The future state used the orchestration service and the 60-second stock data product
 of the Order Orchestration increment (Chapter 8), with a target lead time of 24 hours.
@@ -256,7 +257,7 @@ Choose which value streams to map in detail.
 Processes describe how work is performed: the sequence of activities, decisions, roles and systems that
 produce an output. Enterprise architecture does not model every process in detail; it provides the
 process architecture — the structure, ownership and relationships of processes — and connects it to
-capabilities, value streams and applications.
+capabilities, value streams and applications. Figure 9.3 shows the levels of the process architecture and their links.
 
 ![Figure 9.3 — Levels of the process architecture and their links](../../assets/diagrams/rendered/ch09-process-architecture.png){#fig-9-3 width="100%"}
 
@@ -379,7 +380,7 @@ Choose how process architecture is maintained.
 
 Organization mapping shows who owns and performs capabilities and processes, where they are located and
 how decision rights are distributed. It is essential for impact analysis, for organizational design and
-for any change that moves work between units.
+for any change that moves work between units. Figure 9.4 shows the organization mapping and its links to capabilities and value streams.
 
 ![Figure 9.4 — Organization mapping and its links to capabilities and value streams](../../assets/diagrams/rendered/ch09-org-mapping.png){#fig-9-4 width="100%"}
 
@@ -499,7 +500,7 @@ Choose the ownership of cross-unit capabilities.
 Customer journeys show the enterprise from the outside: the sequence of interactions through which a
 customer pursues a goal, across channels and over time. In omnichannel businesses, journeys cross the
 boundaries of channels, divisions and systems, which makes them a powerful test of whether the
-architecture serves the customer.
+architecture serves the customer. Figure 9.5 shows an omnichannel journey and its links to value stream stages.
 
 ![Figure 9.5 — An omnichannel journey and its links to value stream stages](../../assets/diagrams/rendered/ch09-journey.png){#fig-9-5 width="100%"}
 
@@ -542,6 +543,8 @@ The three journeys the reference retailer mapped illustrate what each omnichanne
 | Click and collect | Store stock, order status, customer identity | Store staff pick and hold orders | Orders not ready at the promised time |
 | Ship from store | Store stock, order allocation, delivery promise | Stores act as small fulfilment centres | Stock sold in store before picking |
 | Return in store | Online order, payment, customer identity | The point of sale handles online orders | Manual refunds without the online order |
+
+: Omnichannel patterns and what they need from shared services
 
 **Why it is needed.** Omnichannel patterns launched channel by channel, each with its own integration,
 multiply the problems they are meant to solve. Seen together, they reveal the shared foundations that

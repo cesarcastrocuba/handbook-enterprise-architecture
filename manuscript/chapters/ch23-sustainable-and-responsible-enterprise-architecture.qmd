@@ -34,7 +34,7 @@ part of the design system, paved roads and procurement so that every product inh
 
 Sustainability goals, such as reducing greenhouse gas emissions, have become board-level commitments, often
 subject to regulation and assurance. Enterprise architecture contributes in two ways: by reducing the
-footprint of technology itself and by providing the data architecture that reporting depends on.
+footprint of technology itself and by providing the data architecture that reporting depends on. Figure 23.1 traces the path from sustainability goals to assured reporting.
 
 ![Figure 23.1 — From sustainability goals to assured reporting](../../assets/diagrams/rendered/ch23-sustainability.png){#fig-23-1 width="100%"}
 
@@ -76,6 +76,8 @@ For a retailer, each scope draws on different data sources, which the sustainabi
 | Scope 1 | Direct emissions | On-site generators, owned delivery vehicles | Fuel records, fleet systems |
 | Scope 2 | Purchased electricity and heat | Stores, offices, owned data centres | Energy meters, utility invoices |
 | Scope 3 | Value chain emissions | Purchased goods, cloud services, hardware, carriers, use of sold products | Procurement data, supplier and carrier data, cloud provider emissions reports |
+
+: Greenhouse gas emission scopes and retail data sources
 
 **Why it is needed.** Technology emissions fall across all three scopes, and the largest share is often in
 scope 3: hardware manufacture and purchased cloud services. Without the [GHG Protocol]{source=ghg-protocol-corporate-standard}'s structure, the
@@ -231,9 +233,9 @@ Choose how to build sustainability reporting.
 
 Technology consumes energy and materials throughout its life: manufacture of devices and servers, electricity
 for data centres and networks, and disposal. Green IT reduces these effects through decisions about hosting,
-hardware, software and data.
+hardware, software and data. Figure 23.2 shows the reference retailer's technology footprint and the levers it used.
 
-![Figure 23.2 — Levers of software carbon intensity](../../assets/diagrams/rendered/ch23-green.png){#fig-23-2 width="100%"}
+![Figure 23.2 — The reference retailer's technology footprint and the levers it used](../../assets/diagrams/rendered/ch23-green.png){#fig-23-2 width="100%"}
 
 ### 23.2.1 The Footprint of Technology
 
@@ -406,7 +408,7 @@ The *Solutions Architecture Handbook* describes efficiency and sustainability in
 
 Technology decisions increasingly affect people's opportunities, privacy and treatment. Responsible
 technology is the practice of considering these effects deliberately and consistently, beyond what
-regulation requires.
+regulation requires. Figure 23.3 traces the path from values to accountable technology decisions.
 
 ![Figure 23.3 — From values to accountable technology decisions](../../assets/diagrams/rendered/ch23-ethics.png){#fig-23-3 width="100%"}
 
@@ -563,7 +565,7 @@ Choose how to embed responsible technology.
 
 Digital channels can open services to everyone or exclude people with disabilities, older users and those
 with limited connectivity or skills. Accessibility is increasingly a legal requirement as well as a matter
-of inclusion and market reach. At enterprise level, it must be built into standards and shared components.
+of inclusion and market reach. At enterprise level, it must be built into standards and shared components. Figure 23.4 shows accessibility built into standards, platforms and procurement.
 
 ![Figure 23.4 — Accessibility built into standards, platforms and procurement](../../assets/diagrams/rendered/ch23-accessibility.png){#fig-23-4 width="100%"}
 

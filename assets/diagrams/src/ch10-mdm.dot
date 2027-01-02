@@ -1,8 +1,10 @@
-digraph G {
+digraph G  {
  rankdir=LR;
- reg [label="Registry\nindex of\nsource records"];
+ subgraph cluster_a { label="More control over master data, and more change to the source systems, from left to right"; labeljust="l";
+ reg [label="Registry\nindex of\nsource records\n(retailer: customer)"];
  cons [label="Consolidation\ngolden record\nfor analytics"];
- coex [class="focal", label="Coexistence\ngolden record\nsynchronized back"];
+ coex [class="focal", label="Coexistence\ngolden record\nsynchronized back\n(retailer: product)"];
  cent [label="Centralized\nauthoring in\nthe hub"];
- reg->cons->coex->cent [label="more control,\nmore change"];
+ reg -> cons -> coex -> cent;
+ }
 }

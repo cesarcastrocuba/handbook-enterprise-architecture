@@ -1,9 +1,15 @@
 digraph G {
- rankdir=LR;
- src [label="Model sources\ntext files in\nversion control"];
- rev [label="Review\npull request"];
- chk [class="focal", label="Automated checks\nmetamodel rules,\nreferences, policies"];
- gen [label="Generated views,\ncatalogues and\nreports"];
- tool [label="Repository tool\n(import or sync)"];
- src->rev->chk->gen; chk->tool [style=dashed];
+ rankdir=TB; nodesep=0.3;
+ src [class="titled", label="Model sources\ncatalogues in YAML or JSON,\ndiagrams as text, standards\nin Markdown, decision records"];
+ pr [class="titled", label="Pull request\nreview by owners"];
+ chk [class="focal titled", label="Automated checks\nschema, references,\npolicies"];
+ gen [class="titled", label="Published views\ncatalogues, reports"];
+ tool [class="titled", label="Repository tool\nimported nightly"];
+ team [class="titled", label="Team repositories\nservice catalogue entry\nwith application identifier"];
+ portal [class="titled", label="Application page\nin the portal"];
+ src -> pr -> chk;
+ chk -> pr [style=dashed, constraint=false, label=" violations\n on the PR"];
+ chk -> gen; chk -> tool;
+ team -> portal [label=" runtime, dependencies,\n owners harvested"];
+ tool -> portal;
 }

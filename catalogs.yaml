@@ -1,0 +1,14 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+  - output: manuscript/appendices/appendix-f-decision-catalog.qmd
+    heading: "Appendix F — Decision Catalog"
+    prefix: F
+    intro: |-
+      This catalogue lists the recurring enterprise architecture decisions from the Decision & Trade-off callouts of each chapter, with the options the chapter compares. It is meant as a starting point for a decision record: find the decision, read the options and the conditions in the section listed, and record the choice with its context and consequences. The section each entry points to gives the conditions for choosing each option and its consequences.
+
+      **Using the catalogue.** Most enterprise architecture decisions recur: how to organize the practice, how to fund platforms, how much to standardize, when to replace rather than wrap a system. Treating them as recurring decisions with known options shortens debates and makes the choice explicit. Where the enterprise has already decided, record the decision once, with its scope and review date, and cite it in briefs instead of reopening it (Section 18.4). Solution-level decisions are catalogued in the *Solutions Architecture Handbook*, [Appendix J](https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/appendices/appendix-j-decision-catalog.html).
+    callout: Decision & Trade-off
+    entry: decision
+    columns: [Decision, Options compared, Section]
+    caption: "Decisions from Chapter {number}"

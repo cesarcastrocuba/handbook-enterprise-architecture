@@ -32,6 +32,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group, 2025.
 - The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.
 - US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02.
+- Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.
 
 <!-- /library -->
 
@@ -76,6 +77,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
 - The Open Group. *ArchiMate 3.2 Specification*. 2022.
 - The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026.
+- Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
+- Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
 
 <!-- /library -->
 
@@ -121,6 +124,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign
   requirements for sustainable products*. 2024.
 - European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.
+- Regulation (EU) 2023/2854. *Data Act*. 2023.
 
 <!-- /library -->
 
@@ -138,6 +142,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - OpenAPI Initiative. *OpenAPI Specification*, version 3.1.
 - AsyncAPI Initiative. *AsyncAPI Specification*. asyncapi.com.
 - CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.
+- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 
 <!-- /library -->
 
@@ -159,7 +164,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 
 <!-- library:references security-risk-and-resilience -->
 - Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - ISO 31000:2018. *Risk Management — Guidelines*.
 - ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
   Security Management Systems — Requirements*.
@@ -178,6 +184,9 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   O'Reilly, 2020.
 - The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
   Architecture*.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 
 <!-- /library -->
 
@@ -261,7 +270,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products as examples, not as
+The tables captioned "Market examples of … (December 2026)" name products as examples, not as
 recommendations. Their documentation is updated continuously and is cited without a date.
 
 <!-- library:references documentation-for-the-market-examples -->
@@ -274,8 +283,8 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.
 - Microsoft. Documentation of Microsoft Sovereign Cloud.
 - ANSSI. *SecNumCloud* qualification scheme.
-- Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
-  Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway,
+- Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign Hopex,
+  Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway,
   Sparx Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.
 
 <!-- /library -->

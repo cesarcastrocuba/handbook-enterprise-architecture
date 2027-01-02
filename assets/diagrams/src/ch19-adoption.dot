@@ -1,9 +1,11 @@
 digraph G {
- rankdir=LR;
- aw [label="Awareness"];
- de [label="Desire"];
- kn [label="Knowledge"];
- ab [class="focal", label="Ability"];
- re [label="Reinforcement"];
- aw->de->kn->ab->re;
+ rankdir=TB; newrank=true; nodesep=0.25; ranksep=0.45;
+ aw [label="Awareness"]; de [label="Desire"]; kn [label="Knowledge"];
+ ab [class="focal", label="Ability"]; re [label="Reinforcement"];
+ {rank=same; aw; de; kn; ab; re;}
+ aw -> de -> kn -> ab -> re;
+ imp [class="titled", label="Change impact on store managers\nfive significant changes in one half year: point-of-sale\nprofile, ship-from-store picking, cycle counting,\nscheduling tool, returns handling"];
+ adj [class="titled", label="Roadmap adjusted\nspread over three quarters;\nstore champions; adoption\nmeasures by region"];
+ imp -> adj; adj -> ab [style=dashed]; adj -> re [style=dashed];
+ kn -> imp [style=invis];
 }

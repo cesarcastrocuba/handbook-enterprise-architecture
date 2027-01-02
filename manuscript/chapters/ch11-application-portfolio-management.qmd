@@ -34,7 +34,7 @@ real work with funding and an owner. A portfolio that only grows is not being ma
 
 Portfolio management starts with an inventory: a complete, current list of the enterprise's applications
 with the attributes needed to manage them. Chapter 5 described the repository and its data quality; this
-section focuses on what the application inventory must contain and how to define its unit.
+section focuses on what the application inventory must contain and how to define its unit. Figure 11.1 shows the application record and its links.
 
 ![Figure 11.1 — The application record and its links](../../assets/diagrams/rendered/ch11-inventory.png){#fig-11-1 width="100%"}
 
@@ -140,9 +140,9 @@ Choose the granularity of the application inventory.
 
 Assessment gives each application a position in the portfolio: how well it serves the business and how
 sound it is technically. Combined with cost and risk, the assessment points to a disposition for each
-application.
+application. Figure 11.2 shows the TIME dispositions of the reference retailer's 150 applications by business and technical fit.
 
-![Figure 11.2 — Dispositions from business and technical fit (TIME model)](../../assets/diagrams/rendered/ch11-time.png){#fig-11-2 width="100%"}
+![Figure 11.2 — Dispositions from business and technical fit (TIME model) for the reference retailer's 150 applications](../../assets/diagrams/rendered/ch11-time.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Business Fit
 
@@ -259,7 +259,7 @@ Choose how dispositions are set.
 
 Rationalization reduces the portfolio to the applications the enterprise needs: removing duplicates,
 retiring obsolete systems and consolidating functions on fewer platforms. It is where APM delivers its
-largest savings, and where it meets the most resistance.
+largest savings, and where it meets the most resistance. Figure 11.3 shows the rationalization cycle.
 
 ![Figure 11.3 — The rationalization cycle](../../assets/diagrams/rendered/ch11-rationalization.png){#fig-11-3 width="100%"}
 
@@ -287,6 +287,8 @@ Each analysis uses a different source and points to a different kind of change, 
 | Cost | Cost and business fit assessment | High cost relative to business fit | Replace, renegotiate or simplify |
 | Risk | Technology lifecycle and security posture | Unsupported technology or weak security | Upgrade, migrate or retire |
 | Contract | Supplier and licence inventory | A renewal date approaching | Decide before the renewal window closes |
+
+: Portfolio analyses, their sources and actions
 
 **Why it is needed.** Rationalization driven by anecdotes targets the applications that are most
 complained about, which are not always those with the largest benefit. Systematic analysis finds the
@@ -392,9 +394,9 @@ covered in the
 
 Every application and every technology it depends on has a lifecycle. Managing the portfolio means
 knowing where each is in that lifecycle and planning transitions before they are forced by end of
-support, vendor decisions or incidents.
+support, vendor decisions or incidents. Figure 11.4 shows the application lifecycle states and the forward view of obsolescence.
 
-![Figure 11.4 — Application lifecycle states](../../assets/diagrams/rendered/ch11-lifecycle.png){#fig-11-4 width="100%"}
+![Figure 11.4 — Application lifecycle states and the forward view of obsolescence](../../assets/diagrams/rendered/ch11-lifecycle.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 Application Lifecycle States
 
@@ -491,7 +493,7 @@ Choose how to respond to an end-of-support date.
 Much of the modern portfolio is not built or hosted by the enterprise: it is subscribed to as SaaS,
 sometimes without the knowledge of the technology function, or built by business users in spreadsheets
 and low-code tools. These applications carry the same business and risk significance as any other and
-must be managed as part of the portfolio.
+must be managed as part of the portfolio. Figure 11.5 shows how SaaS and shadow IT are discovered and governed.
 
 ![Figure 11.5 — Discovering and governing SaaS and shadow IT](../../assets/diagrams/rendered/ch11-saas.png){#fig-11-5 width="100%"}
 
@@ -594,7 +596,7 @@ Choose how to govern business-led technology.
 
 Landscape views make the portfolio visible to executives, portfolio managers and architects. They are
 generated from the repository (Chapter 5) and show applications in the context of capabilities, domains,
-lifecycles and dependencies.
+lifecycles and dependencies. Figure 11.6 shows part of the reference retailer's capability-based application landscape.
 
 ![Figure 11.6 — Part of the reference retailer's capability-based application landscape](../../assets/diagrams/rendered/ch11-landscape.png){#fig-11-6 width="100%"}
 

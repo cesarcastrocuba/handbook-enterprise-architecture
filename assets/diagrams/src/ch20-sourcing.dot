@@ -1,8 +1,9 @@
 digraph G {
- rankdir=LR;
- cap [label="Capability\nclassification"];
- diff [class="focal", label="Differentiating\ninsource core\nskills"];
- par [label="Parity\nbuy products\nand services"];
- eco [label="Ecosystem\npartners and\nmarketplaces"];
- cap->diff; cap->par; cap->eco;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ cap [class="titled", label="Capability classification\ndifferentiating or parity"];
+ diff [class="focal titled", label="Differentiating: insource\norder orchestration, stock visibility,\npricing; internal engineers\nfrom 45 to 60 percent"];
+ par [class="titled", label="Parity: buy\nSaaS products and\nmanaged services"];
+ eco [class="titled", label="Ecosystem\npartners and\nmarketplaces"];
+ sup [class="titled", label="Strategic technology suppliers\nfrom 14 to 6, each with a yearly\narchitecture roadmap session"];
+ cap -> diff; cap -> par; cap -> eco; par -> sup;
 }

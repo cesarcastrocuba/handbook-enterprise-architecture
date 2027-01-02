@@ -304,6 +304,8 @@ The core roles divide ownership of the enterprise description between them, as t
 | Technology and platform architect | Technology reference model, standards, platform strategy | Platform and infrastructure teams |
 | Security architect | Enterprise security architecture | Security and risk functions |
 
+: Core roles of the architecture practice
+
 **Why it is needed.** Practices that consist only of technology architects cannot do business
 architecture, and practices without a technology architect lose control of standards. A deliberate set
 of roles covers the four domains and the cross-cutting concerns.

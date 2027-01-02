@@ -37,7 +37,7 @@ Before setting an integration strategy, the enterprise needs to know what it has
 how to discover and classify the integration landscape and how to analyse it for problems and
 opportunities.
 
-![Figure 12.1 — Steps of an integration landscape assessment](../../assets/diagrams/rendered/ch12-landscape.png){#fig-12-1 width="100%"}
+![Figure 12.1 — The reference retailer's 469 interfaces by style and platform, from the integration landscape assessment; the ERP alone had 96, most of them nightly batches](../../assets/diagrams/rendered/ch12-landscape.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Discovering Interfaces
 
@@ -111,9 +111,9 @@ executives can weigh.
 
 **Example.** The reference retailer's landscape assessment started from the 412 interfaces harvested for
 the repository (Chapter 5) and added 57 file transfers found on the file servers after the
-marketplace price incident of Chapter 11, for a total of 469. About 38% were batch files, 27% direct
-point-to-point APIs, 21% flows on the integration platform and 14% events. The ERP was the largest
-hotspot, with 96 interfaces, most of them nightly batches.
+marketplace price incident of Chapter 11, for a total of 469. Counted by style and platform together, about 38% were batch files, 27% direct
+point-to-point APIs, 21% flows on the integration platform and 14% events (Figure 12.1). The ERP was the
+largest hotspot, with 96 interfaces, most of them nightly batches.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Assessing integration by interviewing teams. Teams remember their main interfaces and forget the file
@@ -135,7 +135,7 @@ Choose how to maintain the interface inventory.
 
 Integration styles differ in coupling, latency, reliability and cost. At enterprise level, the question is
 not which style is best in general but which few styles the enterprise will standardize on, for which
-needs, and on which platforms.
+needs, and on which platforms. Figure 12.2 turns the style guidance of this section into a decision tree.
 
 ![Figure 12.2 — Choosing an integration style by need](../../assets/diagrams/rendered/ch12-styles.png){#fig-12-2 width="100%"}
 
@@ -164,6 +164,8 @@ The styles differ in coupling, latency and typical use, which is why enterprise 
 | Events | Lowest temporal coupling; schema and meaning remain shared | Seconds | Sharing state changes with many consumers |
 | Batch and files | Schedule and format | Hours or a day | Bulk exchanges, legacy and partner systems |
 | Shared database | Deepest: shared schema | Immediate | Generally avoided between domains |
+
+: Integration styles compared
 
 **Why it is needed.** The style chosen for an interface determines how the connected applications can
 evolve and fail. Choosing deliberately, interface by interface, is the job of solution architects;
@@ -273,7 +275,7 @@ and
 
 An API strategy decides which capabilities the enterprise exposes through APIs, to whom, how they are
 managed and how their value is measured. Treating APIs as products, with owners and consumers, is the
-central idea.
+central idea. Figure 12.3 shows an API product and its management.
 
 ![Figure 12.3 — An API product and its management](../../assets/diagrams/rendered/ch12-api-products.png){#fig-12-3 width="100%"}
 
@@ -382,7 +384,7 @@ The design of individual APIs — styles, resources, errors, evolution and secur
 
 An event backbone is a shared platform through which domains publish state changes as events and other
 domains consume them. It lets the enterprise share information in near real time without each producer
-knowing its consumers.
+knowing its consumers. Figure 12.4 shows the reference retailer's event backbone.
 
 ![Figure 12.4 — The reference retailer's event backbone](../../assets/diagrams/rendered/ch12-event-backbone.png){#fig-12-4 width="100%"}
 
@@ -498,7 +500,7 @@ covered in the
 
 Integration governance ensures that integrations follow standards, are owned and are visible;
 enablement makes it easy for teams to build them well. The balance between the two determines whether
-integration speeds the enterprise up or slows it down.
+integration speeds the enterprise up or slows it down. Figure 12.5 shows how integration enablement and governance fit together.
 
 ![Figure 12.5 — Integration enablement and governance](../../assets/diagrams/rendered/ch12-governance.png){#fig-12-5 width="100%"}
 
@@ -606,7 +608,7 @@ Choose the integration operating model.
 
 Integration with partners — suppliers, carriers, marketplaces, payment providers and others — extends
 the enterprise's architecture beyond its own boundary. It has its own constraints: partners use different
-technologies, change on their own schedule and must be onboarded at scale.
+technologies, change on their own schedule and must be onboarded at scale. Figure 12.6 shows the partner integration edge.
 
 ![Figure 12.6 — The partner integration edge](../../assets/diagrams/rendered/ch12-partners.png){#fig-12-6 width="100%"}
 

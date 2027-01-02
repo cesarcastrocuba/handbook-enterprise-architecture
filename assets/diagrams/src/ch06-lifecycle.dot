@@ -5,5 +5,5 @@ digraph G {
  act [class="focal", label="Active\n(adopt)"];
  cont [label="Contained\nno new use"];
  ret [label="Retired"];
- prop->trial->act->cont->ret; prop->act [style=dashed, label="low risk"];
+ prop->trial->act->cont->ret;
 }

@@ -1,8 +1,12 @@
 digraph G {
- rankdir=LR;
- goals [label="Business goals\nand outcomes"];
- caps [class="focal", label="AI-enabled\ncapabilities"];
- found [label="Foundations\ndata, platforms,\nskills, governance"];
- uc [label="Use-case\nportfolio"];
- goals->caps->uc; found->caps;
+ rankdir=LR; nodesep=0.2; ranksep=0.5;
+ goals [class="titled", label="Business goals\nand outcomes"];
+ c1 [class="focal titled", label="Customer order service\ngenerative assistants for\ncustomers and agents"];
+ c2 [class="titled", label="Demand forecasting\nand replenishment\nprediction"];
+ c3 [class="titled", label="Product content\ngenerated descriptions\nin the PIM"];
+ par [class="titled", label="Parity capabilities\nfinance, workforce scheduling:\nAI features in SaaS accepted,\nsubject to governance"];
+ found [class="titled", label="Foundations\ndata readiness, platforms,\nskills, governance"];
+ uc [class="titled", label="Use-case portfolio\nprioritized, then\nexperiments"];
+ goals -> c1; goals -> c2; goals -> c3; goals -> par [style=dashed];
+ c1 -> uc; c2 -> uc; c3 -> uc; found -> uc [style=dashed];
 }

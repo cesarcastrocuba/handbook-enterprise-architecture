@@ -36,7 +36,7 @@ Governance decides who sets direction for the use of information technology, who
 results and how performance is monitored. Two references dominate: [ISO/IEC 38500]{source=iso-iec-38500}, a short standard
 addressed to the governing body, and COBIT, a detailed framework from ISACA that translates governance
 into objectives that management can implement and auditors can assess. Enterprise architecture is one
-of those objectives, which makes the relationship direct.
+of those objectives, which makes the relationship direct. Figure 4.1 shows the governance and management objectives and the place of enterprise architecture.
 
 ![Figure 4.1 — Governance and management objectives and the place of enterprise architecture](../../assets/diagrams/rendered/ch04-edm-cobit.png){#fig-4-1 width="100%"}
 
@@ -157,7 +157,7 @@ Choose how to relate the architecture practice to the governance framework.
 Service management is how an enterprise designs, delivers, operates and improves the technology services
 its customers and employees use. Its frameworks own processes — change, incident, configuration, service
 level — that architecture depends on, and they own inventories that architecture also maintains. This
-section explains ITIL and ISO/IEC 20000 and the interfaces that matter.
+section explains ITIL and ISO/IEC 20000 and the interfaces that matter. Figure 4.2 shows the service value system and its links to architecture and certification.
 
 ![Figure 4.2 — The service value system and its links to architecture and certification](../../assets/diagrams/rendered/ch04-itil-svs.png){#fig-4-2 width="100%"}
 
@@ -276,7 +276,7 @@ Service management frameworks describe practices; they say less about how inform
 flow across the whole technology lifecycle. The [IT4IT Standard]{source=it4it-3-0-1} from The Open Group fills that gap with a
 reference architecture for managing the business of technology. For enterprise architects it is both a
 reference model for the technology function's own landscape and a description of where architecture
-roadmaps enter the delivery lifecycle.
+roadmaps enter the delivery lifecycle. Figure 4.3 shows the seven IT4IT value streams.
 
 ![Figure 4.3 — The seven IT4IT value streams](../../assets/diagrams/rendered/ch04-it4it.png){#fig-4-3 width="100%"}
 
@@ -349,7 +349,7 @@ that hurt decisions, and use IT4IT to make each fix consistent with the next.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how to use IT4IT.
+Choose how to use [IT4IT]{source=it4it-3-0-1}.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
@@ -363,7 +363,7 @@ Choose how to use IT4IT.
 Many enterprises deliver through agile teams organized around products or value streams and coordinate
 them with a scaling framework. These frameworks reshape how investment decisions are taken and how
 architecture reaches teams, so the enterprise architecture practice must fit them rather than run beside
-them.
+them. Figure 4.4 shows lean portfolio management and the inputs from enterprise architecture.
 
 ![Figure 4.4 — Lean portfolio management and the inputs from enterprise architecture](../../assets/diagrams/rendered/ch04-lpm.png){#fig-4-4 width="100%"}
 
@@ -473,7 +473,7 @@ The architectural runway and enablers are also discussed from the solution persp
 
 Not all change is delivered by persistent agile teams. Large transformations, regulatory programmes,
 acquisitions and infrastructure moves are still run as programmes and projects. Their methods define
-when architecture decisions are taken, who owns them and how compliance is checked.
+when architecture decisions are taken, who owns them and how compliance is checked. Figure 4.5 shows the portfolio, programme and project layers and their architecture inputs.
 
 ![Figure 4.5 — Portfolio, programme and project layers and their architecture inputs](../../assets/diagrams/rendered/ch04-pm-layers.png){#fig-4-5 width="100%"}
 
@@ -537,6 +537,8 @@ The three methods work at different levels and give architecture different entry
 | PRINCE2 | PeopleCert, seventh edition (2023) | Project | Seven principles, seven practices, seven processes | Project assurance at stage boundaries |
 | MSP | AXELOS, now PeopleCert, fifth edition (2020) | Programme | Principles, governance themes, transformational flow | Programme design and tranches as transition architectures |
 
+: Three methods and where architecture enters them
+
 **Why it is needed.** MSP's programme design and tranches correspond closely to the target state and the
 transition architectures of enterprise architecture (Chapter 16). Programmes run without that
 correspondence often redesign the target state in parallel with the architecture team.
@@ -584,7 +586,7 @@ Choose where architecture assurance sits in projects.
 
 Three bodies of knowledge cover disciplines that overlap closely with enterprise architecture: business
 architecture, business analysis and data management. Each comes from a professional association and
-reflects the accumulated practice of its community.
+reflects the accumulated practice of its community. Figure 4.6 shows the bodies of knowledge that contribute to the enterprise architecture practice.
 
 ![Figure 4.6 — Bodies of knowledge that contribute to the enterprise architecture practice](../../assets/diagrams/rendered/ch04-boks.png){#fig-4-6 width="100%"}
 
@@ -688,7 +690,7 @@ Choose where business architecture sits.
 
 Industry reference models are published capability, process, information and interface models that a
 sector shares. They save effort, give a vocabulary that suppliers and peers understand and make
-benchmarks possible, but they are generic by design and must be adapted.
+benchmarks possible, but they are generic by design and must be adapted. Figure 4.7 shows the industry reference models as seeds for the enterprise's own models.
 
 ![Figure 4.7 — Industry reference models as seeds for the enterprise's own models](../../assets/diagrams/rendered/ch04-industry-models.png){#fig-4-7 width="100%"}
 
@@ -791,7 +793,7 @@ Industry reference models are also introduced, with a wider list of sectors, in 
 
 With so many frameworks in use, the architecture practice needs one view of how they fit together. This
 section describes a simple mapping that makes the interfaces explicit and assigns each shared artifact
-to one owner.
+to one owner. Figure 4.8 shows how adjacent frameworks connect to the enterprise architecture practice.
 
 ![Figure 4.8 — How adjacent frameworks connect to the enterprise architecture practice](../../assets/diagrams/rendered/ch04-mapping.png){#fig-4-8 width="100%"}
 
@@ -805,7 +807,7 @@ decision point where they meet.
 gaps and duplications visible.
 
 **What it includes.** One row per framework or function, with columns for provides to architecture,
-receives from architecture, shared artifact, shared identifier, decision point and owner (Table 4.1).
+receives from architecture, shared artifact, shared identifier, decision point and owner (Table 4.2).
 
 | Framework or function | Provides to EA | Receives from EA | Shared artifact or decision point |
 | :--- | :--- | :--- | :--- |
@@ -896,7 +898,7 @@ staff were available, and the audit was due in four months.
 from idea to production. They found 14 points where the initiative interacted with a framework, of which
 five checked architecture conformance in some form.
 
-**Step 2 — Interface map.** The team built the interface map of Table 4.1 with the owners of each
+**Step 2 — Interface map.** The team built the interface map of Table 4.2 with the owners of each
 function. Each row named a shared artifact and a shared identifier. The application identifier from the
 architecture repository was adopted in the configuration database, and the initiative identifier was
 carried from the architecture brief to the portfolio item and its epics.

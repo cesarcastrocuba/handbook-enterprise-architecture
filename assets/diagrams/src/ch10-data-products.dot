@@ -1,9 +1,17 @@
 digraph G {
- rankdir=LR;
- src [label="Source systems\nERP, POS,\nwarehouse"];
- dp [class="focal", label="Data product\nowner, contract,\nquality objectives,\ndiscoverable"];
- c1 [label="Order\norchestration"];
- c2 [label="Storefront\nand app"];
- c3 [label="Analytics and\nforecasting"];
- src->dp; dp->c1; dp->c2; dp->c3;
+ rankdir=TB; nodesep=0.25; ranksep=0.4; newrank=true;
+ gov [class="titled", label="Federated governance\nglobal rules, automated\nin the platform"];
+ subgraph cluster_src { label="Sources"; labeljust="l";
+  s1 [label="ERP\ndistribution\ncentre stock"]; s2 [label="Store point-\nof-sale and\nstock systems"];
+  s3 [label="Warehouse\nmanagement"]; s4 [label="Marketplace\nconnector\nreservations"]; }
+ sc [class="titled", label="Supply Chain domain\nowner of the data product"];
+ dp [class="focal titled", label="Data product: stock availability\ncontract (schema, freshness, completeness),\npublished quality, access rules"];
+ cat [class="titled", label="Catalogue\nfourteen data products\nafter the first year"];
+ subgraph cluster_con { label="Consumers"; labeljust="l";
+  c1 [label="Order\norchestration"]; c2 [label="Storefront\nand app"]; c3 [label="Marketplace\nconnector"]; c4 [label="Forecasting\nteam"]; }
+ s1 -> sc; s2 -> sc; s3 -> sc; s4 -> sc;
+ gov -> sc [style=dashed];
+ sc -> dp; dp -> cat [style=dashed, label=" registered"];
+ dp -> c1; dp -> c2; dp -> c3; dp -> c4;
+
 }

@@ -1,0 +1,8 @@
+type: bars
+title: AI use cases in the first year
+alt: Of 31 proposed use cases, 12 were funded, among them the customer service assistant, demand forecasting improvements and generated product descriptions; 6 were stopped after experiments failed their quality criteria.
+unit: " use cases"
+bars:
+  - {label: Proposed, text: "value, feasibility and risk tier at intake", value: 31}
+  - {label: Funded, text: "customer service assistant, demand forecasting, product descriptions", value: 12, highlight: true}
+  - {label: Stopped after experiments, text: "failed their quality criteria", value: 6}

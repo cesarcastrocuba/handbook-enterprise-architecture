@@ -32,7 +32,7 @@ as funded portfolio work rather than as emergencies.
 
 A technology reference model (TRM) is a classification of the technology categories the enterprise uses.
 It gives the standards catalogue, the inventory and the radar a common structure, so that the estate
-can be analysed category by category.
+can be analysed category by category. Figure 13.1 shows the top-level categories of a technology reference model.
 
 ![Figure 13.1 — Top-level categories of a technology reference model](../../assets/diagrams/rendered/ch13-trm.png){#fig-13-1 width="100%"}
 
@@ -146,9 +146,9 @@ Choose the source of the TRM.
 
 The standards catalogue states which technologies the enterprise prefers, permits or forbids in each
 category; the technology radar communicates where technologies stand and where they are moving.
-Chapter 6 described the lifecycle of standards in general; this section applies it to technology.
+Chapter 6 described the lifecycle of standards in general; this section applies it to technology. Figure 13.2 shows the technology radar rings and the reference retailer's database category.
 
-![Figure 13.2 — Technology radar rings](../../assets/diagrams/rendered/ch13-radar.png){#fig-13-2 width="100%"}
+![Figure 13.2 — Technology radar rings and the reference retailer's database category](../../assets/diagrams/rendered/ch13-radar.png){#fig-13-2 width="100%"}
 
 ### 13.2.1 The Technology Standards Catalogue
 
@@ -189,6 +189,8 @@ Each radar ring corresponds to a lifecycle state of the standards catalogue (Cha
 | Trial | Trial | Allowed for named pilots with learning goals |
 | Assess | Proposed | Worth exploring; not for production |
 | Hold | Contained | Existing use tolerated; no new use |
+
+: Technology radar rings and catalogue lifecycle states
 
 **Why it is needed.** Catalogues tell teams what is allowed; radars tell them what is changing and why. A
 radar built with engineers is also one of the most effective ways for architects to stay connected with
@@ -272,7 +274,7 @@ The technology and infrastructure choices for one solution are discussed in the
 
 Every technology version has a support end date. Managing obsolescence means knowing those dates for the
 whole estate, seeing which applications they affect and planning upgrades or replacements in time.
-Chapter 11 described the application view; this section covers the technology view.
+Chapter 11 described the application view; this section covers the technology view. Figure 13.3 traces the path from catalogue and instances to a funded obsolescence plan.
 
 ![Figure 13.3 — From catalogue and instances to a funded obsolescence plan](../../assets/diagrams/rendered/ch13-obsolescence.png){#fig-13-3 width="100%"}
 
@@ -382,9 +384,9 @@ Choose who performs upgrades of shared technology.
 
 Standards reduce variety; innovation needs some. An enterprise that only standardizes falls behind, and
 one that adopts everything fragments. This section describes how to give new technologies a structured
-route from idea to adoption.
+route from idea to adoption. Figure 13.4 shows the route from idea to catalogue in the reference retailer's first year.
 
-![Figure 13.4 — The route from idea to catalogue](../../assets/diagrams/rendered/ch13-innovation.png){#fig-13-4 width="100%"}
+![Figure 13.4 — The route from idea to catalogue in the reference retailer's first year](../../assets/diagrams/rendered/ch13-innovation.png){#fig-13-4 width="100%"}
 
 ### 13.4.1 Scanning and Selecting
 
@@ -488,7 +490,7 @@ Choose how to organize innovation.
 
 The hosting and infrastructure portfolio covers where the enterprise's workloads run — owned data
 centres, colocation, public cloud, SaaS and the edge — and the networks and end-user infrastructure that
-connect them. Its shape determines cost, resilience and flexibility.
+connect them. Its shape determines cost, resilience and flexibility. Figure 13.5 shows the reference retailer's hosting portfolio.
 
 ![Figure 13.5 — The reference retailer's hosting portfolio](../../assets/diagrams/rendered/ch13-hosting.png){#fig-13-5 width="100%"}
 
@@ -601,7 +603,7 @@ Choose the future of an owned data centre.
 
 Technical debt — the future cost created by expedient technical choices — exists in every application.
 At portfolio level, the question is how much the enterprise carries, where it hurts most and how much
-capacity to spend paying it down.
+capacity to spend paying it down. Figure 13.6 shows how technical debt is managed at portfolio level.
 
 ![Figure 13.6 — Managing technical debt at portfolio level](../../assets/diagrams/rendered/ch13-debt.png){#fig-13-6 width="100%"}
 

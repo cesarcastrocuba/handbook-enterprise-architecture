@@ -243,7 +243,7 @@ The Zachman Framework is the oldest widely known enterprise architecture framewo
 but an ontology: a classification of the descriptive representations of an enterprise by perspective
 and by question. This section explains its structure, how it is used today and its limitations.
 
-![Figure 3.3 — Perspectives (rows) of the Zachman Framework, each answering six questions](../../assets/diagrams/rendered/ch03-zachman.png){#fig-3-3 width="50%"}
+![Figure 3.3 — Perspectives (rows) of the Zachman Framework and the gaps found in the reference retailer's repository](../../assets/diagrams/rendered/ch03-zachman.png){#fig-3-3 width="50%"}
 
 ### 3.3.1 Structure of the Framework
 
@@ -398,6 +398,8 @@ The government and defence frameworks share an emphasis on common taxonomies and
 | NAF version 4 | NATO | A grid of concerns and aspects with a choice of metamodel | Viewpoints selected by concern |
 | UAF | Object Management Group | A grid of domains against model kinds, with a modelling language | One metamodel shared by tools that support SysML |
 
+: Government and defence frameworks compared
+
 **Why it is needed.** Enterprises with large engineering programmes increasingly connect enterprise
 architecture with model-based systems engineering. UAF provides the bridge when [ArchiMate]{source=archimate-3-2}'s level of
 abstraction is not enough for engineering analysis.
@@ -529,7 +531,7 @@ focus on a small set of artifacts and on continuous, collaborative practice. Som
 are based on studies of how successful practices actually work; others adapt enterprise architecture to
 agile delivery. This section describes the main ideas and how they relate to the classic frameworks.
 
-![Figure 3.6 — Six general types of enterprise architecture artifacts (CSVLOD)](../../assets/diagrams/rendered/ch03-csvlod.png){#fig-3-6 width="100%"}
+![Figure 3.6 — Six general types of enterprise architecture artifacts (CSVLOD) and the reference retailer's gap](../../assets/diagrams/rendered/ch03-csvlod.png){#fig-3-6 width="100%"}
 
 ### 3.6.1 Evidence-Based Artifact Models
 

@@ -35,7 +35,7 @@ funding model that matches how the enterprise delivers change.
 A business case is how an investment is argued and decided. Architecture contributes to business cases in
 two ways: it shapes the options that the business case compares, and it argues for investments whose value
 is structural, such as integration platforms, data products or debt reduction, which are hard to justify
-one project at a time.
+one project at a time. Figure 17.1 traces the path from outcome gap to investment decision.
 
 ![Figure 17.1 — From outcome gap to investment decision](../../assets/diagrams/rendered/ch17-business-case.png){#fig-17-1 width="100%"}
 
@@ -155,7 +155,7 @@ The *Solutions Architecture Handbook* compares solution options by cost and bene
 
 Demand for change always exceeds the capacity to deliver it. Portfolio management decides which
 initiatives proceed, and architecture contributes the structural view: which investments advance the
-target, which depend on each other and whether the portfolio as a whole is balanced.
+target, which depend on each other and whether the portfolio as a whole is balanced. Figure 17.2 shows how the portfolio is prioritized and balanced.
 
 ![Figure 17.2 — Prioritizing and balancing the portfolio](../../assets/diagrams/rendered/ch17-prioritization.png){#fig-17-2 width="100%"}
 
@@ -288,7 +288,7 @@ Choose a prioritization method.
 
 Investment decisions promise benefits; value realization checks whether they arrive. In many enterprises
 this step is the weakest in the investment cycle, because projects close at go-live and no one is
-accountable for the outcomes afterwards.
+accountable for the outcomes afterwards. Figure 17.3 traces the path from outputs to benefits and outcomes.
 
 ![Figure 17.3 — From outputs to benefits and outcomes](../../assets/diagrams/rendered/ch17-benefits.png){#fig-17-3 width="100%"}
 
@@ -404,7 +404,7 @@ Choose how to track benefits.
 
 Purchase or build cost is usually the smallest part of what a technology choice costs over its life. Total
 cost of ownership (TCO) brings the full life cycle into view and makes options comparable, but at enterprise
-scale it must also cover shared platforms, business-side costs and the cost of leaving.
+scale it must also cover shared platforms, business-side costs and the cost of leaving. Figure 17.4 shows the components of total cost of ownership.
 
 ![Figure 17.4 — Components of total cost of ownership](../../assets/diagrams/rendered/ch17-tco.png){#fig-17-4 width="100%"}
 
@@ -430,6 +430,8 @@ The components of total cost of ownership differ in where they are recorded and 
 | Change | Upgrades, enhancements, integration maintenance | Product or maintenance budgets | Upgrades forced by end of support |
 | Business-side | User time, training, manual workarounds, data corrections | Not recorded | Almost always |
 | Exit | Data migration, contract termination, decommissioning | Not recorded until needed | Almost always |
+
+: Components of total cost of ownership
 
 **Why it is needed.** Decisions based on acquisition cost favour options that are cheap to buy and
 expensive to keep. A TCO view over five or more years often reverses the ranking of options.
@@ -545,7 +547,7 @@ The *Solutions Architecture Handbook* applies FinOps and unit economics to a sin
 
 How change is funded shapes how it is delivered and how architecture is governed. Project funding,
 product funding and lean portfolio funding each create different incentives, and the enterprise architect
-must adapt architecture practice to the model in use.
+must adapt architecture practice to the model in use. Figure 17.5 traces the path from project to product and lean portfolio funding.
 
 ![Figure 17.5 — From project to product and lean portfolio funding](../../assets/diagrams/rendered/ch17-funding.png){#fig-17-5 width="100%"}
 

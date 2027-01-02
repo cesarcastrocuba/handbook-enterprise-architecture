@@ -1,0 +1,12 @@
+type: decision-tree
+title: Choosing an integration style by need
+alt: A state change shared with other domains goes as an event; otherwise a query or command that needs an immediate answer uses a synchronous API; bulk exchanges and partners that cannot use APIs use files; other reliable commands use asynchronous messaging. No integration goes through another domain's database.
+nodes:
+  - {id: need, label: Integration need, text: "never through another domain's database"}
+  - {id: q1, label: "State change to share?", kind: question, parent: need}
+  - {id: evt, label: Event, text: "the default between domains", parent: q1, answer: "yes"}
+  - {id: q2, label: "Immediate answer?", kind: question, parent: q1, answer: "no"}
+  - {id: api, label: Synchronous API, text: "queries and immediate commands", parent: q2, answer: "yes"}
+  - {id: q3, label: "Bulk or partner?", kind: question, parent: q2, answer: "no"}
+  - {id: file, label: Batch or file, text: "partners without APIs, bulk finance exchanges", parent: q3, answer: "yes"}
+  - {id: msg, label: Asynchronous messaging, text: "reliable command without waiting", parent: q3, answer: "no"}

@@ -1,9 +1,14 @@
 digraph G {
- rankdir=LR;
- base [label="Baseline\nbuilding blocks"];
- target [label="Target\nbuilding blocks"];
- matrix [class="focal", label="Gap matrix\nkeep / add /\nchange / remove"];
- gaps [label="Gaps by layer\nbusiness, data,\napplication, technology"];
- cons [label="Consolidated\ngap list"];
- base->matrix; target->matrix; matrix->gaps->cons;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ base [class="titled", label="Baseline\nfour order capture\napplications"];
+ target [class="titled", label="Target\ntwo order capture\napplications"];
+ matrix [class="focal titled", label="Gap matrix per layer\nrows: baseline + new;\ncolumns: target + eliminated"];
+ g1 [class="titled", label="Application\ntwo applications\nto eliminate"];
+ g2 [class="titled", label="Interfaces\n18 to retire"];
+ g3 [class="titled", label="Data\nnew system of\nrecord for returns"];
+ g4 [class="titled", label="Organization\ncall-centre training\nfor assisted mode"];
+ cons [class="titled", label="Consolidated gap list\n22 gaps, 4 deferred\nto the next horizon"];
+ base -> matrix; target -> matrix;
+ matrix -> g1; matrix -> g2; matrix -> g3; matrix -> g4;
+ g1 -> cons; g2 -> cons; g3 -> cons; g4 -> cons;
 }

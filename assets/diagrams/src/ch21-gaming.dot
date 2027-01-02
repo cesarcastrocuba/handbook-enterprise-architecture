@@ -1,7 +1,9 @@
 digraph G {
- rankdir=LR;
- m [label="Measure\nbecomes target"];
- g [class="focal", label="Gaming\nbehaviour\nchanges, not\nreality"];
- r [label="Responses\npaired measures,\nconversation,\nrotation"];
- m->g->r; r->m [style=dashed];
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ m [class="titled", label="A measure becomes a target\nbehaviour changes, not reality"];
+ p1 [class="titled", label="Applications retired\npaired with run cost reduced\nand interfaces retired"];
+ p2 [class="titled", label="Review lead time\npaired with satisfaction"];
+ p3 [class="titled", label="Exceptions closed\npaired with exceptions\nextended"];
+ sc [class="focal titled", label="Quarterly scorecard\npaired measures plus one short case story\nof a decision architecture changed"];
+ m -> p1; m -> p2; m -> p3; p1 -> sc; p2 -> sc; p3 -> sc;
 }

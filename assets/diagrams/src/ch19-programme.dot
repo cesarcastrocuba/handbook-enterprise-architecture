@@ -1,8 +1,11 @@
 digraph G {
- rankdir=LR;
- strat [label="Strategy and\ncase for change"];
- vis [label="Transformation\nvision and\ntarget"];
- prog [class="focal", label="Transformation\nprogramme\n(tranches and\nportfolio)"];
- ben [label="Benefits and\nnew ways of\nworking"];
- strat->vis->prog->ben;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ strat [class="titled", label="Three-year strategy\nthree outcome-based goals"];
+ sro [class="titled", label="Senior responsible owner\nchief operating officer"];
+ pda [class="focal titled", label="Programme design authority\nchaired by the chief architect"];
+ w1 [class="titled", label="Workstream\nfulfil order"];
+ w2 [class="titled", label="Workstream\nacquire and\nengage customer"];
+ w3 [class="titled", label="Workstream\nreplenish stock"];
+ ben [class="titled", label="Benefits and new\nways of working"];
+ strat -> sro -> pda; pda -> w1; pda -> w2; pda -> w3; w1 -> ben; w2 -> ben; w3 -> ben;
 }

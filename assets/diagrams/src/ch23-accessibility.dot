@@ -1,8 +1,9 @@
 digraph G {
- rankdir=LR;
- std [label="Accessibility\nstandard\n(WCAG 2.2 AA)"];
- plat [class="focal", label="Design system\nand paved roads"];
- test [label="Automated and\nmanual testing"];
- proc [label="Procurement\nrequirements"];
- std->plat->test; std->proc;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ std [class="titled", label="Enterprise standard\nWCAG 2.2 AA, adopted ahead of the\nEuropean Accessibility Act deadline"];
+ ds [class="focal titled", label="Design system\ncomponents rebuilt\nto meet the standard"];
+ proc [class="titled", label="Procurement\naccessibility requirements\nfor products bought"];
+ aud [class="titled", label="Audit of journeys\ncheckout, account and returns\non web and mobile"];
+ sco [class="titled", label="Self-checkout terminals\nadded after the first\nscope review missed them"];
+ std -> ds -> aud; std -> proc; aud -> sco [style=dashed];
 }

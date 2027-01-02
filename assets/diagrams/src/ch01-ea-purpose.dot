@@ -1,10 +1,15 @@
-digraph G {
- rankdir=LR;
+digraph G  {
+ rankdir=TB; newrank=true;
+ {rank=same; strat; ea; port;}
+ {rank=same; sol; ent;}
+ strat -> sol [style=invis, weight=50];
+
+ 
  strat [label="Strategy, drivers\nand constraints"];
  ea [class="focal", label="Enterprise architecture\ncurrent and target state,\nprinciples, roadmap"];
  port [label="Portfolio decisions\nwhat to fund,\nin which order"];
  sol [label="Solutions and\nchange initiatives"];
  ent [label="Operating\nenterprise"];
- strat->ea; ea->port; port->sol; sol->ent;
- ent->ea [style=dashed, label="feedback: measures,\nincidents, debt"];
+ strat -> ea; ea -> port; port -> sol [constraint=false]; sol -> ent;
+ ent -> ea [style=dashed, label="feedback: measures,\nincidents, debt"];
 }

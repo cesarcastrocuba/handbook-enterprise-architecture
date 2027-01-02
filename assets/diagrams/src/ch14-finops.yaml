@@ -1,0 +1,7 @@
+type: cycle
+title: The FinOps cycle at the reference retailer
+alt: Inform raised application tagging from 58% to 96% of resources within six months and introduced showback by domain; optimize used autoscaling for seasonal peaks and scheduling of non-production environments, cutting cloud cost per order by 18% in the first year; operate sets budgets by domain with monthly reforecasting.
+items:
+  - {label: Inform, text: "tagging from 58% to 96% of resources; showback by domain"}
+  - {label: Optimize, text: "autoscaling, scheduling; cost per order down 18% in the first year", highlight: true}
+  - {label: Operate, text: "budgets by domain, monthly reforecast, cost per order"}

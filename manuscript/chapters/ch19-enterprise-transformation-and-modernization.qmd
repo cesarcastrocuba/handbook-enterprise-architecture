@@ -33,7 +33,7 @@ carefully as the launch of the new.
 
 A transformation programme coordinates many projects and products towards a fundamental change in how the
 enterprise operates. Enterprise architecture provides the target and the structural logic of the
-programme; programme management provides the governance and delivery discipline.
+programme; programme management provides the governance and delivery discipline. Figure 19.1 traces the path from strategy to transformation benefits.
 
 ![Figure 19.1 — From strategy to transformation benefits](../../assets/diagrams/rendered/ch19-programme.png){#fig-19-1 width="100%"}
 
@@ -170,7 +170,7 @@ Choose how to organize transformation workstreams.
 Modernization at enterprise level is not the rewrite of one system but the renewal of a portfolio: dozens of
 applications reaching end of support, a core platform tangled with everything around it and debt
 accumulated over decades. Enterprise architects decide what to modernize, in which order and with which
-approach.
+approach. Figure 19.2 shows a legacy estate modernized in slices.
 
 ![Figure 19.2 — Modernizing a legacy estate in slices](../../assets/diagrams/rendered/ch19-modernization.png){#fig-19-2 width="100%"}
 
@@ -292,7 +292,7 @@ The *Solutions Architecture Handbook* describes modernization and migration for 
 
 Mergers, acquisitions and divestitures change the enterprise's boundaries overnight. Their value depends on
 integration or separation that is fast, safe and well planned. Enterprise architects contribute from due
-diligence to the end state.
+diligence to the end state. Figure 19.3 shows the architecture across the life of a deal.
 
 ![Figure 19.3 — Architecture across the life of a deal](../../assets/diagrams/rendered/ch19-ma.png){#fig-19-3 width="100%"}
 
@@ -366,6 +366,8 @@ Each separation option for an application or service trades speed against cost a
 | Transfer | The system, its contracts and often its team move with the unit | The system serves mainly the divested unit | Contracts and staff that move with it |
 | Rebuild | The buyer or the unit implements a new system | Neither copy nor transfer is possible or desirable | Time and cost before separation |
 | Provide as a service | The seller runs the service under a transition service agreement | Separation cannot be ready on Day 1 | An exit plan before the agreement ends |
+
+: Separation options for an application or service
 
 **Why it is needed.** Carve-outs are often harder than integrations, because shared systems must be split
 and data entangled for years must be separated. Poorly planned TSAs extend for years and tie the remaining
@@ -452,9 +454,9 @@ Choose an integration strategy.
 
 Systems deliver no value until people use them as intended. Change management is the discipline that
 helps individuals and organizations move from the old way of working to the new one. Enterprise architects
-are not change managers, but their models and plans shape how much change people must absorb.
+are not change managers, but their models and plans shape how much change people must absorb. Figure 19.4 shows the stages of individual change adoption and the store managers' change load.
 
-![Figure 19.4 — Stages of individual change adoption](../../assets/diagrams/rendered/ch19-adoption.png){#fig-19-4 width="100%"}
+![Figure 19.4 — Stages of individual change adoption and the store managers' change load](../../assets/diagrams/rendered/ch19-adoption.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Organizational Change Management
 
@@ -582,7 +584,7 @@ Choose a roll-out approach for a change affecting many sites.
 
 Studies and practitioner experience consistently report that a large share of transformations fall short
 of their goals. The reasons are rarely technical alone. Knowing the common patterns of failure helps
-architects design transformations that avoid them.
+architects design transformations that avoid them. Figure 19.5 shows the common causes of transformation failure.
 
 ![Figure 19.5 — Common causes of transformation failure](../../assets/diagrams/rendered/ch19-failure.png){#fig-19-5 width="100%"}
 

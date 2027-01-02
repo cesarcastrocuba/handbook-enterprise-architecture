@@ -1,8 +1,10 @@
 digraph G {
- rankdir=LR;
- val [label="Values and\nprinciples"];
- rev [class="focal", label="Ethics review\nand impact\nassessment"];
- des [label="Design\nchoices and\nsafeguards"];
- mon [label="Monitoring and\naccountability"];
- val->rev->des->mon;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ val [class="titled", label="Responsible technology principles\nincluding: no personalized prices\n(Chapter 10)"];
+ rev [class="focal titled", label="Ethics review panel\nmonthly; workforce scheduling\nfeature before deployment"];
+ s1 [class="titled", label="Employees see why\nshifts were allocated"];
+ s2 [class="titled", label="Employees can request\nhuman review"];
+ s3 [class="titled", label="No dismissal decision from\nperformance data without\na manager's assessment"];
+ mon [class="titled", label="Monitoring and\naccountability"];
+ val -> rev; rev -> s1; rev -> s2; rev -> s3; s1 -> mon; s2 -> mon; s3 -> mon;
 }

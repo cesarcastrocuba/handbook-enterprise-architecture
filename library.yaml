@@ -20,6 +20,7 @@ references:
     - togaf-10-fundamental-content
     - togaf-10-series-guides
     - dodaf-2-02
+    - zachman-zachman-framework-enterprise
     adjacent-frameworks-and-bodies-of-knowledge:
     - axelos-itil-4
     - axelos-2020-msp-5
@@ -47,6 +48,8 @@ references:
     - ray-2024-policy-as-code
     - archimate-3-2
     - archimate-4
+    - brown-c4-model-visualising
+    - nygard-2011-documenting-architecture-decisions
     strategy-and-business-architecture:
     - khononov-2022-learning-domain-driven
     - object-management-group-business-motivation-model
@@ -73,6 +76,7 @@ references:
     - eu-digital-product-passport
     - eu-regulation-2024-1781
     - eu-regulation-2023-1542
+    - eu-regulation-2023-2854
     applications-integration-and-technology:
     - bellemare-2020-building-event-driven
     - fernando-2023-solution-architecture-patterns
@@ -85,6 +89,7 @@ references:
     - openapi-initiative-openapi-specification
     - asyncapi-spec
     - cloudevents-cloudevents-specification
+    - thoughtworks-2026-technology-radar
     cloud-platforms-and-cost:
     - briggs-2017-enterprise-cloud-strategy
     - davis-2019-cloud-native-patterns
@@ -106,6 +111,8 @@ references:
     - sherwood-2005-enterprise-security-architecture
     - tarandach-2020-threat-modeling-practical
     - togaf-guide-risk-security
+    - pci-dss-4-0-1
+    - eu-regulation-2016-679
     planning-investment-and-governance:
     - kaplan-1996-balanced-scorecard-translating
     - newman-2019-monolith-microservices

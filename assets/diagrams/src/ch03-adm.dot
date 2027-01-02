@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB; newrank=true; nodesep=0.5; ranksep=0.35;
  pre [label="Preliminary\narchitecture capability"];
  a [label="A\nArchitecture Vision"];
  b [label="B\nBusiness\nArchitecture"];
@@ -10,6 +10,10 @@ digraph G {
  g [label="G\nImplementation\nGovernance"];
  h [label="H\nArchitecture Change\nManagement"];
  rm [class="focal", label="Requirements\nManagement"];
+ {rank=same; h; b;}
+ {rank=same; g; rm; c;}
+ {rank=same; f; d;}
  pre->a; a->b; b->c; c->d; d->e; e->f; f->g; g->h; h->a [style=dashed, label="next cycle"];
- rm->b [style=dotted, dir=both]; rm->e [style=dotted, dir=both]; rm->h [style=dotted, dir=both];
+ h->rm [style=invis]; rm->f [style=invis]; g->rm [style=invis, weight=10]; rm->c [style=invis, weight=10];
+ edge [style=dotted, dir=both, constraint=false, arrowsize=0.6]; rm->a; rm->b; rm->c; rm->d; rm->e; rm->f; rm->g; rm->h;
 }

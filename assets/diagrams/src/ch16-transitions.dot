@@ -1,9 +1,14 @@
 digraph G {
- rankdir=LR;
- b [label="Baseline"];
- t1 [label="Transition 1\nstable Day 1"];
- t2 [class="focal", label="Transition 2\nshared commerce"];
- t3 [label="Transition 3\nconsolidated\noperations"];
- tg [label="Target"];
- b->t1->t2->t3->tg;
+ rankdir=TB; newrank=true; nodesep=0.3; ranksep=0.45;
+ b [class="titled", label="Baseline\ntwo retailers"];
+ t1 [class="titled", label="Transition 1\nstable Day 1"];
+ t2 [class="focal titled", label="Transition 2\nshared commerce"];
+ t3 [class="titled", label="Transition 3\nconsolidated\noperations"];
+ tg [class="titled", label="Target"];
+ {rank=same; b; t1; t2; t3; tg;}
+ b -> t1 -> t2 -> t3 -> tg;
+ ex [class="titled", label="41 architecture exceptions\neach tied to the tranche\nthat closes it"];
+ br [class="titled", label="Temporary bridges\nrecorded with owner\nand removal date"];
+ t1 -> br [style=dashed, arrowhead=none]; t2 -> br [style=dashed, arrowhead=none];
+ t1 -> ex [style=dashed, arrowhead=none]; t2 -> ex [style=dashed, arrowhead=none]; t3 -> ex [style=dashed, arrowhead=none];
 }

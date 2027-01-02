@@ -5,9 +5,9 @@
 | Title | Enterprise Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.11.1 |
+| Version | 1.12.0 |
 | Status | Released |
-| Date | December 2026 |
+| Date | January 2027 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
 | Scope | The Enterprise Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
@@ -30,6 +30,7 @@
 | 1.9.0 | December 2026 | On the web, Reference Cards listed right after the Overview in Study this book, with a box on the Overview, a link to each chapter's card from the study pages, an index and a full-screen button under each card (toolkit 0.51.0) |
 | 1.10.0 | December 2026 | Market examples and new subjects: Chapter 7 adds AI assistants and agents as sales channels, Chapter 10 digital product passports, and Chapter 12 data spaces. Chapters 5 and 14 add dated tables of market examples, each with an explanation: repository tools, cloud adoption frameworks and sovereign cloud offerings; Chapter 14 adds the end of switching charges under the Data Act. Products are named only in these tables, as examples and not recommendations. Appendix G, the glossary and the references follow, and the link lock moves to the current editions of the other books. |
 | 1.11.1 | December 2026 | Corrections after the review of 29 December 2026: the impact tolerances now rest on NIS2 continuity duties and board choices, the store count includes the 40 acquired stores, and the companion books' checkout is placed in a separate retailer. Chapter 22 adds AI Act Article 50 dates and employer duties, Chapter 12 names open contract specifications and fixes two cross-references, and four figures match their text. |
+| 1.12.0 | January 2027 | Figures and study edition: the 131 figures share the library's book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text); 54 figures that only repeated headings now carry the reference retailer's facts from their sections, ten are drawn as DiagramForge types such as bars, funnels, cycles, steps and before-after, and the ADM and retail capability map are redrawn. One full-page reference card per chapter. The 26 chapter tables are numbered and captioned. Appendix F is generated from the chapters and Appendix G links 27 more standards to the library. Section 14.6 says that only the replenishment service moved in the first wave. Origin seal on every release file (toolkit 0.54.0). |
 | 1.11.0 | December 2026 | Shared library: the references, the further reading and the glossary are generated from the shared records of the handbook library, and the standards, laws and market products named in the text are linked to those records; items that named several works now list one work each. Every chapter was reviewed: Chapter 4 and Appendix G name AI-Native SAFe (August 2026) as SAFe's current version, and publication years follow the shared records, among them ArchiMate 3.2 in 2022 (toolkit 0.53.0). |
 | 1.10.2 | December 2026 | Links to the data trilogy: Chapter 10 opens with a paragraph on the three data handbooks, and the Further Reading of Chapters 1, 4, 5, 10, 12, 13, 14 and 22 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (28 links). The link lock is refreshed. No other text changes. |
 | 1.10.1 | December 2026 | On the web, each chapter page offers the narrated video of the chapter, with captions, and its audio; the home page offers the overview video and audio and links the podcast. The text of the book is unchanged. |
@@ -60,6 +61,10 @@ The handbook follows a single-maintainer model: the maintainer is the author and
 - **Contributions** from other architects and practitioners are welcome as proposals with a short rationale and supporting sources. Contributions are accepted under the same CC BY-SA 4.0 license.
 
 Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Regulations cited in this handbook, such as the EU AI Act and the Corporate Sustainability Reporting Directive, were amended during 2026; the text reflects the amendments in force in December 2026.
+
+#### Authenticity of This Edition
+
+Every file of a released edition (PDF, Word, EPUB, Markdown, the HTML and source archives and their checksums) carries an origin seal: a build-provenance attestation that GitHub records when the release workflow builds the file from the repository's commit. The seal shows that the file came from the book's repository and has not been changed since. To check a downloaded file, run `gh attestation verify book.pdf --repo cesarcastrocuba/handbook-enterprise-architecture` with the GitHub CLI; the checksums in `SHA256SUMS.txt` check the bytes without it. The seal proves origin and integrity; it is not a legal signature and does not restrict copying, which the licence below allows.
 
 #### License and Usage Notice
 

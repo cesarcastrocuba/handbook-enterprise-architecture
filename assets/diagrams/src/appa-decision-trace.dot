@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  goal [label="Goal\ncompete on stock\navailability"];
  cap [label="Capability\nOrder Orchestration\n(differentiating)"];
  princ [label="Principle\none system of record\nper business object"];

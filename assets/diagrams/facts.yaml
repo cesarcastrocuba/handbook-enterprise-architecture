@@ -1,0 +1,4 @@
+# Figures that draw on sections other than the one they sit in (HandbookForge `check`, step `figures`).
+# Figure 4.8 sits in 4.8 and maps the adjacent frameworks, including the retail reference model ARTS of 4.7.
+ch04-mapping:
+  sections: ["4.7"]

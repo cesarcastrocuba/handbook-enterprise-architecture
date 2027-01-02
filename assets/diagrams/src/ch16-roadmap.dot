@@ -1,9 +1,9 @@
 digraph G {
- rankdir=TB;
- src [label="Work packages,\ntransitions and\nmilestones"];
- rm [class="focal", label="Enterprise\nroadmap"];
- exec [label="Executive view\noutcomes by quarter"];
- port [label="Portfolio view\ninitiatives and funding"];
- team [label="Delivery view\nreleases and\ndependencies"];
- src->rm; rm->exec; rm->port; rm->team;
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ src [class="titled", label="Repository\nwork packages, transitions,\nmilestones; one shared identifier"];
+ rm [class="focal titled", label="One enterprise roadmap\nnow, next, later; items beyond twelve\nmonths marked planned or exploratory"];
+ exec [class="titled", label="Executive view\nthree integration plateaus\nand their outcomes"];
+ port [class="titled", label="Portfolio view\n19 work packages\nwith funding status"];
+ team [class="titled", label="Delivery view\nrelease windows and the\npeak trading freeze"];
+ src -> rm; rm -> exec; rm -> port; rm -> team;
 }

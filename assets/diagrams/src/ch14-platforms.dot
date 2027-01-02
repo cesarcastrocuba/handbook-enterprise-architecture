@@ -1,9 +1,12 @@
 digraph G {
- rankdir=TB;
- idp [class="focal", label="Internal developer\nplatform"];
- data [label="Data\nplatform"];
- int [label="Integration\nplatforms"];
- edgep [label="Store edge\nplatform"];
- lz [label="Cloud landing zones\nand infrastructure"];
- idp->lz; data->lz; int->lz; edgep->lz [style=dashed];
+ rankdir=TB; nodesep=0.3; ranksep=0.4;
+ council [class="titled", label="Platform council\nfour platform owners and the\nchief architect agree boundaries"];
+ idp [class="focal titled", label="Internal developer\nplatform\nthree paved roads\n(Chapter 6)"];
+ data [class="titled", label="Data platform\n(Chapter 10)"];
+ int [class="titled", label="Integration\nplatforms\n(Chapter 12)"];
+ edgep [class="titled", label="Store edge platform\nstore servers managed\nfrom the cloud"];
+ lz [class="titled", label="Cloud landing zones\nand infrastructure"];
+ st [class="titled", label="Stores\n180, then 220 after the\nacquired stores joined in 2026"];
+ council -> idp [style=dashed, arrowhead=none]; council -> data [style=dashed, arrowhead=none]; council -> int [style=dashed, arrowhead=none]; council -> edgep [style=dashed, arrowhead=none];
+ idp -> lz; data -> lz; int -> lz; edgep -> lz; edgep -> st;
 }
