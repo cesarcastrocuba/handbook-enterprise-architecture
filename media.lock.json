@@ -432,7 +432,8 @@
         "vtt": 2146,
         "mp3": 967280
       },
-      "published": "2026-12-27T00:49:06+00:00"
+      "published": "2026-12-27T00:49:06+00:00",
+      "youtube": "https://www.youtube.com/watch?v=c5Z_GVLBxSo"
     },
     {
       "id": "en/ch15-enterprise-security-architecture-and-risk",
@@ -462,7 +463,8 @@
         "vtt": 2242,
         "mp3": 1052871
       },
-      "published": "2026-12-27T00:49:22+00:00"
+      "published": "2026-12-27T00:49:22+00:00",
+      "youtube": "https://www.youtube.com/watch?v=Ag3Oskn58dM"
     },
     {
       "id": "en/ch16-gap-analysis-roadmaps-and-transition-architectures",
@@ -492,7 +494,8 @@
         "vtt": 2206,
         "mp3": 984544
       },
-      "published": "2026-12-27T00:49:29+00:00"
+      "published": "2026-12-27T00:49:29+00:00",
+      "youtube": "https://www.youtube.com/watch?v=aRDtNCK0oOI"
     },
     {
       "id": "en/ch17-investment-portfolio-and-value-management",
@@ -522,7 +525,8 @@
         "vtt": 2189,
         "mp3": 945352
       },
-      "published": "2026-12-27T00:49:45+00:00"
+      "published": "2026-12-27T00:49:45+00:00",
+      "youtube": "https://www.youtube.com/watch?v=7uKo3vc1Y1E"
     },
     {
       "id": "en/ch18-enterprise-architecture-governance",
@@ -552,7 +556,8 @@
         "vtt": 2087,
         "mp3": 922774
       },
-      "published": "2026-12-27T00:50:00+00:00"
+      "published": "2026-12-27T00:50:00+00:00",
+      "youtube": "https://www.youtube.com/watch?v=QpE-RiSIOKk"
     },
     {
       "id": "en/ch19-enterprise-transformation-and-modernization",
@@ -582,7 +587,8 @@
         "vtt": 2198,
         "mp3": 979834
       },
-      "published": "2026-12-27T00:50:16+00:00"
+      "published": "2026-12-27T00:50:16+00:00",
+      "youtube": "https://www.youtube.com/watch?v=xvDcIui4moI"
     },
     {
       "id": "en/ch20-operating-model-and-organization-design",
@@ -612,7 +618,8 @@
         "vtt": 2232,
         "mp3": 988921
       },
-      "published": "2026-12-27T00:50:24+00:00"
+      "published": "2026-12-27T00:50:24+00:00",
+      "youtube": "https://www.youtube.com/watch?v=JE8BL2jBa3M"
     },
     {
       "id": "en/ch21-measuring-enterprise-architecture",
@@ -642,7 +649,8 @@
         "vtt": 1935,
         "mp3": 879514
       },
-      "published": "2026-12-27T00:50:31+00:00"
+      "published": "2026-12-27T00:50:31+00:00",
+      "youtube": "https://www.youtube.com/watch?v=HcBlXWYF2Qc"
     },
     {
       "id": "en/ch22-enterprise-ai-strategy-and-governance",
@@ -672,7 +680,8 @@
         "vtt": 2193,
         "mp3": 955691
       },
-      "published": "2026-12-27T00:50:39+00:00"
+      "published": "2026-12-27T00:50:39+00:00",
+      "youtube": "https://www.youtube.com/watch?v=O90fWnrinjA"
     },
     {
       "id": "en/ch23-sustainable-and-responsible-enterprise-architecture",
@@ -702,7 +711,8 @@
         "vtt": 2149,
         "mp3": 971692
       },
-      "published": "2026-12-27T00:50:46+00:00"
+      "published": "2026-12-27T00:50:46+00:00",
+      "youtube": "https://www.youtube.com/watch?v=DqO3l2yVexc"
     },
     {
       "id": "en/overview",
